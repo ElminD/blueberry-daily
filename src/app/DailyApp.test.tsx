@@ -136,8 +136,15 @@ describe('before the Birthday', () => {
     expect(screen.getByText('Something is coming on December 6')).toBeTruthy();
     const timeLeft = screen.getByRole('list', { name: 'Time left' }).textContent;
     expect(timeLeft).toBe('5Days14Hours29Minutes45Seconds');
-    expect(screen.getByRole('img', { name: 'Blueberry, waiting' })).toBeTruthy();
-    expect(screen.queryByRole('button')).toBeNull();
+    // Blueberry and Lemon wait with it: tap a cat for an outfit, Blueberry's arrows change his face.
+    expect(screen.getByRole('img', { name: 'Blueberry sitting, awe' })).toBeTruthy();
+    expect(screen.getByRole('img', { name: 'Lemon sitting, calm' })).toBeTruthy();
+    expect(screen.getAllByRole('button').map((b) => b.getAttribute('aria-label'))).toEqual([
+      "Blueberry's previous face",
+      "Change Blueberry's outfit",
+      "Blueberry's next face",
+      "Change Lemon's outfit",
+    ]);
   });
 
   it('ticks every second and rolls over into the Birthday Greeting at midnight', () => {

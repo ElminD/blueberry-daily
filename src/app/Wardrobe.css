@@ -1,11 +1,15 @@
-.wardrobe.bb-panel {
-  padding: var(--space-2) var(--space-1) var(--space-3);
+.wardrobe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
 }
 
-/* Side by side, even on a 375-pixel phone: each cat is an arrow, the sprite, then an arrow. */
+/* Side by side, even on a 375-pixel phone: Blueberry between his face arrows, then Lemon. */
 .wardrobe__cats {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-1);
 }
 
 .wardrobe__cat {
@@ -28,8 +32,27 @@
   padding: 0;
 }
 
-/* The outer sprite columns are mostly empty, so they can tuck under the arrows. */
-.wardrobe__sprite {
+/* The cat itself is the button: no button chrome, just the sprite. */
+.wardrobe__tap {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
   flex-shrink: 0;
-  margin-inline: -6px;
+}
+
+/* The outer sprite columns are mostly empty, so they can tuck under the arrows. */
+.wardrobe__row .wardrobe__tap {
+  margin-inline: -10px;
+}
+
+.wardrobe__tap:active {
+  transform: translateY(2px);
+}
+
+.wardrobe__tap:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
 }

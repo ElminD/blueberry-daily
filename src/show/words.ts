@@ -56,7 +56,7 @@ const RIGHT: readonly HostLine[] = [
 const WRONG: readonly HostLine[] = [
   { text: 'Not quite! Here is the answer.', reaction: 'sad' },
   { text: 'Oh no, so close!', reaction: 'wide-eyed' },
-  { text: 'Hiss. Not that one.', reaction: 'grumpy' },
+  { text: 'Hiss. Not that one.', reaction: 'pounce' },
   { text: 'Nope! But I still like you.', reaction: 'goofy' },
   { text: 'Not this time.', reaction: 'unimpressed' },
 ];

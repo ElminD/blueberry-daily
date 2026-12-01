@@ -27,7 +27,7 @@ export function CountdownScreen({ countdown }: { countdown: Countdown }) {
         </div>
         <Text>{WORDS.countdownLine}</Text>
       </Panel>
-      <SpriteSlot kind="countdown" />
+      <Wardrobe />
       <ol className="daily-countdown" aria-label="Time left">
         {COUNTDOWN_UNITS.map(([unit, label]) => (
           <li key={unit}>
@@ -101,7 +101,6 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
           <Text>{dayDateLabel(day)}</Text>
           {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
         </Panel>
-        <Wardrobe />
         <ul className="daily-games" aria-label="Today's Games">
           {games.map((game) => (
             <li key={game.name}>

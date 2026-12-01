@@ -132,7 +132,7 @@ export function composeBlueberry(options: BlueberryOptions = {}): ComposedSprite
   return composeLayers(SPRITE_SIZE, SPRITE_SIZE, blueberryLayers(options));
 }
 
-/** A readable description for screen readers, e.g. "Blueberry sitting, grumpy, wearing a navy tie". */
+/** A readable description for screen readers, e.g. "Blueberry sitting, pounce, wearing a navy tie". */
 export function blueberryLabel({ pose = 'sit', reaction, outfit }: BlueberryOptions = {}): string {
   const def = POSES[pose];
   const face = def.headY === undefined ? undefined : (reaction ?? def.defaultReaction);
