@@ -1,0 +1,144 @@
+{
+  "day": 12,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Drama Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RuPaul's Drag Race, the bottom two queens compete to stay by...",
+          "choices": [
+            "Lip-syncing",
+            "Arm wrestling",
+            "Telling jokes",
+            "Sewing a look"
+          ],
+          "answer": "Lip-syncing",
+          "note": "I would lip-sync for my life. And for a Cheez-It."
+        },
+        {
+          "value": 200,
+          "text": "Which of these was NOT an original judge on American Idol?",
+          "choices": [
+            "Katy Perry",
+            "Simon Cowell",
+            "Paula Abdul",
+            "Randy Jackson"
+          ],
+          "answer": "Katy Perry",
+          "note": "Katy Perry joined the judges' panel in 2018."
+        },
+        {
+          "value": 300,
+          "text": "Vanderpump Villa (2024) is set at a château in which country?",
+          "choices": [
+            "France",
+            "Italy",
+            "Spain",
+            "England"
+          ],
+          "answer": "France",
+          "note": "A château in the south of France. I'd live there. In the kitchen."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "House Cat Lingo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a female cat used for breeding called?",
+          "choices": [
+            "Queen",
+            "Jill",
+            "Doe",
+            "Hen"
+          ],
+          "answer": "Queen",
+          "note": "Male cats are toms. I prefer 'Your Highness.'"
+        },
+        {
+          "value": 200,
+          "text": "Lip curled, mouth open after a good sniff: what is this cat face called?",
+          "choices": [
+            "Flehmen response",
+            "Startle response",
+            "Gag reflex",
+            "Blep"
+          ],
+          "answer": "Flehmen response",
+          "note": "It pushes scents to the vomeronasal organ in the roof of the mouth."
+        },
+        {
+          "value": 300,
+          "text": "The shiny layer behind a cat's retina that makes eyes glow in photos is the...",
+          "choices": [
+            "Tapetum lucidum",
+            "Cornea",
+            "Macula",
+            "Lens"
+          ],
+          "answer": "Tapetum lucidum",
+          "note": "It bounces light back through the retina. Great for midnight snacking."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Around the World",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which country gave the Statue of Liberty to the United States?",
+          "choices": [
+            "France",
+            "England",
+            "Spain",
+            "Italy"
+          ],
+          "answer": "France",
+          "note": "It was dedicated in 1886."
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of Canada?",
+          "choices": [
+            "Ottawa",
+            "Toronto",
+            "Vancouver",
+            "Montreal"
+          ],
+          "answer": "Ottawa",
+          "note": "Toronto is bigger, but Ottawa is the capital."
+        },
+        {
+          "value": 300,
+          "text": "The Great Barrier Reef lies off the coast of which Australian state?",
+          "choices": [
+            "Queensland",
+            "New South Wales",
+            "Victoria",
+            "Western Australia"
+          ],
+          "answer": "Queensland",
+          "note": "The largest coral reef system on Earth. Lots of fish. I'm interested."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Royal Sparkle",
+    "text": "Kate Middleton's engagement ring, once Princess Diana's, has a large center stone of which gem?",
+    "choices": [
+      "Sapphire",
+      "Emerald",
+      "Ruby",
+      "Aquamarine"
+    ],
+    "answer": "Sapphire",
+    "note": "A blue sapphire ringed with diamonds. Navy, like my tie."
+  }
+}

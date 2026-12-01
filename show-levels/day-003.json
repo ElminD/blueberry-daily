@@ -1,0 +1,144 @@
+{
+  "day": 3,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Very Online",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vine videos were famously limited to how many seconds?",
+          "choices": [
+            "6",
+            "10",
+            "15",
+            "30"
+          ],
+          "answer": "6",
+          "note": "Six seconds. About how long a cookie lasts near me."
+        },
+        {
+          "value": 200,
+          "text": "Grumpy Cat's real name was...",
+          "choices": [
+            "Tardar Sauce",
+            "Lil Bub",
+            "Pudge",
+            "Maru"
+          ],
+          "answer": "Tardar Sauce",
+          "note": "Her famous frown came from feline dwarfism and an underbite."
+        },
+        {
+          "value": 300,
+          "text": "YouTube's first video, 'Me at the zoo' (2005), was filmed at the zoo in which city?",
+          "choices": [
+            "San Diego",
+            "San Francisco",
+            "Los Angeles",
+            "Chicago"
+          ],
+          "answer": "San Diego",
+          "note": "Cofounder Jawed Karim stands in front of the elephants."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Counter Crimes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "SunChips, a favorite target of Blueberry's snack heists, are made by which company?",
+          "choices": [
+            "Frito-Lay",
+            "Kellogg's",
+            "Nabisco",
+            "Utz"
+          ],
+          "answer": "Frito-Lay",
+          "note": "Wavy, multigrain and left unattended. Not my fault."
+        },
+        {
+          "value": 200,
+          "text": "Why is a saucer of milk not a great treat for most adult cats?",
+          "choices": [
+            "They digest lactose poorly",
+            "Milk makes their fur thin",
+            "It's too cold for them",
+            "Milk is too high in iron"
+          ],
+          "answer": "They digest lactose poorly",
+          "note": "Most cats lose much of their lactase after kittenhood."
+        },
+        {
+          "value": 300,
+          "text": "Which flower is so toxic to cats that even its pollen can cause kidney failure?",
+          "choices": [
+            "Lily",
+            "Rose",
+            "Sunflower",
+            "Orchid"
+          ],
+          "answer": "Lily",
+          "note": "Keep lilies out of any home with cats. Yes, even the pollen."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Runway Roots",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which city is NOT one of the 'Big Four' fashion weeks?",
+          "choices": [
+            "Los Angeles",
+            "Paris",
+            "Milan",
+            "London"
+          ],
+          "answer": "Los Angeles",
+          "note": "The Big Four are New York, London, Milan and Paris."
+        },
+        {
+          "value": 200,
+          "text": "The Versace logo shows the head of which figure from Greek myth?",
+          "choices": [
+            "Medusa",
+            "Athena",
+            "Aphrodite",
+            "Pegasus"
+          ],
+          "answer": "Medusa",
+          "note": "One look and you're frozen. Like me when someone opens the snacks."
+        },
+        {
+          "value": 300,
+          "text": "Christian Dior's first collection in 1947 was nicknamed the...",
+          "choices": [
+            "New Look",
+            "Mod Look",
+            "Flapper Look",
+            "Power Look"
+          ],
+          "answer": "New Look",
+          "note": "Full skirts and nipped-in waists, right after the war."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Come On Back",
+    "text": "Who hosted The Price Is Right for 35 years before Drew Carey took over in 2007?",
+    "choices": [
+      "Bob Barker",
+      "Pat Sajak",
+      "Alex Trebek",
+      "Bob Eubanks"
+    ],
+    "answer": "Bob Barker",
+    "note": "He hosted from 1972 to 2007. A true legend."
+  }
+}

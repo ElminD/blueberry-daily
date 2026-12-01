@@ -1,0 +1,144 @@
+{
+  "day": 6,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Name That Label",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Before launching her fashion label, Victoria Beckham was which Spice Girl?",
+          "choices": [
+            "Posh Spice",
+            "Baby Spice",
+            "Ginger Spice",
+            "Sporty Spice"
+          ],
+          "answer": "Posh Spice",
+          "note": "I'd be Snack Spice. Obviously."
+        },
+        {
+          "value": 200,
+          "text": "Rihanna's beauty brand, launched in 2017, is called...",
+          "choices": [
+            "Fenty Beauty",
+            "Rare Beauty",
+            "Rhode",
+            "Haus Labs"
+          ],
+          "answer": "Fenty Beauty",
+          "note": "Rare Beauty is Selena Gomez, Rhode is Hailey Bieber, Haus Labs is Lady Gaga."
+        },
+        {
+          "value": 300,
+          "text": "Bottega Veneta's signature woven leather technique is called...",
+          "choices": [
+            "Intrecciato",
+            "Cannage",
+            "Monogram",
+            "Guilloché"
+          ],
+          "answer": "Intrecciato",
+          "note": "Woven leather strips. Very tempting to scratch. I won't. Probably."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Who's That Pet?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which dog breed is famous for its blue-black tongue?",
+          "choices": [
+            "Chow Chow",
+            "Pug",
+            "Samoyed",
+            "Beagle"
+          ],
+          "answer": "Chow Chow",
+          "note": "The Shar-Pei has one too."
+        },
+        {
+          "value": 200,
+          "text": "Which dog breed is known as the 'barkless dog' and yodels instead?",
+          "choices": [
+            "Basenji",
+            "Shiba Inu",
+            "Siberian Husky",
+            "Saluki"
+          ],
+          "answer": "Basenji",
+          "note": "Barkless, not silent. Their yodel is called a barroo."
+        },
+        {
+          "value": 300,
+          "text": "Siamese cats have dark points on cooler body parts because of a heat-sensitive form of which enzyme?",
+          "choices": [
+            "Tyrosinase",
+            "Lactase",
+            "Amylase",
+            "Lipase"
+          ],
+          "answer": "Tyrosinase",
+          "note": "Warm body, pale coat. Cool ears, nose, paws and tail, dark coat."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Musical Chairs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who played Ken in the 2023 Barbie movie?",
+          "choices": [
+            "Ryan Gosling",
+            "Ryan Reynolds",
+            "Chris Pine",
+            "Zac Efron"
+          ],
+          "answer": "Ryan Gosling",
+          "note": "He's just Ken. I'm just Blueberry."
+        },
+        {
+          "value": 200,
+          "text": "In Glee, the McKinley High glee club is called...",
+          "choices": [
+            "New Directions",
+            "Vocal Adrenaline",
+            "The Warblers",
+            "The Treblemakers"
+          ],
+          "answer": "New Directions",
+          "note": "Vocal Adrenaline and the Warblers were their rivals."
+        },
+        {
+          "value": 300,
+          "text": "Who sings 'Let It Go' as Elsa in Disney's Frozen?",
+          "choices": [
+            "Idina Menzel",
+            "Kristen Bell",
+            "Lea Michele",
+            "Kristin Chenoweth"
+          ],
+          "answer": "Idina Menzel",
+          "note": "Kristen Bell voices her sister, Anna."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Pump Rules",
+    "text": "SUR, the restaurant on Vanderpump Rules, stands for Sexy Unique...",
+    "choices": [
+      "Restaurant",
+      "Rendezvous",
+      "Rooftop",
+      "Resort"
+    ],
+    "answer": "Restaurant",
+    "note": "Sexy Unique Restaurant. I'd be a Sexy Unique Regular."
+  }
+}

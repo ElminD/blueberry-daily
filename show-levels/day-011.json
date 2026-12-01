@@ -1,0 +1,144 @@
+{
+  "day": 11,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Hallways and Hogwarts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In High School Musical, East High's basketball team is the...",
+          "choices": [
+            "Wildcats",
+            "Tigers",
+            "Panthers",
+            "Eagles"
+          ],
+          "answer": "Wildcats",
+          "note": "Wildcats. Finally, a team named after my people."
+        },
+        {
+          "value": 200,
+          "text": "In Twilight, Bella Swan moves to which rainy Washington town?",
+          "choices": [
+            "Forks",
+            "Salem",
+            "Sunnydale",
+            "Mystic Falls"
+          ],
+          "answer": "Forks",
+          "note": "Forks: a real town that now gets a lot of Twilight tourists."
+        },
+        {
+          "value": 300,
+          "text": "In Pitch Perfect, Beca joins which a cappella group?",
+          "choices": [
+            "The Barden Bellas",
+            "The Treblemakers",
+            "Das Sound Machine",
+            "New Directions"
+          ],
+          "answer": "The Barden Bellas",
+          "note": "The Treblemakers are the Bellas' rivals on the same campus."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Logged On",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many guesses do you get to solve a Wordle?",
+          "choices": [
+            "6",
+            "5",
+            "7",
+            "8"
+          ],
+          "answer": "6",
+          "note": "Five-letter word for me: SNACK."
+        },
+        {
+          "value": 200,
+          "text": "Which company bought Instagram in 2012?",
+          "choices": [
+            "Facebook",
+            "Google",
+            "Twitter",
+            "Apple"
+          ],
+          "answer": "Facebook",
+          "note": "The deal was worth about a billion dollars."
+        },
+        {
+          "value": 300,
+          "text": "Mukbang videos, where people eat big meals on camera, started in which country?",
+          "choices": [
+            "South Korea",
+            "Japan",
+            "China",
+            "Thailand"
+          ],
+          "answer": "South Korea",
+          "note": "Watching someone eat a feast? I do that at every dinner."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Vet School Pop Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a baby goat called?",
+          "choices": [
+            "Kid",
+            "Calf",
+            "Foal",
+            "Cub"
+          ],
+          "answer": "Kid",
+          "note": "Baby horses are foals, and baby cows are calves."
+        },
+        {
+          "value": 200,
+          "text": "Heartworm disease spreads to dogs and cats through the bite of a...",
+          "choices": [
+            "Mosquito",
+            "Flea",
+            "Tick",
+            "Sand fly"
+          ],
+          "answer": "Mosquito",
+          "note": "Year-round prevention for the win."
+        },
+        {
+          "value": 300,
+          "text": "In the core cat vaccine FVRCP, what does the 'P' stand for?",
+          "choices": [
+            "Panleukopenia",
+            "Pneumonia",
+            "Pasteurella",
+            "Papillomavirus"
+          ],
+          "answer": "Panleukopenia",
+          "note": "FVR is feline viral rhinotracheitis and C is calicivirus."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Make It Work",
+    "text": "Who was the original host of Project Runway, known for saying 'Auf Wiedersehen'?",
+    "choices": [
+      "Heidi Klum",
+      "Tyra Banks",
+      "Tim Gunn",
+      "Karlie Kloss"
+    ],
+    "answer": "Heidi Klum",
+    "note": "Tim Gunn was the mentor who told designers to make it work."
+  }
+}
