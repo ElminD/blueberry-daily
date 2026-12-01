@@ -2,16 +2,18 @@ import type { Grid, Layer } from '../compose';
 
 /**
  * Face reactions, drawn in head coordinates (see HEAD). A pose that has a head places
- * these at its head offset. Eyes are 6 pixels wide; the left eye sits at x=6 and the right
- * eye at x=20, starting at y=7 (or y=6 for the taller eyes). The head's own mouth is the
- * calm upside-down "Y" under the nose; a mouth patch replaces columns 13 to 18 from the nose down.
+ * these at its head offset. Eyes are 6 pixels wide; the left eye sits at x=8 and the right
+ * eye at x=18, either side of the nose bridge, starting at y=7 (or y=6 for the taller eyes).
+ * The head's own mouth is the calm upside-down "Y" under the nose; a mouth patch replaces
+ * columns 13 to 18 from the nose down (y=17 to 19).
  */
 
-const LEFT_EYE_X = 6;
-const RIGHT_EYE_X = 20;
+const LEFT_EYE_X = 8;
+const RIGHT_EYE_X = 18;
 const EYE_Y = 7;
+const TALL_EYE_Y = 6;
 const MOUTH_X = 13;
-const MOUTH_Y = 13;
+const MOUTH_Y = 17;
 
 const at = (x: number, y: number, grid: Grid): Layer => ({ grid, x, y });
 
@@ -22,7 +24,7 @@ const eyes = (left: Grid, right: Grid = left, y = EYE_Y): Layer[] => [
 
 const mouth = (grid: Grid): Layer => at(MOUTH_X, MOUTH_Y, grid);
 
-const blush = (): Layer[] => [at(5, 12, ['CC']), at(25, 12, ['CC'])];
+const blush = (): Layer[] => [at(7, 14, ['CC']), at(23, 14, ['CC'])];
 
 export const REACTION_NAMES = [
   'calm',
@@ -39,14 +41,14 @@ export const REACTION_NAMES = [
 export type ReactionName = (typeof REACTION_NAMES)[number];
 
 export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
-  // Photo 13: calm, direct round gaze.
+  // Photo 13: calm, direct round gaze, big dark pupils in yellow-green irises.
   calm: eyes([
     '.KKKK.',
     'KEEEWK',
     'KEBBEK',
     'KEBBEK',
-    '.KeeK.',
-    '..KK..',
+    'KeEEeK',
+    '.KKKK.',
   ]),
 
   // Photos 1 and 6: startled, eyes opened tall with a ring of iris around small pupils.
@@ -62,13 +64,13 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
         '.KKKK.',
       ],
       undefined,
-      6,
+      TALL_EYE_Y,
     ),
-    at(2, 2, ['W..', '.W.', '..W']),
-    at(27, 2, ['..W', '.W.', 'W..']),
+    at(1, 3, ['W..', '.W.', '..W']),
+    at(28, 3, ['..W', '.W.', 'W..']),
     mouth([
-      '..KK..',
-      'WWWWWW',
+      'LLKKLL',
+      'LKWWKL',
       'WWKKWW',
     ]),
   ],
@@ -86,16 +88,16 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
         '.KKKK.',
       ],
       undefined,
-      6,
+      TALL_EYE_Y,
     ),
     mouth([
-      '..KK..',
-      'WKCCKW',
+      'LLKKLL',
+      'LKCCKL',
       'WWKKWW',
     ]),
   ],
 
-  // Photo 4: eyes closed in happy arcs, blush, the calm mouth.
+  // Photos 4 and 16: eyes closed in happy arcs, blush, the calm mouth.
   blissful: [
     ...eyes([
       '......',
@@ -119,8 +121,8 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
       '.KKKK.',
     ]),
     mouth([
-      '..KK..',
-      'KWWWWK',
+      'LLKKLL',
+      'KLWWLK',
       'WKKKKW',
     ]),
     ...blush(),
@@ -137,8 +139,8 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
       '.KKKK.',
     ]),
     mouth([
-      '..KK..',
-      'WWWWWW',
+      'LLKKLL',
+      'LLLLLL',
       'WKKKKW',
     ]),
   ],
@@ -147,15 +149,14 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
   grumpy: [
     {
       grid: [
-        '................................',
         '________________________________',
         '________________________________',
         '________________________________',
-        '_________KKKKKKKKKKKKKK_________',
-        '_______KKGGGDDGGGGDDGGGKK_______',
-        '...KKKKGGGGGDGDGGDGDGGGGGKKKK...',
-        '.KGppGGGGGGGDGGDDGGDGGGGGGGppGK.',
-        '..KKKKGGGGGGDGGGGGGDGGGGGGKKKK..',
+        '________________________________',
+        '_______KKKKKKKKKKKKKKKKKK_______',
+        '.KKKKKGGGGGDGDGDDGDGDGGGGGKKKKK.',
+        'KGppGGGGGGGDGDGDDGDGDGGGGGGGppGK',
+        '.KKKKKGGGGGGGGGDDGGGGGGGGGKKKKK.',
       ],
     },
     ...eyes(
@@ -177,10 +178,9 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
       ],
     ),
     mouth([
-      '..KK..',
-      'WWWWWW',
-      'WKKKKW',
-      'K....K',
+      'LLKKLL',
+      'LKKKKL',
+      'WKWWKW',
     ]),
   ],
 
@@ -204,18 +204,17 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
         '.KKKK.',
       ],
     ),
-    at(7, 13, ['S', 'S']),
+    at(9, 13, ['S', 'S']),
     mouth([
-      '..KK..',
-      'WWWWWW',
-      'WWKKWW',
-      '.K..K.',
+      'LLKKLL',
+      'LLKKLL',
+      'WKWWKW',
     ]),
   ],
 
   // Photo 12: big mismatched, crossed eyes and a tongue blep.
   goofy: [
-    at(LEFT_EYE_X, 6, [
+    at(LEFT_EYE_X, TALL_EYE_Y, [
       '.KKKK.',
       'KEEEEK',
       'KEEWBK',
@@ -233,10 +232,9 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
       '.KKKK.',
     ]),
     mouth([
-      '..KK..',
-      '..KK..',
+      'LLKKLL',
+      'LKCCKL',
       'WKCCKW',
-      '.KCCK.',
     ]),
   ],
 };

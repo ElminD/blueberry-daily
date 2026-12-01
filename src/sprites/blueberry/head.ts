@@ -1,29 +1,34 @@
 import type { Grid } from '../compose';
 
 /**
- * Blueberry's front-facing head, 32 wide and 18 tall, shared by the sit, beg and loaf poses.
+ * Blueberry's front-facing head, 32 wide and 21 tall, shared by the sit, beg and loaf poses.
  * The eye areas are left as plain fur: the face reaction layers draw the eyes and mouth.
  *
- * Drawn from photos 1, 3, 6 and 13: forehead "M" stripes, cheek stripes,
- * brick-pink nose with a dark outline, white muzzle and chin, long white whiskers.
+ * Drawn from photos 1, 5, 6 and 13. What makes it him: a narrow, wedge-shaped face
+ * (22 pixels at the cheeks, tapering to a small white chin), big upright ears on the
+ * top corners, a long warm-brown nose bridge down to a brick-pink nose, thin forehead
+ * "M" stripes, cheek stripes, pale rims under the eyes and a white muzzle and chin.
  */
 export const HEAD: Grid = [
-  '................................', // 0
-  '.......K................K.......', // 1  ear tips
-  '......KGK..............KGK......', // 2
-  '......KppK............KppK......', // 3
-  '.....KGppGKKKKKKKKKKKKGppGK.....', // 4  top of head
-  '.....KGpGGGGDDGGGGDDGGGGpGK.....', // 5  forehead M
-  '....KGGGGGGGDGDGGDGDGGGGGGGK....', // 6
-  '....KGGGGGGGDGGDDGGDGGGGGGGK....', // 7
-  '....KGGGGGGGDGGGGGGDGGGGGGGK....', // 8
-  '...KGGGGGGGGGGGGGGGGGGGGGGGGK...', // 9
-  '...KGGGGGGGGGGKKKKGGGGGGGGGGK...', // 10 nose top outline
-  '...KDDGGGGGGGKPPPPKGGGGGGGDDK...', // 11 nose, cheek stripes
-  '.WWKGGGGGGGGWWKPPKWWGGGGGGGGKWW.', // 12 whiskers
-  '...KDDGGGGGWWWWKKWWWWGGGGGDDK...', // 13 muzzle
-  'wwwKGGGGGGGWWWWKKWWWWGGGGGGGKwww', // 14 mouth, whiskers
-  '....KGGGGGGGWWKWWKWWGGGGGGGK....', // 15
-  '.....KGGGGGGGGWWWWGGGGGGGGK.....', // 16 chin
-  '......KKKKKKKKKKKKKKKKKKKK......', // 17 jaw line
+  '.......K................K.......', // 0  ear tips
+  '......KGK..............KGK......', // 1
+  '......KLpK............KpLK......', // 2
+  '......KGppK..........KppGK......', // 3
+  '......KGppGKKKKKKKKKKGppGK......', // 4  top of head
+  '......KGGGGDGDGDDGDGDGGGGK......', // 5  forehead M
+  '......KGGGGGDGGDDGGDGGGGGK......', // 6
+  '......KGGGGGGGGGGGGGGGGGGK......', // 7  eyes start
+  '......KGGGGGGGGAAGGGGGGGGK......', // 8  nose bridge
+  '.....KDGGGGGGGGAAGGGGGGGGDK.....', // 9  cheeks, cheek stripes
+  '.....KGDGGGGGGGAAGGGGGGGDGK.....', // 10
+  '.....KDDGGGGGGGAAGGGGGGGDDK.....', // 11
+  '.....KGGGGGGGGGAAGGGGGGGGGK.....', // 12
+  '.....KDDGLLLLGAAAAGLLLLGDDK.....', // 13 pale rims under the eyes
+  '......KDGGGGGLAAAALGGGGGDK......', // 14
+  '.......KGGGLLLPPPPLLLGGGK.......', // 15 nose
+  '.WWWWWWWKGLLLLLPPLLLLLGKWWWWWWW.', // 16 whiskers
+  '..www....KLLLLLKKLLLLLK....www..', // 17 mouth
+  '..........KLLLKWWKLLLK..........', // 18
+  '...........KWWWWWWWWK...........', // 19 chin
+  '............KKKKKKKK............', // 20 jaw line
 ];

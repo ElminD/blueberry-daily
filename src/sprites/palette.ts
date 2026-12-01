@@ -19,6 +19,7 @@ export const PALETTE: Readonly<Record<string, string>> = {
   // Fur (brown-grey agouti)
   G: '#857563', // base fur
   L: '#ad9d86', // light fur, highlights and eye rims
+  A: '#866650', // warm brown nose bridge
   // Tawny belly
   T: '#c48a55', // tawny
   t: '#9c6a42', // tawny shadow
