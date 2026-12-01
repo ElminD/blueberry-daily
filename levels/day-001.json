@@ -491,7 +491,7 @@
         },
         {
           "answer": "Burmese",
-          "rarity": 3
+          "rarity": 2
         },
         {
           "answer": "Turkish Angora",
@@ -510,7 +510,7 @@
         },
         {
           "answer": "Manx",
-          "rarity": 3
+          "rarity": 2
         },
         {
           "answer": "Bombay",
@@ -757,28 +757,29 @@
           "aliases": [
             "Schwartz"
           ],
-          "rarity": 2
+          "rarity": 1
         },
         {
           "answer": "Kristen Doute",
           "aliases": [
             "Kristen"
           ],
-          "rarity": 2
+          "rarity": 1
         },
         {
           "answer": "Lala Kent",
           "aliases": [
             "Lala"
           ],
-          "rarity": 2
+          "rarity": 1
         },
         {
           "answer": "James Kennedy",
           "aliases": [
-            "James"
+            "James",
+            "DJ James Kennedy"
           ],
-          "rarity": 2
+          "rarity": 1
         },
         {
           "answer": "Brittany Cartwright",
@@ -792,7 +793,8 @@
           "answer": "Raquel Leviss",
           "aliases": [
             "Raquel",
-            "Rachel Leviss"
+            "Rachel Leviss",
+            "Rachel"
           ],
           "rarity": 2
         },
@@ -815,7 +817,7 @@
           "aliases": [
             "Brock"
           ],
-          "rarity": 3
+          "rarity": 2
         },
         {
           "answer": "Peter Madrigal",
@@ -829,7 +831,7 @@
           "aliases": [
             "Beau"
           ],
-          "rarity": 3
+          "rarity": 2
         },
         {
           "answer": "Max Boyens",
@@ -842,6 +844,20 @@
           "answer": "Charli Burnett",
           "aliases": [
             "Charli"
+          ],
+          "rarity": 2
+        },
+        {
+          "answer": "Danica Dow",
+          "aliases": [
+            "Danica"
+          ],
+          "rarity": 3
+        },
+        {
+          "answer": "Jo Wenberg",
+          "aliases": [
+            "Jo"
           ],
           "rarity": 3
         },
@@ -889,6 +905,36 @@
           "aliases": [
             "Pandora",
             "Pandora Sabo"
+          ],
+          "rarity": 4
+        },
+        {
+          "answer": "Laura-Leigh",
+          "rarity": 4
+        },
+        {
+          "answer": "Vail Bloom",
+          "aliases": [
+            "Vail"
+          ],
+          "rarity": 4
+        },
+        {
+          "answer": "Rob Valletta",
+          "aliases": [
+            "Robert Parks-Valletta",
+            "Rob"
+          ],
+          "rarity": 4
+        },
+        {
+          "answer": "Jeremy Madix",
+          "rarity": 4
+        },
+        {
+          "answer": "Brian Carter",
+          "aliases": [
+            "Carter"
           ],
           "rarity": 4
         }
@@ -1157,6 +1203,10 @@
           "rarity": 3
         },
         {
+          "answer": "Off-White",
+          "rarity": 3
+        },
+        {
           "answer": "Herno",
           "rarity": 4
         },
@@ -1170,6 +1220,10 @@
         },
         {
           "answer": "Marcelo Burlon",
+          "rarity": 4
+        },
+        {
+          "answer": "La Perla",
           "rarity": 4
         }
       ]
@@ -1215,6 +1269,9 @@
         },
         {
           "answer": "Damian",
+          "aliases": [
+            "Damian Leigh"
+          ],
           "rarity": 2
         },
         {
@@ -1243,7 +1300,8 @@
         {
           "answer": "Mrs. George",
           "aliases": [
-            "Regina's mom"
+            "Regina's mom",
+            "June George"
           ],
           "rarity": 2
         },
@@ -1325,6 +1383,21 @@
         },
         {
           "answer": "Jason",
+          "rarity": 4
+        },
+        {
+          "answer": "Kristen Hadley",
+          "rarity": 4
+        },
+        {
+          "answer": "Lea Edwards",
+          "rarity": 4
+        },
+        {
+          "answer": "Joan",
+          "aliases": [
+            "Joan the Secretary"
+          ],
           "rarity": 4
         }
       ]
@@ -1652,6 +1725,9 @@
         },
         {
           "answer": "Lucky Seven",
+          "aliases": [
+            "Lucky 7"
+          ],
           "rarity": 2
         },
         {
@@ -1778,6 +1854,9 @@
         },
         {
           "answer": "Magic Number",
+          "aliases": [
+            "Magic #"
+          ],
           "rarity": 3
         },
         {
@@ -1798,10 +1877,16 @@
         },
         {
           "answer": "One Right Price",
+          "aliases": [
+            "1 Right Price"
+          ],
           "rarity": 3
         },
         {
           "answer": "One Wrong Price",
+          "aliases": [
+            "1 Wrong Price"
+          ],
           "rarity": 3
         },
         {
@@ -1862,6 +1947,9 @@
         },
         {
           "answer": "Take Two",
+          "aliases": [
+            "Take 2"
+          ],
           "rarity": 3
         },
         {
@@ -1895,6 +1983,17 @@
           "rarity": 3
         },
         {
+          "answer": "Switch?",
+          "rarity": 3
+        },
+        {
+          "answer": "2 for the Price of 1",
+          "aliases": [
+            "Two for the Price of One"
+          ],
+          "rarity": 3
+        },
+        {
           "answer": "Vend-O-Price",
           "rarity": 4
         },
@@ -1916,10 +2015,6 @@
         },
         {
           "answer": "Most Expensive",
-          "rarity": 4
-        },
-        {
-          "answer": "Bargain Game",
           "rarity": 4
         },
         {
@@ -1971,11 +2066,13 @@
           "rarity": 4
         },
         {
-          "answer": "Barker's Bargain Bar",
-          "rarity": 4
-        },
-        {
           "answer": "Back to '72",
+          "aliases": [
+            "Back to '73",
+            "Back to '74",
+            "Back to '75",
+            "Back to '76"
+          ],
           "rarity": 4
         },
         {
@@ -2013,6 +2110,94 @@
         {
           "answer": "Bonus Game",
           "rarity": 4
+        },
+        {
+          "answer": "The Lion's Share",
+          "rarity": 4
+        },
+        {
+          "answer": "Add 'Em Up",
+          "rarity": 4
+        },
+        {
+          "answer": "Bump",
+          "rarity": 3
+        },
+        {
+          "answer": "Buy or Sell",
+          "rarity": 4
+        },
+        {
+          "answer": "Clearance Sale",
+          "rarity": 4
+        },
+        {
+          "answer": "Double Bullseye",
+          "rarity": 4
+        },
+        {
+          "answer": "Double Digits",
+          "rarity": 4
+        },
+        {
+          "answer": "Finish Line",
+          "rarity": 4
+        },
+        {
+          "answer": "Gallery Game",
+          "rarity": 4
+        },
+        {
+          "answer": "Give or Keep",
+          "rarity": 4
+        },
+        {
+          "answer": "It's Optional",
+          "rarity": 4
+        },
+        {
+          "answer": "Joker",
+          "rarity": 3
+        },
+        {
+          "answer": "Make Your Mark",
+          "rarity": 4
+        },
+        {
+          "answer": "Mystery Price",
+          "rarity": 4
+        },
+        {
+          "answer": "On the Nose",
+          "rarity": 4
+        },
+        {
+          "answer": "On the Spot",
+          "rarity": 4
+        },
+        {
+          "answer": "Phone Home Game",
+          "rarity": 3
+        },
+        {
+          "answer": "Professor Price",
+          "rarity": 3
+        },
+        {
+          "answer": "Step Up",
+          "rarity": 4
+        },
+        {
+          "answer": "Super Saver",
+          "rarity": 3
+        },
+        {
+          "answer": "Trader Bob",
+          "rarity": 4
+        },
+        {
+          "answer": "Walk of Fame",
+          "rarity": 3
         }
       ]
     }

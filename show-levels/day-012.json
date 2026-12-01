@@ -31,15 +31,15 @@
         },
         {
           "value": 300,
-          "text": "Vanderpump Villa (2024) is set at a château in which country?",
+          "text": "The first season of Vanderpump Villa (2024) was set at a château in which country?",
           "choices": [
             "France",
-            "Italy",
+            "Portugal",
             "Spain",
-            "England"
+            "Greece"
           ],
           "answer": "France",
-          "note": "A château in the south of France. I'd live there. In the kitchen."
+          "note": "Season 1 was in the south of France. I'd live there. In the kitchen."
         }
       ]
     },

@@ -153,6 +153,8 @@
         {"answer":"Rhode Island White","rarity":3},
         {"answer":"Phoenix","rarity":3},
         {"answer":"Malay","rarity":3},
+        {"answer":"Legbar","aliases":["Cream Legbar"],"rarity":3},
+        {"answer":"Belgian d'Uccle","aliases":["d'Uccle"],"rarity":3},
         {"answer":"Crevecoeur","rarity":4},
         {"answer":"La Fleche","rarity":4},
         {"answer":"Campine","rarity":4},
@@ -167,7 +169,8 @@
         {"answer":"Redcap","rarity":4},
         {"answer":"Scots Grey","rarity":4},
         {"answer":"Scots Dumpy","rarity":4},
-        {"answer":"Orloff","rarity":4}
+        {"answer":"Orloff","rarity":4},
+        {"answer":"Sicilian Buttercup","aliases":["Buttercup"],"rarity":4}
       ]
     },
     {
@@ -256,6 +259,9 @@
         {"answer":"Ace Young","rarity":3},
         {"answer":"Vonzell Solomon","rarity":3},
         {"answer":"Nikki McKibbin","rarity":3},
+        {"answer":"John Foster","rarity":3},
+        {"answer":"Kimberly Caldwell","rarity":3},
+        {"answer":"Bucky Covington","rarity":3},
         {"answer":"John Stevens","rarity":4},
         {"answer":"Anthony Fedorov","rarity":4},
         {"answer":"Chris Richardson","rarity":4},
@@ -286,7 +292,9 @@
         {"answer":"Fritz Hager","rarity":4},
         {"answer":"Colin Stough","rarity":4},
         {"answer":"Megan Danielle","rarity":4},
-        {"answer":"Will Moseley","rarity":4}
+        {"answer":"Will Moseley","rarity":4},
+        {"answer":"Breanna Nix","rarity":4},
+        {"answer":"Jack Blocker","rarity":4}
       ]
     },
     {
@@ -304,7 +312,7 @@
         {"answer":"Garnet","rarity":2},
         {"answer":"Aquamarine","rarity":2},
         {"answer":"Turquoise","rarity":2},
-        {"answer":"Jade","rarity":2},
+        {"answer":"Jade","aliases":["Jadeite","Nephrite"],"rarity":2},
         {"answer":"Peridot","rarity":2},
         {"answer":"Citrine","rarity":2},
         {"answer":"Onyx","rarity":2},
@@ -350,6 +358,8 @@
         {"answer":"Ametrine","rarity":3},
         {"answer":"Rubellite","rarity":3},
         {"answer":"Star sapphire","rarity":3},
+        {"answer":"Cubic zirconia","aliases":["CZ"],"rarity":3},
+        {"answer":"Aventurine","rarity":3},
         {"answer":"Chrysoberyl","rarity":4},
         {"answer":"Cat's eye","rarity":4},
         {"answer":"Rhodolite","rarity":4},
@@ -371,7 +381,8 @@
         {"answer":"Hiddenite","rarity":4},
         {"answer":"Charoite","rarity":4},
         {"answer":"Howlite","rarity":4},
-        {"answer":"Rhodonite","rarity":4}
+        {"answer":"Rhodonite","rarity":4},
+        {"answer":"Sardonyx","rarity":4}
       ]
     },
     {
@@ -495,7 +506,6 @@
         {"answer":"Zach King","rarity":2},
         {"answer":"Lele Pons","rarity":2},
         {"answer":"Casey Neistat","rarity":2},
-        {"answer":"Shane Dawson","rarity":2},
         {"answer":"Tana Mongeau","rarity":2},
         {"answer":"Safiya Nygaard","rarity":2},
         {"answer":"Rhett and Link","aliases":["Good Mythical Morning"],"rarity":2},
@@ -608,11 +618,11 @@
         {"answer":"Hamlet","rarity":1},
         {"answer":"Macbeth","rarity":1},
         {"answer":"Othello","rarity":1},
-        {"answer":"A Midsummer Night's Dream","rarity":1},
+        {"answer":"A Midsummer Night's Dream","aliases":["Midsummer"],"rarity":1},
         {"answer":"King Lear","aliases":["Lear"],"rarity":2},
         {"answer":"The Tempest","rarity":2},
-        {"answer":"Julius Caesar","rarity":2},
-        {"answer":"Much Ado About Nothing","rarity":2},
+        {"answer":"Julius Caesar","aliases":["Caesar"],"rarity":2},
+        {"answer":"Much Ado About Nothing","aliases":["Much Ado"],"rarity":2},
         {"answer":"Twelfth Night","rarity":2},
         {"answer":"The Merchant of Venice","rarity":2},
         {"answer":"The Taming of the Shrew","rarity":2},
