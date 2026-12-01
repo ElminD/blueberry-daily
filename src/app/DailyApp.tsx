@@ -1,9 +1,10 @@
 // The real app: works out what today is, shows the right screen, and saves
 // progress on every change.
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Fragment, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { dateForDay } from '../daily/calendar';
 import { loadLevels } from '../daily/levels';
 import {
+  emptyProgress,
   loadProgress,
   markGreetingSeen,
   recordCompletion,
@@ -17,7 +18,7 @@ import {
   type StorageLike,
 } from '../daily/progress';
 import { resultsForDay } from '../daily/results';
-import { allNapping, currentStreak, resolveToday, sudokuResumeFor, type HomeToday, type Today } from '../daily/today';
+import { allNapping, currentStreak, resolveToday, sudokuResumeFor, type DaySource, type HomeToday, type Today } from '../daily/today';
 import type { LevelResults as LevelResultsData, PlayState } from '../game/play';
 import type { Level } from '../levels/types';
 import { LevelResults, PlayLevel, SudokuPlay, SudokuResults } from '../screens';
@@ -37,6 +38,8 @@ import {
   type GameEntry,
   type GameId,
 } from './DailyScreens';
+import { hasMapLevel, hasSave, hasShowLevel, hasWordLevel, mapSaveKey, showSaveKey, wordSaveKey } from './gameSaves';
+import { SAVED_GAMES, type SavedGame, type SavedGameId, type SavedResult } from './savedGames';
 import { GREETING } from './greeting';
 import { WORDS, dayDateLabel, savedScoreLabel, sudokuDetail, sudokuTimeLabel } from './labels';
 import { rewardPhotoFor } from './rewardPhotos';
@@ -52,6 +55,12 @@ interface DailyAppProps {
   storage?: StorageLike | null;
   /** Wall-clock time. Defaults to the system clock. */
   clock?: Clock;
+  /** Which days have a Blueberry's Word Level. Defaults to every day. */
+  wordDays?: (day: number) => boolean;
+  /** Which days have a Where's Blueberry? Level. Defaults to the bundled ones. */
+  mapDays?: (day: number) => boolean;
+  /** Which days have a Blueberry Show Level. Defaults to the bundled ones. */
+  showDays?: (day: number) => boolean;
 }
 
 /** What shows on top of today's state. `home` is whatever today calls for. */
@@ -70,7 +79,11 @@ type View =
   /** The saved Sudoku result of a day; `justSolved` right after the solve that set it. */
   | { kind: 'sudoku-saved'; day: number; justSolved: boolean }
   /** A replay just solved: its own time, while the saved one stays. */
-  | { kind: 'sudoku-replayed'; day: number; difficulty: Difficulty; elapsedMs: number };
+  | { kind: 'sudoku-replayed'; day: number; difficulty: Difficulty; elapsedMs: number }
+  /** Blueberry's Word, Where's Blueberry? or The Blueberry Show being played (any day); `counts` is false for a replay. */
+  | { kind: 'saved-play'; game: SavedGameId; day: number; counts: boolean }
+  /** The saved result of such a Game, or with `replay` a replay's own result while the saved one stays. */
+  | { kind: 'saved-result'; game: SavedGameId; day: number; justSolved: boolean; replay: SavedResult | null };
 
 const HOME: View = { kind: 'home' };
 
@@ -82,6 +95,9 @@ export function DailyApp({
   sudokuLevels: sudokuLevelsProp,
   storage: storageProp,
   clock = systemClock,
+  wordDays = hasWordLevel,
+  mapDays = hasMapLevel,
+  showDays = hasShowLevel,
 }: DailyAppProps) {
   const levels = useMemo(() => levelsProp ?? loadLevels(), [levelsProp]);
   const sudokuLevels = useMemo(() => sudokuLevelsProp ?? loadSudokuLevels(), [sudokuLevelsProp]);
@@ -102,10 +118,26 @@ export function DailyApp({
 
   const [now, setNow] = useState(() => clock());
   const refresh = useCallback(() => setNow(clock()), [clock]);
-  const today = useMemo(() => resolveToday({ now, levels, sudokuLevels, progress }), [now, levels, sudokuLevels, progress]);
+  const [view, setViewState] = useState<View>(HOME);
+  // These Games keep their own saves, so whether one is started is read from storage;
+  // `view` is a dependency so it is read again whenever she comes back from a Level.
+  const today = useMemo(() => {
+    const source = (has: (day: number) => boolean, key: (day: number) => string): DaySource => ({
+      has,
+      started: (day) => hasSave(storage, key(day)),
+    });
+    return resolveToday({
+      now,
+      levels,
+      sudokuLevels,
+      word: source(wordDays, wordSaveKey),
+      map: source(mapDays, mapSaveKey),
+      show: source(showDays, showSaveKey),
+      progress,
+    });
+  }, [now, levels, sudokuLevels, progress, storage, wordDays, mapDays, showDays, view]);
   useRefreshWhenTheDayChanges(today, clock, refresh);
 
-  const [view, setViewState] = useState<View>(HOME);
   const setView = useCallback((next: View) => {
     setViewState(next);
     // A new screen starts at the top, not where the long results list was scrolled to.
@@ -115,7 +147,7 @@ export function DailyApp({
 
   // While she plays a Level the page drops its fruit scatter, so the screen stays calm.
   // The service worker also reads this class: it never reloads the page mid-Level.
-  const playing = view.kind === 'play-today' || view.kind === 'play-earlier' || view.kind === 'sudoku-play';
+  const playing = view.kind === 'play-today' || view.kind === 'play-earlier' || view.kind === 'sudoku-play' || view.kind === 'saved-play';
   useEffect(() => {
     document.body.classList.toggle('bb-page--calm', playing);
     return () => document.body.classList.remove('bb-page--calm');
@@ -162,6 +194,14 @@ export function DailyApp({
       else playSudoku(level);
     },
     [sudokuLevels, setView, playSudoku],
+  );
+
+  const openSavedDay = useCallback(
+    (game: SavedGame, day: number) => {
+      if (game.resultFor(progressRef.current, day)) setView({ kind: 'saved-result', game: game.id, day, justSolved: false, replay: null });
+      else setView({ kind: 'saved-play', game: game.id, day, counts: true });
+    },
+    [setView],
   );
 
   // --- Play views: these stay up even if the day changes mid-Level. ---
@@ -219,6 +259,31 @@ export function DailyApp({
     );
   }
 
+  if (view.kind === 'saved-play') {
+    const { game: id, day, counts } = view;
+    const game = SAVED_GAMES[id];
+    const isToday = today.kind !== 'countdown' && day === today.day;
+    return (
+      <Suspense fallback={null}>
+        <Fragment key={`${id}-${day}`}>
+          {game.renderPlay({
+            day,
+            storage,
+            replay: !counts,
+            onBack: () => (isToday ? goHome() : showEarlierDays(id)),
+            onFinished: (record) => {
+              const at = clock();
+              // A replay's own result, worked out the same way as a saved one.
+              const replay = counts ? null : game.resultFor(record(emptyProgress(), at), day);
+              updateProgress((p) => record(p, at));
+              setView({ kind: 'saved-result', game: id, day, justSolved: counts, replay });
+            },
+          })}
+        </Fragment>
+      </Suspense>
+    );
+  }
+
   // --- Everything else needs the Birthday to have come. ---
 
   if (today.kind === 'countdown') return <CountdownScreen countdown={today.countdown} />;
@@ -235,23 +300,94 @@ export function DailyApp({
     );
   }
 
-  const hasEarlierDays = today.replayable.length > 0 || today.sudokuReplayable.length > 0;
-  // Open the list on the Game she looked at last, unless only the other one has earlier days.
-  const listGame: GameId =
-    earlierGame === 'sudoku' ? (today.sudokuReplayable.length > 0 ? 'sudoku' : 'rare-answers') : today.replayable.length > 0 ? 'rare-answers' : 'sudoku';
-  const earlierDays = hasEarlierDays ? () => showEarlierDays(listGame) : undefined;
+  // --- Every Game, in home screen order: its card today and its earlier days. ---
+  const games: GameDescriptor[] = [
+    {
+      id: 'rare-answers',
+      name: WORDS.rareAnswers,
+      replayNote: WORDS.replayNote,
+      card: rareAnswersEntry(today, setView),
+      rows: rareAnswersRows(today),
+      openEarlier: openEarlierDay,
+    },
+    {
+      id: 'sudoku',
+      name: WORDS.sudoku,
+      replayNote: WORDS.sudokuReplayNote,
+      card: sudokuEntry(today, setView, playSudoku),
+      rows: sudokuRows(today),
+      openEarlier: openEarlierSudokuDay,
+    },
+    ...SAVED_GAME_ORDER.map((id) => savedGameDescriptor(SAVED_GAMES[id], today, setView, openSavedDay)),
+  ];
+
+  const withEarlierDays = games.filter((game) => game.rows.length > 0);
+  // Open the list on the Game she looked at last, unless that one has no earlier days.
+  const listGame = withEarlierDays.find((game) => game.id === earlierGame) ?? withEarlierDays[0];
+  const earlierDays = listGame ? () => showEarlierDays(listGame.id) : undefined;
 
   if (view.kind === 'earlier-days') {
-    const both = today.replayable.length > 0 && today.sudokuReplayable.length > 0;
+    const game = games.find((g) => g.id === view.game) ?? games[0]!;
     return (
       <EarlierDaysScreen
-        game={view.game}
-        rows={view.game === 'sudoku' ? sudokuRows(today) : rareAnswersRows(today)}
-        onGameChange={both ? showEarlierDays : undefined}
-        onOpen={view.game === 'sudoku' ? openEarlierSudokuDay : openEarlierDay}
+        game={game}
+        rows={game.rows}
+        replayNote={game.replayNote}
+        tabs={withEarlierDays}
+        onGameChange={showEarlierDays}
+        onOpen={game.openEarlier}
         onBack={goHome}
       />
     );
+  }
+
+  if (view.kind === 'saved-result') {
+    const { game: id, day, justSolved, replay } = view;
+    const game = SAVED_GAMES[id];
+    const saved = game.resultFor(progress, day);
+    const isToday = day === today.day;
+    const back = (
+      <Button block variant="secondary" onClick={isToday ? goHome : () => showEarlierDays(id)}>
+        {WORDS.back}
+      </Button>
+    );
+    const shown = replay ?? saved;
+    if (shown) {
+      let footer: ReactNode;
+      if (replay) {
+        footer = (
+          <ResultsFooter day={day}>
+            <Text size="sm" muted center>
+              {game.replayNote}.{saved && ` Your ${game.resultWord} for Day ${day} stays ${game.label(saved)}.`}
+            </Text>
+            {back}
+          </ResultsFooter>
+        );
+      } else {
+        footer = (
+          <ResultsFooter day={day}>
+            {isToday ? (
+              <Text center>{WORDS.nextUnlock}</Text>
+            ) : justSolved ? (
+              <Text size="sm" muted center>
+                Saved as your {game.resultWord} for Day {day}.
+              </Text>
+            ) : (
+              <>
+                <Text size="sm" muted center>
+                  {game.replayNote}
+                </Text>
+                <Button block onClick={() => setView({ kind: 'saved-play', game: id, day, counts: false })}>
+                  {WORDS.playAgain}
+                </Button>
+              </>
+            )}
+            {back}
+          </ResultsFooter>
+        );
+      }
+      return <Suspense fallback={null}>{game.renderResult(day, shown, footer)}</Suspense>;
+    }
   }
 
   if (view.kind === 'saved') {
@@ -371,7 +507,7 @@ export function DailyApp({
     );
   }
 
-  // --- Home: each Game's Daily Level, or the Napping Screen when neither has one. ---
+  // --- Home: each Game's Daily Level, or the Napping Screen when no Game has one. ---
 
   if (allNapping(today)) return <NappingScreen onEarlierDays={earlierDays} />;
 
@@ -379,10 +515,56 @@ export function DailyApp({
     <HomeScreen
       day={today.day}
       streak={currentStreak(progress, today.day)}
-      games={[rareAnswersEntry(today, setView), sudokuEntry(today, setView, playSudoku)]}
+      games={games.map((game) => game.card)}
       onEarlierDays={earlierDays}
     />
   );
+}
+
+/** One Game as the home screen and the earlier days list see it. */
+interface GameDescriptor {
+  id: GameId;
+  name: string;
+  replayNote: string;
+  /** Its card on the home screen today. */
+  card: GameEntry;
+  /** Its earlier Daily Levels, oldest first. */
+  rows: EarlierDayRow[];
+  openEarlier: (day: number) => void;
+}
+
+/** The Games after Rare Answers and Sudoku, in home screen order. */
+const SAVED_GAME_ORDER: readonly SavedGameId[] = ['word', 'map', 'show'];
+
+function savedGameDescriptor(
+  game: SavedGame,
+  today: HomeToday,
+  setView: (view: View) => void,
+  openDay: (game: SavedGame, day: number) => void,
+): GameDescriptor {
+  const base = { name: game.name, detail: game.detail };
+  const state = game.today(today);
+  const card: GameEntry =
+    state.kind === 'napping'
+      ? { ...base, status: 'napping' }
+      : state.kind === 'done'
+        ? {
+            ...base,
+            status: 'done',
+            doneLabel: game.label(state.result),
+            onOpen: () => setView({ kind: 'saved-result', game: game.id, day: today.day, justSolved: false, replay: null }),
+          }
+        : {
+            ...base,
+            status: state.started ? 'in-progress' : 'new',
+            onOpen: () => setView({ kind: 'saved-play', game: game.id, day: today.day, counts: true }),
+          };
+  const rows = game.earlier(today).map(({ day, result, started }) => ({
+    day,
+    label: result ? game.label(result) : started ? WORDS.inProgress : WORDS.notPlayed,
+    done: result !== null,
+  }));
+  return { id: game.id, name: game.name, replayNote: game.replayNote, card, rows, openEarlier: (day) => openDay(game, day) };
 }
 
 function rareAnswersEntry(today: HomeToday, setView: (view: View) => void): GameEntry {

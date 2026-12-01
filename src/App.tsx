@@ -2,6 +2,7 @@
 import { clockStartingAt, systemClock } from './app/clock';
 import { DailyApp } from './app/DailyApp';
 import { isRehearsal, parseDebug, withoutParam, type DebugOptions } from './app/debug';
+import { gameSaveKeysToReset, hasMapLevel, hasShowLevel, hasWordLevel } from './app/gameSaves';
 import { browserStorage, rehearsalStorage } from './app/storage';
 import { loadLevels } from './daily/levels';
 import { emptyProgress, saveProgress } from './daily/progress';
@@ -52,6 +53,8 @@ function DailyRoute({ options }: { options: DebugOptions }) {
       // Sudoku has real Levels for many days ahead; a sample run keeps the same days as its sample Levels.
       sudokuLevels: options.sampleDays === null ? undefined : sudokuLevelsUpTo(loadSudokuLevels(), options.sampleDays),
       clock: options.date === null ? systemClock : clockStartingAt(options.date),
+      // The other Games likewise stop after the sample days.
+      ...(options.sampleDays === null ? {} : sampleDayFilters(options.sampleDays)),
     };
   });
 
@@ -63,6 +66,7 @@ function DailyRoute({ options }: { options: DebugOptions }) {
     resetHandled.current = true;
     if (window.confirm(setup.rehearsal ? RESET_REHEARSAL_CONFIRM : RESET_CONFIRM)) {
       saveProgress(setup.storage, emptyProgress());
+      clearGameSaves(setup.rehearsal);
     }
     const { pathname, search, hash } = window.location;
     window.history.replaceState(null, '', pathname + withoutParam(search, 'reset') + hash);
@@ -70,7 +74,33 @@ function DailyRoute({ options }: { options: DebugOptions }) {
   }, [options.reset, setup]);
 
   if (!ready) return null;
-  return <DailyApp storage={setup.storage} levels={setup.levels} sudokuLevels={setup.sudokuLevels} clock={setup.clock} />;
+  return (
+    <DailyApp
+      storage={setup.storage}
+      levels={setup.levels}
+      sudokuLevels={setup.sudokuLevels}
+      clock={setup.clock}
+      wordDays={setup.wordDays}
+      mapDays={setup.mapDays}
+      showDays={setup.showDays}
+    />
+  );
+}
+
+function sampleDayFilters(days: number) {
+  const upTo = (has: (day: number) => boolean) => (day: number) => day <= days && has(day);
+  return { wordDays: upTo(hasWordLevel), mapDays: upTo(hasMapLevel), showDays: upTo(hasShowLevel) };
+}
+
+/** Clears the per-day Level saves of the Games that keep their own (real ones, or a rehearsal's). */
+function clearGameSaves(rehearsal: boolean) {
+  try {
+    const storage = window.localStorage;
+    const keys = Array.from({ length: storage.length }, (_, index) => storage.key(index) ?? '');
+    for (const key of gameSaveKeysToReset(keys, rehearsal)) storage.removeItem(key);
+  } catch {
+    // Storage unavailable: nothing saved to clear.
+  }
 }
 
 function sampleLevels(days: number) {

@@ -71,6 +71,24 @@ test('?reset clears saved progress after a confirm and drops itself from the add
   expect(window.location.search).toBe('');
 });
 
+test("?reset clears the per-day saves of the Games that keep their own, only in the mode it applies to", () => {
+  const real = ['blueberry-daily:word:day-1', 'blueberry-daily:map:in-progress:day-1', 'blueberry-daily:show:in-progress:day-1'];
+  const preview = ['blueberry-daily:word-preview:day-1', 'blueberry-daily:map:in-progress:preview', 'blueberry-daily:show:in-progress'];
+  for (const key of [...real, ...real.map((k) => k + REHEARSAL_KEY_SUFFIX), ...preview]) window.localStorage.setItem(key, 'saved');
+  window.history.replaceState({}, '', '/?reset&date=2026-12-06T09:00');
+  vi.spyOn(window, 'confirm').mockReturnValue(true);
+  render(<App />);
+  for (const key of real) {
+    expect(window.localStorage.getItem(key + REHEARSAL_KEY_SUFFIX)).toBeNull();
+    expect(window.localStorage.getItem(key)).toBe('saved');
+  }
+  cleanup();
+  window.history.replaceState({}, '', '/?reset');
+  render(<App />);
+  for (const key of real) expect(window.localStorage.getItem(key)).toBeNull();
+  for (const key of preview) expect(window.localStorage.getItem(key)).toBe('saved');
+});
+
 test('?reset keeps progress when the confirm is declined', () => {
   window.localStorage.setItem(REHEARSAL_KEY, JSON.stringify(markGreetingSeen(emptyProgress())));
   window.history.replaceState({}, '', '/?reset&date=2026-12-06T09:00');

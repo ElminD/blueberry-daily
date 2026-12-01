@@ -1,6 +1,6 @@
 // The Blueberry Show: the public interface for wiring it into the app.
 export { loadShowLevels } from './levels';
-export { ShowLevelPlay, type ShowLevelPlayProps } from './ShowLevelPlay';
+export { ShowLevelPlay, ShowResults, type ShowLevelPlayProps } from './ShowLevelPlay';
 export { isShowRoute, ShowRoute } from './ShowRoute';
 export {
   currentScore,

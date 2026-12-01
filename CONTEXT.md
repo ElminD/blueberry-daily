@@ -23,19 +23,19 @@ _Avoid_: launch day, release
 ## Play
 
 **Game**:
-One kind of Blueberry-themed puzzle with its own rules, such as a memory game. New Games are added over time.
+One kind of Blueberry-themed puzzle with its own rules. There are five, shown on the home screen in this order: Rare Answers, Sudoku, Blueberry's Word, Where's Blueberry? and The Blueberry Show. New Games may be added over time.
 _Avoid_: mini-game, app, module
 
 **Level**:
 One playable puzzle within a Game, with fixed content. Levels are produced in bulk, either by code or by Claude, separately from the Game's rules.
-_Avoid_: puzzle, stage, round, board
+_Avoid_: puzzle, stage, round, board (a Blueberry Show term)
 
 **Daily Level**:
 The one new Level each Game unlocks each day. Earlier Daily Levels stay replayable.
 _Avoid_: daily puzzle, today's game
 
 **Napping Screen**:
-What the Recipient sees when no Game has a new Daily Level ready: Blueberry asleep, with a note that a new one is coming. A single Game without one naps on its own while the other stays playable.
+What the Recipient sees when no Game has a new Daily Level ready: Blueberry asleep, with a note that a new one is coming. A single Game without one naps on its own while the others stay playable.
 _Avoid_: error screen, empty state
 
 ## Rare Answers (the first Game)
@@ -73,6 +73,38 @@ _Avoid_: candidates, pencil marks, memos
 **Difficulty**:
 How hard a Sudoku Level is: easy, medium or hard, ramping through the week (Monday easy to Saturday hard, Sunday medium). The Birthday is easy.
 _Avoid_: level (that word means one puzzle), hardness
+
+## Blueberry's Word (the third Game)
+
+A five-letter word to find in six guesses, with each guessed letter marked as in the right spot, in the word but elsewhere, or not in the word. The word list never runs out.
+
+**Blueberry's Hint**:
+One letter of the word that Blueberry reveals when asked, at most once per Level. It costs no guess, but the result notes it was used.
+_Avoid_: clue, help, reveal
+
+## Where's Blueberry? (the fourth Game)
+
+A map Game: each Level asks for 5 Places, and the Recipient drops a pin on the world map where she thinks each one is. A closer pin scores more, up to 100 per Place, so 500 per Level.
+
+**Place**:
+One city or spot a Level asks her to find, such as "Lisbon, Portugal".
+_Avoid_: question, location, target
+
+## The Blueberry Show (the fifth Game)
+
+A game-show quiz hosted by Blueberry: a Board of nine multiple-choice clues worth more the harder they are, then a Final Clue with a Wager. Its clues use the same Categories as Rare Answers.
+
+**Board**:
+The nine clues of a Blueberry Show Level, three Categories of three, played in any order.
+_Avoid_: grid, round
+
+**Final Clue**:
+The last clue of a Blueberry Show Level, answered after the Board, on which she bets her Wager.
+_Avoid_: bonus, final question
+
+**Wager**:
+The points she bets on the Final Clue: won if she answers it right, lost if not.
+_Avoid_: bet, stake
 
 ## Blueberry moments
 

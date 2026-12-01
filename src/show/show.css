@@ -4,6 +4,18 @@
  * Colors, type and spacing come from the kit tokens in src/ui/theme.css.
  */
 
+/* Back to the home screen (only when the daily app passes onBack). */
+.show__back {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto var(--space-2);
+}
+
+.show__back-button.bb-button {
+  padding-inline: var(--space-4);
+}
+
 .show {
   height: 100dvh;
   display: flex;

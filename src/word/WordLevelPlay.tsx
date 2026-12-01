@@ -42,6 +42,8 @@ export interface WordLevelPlayProps {
   store?: WordStore | null;
   /** Whether a word is accepted. Defaults to the ENABLE five-letter list. */
   isWord?: (word: string) => boolean;
+  /** Shows a Back button that calls this. Accepted guesses and the hint are already saved; typed letters are not. */
+  onBack?: () => void;
 }
 
 function prefersReducedMotion(): boolean {
@@ -52,7 +54,7 @@ function prefersReducedMotion(): boolean {
   }
 }
 
-export function WordLevelPlay({ level, onFinished, store = null, isWord = isGuessWord }: WordLevelPlayProps) {
+export function WordLevelPlay({ level, onFinished, store = null, isWord = isGuessWord, onBack }: WordLevelPlayProps) {
   const [game, setGame] = useState<WordState>(() => store?.load(level) ?? NEW_WORD_STATE);
   const [typed, setTyped] = useState('');
   const [message, setMessage] = useState<string>(() =>
@@ -160,7 +162,12 @@ export function WordLevelPlay({ level, onFinished, store = null, isWord = isGues
   return (
     <main className="word-screen">
       <div className="word-column">
-        <header className="word-header">
+        <header className={onBack ? 'word-header word-header--back' : 'word-header'}>
+          {onBack && (
+            <Button variant="secondary" className="word-back" onClick={onBack}>
+              Back
+            </Button>
+          )}
           <Heading level={1} size="md">
             {GAME_NAME}
           </Heading>

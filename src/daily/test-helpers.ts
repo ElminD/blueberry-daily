@@ -30,4 +30,7 @@ export class FakeStorage implements StorageLike {
   setItem(key: string, value: string): void {
     this.data.set(key, value);
   }
+  removeItem(key: string): void {
+    this.data.delete(key);
+  }
 }

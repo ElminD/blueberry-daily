@@ -54,6 +54,8 @@ function saved(): Progress {
   return loadProgress(storage);
 }
 
+const none = () => false;
+
 function open(sudoku: ReadonlyMap<number, SudokuLevel> = sudokuLevels) {
   return render(<DailyApp levels={levels} sudokuLevels={sudoku} storage={storage} />);
 }
@@ -443,10 +445,10 @@ describe('a new day', () => {
     expect(screen.getByRole('heading', { name: 'Day 2' })).toBeTruthy();
   });
 
-  it('shows the Napping Screen when neither Game has a Level for today', () => {
+  it('shows the Napping Screen when no Game has a Level for today', () => {
     at(2026, 12, 10);
     seed(seen);
-    open();
+    render(<DailyApp levels={levels} sudokuLevels={sudokuLevels} storage={storage} wordDays={none} mapDays={none} showDays={none} />);
     expect(screen.getByRole('heading', { name: 'Blueberry is napping' })).toBeTruthy();
     expect(screen.getByText('A new Daily Level is coming soon.')).toBeTruthy();
     expect(screen.getByRole('img', { name: 'Blueberry, asleep' })).toBeTruthy();

@@ -22,5 +22,6 @@ export function rehearsalStorage(storage: StorageLike | null): StorageLike | nul
   return {
     getItem: (key) => storage.getItem(key + REHEARSAL_KEY_SUFFIX),
     setItem: (key, value) => storage.setItem(key + REHEARSAL_KEY_SUFFIX, value),
+    removeItem: (key) => storage.removeItem?.(key + REHEARSAL_KEY_SUFFIX),
   };
 }

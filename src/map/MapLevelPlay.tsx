@@ -19,9 +19,11 @@ export interface MapLevelPlayProps {
   storage?: MapStorage | null;
   /** The key it is saved under. Defaults to mapProgressKey(). */
   storageKey?: string;
+  /** Shows a Back button that calls this. Confirmed places are already saved; a pin not yet confirmed is not. */
+  onBack?: () => void;
 }
 
-export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressKey() }: MapLevelPlayProps) {
+export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressKey(), onBack }: MapLevelPlayProps) {
   const store = useMemo(() => (storage === undefined ? browserMapStorage() : storage), [storage]);
   const [state, dispatch] = useReducer(
     (current: MapPlayState, action: Parameters<typeof mapPlayReducer>[2]) => mapPlayReducer(level, current, action),
@@ -55,6 +57,11 @@ export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressK
     <main className="map-play">
       <header className="map-play__header bb-frame">
         <div className="map-play__meta">
+          {onBack && (
+            <Button variant="secondary" className="map-play__back" onClick={onBack}>
+              Back
+            </Button>
+          )}
           <Badge>{`Place ${Math.min(state.index + 1, level.places.length)} of ${level.places.length}`}</Badge>
           <span className="map-play__running" aria-label={`${runningTotal(state)} points so far`}>
             {runningTotal(state)} pts

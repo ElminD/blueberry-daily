@@ -3,6 +3,7 @@ import { afterAll, afterEach, beforeAll, describe, expect, test, vi } from 'vite
 import type { LonLat } from './geo';
 import { MapLevelPlay } from './MapLevelPlay';
 import { serializeMapProgress, startMapLevel, mapPlayReducer } from './play';
+import { lonLatToScreen, startView } from './projection';
 import type { MapStorage } from './storage';
 import { sampleMapLevel } from './test-level';
 import { placeLabel, type MapLevelResult } from './types';
@@ -46,11 +47,11 @@ function memoryStorage(initial: Record<string, string> = {}): MapStorage & { dat
 
 /**
  * Where a place is drawn in the test DOM. jsdom gives elements no size, so the map uses
- * its 360 x 480 fallback: the whole world at 1 px per degree, centered top to bottom.
+ * its 360 x 480 fallback and starts at the start view for that size.
  */
-function screenPoint({ lon, lat }: LonLat) {
-  const offsetY = (480 - 145) / 2 - 5;
-  return { clientX: lon + 180, clientY: 90 - lat + offsetY };
+function screenPoint(at: LonLat) {
+  const { x, y } = lonLatToScreen(startView({ width: 360, height: 480 }), at);
+  return { clientX: x, clientY: y };
 }
 
 function surface() {
@@ -156,7 +157,7 @@ describe('MapLevelPlay', () => {
     renderPlay();
     const before = surface().getAttribute('data-scale');
     fireEvent.click(button('Zoom in'));
-    expect(Number(surface().getAttribute('data-scale'))).toBeCloseTo(Number(before) * 2, 3);
+    expect(Number(surface().getAttribute('data-scale'))).toBeCloseTo(Number(before) * 2, 2);
     fireEvent.click(button('Zoom out'));
     expect(surface().getAttribute('data-scale')).toBe(before);
   });

@@ -1,5 +1,6 @@
 // Saving a Blueberry Show play in progress, so it resumes if the app is closed.
-// One slot holds the most recent play (any day). Loading and saving never throw.
+// By default one slot holds the most recent play (any day); the daily app passes a
+// key per day instead. Loading and saving never throw.
 import { boardKeys, type ShowPhase, type ShowState } from './play';
 import type { ShowLevel } from './types';
 
@@ -82,26 +83,26 @@ export function browserShowStorage(): ShowStorage | null {
   }
 }
 
-export function loadShowState(storage: ShowStorage | null, level: ShowLevel): ShowState | null {
+export function loadShowState(storage: ShowStorage | null, level: ShowLevel, key: string = SHOW_STORAGE_KEY): ShowState | null {
   try {
-    return restoreShowState(storage?.getItem(SHOW_STORAGE_KEY) ?? null, level);
+    return restoreShowState(storage?.getItem(key) ?? null, level);
   } catch {
     return null;
   }
 }
 
-export function saveShowState(storage: ShowStorage | null, state: ShowState): void {
+export function saveShowState(storage: ShowStorage | null, state: ShowState, key: string = SHOW_STORAGE_KEY): void {
   try {
-    storage?.setItem(SHOW_STORAGE_KEY, serializeShowState(state));
+    storage?.setItem(key, serializeShowState(state));
   } catch {
     // Full or blocked storage: the play goes on, it just will not resume.
   }
 }
 
-export function clearShowState(storage: ShowStorage | null): void {
+export function clearShowState(storage: ShowStorage | null, key: string = SHOW_STORAGE_KEY): void {
   try {
-    if (storage?.removeItem) storage.removeItem(SHOW_STORAGE_KEY);
-    else storage?.setItem(SHOW_STORAGE_KEY, '');
+    if (storage?.removeItem) storage.removeItem(key);
+    else storage?.setItem(key, '');
   } catch {
     // Nothing to do.
   }
