@@ -123,3 +123,7 @@ _Avoid_: feedback, result animation
 **Blueberry Sprite**:
 The pixel-art Blueberry drawn from real photos of him, used for the app icon, Score Reactions and the Napping Screen.
 _Avoid_: avatar, mascot, character
+
+**Lemon Sprite**:
+The pixel-art Lemon drawn from real photos of her, in the same style as the Blueberry Sprite: sitting, loaf and curled asleep. Drawn for cameos beside Blueberry.
+_Avoid_: second sprite, Lemon avatar

@@ -44,6 +44,14 @@ export const PALETTE: Readonly<Record<string, string>> = {
   r: '#9c2a20', // red shadow
   O: '#f27a5c', // red sheen
 
+  // Lemon (src/sprites/lemon), from photos-inbox/lemon: a tortoiseshell, near-black brown with
+  // ginger patches. She shares the outline, eyes and nose colors above.
+  m: '#3a2b27', // coat, near-black brown
+  M: '#57403a', // coat sheen and brindle
+  g: '#a9653a', // ginger
+  o: '#cf8d58', // light ginger, the blaze and muzzle highlights
+  d: '#6f4129', // ginger shadow, where ginger and black mix
+
   // Fruit (src/sprites/fruit). Soft, slightly dusty colors that sit next to the app's sky blue and pink.
   // Blueberry: indigo with a powdery bloom
   Q: '#262c5e', // blueberry outline and crown
