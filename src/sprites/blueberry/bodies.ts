@@ -172,14 +172,15 @@ export const SMALL_SLEEPING_HEAD: Grid = [
 ];
 export const CURLED_HEAD_X = 15;
 export const CURLED_HEAD_Y = 9;
-export const SMALL_HEAD_X = 16;
-export const SMALL_HEAD_Y = 13;
+export const SMALL_HEAD_X = 8;
+export const SMALL_HEAD_Y = 0;
 
 /**
- * Belly up asleep (photo 11): lying on his back seen from the side, the tawny belly on
- * top, both hind legs in the air with the pink pads showing and the tail out to the left.
- * SMALL_SLEEPING_HEAD rests upright at the right end, at SMALL_HEAD_X and SMALL_HEAD_Y,
- * so the sleeping face stays easy to read.
+ * Belly up asleep (photos 4 and 11): seen from above, sprawled on his back. A round
+ * tawny belly in the middle with striped sides, front paws curled up on the chest, hind
+ * legs splayed out at the bottom with pink toe beans and the tail curling up on the left,
+ * all one outline. SMALL_SLEEPING_HEAD sits on top at SMALL_HEAD_X and SMALL_HEAD_Y, chin
+ * on the chest, the way his head tips back on a lap in photo 4.
  */
 export const BELLY_UP_BODY: Grid = [
   '................................', // 0
@@ -188,30 +189,30 @@ export const BELLY_UP_BODY: Grid = [
   '................................', // 3
   '................................', // 4
   '................................', // 5
-  '..........KKKK..................', // 6
-  '...KKKK..KpKpKK.................', // 7
-  '..KpKpKK.KGpppK.................', // 8
-  '..KGpppK.KGGGGK.................', // 9
-  '..KGGGGK.KDDGGK.................', // 10
-  '..KDDGGK.KGGGGK.................', // 11
-  '..KGGGGK.KDDGGK.................', // 12
-  '..KDDGGK.KGGGGK.................', // 13
-  '..KGGGGKKKKKKKKK................', // 14
-  '.....KKKTTTtTTTTKKK.............', // 15
-  '...KKTTTtTTTTTTTTTTKK...........', // 16
-  '..KttTTTTTTTTTtTTTTttK..........', // 17
-  '.KGttTTTTTTTTTTTTTTttDK.........', // 18
-  '.KGttTTTTTtTTTTTTTTttDK.........', // 19
-  '.KGDttTTTTTTTTTTTTttGDK.........', // 20
-  'KGGDGtttTTTTTTTTtttGGDGK........', // 21
-  '.KGDGGDttttttttttGDGGDK.........', // 22
-  '.KGDGGDGGDGGDGGDGGDGGDK.........', // 23
-  '.KGDGGDGGDGGDGGDGGDGGDK.........', // 24
-  '.KKKKDGGDGGDGGDGGDGGDK..........', // 25
-  'KDDGGKGGDGGDGGDGGDGKK...........', // 26
-  'KKKGDKKKDGGDGGDGKKK.............', // 27
-  '...KK...KKKKKKKK................', // 28
-  '................................', // 29
+  '................................', // 6
+  '................................', // 7
+  '................................', // 8
+  '................................', // 9
+  '................................', // 10
+  '.KKKKK..........................', // 11
+  '.KDDDK.......KKKKKK.............', // 12
+  'KDDDKK.....KKGGGGGGKK...........', // 13
+  'KGGK.....KKGDDDGGDDDGKK.........', // 14
+  'KDDK....KGGGGGttttGGGGGK........', // 15
+  'KGGK....KDKDttttttttDKDK........', // 16
+  'KGGK...KKKGKKTTTTtTKKGKKK.......', // 17
+  'KDDK...KKGGGKTTTTTTKGGGKK.......', // 18
+  'KGGK...KKKLKKTtTTTTKKLKKK.......', // 19
+  'KGGK...KGKKKTTTTTTTTKKKGK.......', // 20
+  'KDDK...KDGttTTTTTTtTttGDK.......', // 21
+  'KGGGKKKGGDttTTTTTTTTttDGGKKKK...', // 22
+  'KGGGGGGGGGttTTTTTTTTttGGGGGGGK..', // 23
+  '.KGGGpGGGGttTTTtTTTTttGGGGpGGGK.', // 24
+  '.KGpGGGpGDDttTTTTTTttDDGpGGGpGK.', // 25
+  '.KGGGGGGGGGttTTTTTTttGGGGGGGGGK.', // 26
+  '.KGGpppGKKKGttttttttGKKKGpppGGK.', // 27
+  '..KGGpGK...KKGttttGKK...KGpGGK..', // 28
+  '...KKKK......KKKKKK......KKKK...', // 29
   '................................', // 30
   '................................', // 31
 ];
