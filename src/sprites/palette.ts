@@ -41,6 +41,23 @@ export const PALETTE: Readonly<Record<string, string>> = {
   R: '#d63f2c', // red
   r: '#9c2a20', // red shadow
   O: '#f27a5c', // red sheen
+
+  // Fruit (src/sprites/fruit). Soft, slightly dusty colors that sit next to the app's sky blue and pink.
+  // Blueberry: indigo with a powdery bloom
+  Q: '#262c5e', // blueberry outline and crown
+  U: '#3f4f9e', // blueberry skin
+  u: '#2f3b7a', // blueberry shadow
+  V: '#7184cc', // blueberry bloom
+  H: '#c9d4f4', // blueberry shine
+  // Leaves
+  F: '#8fc77c', // leaf
+  f: '#5d9b58', // leaf shadow
+  X: '#335f3b', // leaf outline, stems
+  // Lemon
+  Y: '#f8de72', // lemon
+  y: '#e5b948', // lemon shadow, rind
+  Z: '#fff5c2', // lemon shine, pulp highlight
+  J: '#a37b2c', // lemon outline
 };
 
 export type PaletteChar = keyof typeof PALETTE;

@@ -1,4 +1,6 @@
-// Writes a PNG contact sheet of every Blueberry Sprite variation at 6x scale, each labeled.
+// Writes a PNG contact sheet of every Blueberry Sprite variation at 6x scale, each labeled,
+// then the pixel fruit at twice that scale (they are about half the size), on the app's
+// sky blue and on the cream panel color.
 //
 //   npm run sprites:sheet -- path/to/sheet.png [scale]
 //
@@ -17,9 +19,11 @@ const COLUMNS = 5;
 const PAD = 12;
 const FONT_SCALE = 2;
 const LABEL_HEIGHT = 5 * FONT_SCALE + 8;
-const SHEET_BG = [0x1f, 0x13, 0x38];
-const CELL_BG = [0x2b, 0x1b, 0x4d]; // the app background
-const LABEL_FG = [0xf1, 0xeb, 0xff];
+// App colors from src/ui/theme.css, so the sheet shows how the sprites read in the app.
+const SHEET_BG = [0xb9, 0xd8, 0xf6]; // --bb-blue-soft
+const SKY = [0xcf, 0xe8, 0xfb]; // --bb-sky, the page
+const CREAM = [0xff, 0xfa, 0xf4]; // --bb-cream, the panels
+const LABEL_FG = [0x1f, 0x2f, 0x4f]; // --bb-navy
 
 // 3x5 pixel font: each glyph is 5 rows of 3 bits.
 const FONT = {
@@ -89,12 +93,28 @@ async function main() {
   try {
     const sprites = await server.ssrLoadModule('/src/sprites/blueberry/index.ts');
     const { toRgba } = await server.ssrLoadModule('/src/sprites/compose.ts');
-    const variations = sprites.allVariations();
+    const fruit = await server.ssrLoadModule('/src/sprites/fruit/index.ts');
+    const cells = [
+      ...sprites.allVariations().map((variation) => ({
+        label: labelFor(variation),
+        sprite: sprites.composeBlueberry(variation),
+        scale: SCALE,
+        bg: SKY,
+      })),
+      ...[SKY, CREAM].flatMap((bg) =>
+        fruit.FRUIT_NAMES.map((name) => ({
+          label: name.toUpperCase(),
+          sprite: fruit.composeFruit(name),
+          scale: SCALE * 2,
+          bg,
+        })),
+      ),
+    ];
 
     const size = sprites.SPRITE_SIZE * SCALE;
     const cellW = size + PAD * 2;
     const cellH = size + PAD * 2 + LABEL_HEIGHT;
-    const rows = Math.ceil(variations.length / COLUMNS);
+    const rows = Math.ceil(cells.length / COLUMNS);
     const width = cellW * COLUMNS + PAD;
     const height = cellH * rows + PAD;
     const img = Buffer.alloc(width * height * 4);
@@ -125,23 +145,26 @@ async function main() {
     };
 
     fill(0, 0, width, height, SHEET_BG);
-    variations.forEach((variation, index) => {
+    cells.forEach(({ label, sprite, scale, bg }, index) => {
       const cx = PAD + (index % COLUMNS) * cellW;
       const cy = PAD + Math.floor(index / COLUMNS) * cellH;
-      fill(cx, cy, cellW - PAD, cellH - PAD, CELL_BG);
-      const { data, width: sw, height: sh } = toRgba(sprites.composeBlueberry(variation));
+      fill(cx, cy, cellW - PAD, cellH - PAD, bg);
+      const { data, width: sw, height: sh } = toRgba(sprite);
+      // Centered in the square sprite area, so smaller fruit canvases line up.
+      const ox = cx + PAD / 2 + Math.floor((size - sw * scale) / 2);
+      const oy = cy + PAD / 2 + Math.floor((size - sh * scale) / 2);
       for (let y = 0; y < sh; y++) {
         for (let x = 0; x < sw; x++) {
           const i = (y * sw + x) * 4;
           if (data[i + 3] === 0) continue;
-          fill(cx + PAD / 2 + x * SCALE, cy + PAD / 2 + y * SCALE, SCALE, SCALE, [data[i], data[i + 1], data[i + 2]]);
+          fill(ox + x * scale, oy + y * scale, scale, scale, [data[i], data[i + 1], data[i + 2]]);
         }
       }
-      text(cx + PAD / 2, cy + PAD / 2 + size + 6, labelFor(variation), LABEL_FG);
+      text(cx + PAD / 2, cy + PAD / 2 + size + 6, label, LABEL_FG);
     });
 
     writeFileSync(out, encodePng(width, height, img));
-    console.log(`Wrote ${variations.length} sprites to ${out} (${width}x${height})`);
+    console.log(`Wrote ${cells.length} sprites to ${out} (${width}x${height})`);
   } finally {
     await server.close();
   }

@@ -1,4 +1,7 @@
 export { Sprite, type SpriteProps } from './Sprite';
+export { PixelImage, type PixelImageProps } from './PixelImage';
+export { Fruit, type FruitProps } from './fruit/Fruit';
+export { FRUIT_NAMES, composeFruit, fruitLabel, type FruitName } from './fruit';
 export { composeLayers, toRgba, toRuns, type ComposedSprite, type Grid, type Layer, type RgbaImage } from './compose';
 export { PALETTE, TRANSPARENT, CLEAR } from './palette';
 export {
