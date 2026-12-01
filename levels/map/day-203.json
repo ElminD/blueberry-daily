@@ -1,0 +1,40 @@
+{
+  "day": 203,
+  "places": [
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    },
+    {
+      "city": "quebec-city-ca",
+      "name": "Quebec City",
+      "country": "Canada",
+      "lat": 46.84,
+      "lon": -71.2456
+    },
+    {
+      "city": "nanjing-cn",
+      "name": "Nanjing",
+      "country": "China",
+      "lat": 32.052,
+      "lon": 118.778
+    },
+    {
+      "city": "colombo-lk",
+      "name": "Colombo",
+      "country": "Sri Lanka",
+      "lat": 6.932,
+      "lon": 79.8578
+    }
+  ]
+}

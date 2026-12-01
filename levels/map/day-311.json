@@ -1,0 +1,40 @@
+{
+  "day": 311,
+  "places": [
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    }
+  ]
+}

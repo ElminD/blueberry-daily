@@ -1,0 +1,40 @@
+{
+  "day": 196,
+  "places": [
+    {
+      "city": "salt-lake-city-us",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "lat": 40.777,
+      "lon": -111.932
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    },
+    {
+      "city": "wellington-nz",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "lat": -41.3,
+      "lon": 174.7833
+    },
+    {
+      "city": "male-mv",
+      "name": "Malé",
+      "country": "Maldives",
+      "lat": 4.1667,
+      "lon": 73.4999
+    },
+    {
+      "city": "chiang-mai-th",
+      "name": "Chiang Mai",
+      "country": "Thailand",
+      "lat": 18.8,
+      "lon": 98.98
+    }
+  ]
+}

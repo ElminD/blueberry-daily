@@ -1,0 +1,40 @@
+{
+  "day": 265,
+  "places": [
+    {
+      "city": "brussels-be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8353,
+      "lon": 4.3314
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "tehran-ir",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6739,
+      "lon": 51.4224
+    },
+    {
+      "city": "changchun-cn",
+      "name": "Changchun",
+      "country": "China",
+      "lat": 43.867,
+      "lon": 125.338
+    },
+    {
+      "city": "managua-ni",
+      "name": "Managua",
+      "country": "Nicaragua",
+      "lat": 12.155,
+      "lon": -86.2704
+    }
+  ]
+}

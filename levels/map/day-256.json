@@ -1,0 +1,40 @@
+{
+  "day": 256,
+  "places": [
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "tbilisi-ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "lat": 41.727,
+      "lon": 44.7888
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "gaborone-bw",
+      "name": "Gaborone",
+      "country": "Botswana",
+      "lat": -24.6463,
+      "lon": 25.9119
+    }
+  ]
+}

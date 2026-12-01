@@ -1,0 +1,40 @@
+{
+  "day": 305,
+  "places": [
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "abuja-ng",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.0853,
+      "lon": 7.5314
+    },
+    {
+      "city": "houston-us",
+      "name": "Houston",
+      "country": "United States",
+      "lat": 29.8219,
+      "lon": -95.3419
+    },
+    {
+      "city": "jaipur-in",
+      "name": "Jaipur",
+      "country": "India",
+      "lat": 26.9231,
+      "lon": 75.808
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 143,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    }
+  ]
+}

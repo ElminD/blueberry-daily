@@ -1,0 +1,40 @@
+{
+  "day": 227,
+  "places": [
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    }
+  ]
+}

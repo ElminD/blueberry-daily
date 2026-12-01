@@ -1,0 +1,40 @@
+{
+  "day": 194,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "manaus-br",
+      "name": "Manaus",
+      "country": "Brazil",
+      "lat": -3.0981,
+      "lon": -60.002
+    },
+    {
+      "city": "venice-it",
+      "name": "Venice",
+      "country": "Italy",
+      "lat": 45.4387,
+      "lon": 12.335
+    },
+    {
+      "city": "havana-cu",
+      "name": "Havana",
+      "country": "Cuba",
+      "lat": 23.1339,
+      "lon": -82.3661
+    },
+    {
+      "city": "bissau-gw",
+      "name": "Bissau",
+      "country": "Guinea Bissau",
+      "lat": 11.865,
+      "lon": -15.5984
+    }
+  ]
+}

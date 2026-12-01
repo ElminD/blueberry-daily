@@ -1,0 +1,40 @@
+{
+  "day": 304,
+  "places": [
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "marseille-fr",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.2919,
+      "lon": 5.3731
+    },
+    {
+      "city": "urumqi-cn",
+      "name": "Urumqi",
+      "country": "China",
+      "lat": 43.807,
+      "lon": 87.5731
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    }
+  ]
+}

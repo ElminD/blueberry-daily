@@ -1,0 +1,40 @@
+{
+  "day": 189,
+  "places": [
+    {
+      "city": "jerusalem-il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.7784,
+      "lon": 35.2066
+    },
+    {
+      "city": "abuja-ng",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.0853,
+      "lon": 7.5314
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    },
+    {
+      "city": "belem-br",
+      "name": "Belém",
+      "country": "Brazil",
+      "lat": -1.4481,
+      "lon": -48.482
+    },
+    {
+      "city": "nagoya-jp",
+      "name": "Nagoya",
+      "country": "Japan",
+      "lat": 35.1569,
+      "lon": 136.913
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 273,
+  "places": [
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    },
+    {
+      "city": "amman-jo",
+      "name": "Amman",
+      "country": "Jordan",
+      "lat": 31.952,
+      "lon": 35.9314
+    },
+    {
+      "city": "yamoussoukro-ci",
+      "name": "Yamoussoukro",
+      "country": "Ivory Coast",
+      "lat": 6.8184,
+      "lon": -5.2755
+    },
+    {
+      "city": "luxembourg-lu",
+      "name": "Luxembourg",
+      "country": "Luxembourg",
+      "lat": 49.6117,
+      "lon": 6.13
+    }
+  ]
+}

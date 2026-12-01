@@ -1,0 +1,40 @@
+{
+  "day": 161,
+  "places": [
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    },
+    {
+      "city": "guangzhou-cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "lat": 23.1469,
+      "lon": 113.3231
+    },
+    {
+      "city": "niamey-ne",
+      "name": "Niamey",
+      "country": "Niger",
+      "lat": 13.5187,
+      "lon": 2.1147
+    },
+    {
+      "city": "thessaloniki-gr",
+      "name": "Thessaloniki",
+      "country": "Greece",
+      "lat": 40.6981,
+      "lon": 22.8831
+    }
+  ]
+}

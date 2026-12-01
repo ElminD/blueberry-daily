@@ -1,0 +1,40 @@
+{
+  "day": 207,
+  "places": [
+    {
+      "city": "brussels-be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8353,
+      "lon": 4.3314
+    },
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "baltimore-us",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.3019,
+      "lon": -76.6219
+    },
+    {
+      "city": "yamoussoukro-ci",
+      "name": "Yamoussoukro",
+      "country": "Ivory Coast",
+      "lat": 6.8184,
+      "lon": -5.2755
+    }
+  ]
+}

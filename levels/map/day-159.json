@@ -1,0 +1,40 @@
+{
+  "day": 159,
+  "places": [
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "marseille-fr",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.2919,
+      "lon": 5.3731
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "iquitos-pe",
+      "name": "Iquitos",
+      "country": "Peru",
+      "lat": -3.75,
+      "lon": -73.25
+    }
+  ]
+}

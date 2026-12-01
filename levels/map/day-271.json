@@ -1,0 +1,40 @@
+{
+  "day": 271,
+  "places": [
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "maputo-mz",
+      "name": "Maputo",
+      "country": "Mozambique",
+      "lat": -25.9533,
+      "lon": 32.5872
+    },
+    {
+      "city": "adelaide-au",
+      "name": "Adelaide",
+      "country": "Australia",
+      "lat": -34.933,
+      "lon": 138.5981
+    },
+    {
+      "city": "new-orleans-us",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.9969,
+      "lon": -90.0419
+    },
+    {
+      "city": "zibo-cn",
+      "name": "Zibo",
+      "country": "China",
+      "lat": 36.8019,
+      "lon": 118.048
+    }
+  ]
+}

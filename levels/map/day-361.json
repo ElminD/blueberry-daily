@@ -1,0 +1,40 @@
+{
+  "day": 361,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "fukuoka-jp",
+      "name": "Fukuoka",
+      "country": "Japan",
+      "lat": 33.597,
+      "lon": 130.4081
+    }
+  ]
+}

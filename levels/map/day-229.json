@@ -1,0 +1,40 @@
+{
+  "day": 229,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "edinburgh-gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "lat": 55.9483,
+      "lon": -3.2191
+    },
+    {
+      "city": "hyderabad-in",
+      "name": "Hyderabad",
+      "country": "India",
+      "lat": 17.4019,
+      "lon": 78.478
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "belem-br",
+      "name": "Belém",
+      "country": "Brazil",
+      "lat": -1.4481,
+      "lon": -48.482
+    }
+  ]
+}

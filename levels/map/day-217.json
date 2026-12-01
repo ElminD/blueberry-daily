@@ -1,0 +1,40 @@
+{
+  "day": 217,
+  "places": [
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    },
+    {
+      "city": "lyon-fr",
+      "name": "Lyon",
+      "country": "France",
+      "lat": 45.772,
+      "lon": 4.8281
+    },
+    {
+      "city": "zanzibar-tz",
+      "name": "Zanzibar",
+      "country": "Tanzania",
+      "lat": -6.16,
+      "lon": 39.2
+    },
+    {
+      "city": "hangzhou-cn",
+      "name": "Hangzhou",
+      "country": "China",
+      "lat": 30.2519,
+      "lon": 120.1681
+    }
+  ]
+}

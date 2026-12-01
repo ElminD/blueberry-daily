@@ -1,0 +1,40 @@
+{
+  "day": 151,
+  "places": [
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "baltimore-us",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.3019,
+      "lon": -76.6219
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "kigali-rw",
+      "name": "Kigali",
+      "country": "Rwanda",
+      "lat": -1.9516,
+      "lon": 30.0586
+    }
+  ]
+}

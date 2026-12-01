@@ -1,0 +1,40 @@
+{
+  "day": 291,
+  "places": [
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "guangzhou-cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "lat": 23.1469,
+      "lon": 113.3231
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "gaborone-bw",
+      "name": "Gaborone",
+      "country": "Botswana",
+      "lat": -24.6463,
+      "lon": 25.9119
+    }
+  ]
+}

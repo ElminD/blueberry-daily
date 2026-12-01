@@ -1,0 +1,40 @@
+{
+  "day": 224,
+  "places": [
+    {
+      "city": "kampala-ug",
+      "name": "Kampala",
+      "country": "Uganda",
+      "lat": 0.3186,
+      "lon": 32.5814
+    },
+    {
+      "city": "detroit-us",
+      "name": "Detroit",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -83.082
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "siem-reap-kh",
+      "name": "Siem Reap",
+      "country": "Cambodia",
+      "lat": 13.3666,
+      "lon": 103.85
+    },
+    {
+      "city": "tirana-al",
+      "name": "Tirana",
+      "country": "Albania",
+      "lat": 41.3275,
+      "lon": 19.8189
+    }
+  ]
+}

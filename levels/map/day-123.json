@@ -1,0 +1,40 @@
+{
+  "day": 123,
+  "places": [
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "warsaw-pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "lat": 52.2519,
+      "lon": 20.9981
+    },
+    {
+      "city": "montreal-ca",
+      "name": "Montréal",
+      "country": "Canada",
+      "lat": 45.5019,
+      "lon": -73.5852
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "manama-bh",
+      "name": "Manama",
+      "country": "Bahrain",
+      "lat": 26.2361,
+      "lon": 50.5831
+    }
+  ]
+}

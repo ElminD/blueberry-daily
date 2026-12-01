@@ -1,0 +1,40 @@
+{
+  "day": 212,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    }
+  ]
+}

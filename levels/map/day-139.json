@@ -1,0 +1,40 @@
+{
+  "day": 139,
+  "places": [
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "anchorage-us",
+      "name": "Anchorage",
+      "country": "United States",
+      "lat": 61.22,
+      "lon": -149.9002
+    },
+    {
+      "city": "nagoya-jp",
+      "name": "Nagoya",
+      "country": "Japan",
+      "lat": 35.1569,
+      "lon": 136.913
+    },
+    {
+      "city": "medellin-co",
+      "name": "Medellín",
+      "country": "Colombia",
+      "lat": 6.2769,
+      "lon": -75.577
+    }
+  ]
+}

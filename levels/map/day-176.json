@@ -1,0 +1,40 @@
+{
+  "day": 176,
+  "places": [
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "prague-cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "lat": 50.0853,
+      "lon": 14.464
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "shenyang-cn",
+      "name": "Shenyang",
+      "country": "China",
+      "lat": 41.8069,
+      "lon": 123.448
+    }
+  ]
+}

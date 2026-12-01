@@ -1,0 +1,40 @@
+{
+  "day": 124,
+  "places": [
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "doha-qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "lat": 25.2866,
+      "lon": 51.533
+    },
+    {
+      "city": "manaus-br",
+      "name": "Manaus",
+      "country": "Brazil",
+      "lat": -3.0981,
+      "lon": -60.002
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    },
+    {
+      "city": "juneau-us",
+      "name": "Juneau",
+      "country": "United States",
+      "lat": 58.3141,
+      "lon": -134.42
+    }
+  ]
+}

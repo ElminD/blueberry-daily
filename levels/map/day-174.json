@@ -1,0 +1,40 @@
+{
+  "day": 174,
+  "places": [
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "phnom-penh-kh",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "lat": 11.552,
+      "lon": 104.9147
+    },
+    {
+      "city": "port-moresby-pg",
+      "name": "Port Moresby",
+      "country": "Papua New Guinea",
+      "lat": -9.4647,
+      "lon": 147.1925
+    },
+    {
+      "city": "naples-it",
+      "name": "Naples",
+      "country": "Italy",
+      "lat": 40.842,
+      "lon": 14.2431
+    }
+  ]
+}

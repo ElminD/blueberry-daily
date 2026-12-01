@@ -1,0 +1,40 @@
+{
+  "day": 237,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "guiyang-cn",
+      "name": "Guiyang",
+      "country": "China",
+      "lat": 26.582,
+      "lon": 106.7181
+    },
+    {
+      "city": "freetown-sl",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.472,
+      "lon": -13.2362
+    }
+  ]
+}

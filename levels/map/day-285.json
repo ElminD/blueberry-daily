@@ -1,0 +1,40 @@
+{
+  "day": 285,
+  "places": [
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "philadelphia-us",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 40.0019,
+      "lon": -75.1719
+    },
+    {
+      "city": "venice-it",
+      "name": "Venice",
+      "country": "Italy",
+      "lat": 45.4387,
+      "lon": 12.335
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

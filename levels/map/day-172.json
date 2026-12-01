@@ -1,0 +1,40 @@
+{
+  "day": 172,
+  "places": [
+    {
+      "city": "brussels-be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8353,
+      "lon": 4.3314
+    },
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "quebec-city-ca",
+      "name": "Quebec City",
+      "country": "Canada",
+      "lat": 46.84,
+      "lon": -71.2456
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "amaravati-in",
+      "name": "Amaravati",
+      "country": "India",
+      "lat": 16.5337,
+      "lon": 80.5243
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 201,
+  "places": [
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "st-louis-us",
+      "name": "St. Louis",
+      "country": "United States",
+      "lat": 38.637,
+      "lon": -90.2419
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "sofia-bg",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "lat": 42.6853,
+      "lon": 23.3147
+    },
+    {
+      "city": "porto-alegre-br",
+      "name": "Porto Alegre",
+      "country": "Brazil",
+      "lat": -30.0481,
+      "lon": -51.202
+    }
+  ]
+}

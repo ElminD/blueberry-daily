@@ -1,0 +1,40 @@
+{
+  "day": 301,
+  "places": [
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    },
+    {
+      "city": "calgary-ca",
+      "name": "Calgary",
+      "country": "Canada",
+      "lat": 51.0849,
+      "lon": -114.0819
+    },
+    {
+      "city": "st-petersburg-ru",
+      "name": "St. Petersburg",
+      "country": "Russia",
+      "lat": 59.941,
+      "lon": 30.3141
+    },
+    {
+      "city": "jinan-cn",
+      "name": "Jinan",
+      "country": "China",
+      "lat": 36.6769,
+      "lon": 116.9931
+    }
+  ]
+}

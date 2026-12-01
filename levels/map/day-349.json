@@ -1,0 +1,40 @@
+{
+  "day": 349,
+  "places": [
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "urumqi-cn",
+      "name": "Urumqi",
+      "country": "China",
+      "lat": 43.807,
+      "lon": 87.5731
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "porto-alegre-br",
+      "name": "Porto Alegre",
+      "country": "Brazil",
+      "lat": -30.0481,
+      "lon": -51.202
+    },
+    {
+      "city": "kingston-jm",
+      "name": "Kingston",
+      "country": "Jamaica",
+      "lat": 17.9771,
+      "lon": -76.7674
+    }
+  ]
+}

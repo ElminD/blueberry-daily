@@ -1,0 +1,40 @@
+{
+  "day": 158,
+  "places": [
+    {
+      "city": "los-angeles-us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9919,
+      "lon": -118.1819
+    },
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "belgrade-rs",
+      "name": "Belgrade",
+      "country": "Serbia",
+      "lat": 44.8206,
+      "lon": 20.466
+    },
+    {
+      "city": "hargeisa-99",
+      "name": "Hargeisa",
+      "country": "Somaliland",
+      "lat": 9.56,
+      "lon": 44.0653
+    }
+  ]
+}

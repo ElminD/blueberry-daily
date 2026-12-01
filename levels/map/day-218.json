@@ -1,0 +1,40 @@
+{
+  "day": 218,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    },
+    {
+      "city": "darwin-au",
+      "name": "Darwin",
+      "country": "Australia",
+      "lat": -12.4254,
+      "lon": 130.85
+    }
+  ]
+}

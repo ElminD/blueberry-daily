@@ -1,0 +1,40 @@
+{
+  "day": 278,
+  "places": [
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "busan-kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "lat": 35.097,
+      "lon": 129.0081
+    },
+    {
+      "city": "accra-gh",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.552,
+      "lon": -0.2187
+    },
+    {
+      "city": "vilnius-lt",
+      "name": "Vilnius",
+      "country": "Lithuania",
+      "lat": 54.6834,
+      "lon": 25.3166
+    }
+  ]
+}

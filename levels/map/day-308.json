@@ -1,0 +1,40 @@
+{
+  "day": 308,
+  "places": [
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    },
+    {
+      "city": "seville-es",
+      "name": "Seville",
+      "country": "Spain",
+      "lat": 37.405,
+      "lon": -5.98
+    },
+    {
+      "city": "bujumbura-bi",
+      "name": "Bujumbura",
+      "country": "Burundi",
+      "lat": -3.3761,
+      "lon": 29.36
+    },
+    {
+      "city": "vientiane-la",
+      "name": "Vientiane",
+      "country": "Laos",
+      "lat": 17.9667,
+      "lon": 102.6
+    }
+  ]
+}

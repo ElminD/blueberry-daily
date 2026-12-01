@@ -1,0 +1,40 @@
+{
+  "day": 257,
+  "places": [
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "cartagena-co",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "lat": 10.4017,
+      "lon": -75.5163
+    },
+    {
+      "city": "detroit-us",
+      "name": "Detroit",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -83.082
+    },
+    {
+      "city": "ljubljana-si",
+      "name": "Ljubljana",
+      "country": "Slovenia",
+      "lat": 46.0553,
+      "lon": 14.515
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 210,
+  "places": [
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    },
+    {
+      "city": "bandar-seri-begawan-bn",
+      "name": "Bandar Seri Begawan",
+      "country": "Brunei",
+      "lat": 4.8833,
+      "lon": 114.9333
+    },
+    {
+      "city": "vilnius-lt",
+      "name": "Vilnius",
+      "country": "Lithuania",
+      "lat": 54.6834,
+      "lon": 25.3166
+    }
+  ]
+}

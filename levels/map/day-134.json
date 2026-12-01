@@ -1,0 +1,40 @@
+{
+  "day": 134,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "abuja-ng",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.0853,
+      "lon": 7.5314
+    },
+    {
+      "city": "edinburgh-gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "lat": 55.9483,
+      "lon": -3.2191
+    },
+    {
+      "city": "chattogram-bd",
+      "name": "Chattogram",
+      "country": "Bangladesh",
+      "lat": 22.3319,
+      "lon": 91.798
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 221,
+  "places": [
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "maracaibo-ve",
+      "name": "Maracaibo",
+      "country": "Venezuela",
+      "lat": 10.7319,
+      "lon": -71.6619
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 358,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "seville-es",
+      "name": "Seville",
+      "country": "Spain",
+      "lat": 37.405,
+      "lon": -5.98
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "perth-au",
+      "name": "Perth",
+      "country": "Australia",
+      "lat": -31.9531,
+      "lon": 115.8381
+    }
+  ]
+}

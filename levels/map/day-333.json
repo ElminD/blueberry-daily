@@ -1,0 +1,40 @@
+{
+  "day": 333,
+  "places": [
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "cali-co",
+      "name": "Cali",
+      "country": "Colombia",
+      "lat": 3.4019,
+      "lon": -76.5019
+    }
+  ]
+}

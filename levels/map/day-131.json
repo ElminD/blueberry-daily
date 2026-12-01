@@ -1,0 +1,40 @@
+{
+  "day": 131,
+  "places": [
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "ottawa-ca",
+      "name": "Ottawa",
+      "country": "Canada",
+      "lat": 45.4186,
+      "lon": -75.702
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    },
+    {
+      "city": "skopje-mk",
+      "name": "Skopje",
+      "country": "North Macedonia",
+      "lat": 42,
+      "lon": 21.4335
+    }
+  ]
+}

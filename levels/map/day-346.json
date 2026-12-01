@@ -1,0 +1,40 @@
+{
+  "day": 346,
+  "places": [
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "bengaluru-in",
+      "name": "Bengaluru",
+      "country": "India",
+      "lat": 12.9719,
+      "lon": 77.5581
+    },
+    {
+      "city": "luanda-ao",
+      "name": "Luanda",
+      "country": "Angola",
+      "lat": -8.8363,
+      "lon": 13.2325
+    },
+    {
+      "city": "port-au-prince-ht",
+      "name": "Port-au-Prince",
+      "country": "Haiti",
+      "lat": 18.543,
+      "lon": -72.338
+    }
+  ]
+}

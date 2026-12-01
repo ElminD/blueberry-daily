@@ -1,0 +1,40 @@
+{
+  "day": 165,
+  "places": [
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "tunis-tn",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "lat": 36.8028,
+      "lon": 10.1797
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    },
+    {
+      "city": "naha-jp",
+      "name": "Naha",
+      "country": "Japan",
+      "lat": 26.2072,
+      "lon": 127.673
+    }
+  ]
+}

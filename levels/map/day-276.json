@@ -1,0 +1,40 @@
+{
+  "day": 276,
+  "places": [
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    }
+  ]
+}

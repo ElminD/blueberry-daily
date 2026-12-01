@@ -1,0 +1,40 @@
+{
+  "day": 149,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "wellington-nz",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "lat": -41.3,
+      "lon": 174.7833
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    }
+  ]
+}

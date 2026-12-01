@@ -1,0 +1,40 @@
+{
+  "day": 222,
+  "places": [
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    },
+    {
+      "city": "ankara-tr",
+      "name": "Ankara",
+      "country": "Turkey",
+      "lat": 39.9292,
+      "lon": 32.8624
+    },
+    {
+      "city": "las-vegas-us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "lat": 36.2119,
+      "lon": -115.222
+    },
+    {
+      "city": "cairns-au",
+      "name": "Cairns",
+      "country": "Australia",
+      "lat": -16.8878,
+      "lon": 145.7633
+    }
+  ]
+}

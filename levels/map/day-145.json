@@ -1,0 +1,40 @@
+{
+  "day": 145,
+  "places": [
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "edmonton-ca",
+      "name": "Edmonton",
+      "country": "Canada",
+      "lat": 53.552,
+      "lon": -113.5019
+    },
+    {
+      "city": "lome-tg",
+      "name": "Lomé",
+      "country": "Togo",
+      "lat": 6.1339,
+      "lon": 1.2208
+    },
+    {
+      "city": "sarajevo-ba",
+      "name": "Sarajevo",
+      "country": "Bosnia and Herzegovina",
+      "lat": 43.85,
+      "lon": 18.383
+    }
+  ]
+}

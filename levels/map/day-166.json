@@ -1,0 +1,40 @@
+{
+  "day": 166,
+  "places": [
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "sofia-bg",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "lat": 42.6853,
+      "lon": 23.3147
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    },
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "jaipur-in",
+      "name": "Jaipur",
+      "country": "India",
+      "lat": 26.9231,
+      "lon": 75.808
+    }
+  ]
+}

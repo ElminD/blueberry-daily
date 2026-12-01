@@ -1,0 +1,40 @@
+{
+  "day": 231,
+  "places": [
+    {
+      "city": "salt-lake-city-us",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "lat": 40.777,
+      "lon": -111.932
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    },
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "lhasa-cn",
+      "name": "Lhasa",
+      "country": "China",
+      "lat": 29.645,
+      "lon": 91.1
+    },
+    {
+      "city": "st-petersburg-ru",
+      "name": "St. Petersburg",
+      "country": "Russia",
+      "lat": 59.941,
+      "lon": 30.3141
+    }
+  ]
+}

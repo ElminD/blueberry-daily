@@ -1,0 +1,40 @@
+{
+  "day": 191,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "maputo-mz",
+      "name": "Maputo",
+      "country": "Mozambique",
+      "lat": -25.9533,
+      "lon": 32.5872
+    },
+    {
+      "city": "adelaide-au",
+      "name": "Adelaide",
+      "country": "Australia",
+      "lat": -34.933,
+      "lon": 138.5981
+    }
+  ]
+}

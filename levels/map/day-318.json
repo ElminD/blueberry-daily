@@ -1,0 +1,40 @@
+{
+  "day": 318,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    },
+    {
+      "city": "hyderabad-in",
+      "name": "Hyderabad",
+      "country": "India",
+      "lat": 17.4019,
+      "lon": 78.478
+    },
+    {
+      "city": "edinburgh-gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "lat": 55.9483,
+      "lon": -3.2191
+    }
+  ]
+}

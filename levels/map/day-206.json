@@ -1,0 +1,40 @@
+{
+  "day": 206,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "urumqi-cn",
+      "name": "Urumqi",
+      "country": "China",
+      "lat": 43.807,
+      "lon": 87.5731
+    },
+    {
+      "city": "krakow-pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "lat": 50.0619,
+      "lon": 19.9581
+    },
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    }
+  ]
+}

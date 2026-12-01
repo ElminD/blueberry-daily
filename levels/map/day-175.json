@@ -1,0 +1,40 @@
+{
+  "day": 175,
+  "places": [
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "vancouver-ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "lat": 49.2754,
+      "lon": -123.1236
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    },
+    {
+      "city": "moroni-km",
+      "name": "Moroni",
+      "country": "Comoros",
+      "lat": -11.7042,
+      "lon": 43.2402
+    },
+    {
+      "city": "skopje-mk",
+      "name": "Skopje",
+      "country": "North Macedonia",
+      "lat": 42,
+      "lon": 21.4335
+    }
+  ]
+}

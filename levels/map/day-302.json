@@ -1,0 +1,40 @@
+{
+  "day": 302,
+  "places": [
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "suva-fj",
+      "name": "Suva",
+      "country": "Fiji",
+      "lat": -18.133,
+      "lon": 178.4417
+    }
+  ]
+}

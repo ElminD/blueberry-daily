@@ -1,0 +1,40 @@
+{
+  "day": 126,
+  "places": [
+    {
+      "city": "bengaluru-in",
+      "name": "Bengaluru",
+      "country": "India",
+      "lat": 12.9719,
+      "lon": 77.5581
+    },
+    {
+      "city": "manchester-gb",
+      "name": "Manchester",
+      "country": "United Kingdom",
+      "lat": 53.5024,
+      "lon": -2.2499
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "port-moresby-pg",
+      "name": "Port Moresby",
+      "country": "Papua New Guinea",
+      "lat": -9.4647,
+      "lon": 147.1925
+    },
+    {
+      "city": "timbuktu-ml",
+      "name": "Timbuktu",
+      "country": "Mali",
+      "lat": 16.7666,
+      "lon": -3.0166
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 253,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    },
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    },
+    {
+      "city": "kingston-jm",
+      "name": "Kingston",
+      "country": "Jamaica",
+      "lat": 17.9771,
+      "lon": -76.7674
+    }
+  ]
+}

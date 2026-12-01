@@ -1,0 +1,40 @@
+{
+  "day": 313,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "shenyang-cn",
+      "name": "Shenyang",
+      "country": "China",
+      "lat": 41.8069,
+      "lon": 123.448
+    }
+  ]
+}

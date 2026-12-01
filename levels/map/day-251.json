@@ -1,0 +1,40 @@
+{
+  "day": 251,
+  "places": [
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "vientiane-la",
+      "name": "Vientiane",
+      "country": "Laos",
+      "lat": 17.9667,
+      "lon": 102.6
+    },
+    {
+      "city": "port-moresby-pg",
+      "name": "Port Moresby",
+      "country": "Papua New Guinea",
+      "lat": -9.4647,
+      "lon": 147.1925
+    }
+  ]
+}

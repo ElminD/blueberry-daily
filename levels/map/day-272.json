@@ -1,0 +1,40 @@
+{
+  "day": 272,
+  "places": [
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "houston-us",
+      "name": "Houston",
+      "country": "United States",
+      "lat": 29.8219,
+      "lon": -95.3419
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "darwin-au",
+      "name": "Darwin",
+      "country": "Australia",
+      "lat": -12.4254,
+      "lon": 130.85
+    },
+    {
+      "city": "nanjing-cn",
+      "name": "Nanjing",
+      "country": "China",
+      "lat": 32.052,
+      "lon": 118.778
+    }
+  ]
+}

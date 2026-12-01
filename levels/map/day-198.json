@@ -1,0 +1,40 @@
+{
+  "day": 198,
+  "places": [
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "zurich-ch",
+      "name": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3819,
+      "lon": 8.5481
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    }
+  ]
+}

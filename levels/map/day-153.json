@@ -1,0 +1,40 @@
+{
+  "day": 153,
+  "places": [
+    {
+      "city": "barcelona-es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3852,
+      "lon": 2.1814
+    },
+    {
+      "city": "montreal-ca",
+      "name": "Montréal",
+      "country": "Canada",
+      "lat": 45.5019,
+      "lon": -73.5852
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "hobart-au",
+      "name": "Hobart",
+      "country": "Australia",
+      "lat": -42.85,
+      "lon": 147.295
+    },
+    {
+      "city": "asmara-er",
+      "name": "Asmara",
+      "country": "Eritrea",
+      "lat": 15.3333,
+      "lon": 38.9333
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 254,
+  "places": [
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "vancouver-ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "lat": 49.2754,
+      "lon": -123.1236
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    }
+  ]
+}

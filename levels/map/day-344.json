@@ -1,0 +1,40 @@
+{
+  "day": 344,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "ottawa-ca",
+      "name": "Ottawa",
+      "country": "Canada",
+      "lat": 45.4186,
+      "lon": -75.702
+    },
+    {
+      "city": "marseille-fr",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.2919,
+      "lon": 5.3731
+    },
+    {
+      "city": "gaborone-bw",
+      "name": "Gaborone",
+      "country": "Botswana",
+      "lat": -24.6463,
+      "lon": 25.9119
+    }
+  ]
+}

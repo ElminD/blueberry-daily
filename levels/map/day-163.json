@@ -1,0 +1,40 @@
+{
+  "day": 163,
+  "places": [
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "tianjin-cn",
+      "name": "Tianjin",
+      "country": "China",
+      "lat": 39.132,
+      "lon": 117.1981
+    },
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    }
+  ]
+}

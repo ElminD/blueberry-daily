@@ -1,0 +1,40 @@
+{
+  "day": 293,
+  "places": [
+    {
+      "city": "vienna-at",
+      "name": "Vienna",
+      "country": "Austria",
+      "lat": 48.202,
+      "lon": 16.3647
+    },
+    {
+      "city": "pretoria-za",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.705,
+      "lon": 28.2275
+    },
+    {
+      "city": "denver-us",
+      "name": "Denver",
+      "country": "United States",
+      "lat": 39.7411,
+      "lon": -104.986
+    },
+    {
+      "city": "guiyang-cn",
+      "name": "Guiyang",
+      "country": "China",
+      "lat": 26.582,
+      "lon": 106.7181
+    },
+    {
+      "city": "guayaquil-ec",
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "lat": -2.2181,
+      "lon": -79.922
+    }
+  ]
+}

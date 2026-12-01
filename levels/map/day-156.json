@@ -1,0 +1,40 @@
+{
+  "day": 156,
+  "places": [
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "new-delhi-in",
+      "name": "New Delhi",
+      "country": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    }
+  ]
+}

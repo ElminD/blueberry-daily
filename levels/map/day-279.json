@@ -1,0 +1,40 @@
+{
+  "day": 279,
+  "places": [
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "reykjavik-is",
+      "name": "Reykjavík",
+      "country": "Iceland",
+      "lat": 64.15,
+      "lon": -21.95
+    },
+    {
+      "city": "guatemala-city-gt",
+      "name": "Guatemala City",
+      "country": "Guatemala",
+      "lat": 14.6231,
+      "lon": -90.5289
+    },
+    {
+      "city": "mashhad-ir",
+      "name": "Mashhad",
+      "country": "Iran",
+      "lat": 36.272,
+      "lon": 59.5681
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    }
+  ]
+}

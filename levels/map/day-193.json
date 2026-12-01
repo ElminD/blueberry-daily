@@ -1,0 +1,40 @@
+{
+  "day": 193,
+  "places": [
+    {
+      "city": "athens-gr",
+      "name": "Athens",
+      "country": "Greece",
+      "lat": 37.9853,
+      "lon": 23.7314
+    },
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    },
+    {
+      "city": "panama-city-pa",
+      "name": "Panama City",
+      "country": "Panama",
+      "lat": 8.97,
+      "lon": -79.535
+    },
+    {
+      "city": "valparaiso-cl",
+      "name": "Valparaíso",
+      "country": "Chile",
+      "lat": -33.0458,
+      "lon": -71.623
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 169,
+  "places": [
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "kampala-ug",
+      "name": "Kampala",
+      "country": "Uganda",
+      "lat": 0.3186,
+      "lon": 32.5814
+    },
+    {
+      "city": "denver-us",
+      "name": "Denver",
+      "country": "United States",
+      "lat": 39.7411,
+      "lon": -104.986
+    },
+    {
+      "city": "changsha-cn",
+      "name": "Changsha",
+      "country": "China",
+      "lat": 28.2019,
+      "lon": 112.968
+    }
+  ]
+}

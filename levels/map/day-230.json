@@ -1,0 +1,40 @@
+{
+  "day": 230,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    },
+    {
+      "city": "ashgabat-tm",
+      "name": "Ashgabat",
+      "country": "Turkmenistan",
+      "lat": 37.95,
+      "lon": 58.3833
+    },
+    {
+      "city": "skopje-mk",
+      "name": "Skopje",
+      "country": "North Macedonia",
+      "lat": 42,
+      "lon": 21.4335
+    }
+  ]
+}

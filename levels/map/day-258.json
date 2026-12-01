@@ -1,0 +1,40 @@
+{
+  "day": 258,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    },
+    {
+      "city": "kyoto-jp",
+      "name": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0319,
+      "lon": 135.7481
+    },
+    {
+      "city": "halifax-ca",
+      "name": "Halifax",
+      "country": "Canada",
+      "lat": 44.65,
+      "lon": -63.6
+    },
+    {
+      "city": "jaipur-in",
+      "name": "Jaipur",
+      "country": "India",
+      "lat": 26.9231,
+      "lon": 75.808
+    }
+  ]
+}

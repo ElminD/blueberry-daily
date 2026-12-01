@@ -1,0 +1,40 @@
+{
+  "day": 199,
+  "places": [
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "london-gb",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.5019,
+      "lon": -0.1187
+    },
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 232,
+  "places": [
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    },
+    {
+      "city": "pristina-99",
+      "name": "Pristina",
+      "country": "Kosovo",
+      "lat": 42.6667,
+      "lon": 21.166
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 326,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "edmonton-ca",
+      "name": "Edmonton",
+      "country": "Canada",
+      "lat": 53.552,
+      "lon": -113.5019
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "lanzhou-cn",
+      "name": "Lanzhou",
+      "country": "China",
+      "lat": 36.058,
+      "lon": 103.7901
+    }
+  ]
+}

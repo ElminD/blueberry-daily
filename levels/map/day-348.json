@@ -1,0 +1,40 @@
+{
+  "day": 348,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "manchester-gb",
+      "name": "Manchester",
+      "country": "United Kingdom",
+      "lat": 53.5024,
+      "lon": -2.2499
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "puebla-mx",
+      "name": "Puebla",
+      "country": "Mexico",
+      "lat": 19.0519,
+      "lon": -98.202
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 202,
+  "places": [
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "nagpur-in",
+      "name": "Nagpur",
+      "country": "India",
+      "lat": 21.1719,
+      "lon": 79.088
+    },
+    {
+      "city": "asmara-er",
+      "name": "Asmara",
+      "country": "Eritrea",
+      "lat": 15.3333,
+      "lon": 38.9333
+    }
+  ]
+}

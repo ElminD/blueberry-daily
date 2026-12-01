@@ -1,0 +1,40 @@
+{
+  "day": 310,
+  "places": [
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "zurich-ch",
+      "name": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3819,
+      "lon": 8.5481
+    },
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 122,
+  "places": [
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "houston-us",
+      "name": "Houston",
+      "country": "United States",
+      "lat": 29.8219,
+      "lon": -95.3419
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    }
+  ]
+}

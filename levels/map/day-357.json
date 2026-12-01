@@ -1,0 +1,40 @@
+{
+  "day": 357,
+  "places": [
+    {
+      "city": "panama-city-pa",
+      "name": "Panama City",
+      "country": "Panama",
+      "lat": 8.97,
+      "lon": -79.535
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    },
+    {
+      "city": "lahore-pk",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "lat": 31.5619,
+      "lon": 74.3481
+    },
+    {
+      "city": "iquitos-pe",
+      "name": "Iquitos",
+      "country": "Peru",
+      "lat": -3.75,
+      "lon": -73.25
+    },
+    {
+      "city": "belfast-gb",
+      "name": "Belfast",
+      "country": "United Kingdom",
+      "lat": 54.6,
+      "lon": -5.96
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 146,
+  "places": [
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "venice-it",
+      "name": "Venice",
+      "country": "Italy",
+      "lat": 45.4387,
+      "lon": 12.335
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "lhasa-cn",
+      "name": "Lhasa",
+      "country": "China",
+      "lat": 29.645,
+      "lon": 91.1
+    },
+    {
+      "city": "punta-arenas-cl",
+      "name": "Punta Arenas",
+      "country": "Chile",
+      "lat": -53.165,
+      "lon": -70.94
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 154,
+  "places": [
+    {
+      "city": "kyoto-jp",
+      "name": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0319,
+      "lon": 135.7481
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    },
+    {
+      "city": "houston-us",
+      "name": "Houston",
+      "country": "United States",
+      "lat": 29.8219,
+      "lon": -95.3419
+    },
+    {
+      "city": "sucre-bo",
+      "name": "Sucre",
+      "country": "Bolivia",
+      "lat": -19.041,
+      "lon": -65.2595
+    },
+    {
+      "city": "nicosia-cy",
+      "name": "Nicosia",
+      "country": "Cyprus",
+      "lat": 35.1667,
+      "lon": 33.3666
+    }
+  ]
+}

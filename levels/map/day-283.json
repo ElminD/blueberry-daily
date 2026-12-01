@@ -1,0 +1,40 @@
+{
+  "day": 283,
+  "places": [
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "florence-it",
+      "name": "Florence",
+      "country": "Italy",
+      "lat": 43.78,
+      "lon": 11.25
+    },
+    {
+      "city": "doha-qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "lat": 25.2866,
+      "lon": 51.533
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 322,
+  "places": [
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    },
+    {
+      "city": "dallas-us",
+      "name": "Dallas",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -96.842
+    },
+    {
+      "city": "chongqing-cn",
+      "name": "Chongqing",
+      "country": "China",
+      "lat": 29.5669,
+      "lon": 106.593
+    },
+    {
+      "city": "darwin-au",
+      "name": "Darwin",
+      "country": "Australia",
+      "lat": -12.4254,
+      "lon": 130.85
+    },
+    {
+      "city": "jeddah-sa",
+      "name": "Jeddah",
+      "country": "Saudi Arabia",
+      "lat": 21.5188,
+      "lon": 39.2173
+    }
+  ]
+}

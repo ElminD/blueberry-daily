@@ -1,0 +1,40 @@
+{
+  "day": 140,
+  "places": [
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    },
+    {
+      "city": "baku-az",
+      "name": "Baku",
+      "country": "Azerbaijan",
+      "lat": 40.3972,
+      "lon": 49.8603
+    },
+    {
+      "city": "lanzhou-cn",
+      "name": "Lanzhou",
+      "country": "China",
+      "lat": 36.058,
+      "lon": 103.7901
+    },
+    {
+      "city": "lilongwe-mw",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "lat": -13.9833,
+      "lon": 33.7833
+    }
+  ]
+}

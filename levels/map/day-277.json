@@ -1,0 +1,40 @@
+{
+  "day": 277,
+  "places": [
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "kampala-ug",
+      "name": "Kampala",
+      "country": "Uganda",
+      "lat": 0.3186,
+      "lon": 32.5814
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    },
+    {
+      "city": "xi-an-cn",
+      "name": "Xi'an",
+      "country": "China",
+      "lat": 34.277,
+      "lon": 108.8931
+    }
+  ]
+}

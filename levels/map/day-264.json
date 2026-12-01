@@ -1,0 +1,40 @@
+{
+  "day": 264,
+  "places": [
+    {
+      "city": "los-angeles-us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9919,
+      "lon": -118.1819
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "belfast-gb",
+      "name": "Belfast",
+      "country": "United Kingdom",
+      "lat": 54.6,
+      "lon": -5.96
+    }
+  ]
+}

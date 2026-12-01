@@ -1,0 +1,40 @@
+{
+  "day": 219,
+  "places": [
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "prague-cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "lat": 50.0853,
+      "lon": 14.464
+    },
+    {
+      "city": "tunis-tn",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "lat": 36.8028,
+      "lon": 10.1797
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    }
+  ]
+}

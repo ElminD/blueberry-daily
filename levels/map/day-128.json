@@ -1,0 +1,40 @@
+{
+  "day": 128,
+  "places": [
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "zurich-ch",
+      "name": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3819,
+      "lon": 8.5481
+    },
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    }
+  ]
+}

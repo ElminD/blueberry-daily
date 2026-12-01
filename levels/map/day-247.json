@@ -1,0 +1,40 @@
+{
+  "day": 247,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "dublin-ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "lat": 53.335,
+      "lon": -6.2509
+    },
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    },
+    {
+      "city": "karachi-pk",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "lat": 24.8719,
+      "lon": 66.9881
+    }
+  ]
+}

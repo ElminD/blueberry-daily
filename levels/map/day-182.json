@@ -1,0 +1,40 @@
+{
+  "day": 182,
+  "places": [
+    {
+      "city": "busan-kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "lat": 35.097,
+      "lon": 129.0081
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "las-vegas-us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "lat": 36.2119,
+      "lon": -115.222
+    },
+    {
+      "city": "tallinn-ee",
+      "name": "Tallinn",
+      "country": "Estonia",
+      "lat": 59.4339,
+      "lon": 24.728
+    },
+    {
+      "city": "djibouti-dj",
+      "name": "Djibouti",
+      "country": "Djibouti",
+      "lat": 11.595,
+      "lon": 43.148
+    }
+  ]
+}

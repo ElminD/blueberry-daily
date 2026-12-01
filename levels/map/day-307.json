@@ -1,0 +1,40 @@
+{
+  "day": 307,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "amman-jo",
+      "name": "Amman",
+      "country": "Jordan",
+      "lat": 31.952,
+      "lon": 35.9314
+    },
+    {
+      "city": "manchester-gb",
+      "name": "Manchester",
+      "country": "United Kingdom",
+      "lat": 53.5024,
+      "lon": -2.2499
+    },
+    {
+      "city": "freetown-sl",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.472,
+      "lon": -13.2362
+    },
+    {
+      "city": "bridgetown-bb",
+      "name": "Bridgetown",
+      "country": "Barbados",
+      "lat": 13.102,
+      "lon": -59.6165
+    }
+  ]
+}

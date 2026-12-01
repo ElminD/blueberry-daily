@@ -1,0 +1,40 @@
+{
+  "day": 332,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    },
+    {
+      "city": "minneapolis-us",
+      "name": "Minneapolis",
+      "country": "United States",
+      "lat": 44.9819,
+      "lon": -93.2537
+    }
+  ]
+}

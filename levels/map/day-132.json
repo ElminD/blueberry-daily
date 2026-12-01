@@ -1,0 +1,40 @@
+{
+  "day": 132,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "fuzhou-cn",
+      "name": "Fuzhou",
+      "country": "China",
+      "lat": 26.0819,
+      "lon": 119.2981
+    },
+    {
+      "city": "perth-au",
+      "name": "Perth",
+      "country": "Australia",
+      "lat": -31.9531,
+      "lon": 115.8381
+    }
+  ]
+}

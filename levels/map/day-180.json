@@ -1,0 +1,40 @@
+{
+  "day": 180,
+  "places": [
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "belfast-gb",
+      "name": "Belfast",
+      "country": "United Kingdom",
+      "lat": 54.6,
+      "lon": -5.96
+    }
+  ]
+}

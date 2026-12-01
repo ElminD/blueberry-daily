@@ -1,0 +1,40 @@
+{
+  "day": 324,
+  "places": [
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "hong-kong-hk",
+      "name": "Hong Kong",
+      "country": "China",
+      "lat": 22.3069,
+      "lon": 114.1831
+    },
+    {
+      "city": "doha-qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "lat": 25.2866,
+      "lon": 51.533
+    },
+    {
+      "city": "new-orleans-us",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.9969,
+      "lon": -90.0419
+    }
+  ]
+}

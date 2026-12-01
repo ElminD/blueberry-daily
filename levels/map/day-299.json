@@ -1,0 +1,40 @@
+{
+  "day": 299,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "sofia-bg",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "lat": 42.6853,
+      "lon": 23.3147
+    },
+    {
+      "city": "bloemfontein-za",
+      "name": "Bloemfontein",
+      "country": "South Africa",
+      "lat": -29.12,
+      "lon": 26.2299
+    }
+  ]
+}

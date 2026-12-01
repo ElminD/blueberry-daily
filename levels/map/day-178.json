@@ -1,0 +1,40 @@
+{
+  "day": 178,
+  "places": [
+    {
+      "city": "warsaw-pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "lat": 52.2519,
+      "lon": 20.9981
+    },
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "pretoria-za",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.705,
+      "lon": 28.2275
+    },
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    },
+    {
+      "city": "hyderabad-in",
+      "name": "Hyderabad",
+      "country": "India",
+      "lat": 17.4019,
+      "lon": 78.478
+    }
+  ]
+}

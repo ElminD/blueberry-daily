@@ -1,0 +1,40 @@
+{
+  "day": 294,
+  "places": [
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    },
+    {
+      "city": "belgrade-rs",
+      "name": "Belgrade",
+      "country": "Serbia",
+      "lat": 44.8206,
+      "lon": 20.466
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "port-of-spain-tt",
+      "name": "Port-of-Spain",
+      "country": "Trinidad and Tobago",
+      "lat": 10.652,
+      "lon": -61.517
+    },
+    {
+      "city": "siem-reap-kh",
+      "name": "Siem Reap",
+      "country": "Cambodia",
+      "lat": 13.3666,
+      "lon": 103.85
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 183,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "lahore-pk",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "lat": 31.5619,
+      "lon": 74.3481
+    },
+    {
+      "city": "seattle-us",
+      "name": "Seattle",
+      "country": "United States",
+      "lat": 47.5719,
+      "lon": -122.3419
+    },
+    {
+      "city": "lilongwe-mw",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "lat": -13.9833,
+      "lon": 33.7833
+    }
+  ]
+}

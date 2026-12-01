@@ -1,0 +1,40 @@
+{
+  "day": 286,
+  "places": [
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "baltimore-us",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.3019,
+      "lon": -76.6219
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "christchurch-nz",
+      "name": "Christchurch",
+      "country": "New Zealand",
+      "lat": -43.535,
+      "lon": 172.63
+    },
+    {
+      "city": "belo-horizonte-br",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "lat": -19.9131,
+      "lon": -43.9169
+    }
+  ]
+}
