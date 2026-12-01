@@ -2,7 +2,7 @@ import { useCallback, useEffect, useReducer, useRef } from 'react';
 import { flushSync } from 'react-dom';
 import { reduce, selectResults, startLevel, type LevelResults, type PlayState } from '../game/play';
 import type { Level } from '../levels/types';
-import { Screen } from '../ui';
+import { Button, Screen } from '../ui';
 import { RARITY_NAMES } from './labels';
 import { OutcomeView } from './OutcomeView';
 import { PromptView, focusAnswerField } from './PromptView';
@@ -19,6 +19,8 @@ interface PlayLevelProps {
   onStateChange?: (state: PlayState) => void;
   /** Time source for the Prompt clock. Defaults to `performance.now()`; tests inject their own. */
   now?: Now;
+  /** Leaves the Level. With it, a Back button shows at the top until the Level is finished. */
+  onBack?: () => void;
 }
 
 /**
@@ -26,7 +28,7 @@ interface PlayLevelProps {
  * each Prompt, and `onFinished` at the end. Mount it with `key={level.day}`
  * (or similar) if the Level can change, since the state is created once.
  */
-export function PlayLevel({ level, onFinished, initialState, onStateChange, now }: PlayLevelProps) {
+export function PlayLevel({ level, onFinished, initialState, onStateChange, now, onBack }: PlayLevelProps) {
   const [state, dispatch] = useReducer(reduce, initialState ?? level, (init: PlayState | Level) =>
     'phase' in init ? init : startLevel(init),
   );
@@ -74,6 +76,13 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now 
       <div className="bb-visually-hidden" role="status" aria-live="polite">
         <p key={live.key}>{live.text}</p>
       </div>
+      {onBack && state.phase !== 'finished' && (
+        <header className="play-header">
+          <Button variant="secondary" className="play-back" onClick={onBack}>
+            Back
+          </Button>
+        </header>
+      )}
       {prompt && state.phase === 'answering' && (
         <PromptView
           key={state.promptIndex}

@@ -219,6 +219,8 @@ export function DailyApp({
           )
         }
         onFinished={() => setView({ kind: 'saved', day })}
+        // Progress is saved on every change, so leaving keeps her place and time left.
+        onBack={goHome}
       />
     );
   }
@@ -233,6 +235,8 @@ export function DailyApp({
           if (state.phase === 'finished') updateProgress((p) => recordCompletion(p, day, state, clock()));
         }}
         onFinished={(results) => setView({ kind: 'play-earlier-results', day, results, counted: counts })}
+        // An earlier day is not resumable: leaving drops this play-through and nothing is saved.
+        onBack={() => showEarlierDays('rare-answers')}
       />
     );
   }

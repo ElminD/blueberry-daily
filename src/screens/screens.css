@@ -4,6 +4,15 @@
   gap: var(--space-4);
 }
 
+.play-header {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.play-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
 .play-prompt {
   display: flex;
   flex-direction: column;

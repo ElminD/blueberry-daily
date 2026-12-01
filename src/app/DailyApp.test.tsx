@@ -284,6 +284,21 @@ describe("today's Rare Answers", () => {
     expect(saved().rareAnswers.inProgress?.state.promptIndex).toBe(2);
     expect(saved().rareAnswers.inProgress?.state.outcomes).toHaveLength(2);
   });
+
+  it('leaves with Back mid-Level, keeps her place, and resumes from the home screen', () => {
+    at(2026, 12, 6);
+    seed(seen);
+    open();
+    click('Play: Rare Answers');
+    playRemaining(COMMON.slice(0, 1));
+    click('Back');
+
+    expect(screen.getByRole('heading', { name: 'Day 1' })).toBeTruthy();
+    expect(cardBadge('Rare Answers')).toBe('In progress');
+    expect(document.body.classList.contains('bb-page--calm')).toBe(false);
+    click('Continue: Rare Answers');
+    expect(screen.getByText('Prompt 2 of 7')).toBeTruthy();
+  });
 });
 
 describe("today's Sudoku", () => {
@@ -500,6 +515,20 @@ describe('earlier days', () => {
     playRemaining(LEGENDARY);
     expect(screen.getByText('Saved as your score for Day 2.')).toBeTruthy();
     expect(saved().rareAnswers.results['2']?.total).toBe(35);
+  });
+
+  it('leaves an earlier day with Back, back to the list, saving nothing', () => {
+    at(2026, 12, 8);
+    seed(seen);
+    open();
+    click('Earlier days');
+    click(/Day 2/);
+    playRemaining(LEGENDARY.slice(0, 1));
+    click('Back');
+
+    expect(screen.getByRole('list', { name: 'Earlier Rare Answers days' })).toBeTruthy();
+    expect(saved().rareAnswers.results['2']).toBeUndefined();
+    expect(screen.getAllByRole('listitem')[0]!.textContent).toContain('Not played');
   });
 
   it('switches to Sudoku, solves an earlier day for the first time, and keeps that time', () => {

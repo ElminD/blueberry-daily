@@ -181,3 +181,20 @@ test('resumes from a saved state and reports every new state', () => {
   expect(screen.getByText('Prompt 2 of 7')).toBeTruthy();
   expect(screen.getByText('A luxury fashion house')).toBeTruthy();
 });
+
+test('shows no Back button unless a way out is given', () => {
+  renderPlay();
+  expect(screen.queryByRole('button', { name: 'Back' })).toBeNull();
+});
+
+test('Back leaves the Level from a Prompt and from an outcome', () => {
+  const onBack = vi.fn();
+  renderPlay({ onBack });
+  fireEvent.click(screen.getByRole('button', { name: 'Back' }));
+  expect(onBack).toHaveBeenCalledTimes(1);
+
+  submitWithEnter('Labrador');
+  expect(screen.getByRole('button', { name: 'Next' })).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Back' }));
+  expect(onBack).toHaveBeenCalledTimes(2);
+});
