@@ -20,8 +20,6 @@
 /* The frame lights up in blue when the input has focus. */
 .bb-field__frame:focus-within {
   --frame-outline: var(--bb-blue);
-  outline: var(--px) dashed var(--bb-focus);
-  outline-offset: var(--px);
 }
 
 .bb-field__frame:has(.bb-field__input:disabled) {

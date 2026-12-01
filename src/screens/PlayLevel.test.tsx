@@ -1,0 +1,183 @@
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import type { LevelResults, PlayState } from '../game/play';
+import { makeLevel } from '../levels/test-level';
+import { PlayLevel } from './PlayLevel';
+import { CLOCK_INTERVAL_MS } from './usePromptClock';
+
+/** A clock the test moves by hand, together with the fake interval timer. */
+let clockMs = 0;
+const now = () => clockMs;
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  clockMs = 0;
+});
+
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+  vi.restoreAllMocks();
+});
+
+/** Lets `ms` of real time pass, firing the clock's interval along the way. */
+function advance(ms: number) {
+  for (let passed = 0; passed < ms; passed += CLOCK_INTERVAL_MS) {
+    act(() => {
+      clockMs += CLOCK_INTERVAL_MS;
+      vi.advanceTimersByTime(CLOCK_INTERVAL_MS);
+    });
+  }
+}
+
+function answerField() {
+  return screen.getByRole('textbox', { name: 'Your answer' }) as HTMLInputElement;
+}
+
+function type(text: string) {
+  fireEvent.change(answerField(), { target: { value: text } });
+}
+
+function submitWithEnter(text: string) {
+  type(text);
+  fireEvent.submit(answerField().form!);
+}
+
+function renderPlay(props: Partial<Parameters<typeof PlayLevel>[0]> = {}) {
+  const onFinished = vi.fn<(results: LevelResults) => void>();
+  render(<PlayLevel level={makeLevel(1)} onFinished={onFinished} now={now} {...props} />);
+  return { onFinished };
+}
+
+function status() {
+  return screen.getByRole('status').textContent;
+}
+
+test('shows the first Prompt with its Category, position and a full timer', () => {
+  renderPlay();
+  expect(screen.getByText('A dog breed')).toBeTruthy();
+  expect(screen.getByText('Animals')).toBeTruthy();
+  expect(screen.getByText('Prompt 1 of 7')).toBeTruthy();
+  const timer = screen.getByRole('progressbar', { name: 'Time left' });
+  expect(timer.getAttribute('aria-valuetext')).toBe('30 seconds left');
+  expect(document.activeElement).toBe(answerField());
+});
+
+test('the timer counts down from measured time', () => {
+  renderPlay();
+  advance(12_000);
+  const timer = screen.getByRole('progressbar', { name: 'Time left' });
+  expect(timer.getAttribute('aria-valuetext')).toBe('18 seconds left');
+  expect(timer.getAttribute('aria-valuenow')).toBe('60');
+});
+
+test('an accepted answer shows the outcome with its tier and points', () => {
+  renderPlay();
+  type('whippet');
+  fireEvent.click(screen.getByRole('button', { name: 'Submit' }));
+  expect(screen.getByRole('heading', { name: 'Whippet' })).toBeTruthy();
+  expect(screen.getByText('Rare')).toBeTruthy();
+  expect(screen.getByText('+3')).toBeTruthy();
+  expect(status()).toBe('Whippet. Rare, 3 points.');
+  const next = screen.getByRole('button', { name: 'Next' });
+  expect(document.activeElement).toBe(next);
+});
+
+test('a typo match shows the corrected spelling', () => {
+  renderPlay();
+  submitWithEnter('dachsund');
+  expect(screen.getByRole('heading', { name: 'Dachshund' })).toBeTruthy();
+  expect(screen.getByText('You typed “dachsund”, counted as Dachshund.')).toBeTruthy();
+});
+
+test('a miss says it is not on the list, clears the field and keeps focus', () => {
+  renderPlay();
+  submitWithEnter('Kale');
+  expect(screen.getByText('Not on the list')).toBeTruthy();
+  expect(screen.getByText('“Kale”')).toBeTruthy();
+  expect(status()).toBe('Not on the list: Kale');
+  expect(answerField().value).toBe('');
+  expect(document.activeElement).toBe(answerField());
+  // The miss is kept as a badge and the Prompt is still open.
+  expect(screen.getAllByText('Kale')).toHaveLength(1);
+  expect(screen.getByText('Prompt 1 of 7')).toBeTruthy();
+});
+
+test('a repeated miss is announced again', () => {
+  renderPlay();
+  submitWithEnter('Kale');
+  const first = screen.getByRole('status').firstElementChild;
+  submitWithEnter('kale');
+  const second = screen.getByRole('status').firstElementChild;
+  expect(second).not.toBe(first);
+  expect(status()).toBe('Not on the list: kale');
+  // Still only one miss badge.
+  expect(screen.getAllByText('Kale')).toHaveLength(1);
+});
+
+test("running out of time shows Time's up with 0 points", () => {
+  renderPlay();
+  advance(30_000);
+  expect(screen.getByRole('heading', { name: "Time's up" })).toBeTruthy();
+  expect(screen.getByText('No answer this time. 0 points.')).toBeTruthy();
+  expect(status()).toBe("Time's up. 0 points.");
+});
+
+test('time spent hidden counts when the page is visible again', () => {
+  renderPlay();
+  advance(1_000);
+  // The tab was in the background for 40 seconds and the interval never fired.
+  clockMs += 40_000;
+  vi.spyOn(document, 'visibilityState', 'get').mockReturnValue('visible');
+  act(() => {
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  expect(screen.getByRole('heading', { name: "Time's up" })).toBeTruthy();
+});
+
+test('the clock stops while an outcome shows and restarts full for the next Prompt', () => {
+  renderPlay();
+  advance(5_000);
+  submitWithEnter('Beagle');
+  advance(60_000);
+  expect(screen.getByRole('heading', { name: 'Beagle' })).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+  expect(screen.getByText('Prompt 2 of 7')).toBeTruthy();
+  expect(screen.getByRole('progressbar').getAttribute('aria-valuetext')).toBe('30 seconds left');
+  expect(document.activeElement).toBe(answerField());
+});
+
+test('playing through all 7 Prompts calls onFinished with the right total', () => {
+  const { onFinished } = renderPlay();
+  // Points: Whippet 3, Chanel 1, Cheshire 5, (timeout) 0, Folklore 2, Maru 2, Tuna 1.
+  const plan = ['Whippet', 'Chanel', 'Cheshire', null, 'folklore', 'Maru', 'Tuna'];
+  plan.forEach((answer, index) => {
+    if (answer === null) advance(30_000);
+    else submitWithEnter(answer);
+    const label = index === plan.length - 1 ? 'See results' : 'Next';
+    fireEvent.click(screen.getByRole('button', { name: label }));
+  });
+  expect(onFinished).toHaveBeenCalledTimes(1);
+  const results = onFinished.mock.calls[0]![0];
+  expect(results.total).toBe(14);
+  expect(results.max).toBe(35);
+  expect(results.finished).toBe(true);
+  expect(results.prompts[3]!.outcome?.status).toBe('timed-out');
+});
+
+test('resumes from a saved state and reports every new state', () => {
+  const saved: PlayState[] = [];
+  const level = makeLevel(1);
+  renderPlay({ level, onStateChange: (state) => saved.push(state) });
+  submitWithEnter('Poodle');
+  fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+  const last = saved.at(-1)!;
+  expect(last.promptIndex).toBe(1);
+  cleanup();
+
+  // A reload restores from JSON.
+  const restored = JSON.parse(JSON.stringify(last)) as PlayState;
+  renderPlay({ level, initialState: restored });
+  expect(screen.getByText('Prompt 2 of 7')).toBeTruthy();
+  expect(screen.getByText('A luxury fashion house')).toBeTruthy();
+});
