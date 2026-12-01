@@ -203,11 +203,12 @@ test('each outcome shows the dive: how much deeper this answer took him and wher
   renderPlay();
   submitWithEnter('Labrador');
   expect(screen.getByText('Blueberry dives 1 cracker deeper')).toBeTruthy();
-  expect(screen.getByText('Now 1 cracker deep')).toBeTruthy();
+  expect(screen.getByText(/^Now 1 cracker deep of \d+$/)).toBeTruthy();
+  expect(screen.getByTestId('dive-scene').getAttribute('data-depth')).toBe('1');
   fireEvent.click(screen.getByRole('button', { name: 'Next' }));
   advance(31_000);
   expect(screen.getByText('Blueberry stays put, crunching')).toBeTruthy();
-  expect(screen.getByRole('img', { name: /Blueberry in the Cheez-It bag, 1 cracker deep of \d+/ })).toBeTruthy();
+  expect(screen.getByTestId('dive-scene').getAttribute('data-depth')).toBe('1');
 });
 
 function blueberry(name: string) {
@@ -231,4 +232,17 @@ test('Blueberry is happy on a match and sad when time runs out', () => {
   expect(blueberry('watching')).toBeTruthy();
   advance(31_000);
   expect(blueberry('sad')).toBeTruthy();
+});
+test('the bag is the whole play screen: hidden from screen readers, and gone once the Level is finished', () => {
+  const { onFinished } = renderPlay();
+  const scene = screen.getByTestId('dive-scene');
+  expect(scene.getAttribute('aria-hidden')).toBe('true');
+  expect(scene.getAttribute('data-depth')).toBe('0');
+  expect(document.querySelector('.play-screen--dive')).toBeTruthy();
+  for (let i = 0; i < 7; i++) {
+    advance(31_000);
+    fireEvent.click(screen.getByRole('button', { name: i < 6 ? 'Next' : 'See results' }));
+  }
+  expect(onFinished).toHaveBeenCalled();
+  expect(screen.queryByTestId('dive-scene')).toBeNull();
 });

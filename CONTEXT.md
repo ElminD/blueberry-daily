@@ -59,7 +59,7 @@ How unlikely an accepted answer is to come to mind. Rarer answers score more. Ra
 _Avoid_: popularity, obscurity, difficulty, legendary
 
 **Dive**:
-How Rare Answers shows the score: Blueberry dives into the Cheez-It bag, one cracker deeper per point. The opening is 0 and the bottom of the bag is the Level's maximum, so only a perfect Level reaches the cheese dust.
+How Rare Answers shows the score: Blueberry dives into the Cheez-It bag, one cracker deeper per point. The opening is 0 and the bottom of the bag is the Level's maximum, so only a perfect Level reaches the cheese dust. While she plays, the whole screen is the inside of the bag: crackers drift past and Blueberry munches head down, sinking in a rush with each new point.
 _Avoid_: progress bar, meter
 
 ## Sudoku (the second Game)

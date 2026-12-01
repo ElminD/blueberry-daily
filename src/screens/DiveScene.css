@@ -1,0 +1,272 @@
+/* The whole play screen is the inside of the bag. It sits behind the cards (screens.css lifts them). */
+.dive-scene {
+  --cracker: #f2a03a;
+  --cracker-edge: #c9742a;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  /* Warm red-brown near the opening, darker the deeper he is. */
+  background: color-mix(in srgb, #2a0d08 calc(var(--dive-share) * 100%), #86301f);
+  transition: background-color 900ms linear;
+}
+
+/* Loose crackers, one tile taller than the screen so they can drift up one tile and loop. */
+.dive-scene__crackers {
+  position: absolute;
+  inset: 0 0 -200px 0;
+  background-repeat: repeat;
+  background-size: 150px 200px;
+}
+
+.dive-scene__crackers--far {
+  background-image: var(--far-tile);
+  opacity: 0.35;
+}
+
+.dive-scene__crackers--near {
+  background-image: var(--near-tile);
+  opacity: 0.6;
+}
+
+/* Blueberry, low on the screen under the cards, head down. */
+.dive-scene__diver {
+  position: absolute;
+  left: 50%;
+  /* Low on the screen, or just above the keyboard when it is up. */
+  bottom: max(calc(env(safe-area-inset-bottom) + 13vh), calc(var(--dive-keyboard, 0px) + 36px));
+  transition: bottom 200ms steps(4, end);
+  width: 128px;
+  height: 128px;
+  margin-left: -64px;
+}
+
+.dive-scene__body {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: rotate(180deg);
+}
+
+.dive-scene__face {
+  position: absolute;
+  inset: 0;
+}
+
+.dive-scene__face--open {
+  opacity: 0;
+}
+
+/* The cracker he is about to eat: it starts under his head and rises to his mouth. */
+.dive-scene__bite {
+  position: absolute;
+  left: 50%;
+  bottom: -30px;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  background: radial-gradient(circle, var(--cracker-edge) 0 2.5px, var(--cracker) 3px);
+  border: 2px dashed var(--cracker-edge);
+}
+
+.dive-scene__crumb {
+  position: absolute;
+  /* Beside his mouth, which is 72px up: the sprite is upside down, so his ears are at the bottom. */
+  bottom: 64px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--cracker);
+  opacity: 0;
+}
+
+/* How deep he is: a thin track down the right edge with a marker, and the count bottom left. */
+.dive-scene__gauge {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 96px);
+  right: 5px;
+  bottom: calc(env(safe-area-inset-bottom) + 20px);
+  width: 4px;
+  background: rgb(255 255 255 / 0.25);
+}
+
+.dive-scene__marker {
+  position: absolute;
+  left: -4px;
+  top: calc((100% - 12px) * var(--dive-share));
+  width: 12px;
+  height: 12px;
+  background: var(--cracker);
+  border: 2px solid #ffffff;
+  transition: top 900ms steps(12, end);
+}
+
+.dive-scene__depth {
+  position: absolute;
+  left: calc(env(safe-area-inset-left) + var(--space-4));
+  bottom: max(calc(env(safe-area-inset-bottom) + var(--space-3)), calc(var(--dive-keyboard, 0px) + 6px));
+  margin: 0;
+  color: #ffe9c9;
+  font-size: var(--text-md);
+  font-weight: 700;
+  text-shadow: 2px 2px 0 #2a0d08;
+}
+
+/*
+ * Motion, in stepped pixel-art timing. Crackers drift up all the time (he is always sinking a
+ * little); he chews, a cracker goes into his mouth and crumbs fly; new points make it all rush.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .dive-scene__crackers--far {
+    animation: dive-scene-drift 26s linear infinite;
+  }
+
+  .dive-scene__crackers--near {
+    animation: dive-scene-drift 13s linear infinite;
+  }
+
+  .dive-scene--sinking .dive-scene__crackers--far {
+    animation-duration: 2.4s;
+  }
+
+  .dive-scene--sinking .dive-scene__crackers--near {
+    animation-duration: 1.2s;
+  }
+
+  .dive-scene__diver {
+    animation: dive-scene-bob 2.4s steps(4, end) infinite;
+  }
+
+  .dive-scene--sinking .dive-scene__diver {
+    animation: dive-scene-wiggle 300ms step-end infinite;
+  }
+
+  .dive-scene__face--open {
+    animation: dive-scene-chomp 1.2s step-end infinite;
+  }
+
+  .dive-scene__bite {
+    animation: dive-scene-bite 1.2s steps(6, end) infinite;
+  }
+
+  .dive-scene__crumb--left {
+    animation: dive-scene-crumb-left 1.2s steps(5, end) infinite;
+  }
+
+  .dive-scene__crumb--right {
+    animation: dive-scene-crumb-right 1.2s steps(5, end) infinite;
+  }
+}
+
+@keyframes dive-scene-drift {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-200px);
+  }
+}
+
+@keyframes dive-scene-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes dive-scene-wiggle {
+  0%,
+  100% {
+    transform: translate(-4px, 4px);
+  }
+  50% {
+    transform: translate(4px, 8px);
+  }
+}
+
+/* Mouth open while the cracker arrives, shut to bite, open and shut again to chew. */
+@keyframes dive-scene-chomp {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  25%,
+  45% {
+    opacity: 1;
+  }
+  55% {
+    opacity: 0;
+  }
+  70%,
+  80% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0;
+  }
+}
+
+/* The cracker rises into his mouth and is gone, then the next one appears below. */
+@keyframes dive-scene-bite {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  40% {
+    transform: translateY(-84px) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-90px) scale(0.5);
+    opacity: 1;
+  }
+  55%,
+  85% {
+    transform: translateY(-90px) scale(0);
+    opacity: 0;
+  }
+  86% {
+    transform: translateY(16px) scale(1);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes dive-scene-crumb-left {
+  0%,
+  50% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  55% {
+    transform: translate(-6px, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-38px, 26px);
+    opacity: 0;
+  }
+}
+
+@keyframes dive-scene-crumb-right {
+  0%,
+  50% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  55% {
+    transform: translate(6px, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(34px, 30px);
+    opacity: 0;
+  }
+}
