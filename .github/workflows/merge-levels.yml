@@ -1,0 +1,156 @@
+# Merges "Levels only" pull requests by itself, with nobody clicking anything.
+# See docs/adr/0002-levels-generated-locally-auto-merged.md (there is deliberately
+# no human review) and docs/LEVEL-JOB.md (the job that opens these pull requests).
+#
+# GitHub's auto-merge and branch protection are not available on this free private
+# repo, so this workflow is the gate: it only acts on a pull request that comes from
+# a branch in this repo, was opened by the repo owner, and has a head branch starting
+# with "levels/". It merges only if every changed file is a newly added
+# levels/day-NNN.json, and `npm run check` plus the draft checker pass.
+#
+# It uses `pull_request` (never `pull_request_target`), so it runs with the pull
+# request's own code and a read/write token only because the pull request is from
+# this repo. The diff check runs before any pull request code is installed or run,
+# using a copy of the check script taken from the base branch, so a pull request
+# cannot weaken its own gate.
+#
+# Note on GITHUB_TOKEN: a merge made with GITHUB_TOKEN does not trigger other
+# workflows' `push` runs, so check.yml's push-to-main run will NOT fire for these
+# merges. That does not matter here: this job already ran the same `npm run check`
+# on the merge result right before merging, and the hosting provider (Cloudflare
+# Pages) deploys from its own GitHub integration, which still sees the push to main.
+
+name: merge-levels
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: merge-levels-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  merge-levels:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      startsWith(github.event.pull_request.head.ref, 'levels/') &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+      BASE_REF: ${{ github.event.pull_request.base.ref }}
+      NO_COLOR: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # Runs before npm ci or any pull request code, with the script from the base branch.
+      - name: Check that only new Level files changed
+        id: scope
+        run: |
+          git diff --name-status --no-renames "origin/${BASE_REF}...${HEAD_SHA}" > "$RUNNER_TEMP/changes.txt"
+          git show "origin/${BASE_REF}:scripts/levels/only-new-levels.mjs" > "$RUNNER_TEMP/only-new-levels.mjs"
+          set +e
+          node "$RUNNER_TEMP/only-new-levels.mjs" "$RUNNER_TEMP/changes.txt" > "$RUNNER_TEMP/scope.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/scope.txt"
+          if [ "$status" -eq 0 ]; then
+            echo "eligible=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Explain why this pull request will not auto-merge
+        if: steps.scope.outputs.eligible == 'false'
+        run: |
+          marker='<!-- merge-levels:not-eligible -->'
+          if gh pr view "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --json comments -q '.comments[].body' | grep -qF "$marker"; then
+            echo "Already explained on this pull request; not commenting again."
+            exit 0
+          fi
+          {
+            echo "$marker"
+            echo "This pull request will not merge automatically."
+            echo
+            echo "Automatic merging only applies to pull requests that add new \`levels/day-NNN.json\` files and change nothing else. This one has:"
+            echo
+            cat "$RUNNER_TEMP/scope.txt"
+            echo
+            echo "It will wait here until a person reviews and merges it, or until the extra changes are removed and the branch is pushed again."
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
+
+      - name: Install and run the checks
+        id: checks
+        if: steps.scope.outputs.eligible == 'true'
+        run: |
+          set +e
+          {
+            echo "+ npm ci"
+            npm ci &&
+            echo "+ npm run check" &&
+            npm run check &&
+            echo "+ npm run check:drafts -- levels" &&
+            npm run check:drafts -- levels
+          } > "$RUNNER_TEMP/check.log" 2>&1
+          status=$?
+          set -e
+          tail -n 80 "$RUNNER_TEMP/check.log"
+          if [ "$status" -eq 0 ]; then
+            echo "passed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "passed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Report failing checks on the pull request
+        if: steps.checks.outputs.passed == 'false'
+        run: |
+          {
+            echo "The checks failed, so this pull request was not merged. Fix the Levels and push again; the checks will re-run."
+            echo
+            echo "Last lines of the output:"
+            echo
+            echo '~~~~'
+            tail -n 60 "$RUNNER_TEMP/check.log" | cut -c1-400
+            echo '~~~~'
+          } > "$RUNNER_TEMP/failure.md"
+          gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/failure.md"
+          echo "::error::Checks failed; pull request left open."
+          exit 1
+
+      - name: Squash-merge and delete the branch
+        if: steps.checks.outputs.passed == 'true'
+        run: |
+          for attempt in 1 2 3; do
+            if gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --squash --match-head-commit "$HEAD_SHA"; then
+              merged=true
+              break
+            fi
+            echo "Merge attempt $attempt failed; retrying."
+            sleep 10
+          done
+          if [ "${merged:-}" != "true" ]; then
+            echo "::error::Could not merge the pull request."
+            exit 1
+          fi
+          gh api --method DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${HEAD_REF}" ||
+            echo "::warning::Merged, but could not delete branch ${HEAD_REF}."
