@@ -1,0 +1,45 @@
+/* Coconut's spot on the home screen, under the game cards. */
+.coconut-corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+}
+
+/* She is the button: no button chrome, just the sprite. */
+.coconut-corner__tap {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.coconut-corner__tap:active {
+  transform: translateY(2px);
+}
+
+.coconut-corner__tap:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A slow, heavy bob: she is a big cat. */
+  .coconut-corner__tap svg {
+    animation: coconut-corner-bob 3.2s steps(2, end) infinite;
+  }
+}
+
+@keyframes coconut-corner-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}

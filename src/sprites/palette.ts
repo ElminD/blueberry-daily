@@ -45,7 +45,8 @@ export const PALETTE: Readonly<Record<string, string>> = {
   O: '#f27a5c', // red sheen
 
   // Lemon (src/sprites/lemon), from photos-inbox/lemon: a tortoiseshell, near-black brown with
-  // ginger patches. She shares the outline, eyes and nose colors above.
+  // ginger patches. She shares the outline, eyes and nose colors above. Coconut (src/sprites/coconut),
+  // a torbie, is Blueberry's tabby fur with these gingers for her patches.
   m: '#3a2b27', // coat, near-black brown
   M: '#57403a', // coat sheen and brindle
   g: '#a9653a', // ginger

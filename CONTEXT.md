@@ -132,6 +132,10 @@ _Avoid_: feedback, result animation
 The pixel-art Blueberry drawn from real photos of him, used for the app icon, Score Reactions and the Napping Screen.
 _Avoid_: avatar, mascot, character
 
+**Coconut**:
+The household's third cat, a torbie (tortoiseshell colors with tabby stripes) and the biggest of the three. She has her own spot on the home screen, where a tap changes her look: her pink cowboy hat, her finger-trap toy carried in her mouth (red and white, or orange), or both.
+_Avoid_: the third cat, the big cat
+
 **Lemon's Visit**:
 Lemon's Easter egg at the bottom of the home screen. Most days she loafs there and a tap makes Blueberry chase her off; every third day the two are curled up asleep together and a tap gets a heart. She is not in the Dive: the bag is Blueberry's alone.
 _Avoid_: Lemon mode, second player
