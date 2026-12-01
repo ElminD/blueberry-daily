@@ -1,19 +1,17 @@
-﻿import { useState } from 'react';
+﻿import { useEffect, useRef, useState } from 'react';
+import { clockStartingAt, systemClock } from './app/clock';
+import { DailyApp } from './app/DailyApp';
+import { isRehearsal, parseDebug, withoutParam, type DebugOptions } from './app/debug';
+import { browserStorage, rehearsalStorage } from './app/storage';
+import { loadLevels } from './daily/levels';
+import { emptyProgress, saveProgress } from './daily/progress';
 import type { LevelResults as LevelResultsData } from './game/play';
 import { makeLevel } from './levels/test-level';
 import { LevelResults, PlayLevel } from './screens';
-import { Button, Heading, Panel, Screen, Text } from './ui';
+import { Button } from './ui';
 import { KitPreview } from './ui/KitPreview';
 
-function wantsKitPreview(): boolean {
-  return new URLSearchParams(window.location.search).has('kit');
-}
-
-function wantsPlayPreview(): boolean {
-  return new URLSearchParams(window.location.search).has('play');
-}
-
-/** Temporary dev route (`?play`) for checking the play screens with a sample Level. */
+/** Dev route (`?play`) for checking the play screens with a sample Level. */
 function PlayPreview() {
   const [round, setRound] = useState(0);
   const [results, setResults] = useState<LevelResultsData | null>(null);
@@ -39,21 +37,46 @@ function PlayPreview() {
   return <PlayLevel key={round} level={makeLevel(1)} onFinished={setResults} />;
 }
 
+export const RESET_CONFIRM = 'Clear all saved progress? This cannot be undone.';
+export const RESET_REHEARSAL_CONFIRM = 'Clear the rehearsal progress? The real progress is not touched.';
+
+/** The daily app, set up for a rehearsal when ?date or ?sample is in the address. */
+function DailyRoute({ options }: { options: DebugOptions }) {
+  const [setup] = useState(() => {
+    const rehearsal = isRehearsal(options);
+    return {
+      rehearsal,
+      storage: rehearsal ? rehearsalStorage(browserStorage()) : browserStorage(),
+      levels: options.sampleDays === null ? undefined : loadLevels(sampleLevels(options.sampleDays)),
+      clock: options.date === null ? systemClock : clockStartingAt(options.date),
+    };
+  });
+
+  // ?reset asks first, then clears, then drops itself from the address so a reload does not ask again.
+  const [ready, setReady] = useState(!options.reset);
+  const resetHandled = useRef(false);
+  useEffect(() => {
+    if (!options.reset || resetHandled.current) return;
+    resetHandled.current = true;
+    if (window.confirm(setup.rehearsal ? RESET_REHEARSAL_CONFIRM : RESET_CONFIRM)) {
+      saveProgress(setup.storage, emptyProgress());
+    }
+    const { pathname, search, hash } = window.location;
+    window.history.replaceState(null, '', pathname + withoutParam(search, 'reset') + hash);
+    setReady(true);
+  }, [options.reset, setup]);
+
+  if (!ready) return null;
+  return <DailyApp storage={setup.storage} levels={setup.levels} clock={setup.clock} />;
+}
+
+function sampleLevels(days: number) {
+  return Array.from({ length: days }, (_, index) => makeLevel(index + 1));
+}
+
 export default function App() {
-  if (wantsKitPreview()) {
-    return <KitPreview />;
-  }
-
-  if (wantsPlayPreview()) {
-    return <PlayPreview />;
-  }
-
-  return (
-    <Screen centered>
-      <Panel tone="blue" centered>
-        <Heading level={1}>Blueberry Daily</Heading>
-        <Text muted>Blueberry is getting ready.</Text>
-      </Panel>
-    </Screen>
-  );
+  const [options] = useState(() => parseDebug(window.location.search));
+  if (options.kit) return <KitPreview />;
+  if (options.play) return <PlayPreview />;
+  return <DailyRoute options={options} />;
 }

@@ -1,0 +1,110 @@
+/* Layout for the daily flow screens. Only arranges kit components; colors come from the kit tokens. */
+
+.daily-screen .bb-screen__column {
+  gap: var(--space-5);
+}
+
+.daily-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Countdown: four small panels in a row. */
+.daily-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.daily-countdown__unit.bb-panel {
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-1);
+}
+
+.daily-countdown__value {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.daily-countdown__label {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+/* A photo inside a pixel frame (Birthday Greeting, Reward Photo). */
+.daily-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: calc(var(--px) * 2);
+}
+
+/* Earlier days list. */
+.daily-days {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.daily-day {
+  --frame-depth: var(--px);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'name score'
+    'date score';
+  align-items: center;
+  column-gap: var(--space-3);
+  width: 100%;
+  min-height: var(--bb-touch);
+  margin-bottom: var(--px);
+  padding: var(--space-3) var(--space-4);
+  font: inherit;
+  text-align: left;
+  color: var(--bb-surface-text);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.daily-day:active {
+  --frame-depth: 0px;
+  transform: translateY(var(--px));
+}
+
+.daily-day__name {
+  grid-area: name;
+  font-weight: 700;
+}
+
+.daily-day__date {
+  grid-area: date;
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+.daily-day__score {
+  grid-area: score;
+  font-weight: 700;
+  color: var(--bb-rose);
+}
+
+.daily-day__score--none {
+  font-weight: 400;
+  color: var(--bb-surface-text-muted);
+}
+
+/* Lines and buttons under a results screen. */
+.daily-results-footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}

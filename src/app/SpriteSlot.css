@@ -1,0 +1,9 @@
+/* Placeholder frame where a Blueberry Sprite will go. */
+.sprite-slot {
+  flex: none;
+  align-self: center;
+  width: calc(var(--px) * 24);
+  height: calc(var(--px) * 24);
+  border: var(--px) dashed var(--bb-blue-light);
+  background: var(--bb-pink-light);
+}

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { SpriteSlot, reactionKindFor } from '../app/SpriteSlot';
 import type { LevelResults as LevelResultsData, PromptResult } from '../game/play';
 import { Badge, Heading, Panel, Screen, Text } from '../ui';
 import { BAND_LINES, CATEGORY_NAMES, RARITY_NAMES, pointsLabel } from './labels';
@@ -21,13 +22,7 @@ export function LevelResults({ results, footer }: LevelResultsProps) {
         <p className="results-total">
           <span className="results-total__score">{results.total}</span> of {results.max}
         </p>
-        {/* Placeholder: Blueberry's Score Reaction sprite for this band goes here. */}
-        <div
-          className="results-reaction"
-          role="img"
-          aria-label={`Blueberry's Score Reaction (${results.band}) will appear here`}
-          data-band={results.band}
-        />
+        <SpriteSlot kind={reactionKindFor(results.band)} />
         <Text>{BAND_LINES[results.band]}</Text>
       </Panel>
 

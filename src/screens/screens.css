@@ -111,14 +111,6 @@
   font-weight: 700;
 }
 
-/* Empty frame where Blueberry's Score Reaction sprite will go. */
-.results-reaction {
-  width: calc(var(--px) * 24);
-  height: calc(var(--px) * 24);
-  border: var(--px) dashed var(--bb-blue-light);
-  background: var(--bb-pink-light);
-}
-
 .results-prompts {
   display: flex;
   flex-direction: column;
