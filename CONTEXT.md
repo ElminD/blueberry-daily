@@ -8,6 +8,10 @@ A birthday gift: a themed app built around Blueberry, the cat, made for one spec
 The cat the whole app is themed around: a male tabby. Every theme, character and image in the app refers to him.
 _Avoid_: the cat, mascot
 
+**Lemon**:
+The household's second cat, a tortoiseshell. She appears as a cameo beside Blueberry and in photos, but the app is not themed around her.
+_Avoid_: the other cat, second cat
+
 **Recipient**:
 The person the gift is for (the builder's girlfriend), and the only person who plays. She is a vet, which shapes how animal Prompts are pitched.
 _Avoid_: user, player
