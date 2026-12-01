@@ -1,0 +1,81 @@
+.bb-button {
+  --frame-depth: var(--px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: calc(var(--bb-touch) + var(--px));
+  min-width: var(--bb-touch);
+  /* Leave room below for the raised edge so pressing does not shift layout. */
+  margin-bottom: var(--frame-depth);
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: transform 60ms steps(1);
+}
+
+.bb-button--block {
+  display: flex;
+  width: 100%;
+}
+
+.bb-button--primary {
+  --frame-outline: #140b22;
+  --frame-fill: var(--bb-blueberry);
+  --frame-hi: var(--bb-blueberry-light);
+  --frame-lo: rgb(20 11 34 / 0.35);
+  color: var(--bb-cream);
+}
+
+.bb-button--secondary {
+  --frame-outline: var(--bb-ink);
+  --frame-fill: var(--bb-cream);
+  --frame-hi: #ffffff;
+  --frame-lo: var(--bb-tan);
+  color: var(--bb-ink);
+}
+
+@media (hover: hover) {
+  .bb-button--primary:hover:not(:disabled) {
+    --frame-fill: #6849b8;
+  }
+
+  .bb-button--secondary:hover:not(:disabled) {
+    --frame-fill: #fff7e6;
+  }
+}
+
+/* Pressed: the button sinks onto its raised edge. */
+.bb-button:active:not(:disabled) {
+  --frame-depth: 0px;
+  transform: translateY(var(--px));
+}
+
+.bb-button--primary:active:not(:disabled) {
+  --frame-hi: rgb(20 11 34 / 0.35);
+  --frame-lo: transparent;
+}
+
+.bb-button--secondary:active:not(:disabled) {
+  --frame-fill: var(--bb-parchment);
+  --frame-hi: var(--bb-tan);
+  --frame-lo: transparent;
+}
+
+.bb-button:disabled {
+  --frame-outline: #4a3d5c;
+  --frame-fill: #6f6383;
+  --frame-hi: transparent;
+  --frame-lo: transparent;
+  --frame-depth: 0px;
+  color: #d6cee2;
+  cursor: not-allowed;
+  transform: translateY(var(--px));
+}

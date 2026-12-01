@@ -1,0 +1,22 @@
+.bb-panel {
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--space-5);
+  margin-bottom: var(--px);
+  color: var(--bb-surface-text);
+}
+
+.bb-panel--centered {
+  align-items: center;
+  text-align: center;
+}
+
+.bb-panel--night {
+  --frame-outline: #140b22;
+  --frame-fill: var(--bb-plum);
+  --frame-hi: rgb(201 184 239 / 0.25);
+  --frame-lo: rgb(0 0 0 / 0.2);
+  color: var(--bb-page-text);
+}
