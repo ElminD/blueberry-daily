@@ -1,0 +1,247 @@
+/*
+ * Blueberry Daily design tokens and base rules.
+ * Everything is measured in "pixels" of the art grid: one art pixel is --px.
+ */
+
+:root {
+  /* Palette: blueberry night and purple */
+  --bb-night: #241536;
+  --bb-plum: #3a2560;
+  --bb-blueberry: #5b3fa8;
+  --bb-blueberry-light: #8a6fd6;
+  --bb-lilac: #d9c9f5;
+  --bb-lilac-soft: #c9b8ef;
+
+  /* Palette: warm tabby tones */
+  --bb-cream: #fbf1dc;
+  --bb-parchment: #f3e2c0;
+  --bb-ink: #3b2416;
+  --bb-bark: #7a5a44;
+  --bb-tabby: #8a5a34;
+  --bb-tan: #e9b97c;
+  --bb-orange: #f6a04d;
+
+  /* Palette: feedback */
+  --bb-success: #9fd89a;
+  --bb-success-strong: #2f6e3c;
+  --bb-miss: #f4a0aa;
+  --bb-miss-strong: #b23a4e;
+  --bb-rare: #ffd65c;
+  --bb-rare-strong: #c98a1a;
+
+  /* Semantic roles */
+  --bb-page-bg: var(--bb-night);
+  --bb-page-text: var(--bb-cream);
+  --bb-page-text-muted: var(--bb-lilac-soft);
+  --bb-surface: var(--bb-cream);
+  --bb-surface-text: var(--bb-ink);
+  --bb-surface-text-muted: var(--bb-bark);
+  --bb-outline: var(--bb-ink);
+  --bb-focus: var(--bb-orange);
+
+  /* Pixel grid and spacing scale */
+  --px: 4px;
+  --space-1: calc(var(--px) * 1); /* 4px */
+  --space-2: calc(var(--px) * 2); /* 8px */
+  --space-3: calc(var(--px) * 3); /* 12px */
+  --space-4: calc(var(--px) * 4); /* 16px */
+  --space-5: calc(var(--px) * 5); /* 20px */
+  --space-6: calc(var(--px) * 6); /* 24px */
+  --space-8: calc(var(--px) * 8); /* 32px */
+  --space-12: calc(var(--px) * 12); /* 48px */
+
+  /* Type */
+  --bb-font: 'Pixelify Sans', ui-rounded, system-ui, sans-serif;
+  --text-sm: 1rem; /* 16px, also the minimum for inputs */
+  --text-md: 1.125rem; /* 18px, body */
+  --text-lg: 1.5rem;
+  --text-xl: 2rem;
+  --text-2xl: 2.5rem;
+
+  /* Layout */
+  --bb-column: 480px;
+  --bb-touch: 44px;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  background: var(--bb-page-bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bb-page-bg);
+  /* A faint two-tone pixel checker, like a quilt seen from far away. */
+  background-image: conic-gradient(
+    rgb(255 255 255 / 0.025) 25%,
+    transparent 0 50%,
+    rgb(255 255 255 / 0.025) 0 75%,
+    transparent 0
+  );
+  background-size: calc(var(--px) * 8) calc(var(--px) * 8);
+  color: var(--bb-page-text);
+  font-family: var(--bb-font);
+  font-size: var(--text-md);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img.pixel-art,
+img[data-pixel-art],
+.pixel-art img,
+canvas.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+:focus-visible {
+  outline: var(--px) dashed var(--bb-focus);
+  outline-offset: var(--px);
+}
+
+.bb-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/*
+ * Shared pixel frame. The element itself is not clipped (so focus outlines
+ * still show); ::before draws the outline layer and ::after the fill, both
+ * cut into stepped corners with clip-path.
+ *
+ * Variables a frame can set:
+ *   --frame-outline  outline color
+ *   --frame-fill     inside color
+ *   --frame-hi       inner top highlight
+ *   --frame-lo       inner bottom shade
+ *   --frame-depth    extra outline below the box, for a raised look
+ */
+/* Defaults use :where() so any component class can override them regardless of load order. */
+:where(.bb-frame) {
+  --frame-outline: var(--bb-outline);
+  --frame-fill: var(--bb-surface);
+  --frame-hi: rgb(255 255 255 / 0.55);
+  --frame-lo: rgb(59 36 22 / 0.12);
+  --frame-depth: 0px;
+  --s: var(--px);
+}
+
+.bb-frame {
+  position: relative;
+  isolation: isolate;
+  background: none;
+  border: 0;
+}
+
+.bb-frame::before,
+.bb-frame::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Outline layer: two-step corners. */
+.bb-frame::before {
+  inset: 0 0 calc(var(--frame-depth) * -1) 0;
+  background: var(--frame-outline);
+  clip-path: polygon(
+    0 calc(var(--s) * 2),
+    var(--s) calc(var(--s) * 2),
+    var(--s) var(--s),
+    calc(var(--s) * 2) var(--s),
+    calc(var(--s) * 2) 0,
+    calc(100% - var(--s) * 2) 0,
+    calc(100% - var(--s) * 2) var(--s),
+    calc(100% - var(--s)) var(--s),
+    calc(100% - var(--s)) calc(var(--s) * 2),
+    100% calc(var(--s) * 2),
+    100% calc(100% - var(--s) * 2),
+    calc(100% - var(--s)) calc(100% - var(--s) * 2),
+    calc(100% - var(--s)) calc(100% - var(--s)),
+    calc(100% - var(--s) * 2) calc(100% - var(--s)),
+    calc(100% - var(--s) * 2) 100%,
+    calc(var(--s) * 2) 100%,
+    calc(var(--s) * 2) calc(100% - var(--s)),
+    var(--s) calc(100% - var(--s)),
+    var(--s) calc(100% - var(--s) * 2),
+    0 calc(100% - var(--s) * 2)
+  );
+}
+
+/* Fill layer: inset one art pixel, one-step corners, so the outline stays one pixel wide on the diagonal. */
+.bb-frame::after {
+  inset: var(--s);
+  background: var(--frame-fill);
+  box-shadow:
+    inset 0 var(--s) 0 0 var(--frame-hi),
+    inset 0 calc(var(--s) * -1) 0 0 var(--frame-lo);
+  clip-path: polygon(
+    0 var(--s),
+    var(--s) var(--s),
+    var(--s) 0,
+    calc(100% - var(--s)) 0,
+    calc(100% - var(--s)) var(--s),
+    100% var(--s),
+    100% calc(100% - var(--s)),
+    calc(100% - var(--s)) calc(100% - var(--s)),
+    calc(100% - var(--s)) 100%,
+    var(--s) 100%,
+    var(--s) calc(100% - var(--s)),
+    0 calc(100% - var(--s))
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
