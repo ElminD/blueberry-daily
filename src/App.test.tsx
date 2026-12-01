@@ -13,6 +13,14 @@ test('renders the Blueberry Daily heading', () => {
   expect(screen.getByText('Blueberry is getting ready.')).toBeTruthy();
 });
 
+test('renders the play screen with the sample Level when the URL has ?play', () => {
+  window.history.replaceState({}, '', '/?play');
+  render(<App />);
+  expect(screen.getByText('Prompt 1 of 7')).toBeTruthy();
+  expect(screen.getByText('A dog breed')).toBeTruthy();
+  expect(screen.queryByRole('heading', { name: 'Blueberry Daily' })).toBeNull();
+});
+
 test('renders the kit preview when the URL has ?kit', () => {
   window.history.replaceState({}, '', '/?kit');
   render(<App />);
