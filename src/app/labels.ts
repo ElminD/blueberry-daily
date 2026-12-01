@@ -1,0 +1,33 @@
+// Display words for the daily flow, kept together so they are easy to change.
+import { dateForDay } from '../daily/calendar';
+import type { DayResult } from '../daily/progress';
+
+/** "Sunday, December 6" for a day number. */
+export function dayDateLabel(day: number): string {
+  return dateForDay(day).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+}
+
+/** "14 of 35" for a saved result, or "Not played". */
+export function savedScoreLabel(result: DayResult | null): string {
+  return result ? `${result.total} of ${result.max}` : 'Not played';
+}
+
+export const WORDS = {
+  appName: 'Blueberry Daily',
+  countdownLine: 'Something is coming on December 6',
+  promptsLine: '7 Prompts, 30 seconds each',
+  play: 'Play',
+  continue: 'Continue',
+  earlierDays: 'Earlier days',
+  back: 'Back',
+  playAgain: 'Play again',
+  nextUnlock: 'The next Daily Level unlocks tomorrow.',
+  nappingHeading: 'Blueberry is napping',
+  nappingLine: 'A new Daily Level is coming soon.',
+  replayNote: "Replays don't change your score",
+  noEarlierDays: 'No earlier Daily Levels yet.',
+} as const;
+
+export function streakLabel(streak: number): string {
+  return `${streak}-day streak`;
+}
