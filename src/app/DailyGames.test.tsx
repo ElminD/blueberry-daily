@@ -53,6 +53,17 @@ function cardBadge(game: string) {
   return cardOf(game).querySelector('.bb-badge')?.textContent ?? null;
 }
 
+/**
+ * Waits for a Game's play screen (its Back button), then lets React finish the effects from that
+ * render. A lazily loaded Game appears outside act, so its effects (the Word keyboard listener is
+ * one) can still be pending when the button is found; keys typed then would be dropped.
+ */
+async function gameReady() {
+  const back = await screen.findByRole('button', { name: 'Back' }, LOAD);
+  await act(async () => {});
+  return back;
+}
+
 function typeWord(word: string) {
   for (const key of word) fireEvent.keyDown(window, { key });
   fireEvent.keyDown(window, { key: 'Enter' });
@@ -127,7 +138,7 @@ describe("Blueberry's Word from the home screen", () => {
     const { answer } = wordLevelForDay(1);
     open(6);
     fireEvent.click(screen.getByRole('button', { name: "Play: Blueberry's Word" }));
-    const back = await screen.findByRole('button', { name: 'Back' }, LOAD);
+    const back = await gameReady();
     expect(document.body.classList.contains('bb-page--calm')).toBe(true);
 
     typeWord(wrongGuess(answer));
@@ -137,7 +148,7 @@ describe("Blueberry's Word from the home screen", () => {
     expect(cardBadge("Blueberry's Word")).toBe('In progress');
 
     fireEvent.click(screen.getByRole('button', { name: "Continue: Blueberry's Word" }));
-    await screen.findByRole('button', { name: 'Back' }, LOAD);
+    await gameReady();
     typeWord(answer);
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
     expect(loadProgress(storage).word.results['1']).toMatchObject({ solved: true, guessesUsed: 2, guesses: [wrongGuess(answer), answer] });
@@ -155,7 +166,7 @@ describe("Blueberry's Word from the home screen", () => {
     saveProgress(rehearsal, markGreetingSeen(emptyProgress()));
     open(6, rehearsal);
     fireEvent.click(screen.getByRole('button', { name: "Play: Blueberry's Word" }));
-    await screen.findByRole('button', { name: 'Back' }, LOAD);
+    await gameReady();
     typeWord(wrongGuess(wordLevelForDay(1).answer));
     expect(real.getItem(wordSaveKey(1))).toBeNull();
     expect(real.getItem(wordSaveKey(1) + REHEARSAL_KEY_SUFFIX)).not.toBeNull();
@@ -183,7 +194,7 @@ describe("Where's Blueberry? from the home screen", () => {
     fireEvent.click(screen.getByRole('button', { name: 'Earlier days' }));
     fireEvent.click(screen.getByRole('button', { name: "Where's Blueberry?" }));
     fireEvent.click(screen.getByRole('button', { name: /^Day 1\b/ }));
-    await screen.findByRole('button', { name: 'Back' }, LOAD);
+    await gameReady();
     expect(screen.getByText('Place 1 of 5')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(screen.getByRole('heading', { name: 'Earlier days' })).toBeTruthy();
@@ -196,7 +207,7 @@ describe('The Blueberry Show from the home screen', () => {
     storage.setItem(showSaveKey(1), finishedShowSave(1));
     open(6);
     fireEvent.click(screen.getByRole('button', { name: 'Continue: The Blueberry Show' }));
-    const back = await screen.findByRole('button', { name: 'Back' }, LOAD);
+    const back = await gameReady();
     expect(screen.getByText('Final score')).toBeTruthy();
     expect(screen.getByText('The next Daily Level unlocks tomorrow.')).toBeTruthy();
     const saved = loadProgress(storage).show.results['1']!;
@@ -228,7 +239,7 @@ describe('earlier days with five Games', () => {
     const { answer } = wordLevelForDay(1);
     open(6);
     fireEvent.click(screen.getByRole('button', { name: "Play: Blueberry's Word" }));
-    await screen.findByRole('button', { name: 'Back' }, LOAD);
+    await gameReady();
     typeWord(answer);
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
     cleanup();
@@ -252,7 +263,7 @@ describe('earlier days with five Games', () => {
 
     fireEvent.click(within(list).getByRole('button', { name: /^Day 1\b/ }));
     fireEvent.click(await screen.findByRole('button', { name: 'Play again' }, LOAD));
-    await screen.findByRole('button', { name: 'Back' }, LOAD);
+    await gameReady();
     typeWord(wrongGuess(answer));
     typeWord(answer);
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
