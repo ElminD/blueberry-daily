@@ -1,9 +1,37 @@
-/* Placeholder frame where a Blueberry Sprite will go. */
+/*
+ * A Blueberry Sprite with a soft pixel backdrop behind it. The sprites were drawn for a
+ * dark background; on the light page and cream panels his white whiskers would vanish,
+ * so a disc a step deeper than --bb-blue-soft gives them an edge to read against.
+ */
 .sprite-slot {
+  --sprite-backdrop: #9fc6ef;
+  position: relative;
+  isolation: isolate;
   flex: none;
   align-self: center;
-  width: calc(var(--px) * 24);
-  height: calc(var(--px) * 24);
-  border: var(--px) dashed var(--bb-blue-light);
-  background: var(--bb-pink-light);
+}
+
+.sprite-slot__backdrop {
+  position: absolute;
+  z-index: -1;
+  max-width: none;
+  fill: var(--sprite-backdrop);
+  pointer-events: none;
+}
+
+/* The countdown sprite bobs up by one art pixel and back, slowly, while she waits. */
+@media (prefers-reduced-motion: no-preference) {
+  .sprite-slot--countdown .sprite-slot__sprite {
+    animation: sprite-slot-bob 2.4s steps(1, end) infinite;
+  }
+}
+
+@keyframes sprite-slot-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(calc(var(--px) * -1.5));
+  }
 }

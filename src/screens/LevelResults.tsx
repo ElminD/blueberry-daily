@@ -1,9 +1,11 @@
 import type { ReactNode } from 'react';
 import { SpriteSlot, reactionKindFor } from '../app/SpriteSlot';
 import type { LevelResults as LevelResultsData, PromptResult } from '../game/play';
+import { Fruit } from '../sprites';
 import { Badge, Heading, Panel, Screen, Text } from '../ui';
 import { BAND_LINES, CATEGORY_NAMES, RARITY_NAMES, pointsLabel } from './labels';
 import './screens.css';
+import './LevelResults.css';
 
 interface LevelResultsProps {
   results: LevelResultsData;
@@ -16,6 +18,8 @@ export function LevelResults({ results, footer }: LevelResultsProps) {
   return (
     <Screen className="play-screen">
       <Panel as="section" centered className="results-summary">
+        <Fruit name="lemon-slice" scale={2} className="results-fruit results-fruit--left" />
+        <Fruit name="blueberries" scale={2} className="results-fruit results-fruit--right" />
         <Heading level={1} size="lg">
           Level complete
         </Heading>

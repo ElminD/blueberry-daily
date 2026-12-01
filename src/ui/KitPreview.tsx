@@ -1,4 +1,14 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
+import { SLOT_SPRITES, SpriteSlot, type SpriteKind } from '../app/SpriteSlot';
+import {
+  FRUIT_NAMES,
+  Fruit,
+  POSE_NAMES,
+  Sprite,
+  outfitsFor,
+  reactionsFor,
+  type BlueberryOptions,
+} from '../sprites';
 import { Badge } from './Badge';
 import { Button } from './Button';
 import { Panel } from './Panel';
@@ -28,6 +38,21 @@ const swatches = [
   'rare',
   'rare-strong',
 ];
+
+/** Every pose, face and outfit combination that is drawn, grouped by pose. */
+const spriteGroups = POSE_NAMES.map((pose) => {
+  const reactions = reactionsFor(pose);
+  const outfits = [undefined, ...outfitsFor(pose)];
+  const list: BlueberryOptions[] = [];
+  for (const outfit of outfits) {
+    if (reactions.length === 0) list.push({ pose, outfit });
+    for (const reaction of reactions) list.push({ pose, reaction, outfit });
+  }
+  return { pose, list };
+});
+
+const spriteCaption = ({ reaction, outfit }: BlueberryOptions) =>
+  [reaction, outfit].filter(Boolean).join(' + ') || 'default';
 
 /** Every UI kit component in its states. Shown when the URL has `?kit`. */
 export function KitPreview() {
@@ -163,6 +188,78 @@ export function KitPreview() {
         </Heading>
         <TextField label="On the page" placeholder="Type here" hint="Labels and hints sit outside the frame." />
         <TextField label="Disabled" placeholder="Not now" disabled />
+      </section>
+
+      <section className="kit-section" aria-labelledby="kit-sprites">
+        <Heading level={2} size="md" id="kit-sprites">
+          Sprites
+        </Heading>
+        <Heading level={3} size="md">
+          In the app
+        </Heading>
+        <Text size="sm" muted>
+          Each slot with its backdrop, on the page and in a cream panel.
+        </Text>
+        <div className="kit-sprite-grid kit-sprite-grid--slots">
+          {(Object.keys(SLOT_SPRITES) as SpriteKind[]).map((kind) => (
+            <figure key={kind} className="kit-sprite">
+              <SpriteSlot kind={kind} className="kit-sprite__slot" />
+              <figcaption>{kind}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <Panel centered>
+          <div className="kit-sprite-grid kit-sprite-grid--slots">
+            {(['napping', 'reaction-good'] as const).map((kind) => (
+              <figure key={kind} className="kit-sprite">
+                <SpriteSlot kind={kind} className="kit-sprite__slot" />
+                <figcaption>{kind}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </Panel>
+
+        {spriteGroups.map(({ pose, list }) => (
+          <Fragment key={pose}>
+            <Heading level={3} size="md">
+              {pose}
+            </Heading>
+            <div className="kit-sprite-grid">
+              {list.map((options) => (
+                <figure key={spriteCaption(options)} className="kit-sprite">
+                  <Sprite name={options.pose} reaction={options.reaction} outfit={options.outfit} scale={2} />
+                  <figcaption>{spriteCaption(options)}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </Fragment>
+        ))}
+
+        <Heading level={3} size="md">
+          Fruit
+        </Heading>
+        <div className="kit-fruit-row">
+          {FRUIT_NAMES.map((name) => (
+            <figure key={name} className="kit-sprite">
+              <Fruit name={name} scale={4} decorative={false} />
+              <figcaption>{name}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <Panel>
+          <div className="kit-fruit-row">
+            {FRUIT_NAMES.map((name) => (
+              <Fruit key={name} name={name} scale={2} decorative={false} />
+            ))}
+          </div>
+        </Panel>
+        <Panel tone="blue">
+          <div className="kit-fruit-row">
+            {FRUIT_NAMES.map((name) => (
+              <Fruit key={name} name={name} scale={2} decorative={false} />
+            ))}
+          </div>
+        </Panel>
       </section>
 
       <section className="kit-section" aria-labelledby="kit-together">

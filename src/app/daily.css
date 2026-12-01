@@ -10,6 +10,23 @@
   gap: var(--space-3);
 }
 
+/*
+ * The app name with a pixel blueberry beside it, set like a little logo: the name is
+ * too wide to share one line with the berry on a phone, so it stacks to the berry's right.
+ */
+.daily-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+/* Room for the sprite backdrop, which reaches a little past the sprite. */
+.daily-screen .sprite-slot {
+  margin-block: var(--space-3);
+}
+
 /* Countdown: four small panels in a row. */
 .daily-countdown {
   display: grid;

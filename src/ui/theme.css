@@ -83,19 +83,23 @@ body {
   margin: 0;
   min-height: 100dvh;
   background-color: var(--bb-page-bg);
-  /* A faint two-tone pixel checker, like a quilt seen from far away. */
-  background-image: conic-gradient(
-    rgb(255 255 255 / 0.3) 25%,
-    transparent 0 50%,
-    rgb(255 255 255 / 0.3) 0 75%,
-    transparent 0
-  );
-  background-size: calc(var(--px) * 8) calc(var(--px) * 8);
+  /*
+   * A sparse scatter of tiny pixel blueberries and lemons at low contrast, built from the
+   * fruit sprites (src/sprites/fruit/pattern.ts), at 2 CSS pixels per fruit pixel.
+   * Vite inlines the small SVG as a data URL.
+   */
+  background-image: url('../sprites/fruit/page-pattern.svg');
+  background-size: calc(var(--px) * 55) calc(var(--px) * 65);
   color: var(--bb-page-text);
   font-family: var(--bb-font);
   font-size: var(--text-md);
   line-height: 1.4;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Plain sky while a Level is being played (set by src/app/DailyApp.tsx). */
+body.bb-page--calm {
+  background-image: none;
 }
 
 #root {

@@ -111,8 +111,12 @@ describe('the Birthday Greeting', () => {
     at(2026, 12, 6);
     const first = open();
     expect(screen.getByRole('heading', { name: 'Happy Birthday!' })).toBeTruthy();
+    expect(screen.getByRole('img', { name: 'Blueberry in his tie, looking happy' })).toBeTruthy();
+    expect(document.body.classList.contains('bb-page--calm')).toBe(false);
     click("Let's play");
     expect(screen.getByText('Prompt 1 of 7')).toBeTruthy();
+    // The fruit scatter steps aside while she answers.
+    expect(document.body.classList.contains('bb-page--calm')).toBe(true);
     expect(saved().greetingSeen).toBe(true);
     first.unmount();
 
@@ -278,6 +282,7 @@ describe('without storage', () => {
     playRemaining(COMMON);
     expect(screen.getByRole('heading', { name: 'Level complete' })).toBeTruthy();
     expect(screen.getByText('The next Daily Level unlocks tomorrow.')).toBeTruthy();
+    expect(document.body.classList.contains('bb-page--calm')).toBe(false);
   });
 
   it('copes with localStorage throwing', () => {
