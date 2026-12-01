@@ -5,6 +5,7 @@ import './ui/theme.css';
 import App from './App';
 import { isMapPreview } from './map/route';
 import { registerServiceWorker } from './pwa/register';
+import { isShowRoute, ShowRoute } from './show/ShowRoute';
 
 // ?word (or ?word=<day>): Blueberry's Word on its own, for testing (#79).
 const WordPreview = lazy(() => import('./word/WordPreview'));
@@ -17,6 +18,7 @@ const mapPreview = isMapPreview(window.location.search);
 function Root() {
   if (wordPreview) return <WordPreview />;
   if (mapPreview) return <MapPreview />;
+  if (isShowRoute(window.location.search)) return <ShowRoute />;
   return <App />;
 }
 

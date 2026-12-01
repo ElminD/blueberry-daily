@@ -1,0 +1,357 @@
+// The play screens of The Blueberry Show for one Level: intro, board, clue and
+// reveal, wager, final clue, results. The state is saved after every change,
+// so closing the app mid-Level resumes where she left off.
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Badge, Button, Panel } from '../ui';
+import { cx } from '../ui/cx';
+import { HostSprite } from './HostSprite';
+import { choiceOrder, FINAL_CLUE_NUMBER } from './order';
+import {
+  boardScore,
+  clueAt,
+  clueKey,
+  currentScore,
+  maxWager,
+  MIN_WAGER_CAP,
+  parseClueKey,
+  reduceShow,
+  showResult,
+  startShow,
+  wagerPresets,
+  type ShowEvent,
+  type ShowResult,
+  type ShowState,
+} from './play';
+import { browserShowStorage, loadShowState, saveShowState, type ShowStorage } from './storage';
+import { answerIndex, type ShowLevel } from './types';
+import {
+  closingLine,
+  LOW_SCORE_WAGER_LINE,
+  pointsLabel,
+  revealLine,
+  RULES_LINE,
+  SHOW_CATEGORY_NAMES,
+  SHOW_NAME,
+  WAGER_LINE,
+  welcomeLine,
+  WORDS,
+  type HostLine,
+} from './words';
+import './show.css';
+
+export interface ShowLevelPlayProps {
+  level: ShowLevel;
+  /** Where the play in progress is saved. Defaults to localStorage; pass null to keep it in memory only. */
+  storage?: ShowStorage | null;
+  /** Called once, as soon as the Level is finished (before she leaves the results). */
+  onFinished?: (result: ShowResult) => void;
+  /** Called when she taps Done on the results screen. Without it there is no Done button. */
+  onDone?: (result: ShowResult) => void;
+  /** Text of the Done button. */
+  doneLabel?: string;
+}
+
+export function ShowLevelPlay({ level, storage, onFinished, onDone, doneLabel = WORDS.done }: ShowLevelPlayProps) {
+  const [store] = useState(() => (storage === undefined ? browserShowStorage() : storage));
+  const [state, setState] = useState<ShowState>(() => loadShowState(store, level) ?? startShow(level));
+
+  useEffect(() => {
+    saveShowState(store, state);
+  }, [store, state]);
+
+  // Plain sky behind the show, like a Level of the first Game (theme.css).
+  useEffect(() => {
+    document.body.classList.add('bb-page--calm');
+    return () => document.body.classList.remove('bb-page--calm');
+  }, []);
+
+  // Report the finish once, including when she reopens a finished play.
+  const reported = useRef(false);
+  useEffect(() => {
+    if (state.phase !== 'finished' || reported.current) return;
+    const result = showResult(level, state);
+    if (!result) return;
+    reported.current = true;
+    onFinished?.(result);
+  }, [level, state, onFinished]);
+
+  const dispatch = (event: ShowEvent) => setState((s) => reduceShow(level, s, event));
+
+  return (
+    <main className="show" data-phase={state.phase}>
+      <div className="show__column" key={`${state.phase}:${state.current ?? ''}`}>
+        <Phase level={level} state={state} dispatch={dispatch} onDone={onDone} doneLabel={doneLabel} />
+      </div>
+    </main>
+  );
+}
+
+interface PhaseProps {
+  level: ShowLevel;
+  state: ShowState;
+  dispatch: (event: ShowEvent) => void;
+  onDone?: (result: ShowResult) => void;
+  doneLabel: string;
+}
+
+function Phase({ level, state, dispatch, onDone, doneLabel }: PhaseProps) {
+  switch (state.phase) {
+    case 'intro':
+      return <Intro level={level} onStart={() => dispatch({ type: 'start' })} />;
+    case 'board':
+      return <Board level={level} state={state} onOpen={(column, row) => dispatch({ type: 'open', column, row })} />;
+    case 'clue':
+    case 'reveal':
+    case 'final':
+    case 'final-reveal':
+      return <ClueView level={level} state={state} dispatch={dispatch} />;
+    case 'wager':
+      return <Wager level={level} state={state} onWager={(amount) => dispatch({ type: 'wager', amount })} />;
+    case 'finished': {
+      const result = showResult(level, state);
+      return result ? <Results level={level} result={result} onDone={onDone} doneLabel={doneLabel} /> : null;
+    }
+  }
+}
+
+/** Blueberry with a speech bubble. */
+function HostSays({ line, scale = 2, children }: { line: HostLine; scale?: number; children?: ReactNode }) {
+  return (
+    <div className="show-says">
+      <HostSprite reaction={line.reaction} scale={scale} />
+      <div className="show-says__bubble bb-frame" role="status">
+        <p className="show-says__text">{line.text}</p>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function ScoreChip({ score }: { score: number }) {
+  return (
+    <p className="show-score" aria-label={`${WORDS.score}: ${score}`}>
+      <span className="show-score__label">{WORDS.score}</span> <span className="show-score__value">{pointsLabel(score)}</span>
+    </p>
+  );
+}
+
+function Intro({ level, onStart }: { level: ShowLevel; onStart: () => void }) {
+  const welcome = welcomeLine(level.day);
+  return (
+    <div className="show-intro">
+      <h1 className="show-title">{SHOW_NAME}</h1>
+      <HostSprite reaction={welcome.reaction} scale={5} className="show-intro__host" />
+      <Panel centered className="show-intro__panel">
+        <p className="show-intro__welcome">{welcome.text}</p>
+        <p className="show-intro__rules">{RULES_LINE}</p>
+      </Panel>
+      <Button block onClick={onStart}>
+        {WORDS.start}
+      </Button>
+    </div>
+  );
+}
+
+function Board({ level, state, onOpen }: { level: ShowLevel; state: ShowState; onOpen: (column: number, row: number) => void }) {
+  const played = Object.keys(state.picks).length;
+  return (
+    <div className="show-board-screen">
+      <header className="show-topbar">
+        <HostSprite reaction="calm" scale={2} />
+        <div className="show-topbar__text">
+          <p className="show-topbar__name">{SHOW_NAME}</p>
+          <p className="show-topbar__sub">{`${played} of 9 played`}</p>
+        </div>
+        <ScoreChip score={boardScore(level, state)} />
+      </header>
+      <div className="show-board" aria-label="Board">
+        {level.categories.map((column, c) => (
+          <div className="show-board__column" key={c}>
+            <div className="show-board__heading bb-frame">
+              <span className="show-board__category">{SHOW_CATEGORY_NAMES[column.category]}</span>
+              <span className="show-board__title">{column.title}</span>
+            </div>
+            {column.clues.map((clue, r) => {
+              const key = clueKey(c, r);
+              const pick = state.picks[key];
+              if (pick === undefined) {
+                return (
+                  <button
+                    key={r}
+                    type="button"
+                    className="show-tile bb-frame"
+                    onClick={() => onOpen(c, r)}
+                    aria-label={`${column.title}, ${clue.value} points`}
+                  >
+                    {clue.value}
+                  </button>
+                );
+              }
+              const right = pick === answerIndex(clue);
+              return (
+                <div
+                  key={r}
+                  className={cx('show-tile', 'show-tile--played', 'bb-frame', right ? 'show-tile--right' : 'show-tile--wrong')}
+                  role="img"
+                  aria-label={`${column.title}, ${clue.value} points: ${right ? WORDS.right : WORDS.wrong}`}
+                >
+                  <span className="show-tile__value">{clue.value}</span>
+                  <span className="show-tile__mark" aria-hidden>
+                    {right ? '✓' : '✗'}
+                  </span>
+                </div>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** A board clue or the final clue, before and after she answers. */
+function ClueView({ level, state, dispatch }: { level: ShowLevel; state: ShowState; dispatch: (event: ShowEvent) => void }) {
+  const isFinal = state.phase === 'final' || state.phase === 'final-reveal';
+  const revealed = state.phase === 'reveal' || state.phase === 'final-reveal';
+  const ref = state.current ? parseClueKey(state.current) : null;
+  const clue = isFinal ? level.final : state.current ? clueAt(level, state.current) : undefined;
+  if (!clue || (!isFinal && !ref)) return null;
+
+  const column = ref ? level.categories[ref.column]! : null;
+  const category = isFinal ? level.final.category : column!.category;
+  const title = isFinal ? level.final.title : column!.title;
+  const clueNumber = isFinal ? FINAL_CLUE_NUMBER : ref!.column * 3 + ref!.row;
+  const answer = answerIndex(clue);
+  const order = choiceOrder(level.day, clueNumber, answer);
+  const picked = isFinal ? state.finalPick : state.current ? state.picks[state.current] : undefined;
+  const correct = picked === answer;
+
+  const stake = isFinal ? `${WORDS.yourWager}: ${pointsLabel(state.wager ?? 0)}` : `${'value' in clue ? clue.value : 0} points`;
+  const line: HostLine = revealed
+    ? revealLine(correct, clueNumber, level.day)
+    : { text: isFinal ? 'The final clue. Good luck!' : 'Take your time. No timer on my show.', reaction: 'calm' };
+
+  const allPlayed = Object.keys(state.picks).length === 9;
+  const nextLabel = isFinal ? WORDS.seeResults : allPlayed ? WORDS.toFinal : WORDS.next;
+
+  return (
+    <div className="show-clue-screen">
+      <HostSays line={line}>{revealed && clue.note ? <p className="show-says__note">{clue.note}</p> : null}</HostSays>
+      <Panel className="show-clue">
+        <div className="show-clue__meta">
+          <Badge>{SHOW_CATEGORY_NAMES[category]}</Badge>
+          <span className="show-clue__stake">{stake}</span>
+        </div>
+        <p className="show-clue__title">{title}</p>
+        <p className="show-clue__text">{clue.text}</p>
+      </Panel>
+      <ol className="show-choices" aria-label="Choices">
+        {order.map((index) => {
+          const isAnswer = index === answer;
+          const isPick = index === picked;
+          const status = !revealed ? 'open' : isAnswer ? 'answer' : isPick ? 'picked-wrong' : 'other';
+          return (
+            <li key={index}>
+              <button
+                type="button"
+                className={cx('show-choice', 'bb-frame', `show-choice--${status}`)}
+                disabled={revealed}
+                aria-pressed={revealed ? isPick : undefined}
+                onClick={() => dispatch({ type: 'answer', choice: index })}
+              >
+                {revealed && (isAnswer || isPick) ? (
+                  <span className="show-choice__mark" aria-hidden>
+                    {isAnswer ? '✓' : '✗'}
+                  </span>
+                ) : null}
+                <span className="show-choice__text">{clue.choices[index]}</span>
+                {revealed && isAnswer ? <span className="bb-visually-hidden">{` (${WORDS.correctMark})`}</span> : null}
+                {revealed && isPick && !isAnswer ? <span className="bb-visually-hidden">{` (${WORDS.yourPick})`}</span> : null}
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+      {revealed ? (
+        <div className="show-clue-screen__footer">
+          <ScoreChip score={currentScore(level, state)} />
+          <Button className="show-next" onClick={() => dispatch({ type: 'next' })}>
+            {nextLabel}
+          </Button>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function Wager({ level, state, onWager }: { level: ShowLevel; state: ShowState; onWager: (amount: number) => void }) {
+  const score = boardScore(level, state);
+  const max = maxWager(score);
+  const presets = wagerPresets(max);
+  const line: HostLine = { text: score < MIN_WAGER_CAP ? `${WAGER_LINE} ${LOW_SCORE_WAGER_LINE}` : WAGER_LINE, reaction: 'wide-eyed' };
+  return (
+    <div className="show-wager-screen">
+      <HostSays line={line} />
+      <Panel centered className="show-wager">
+        <p className="show-wager__eyebrow">{WORDS.wagerTitle}</p>
+        <Badge className="show-wager__badge">{SHOW_CATEGORY_NAMES[level.final.category]}</Badge>
+        <p className="show-wager__title">{level.final.title}</p>
+        <ScoreChip score={score} />
+      </Panel>
+      <div className="show-wager__options" role="group" aria-label={WORDS.yourWager}>
+        {presets.map((amount) => (
+          <Button key={amount} variant={amount === max ? 'primary' : 'secondary'} className="show-wager__option" onClick={() => onWager(amount)}>
+            <span>{pointsLabel(amount)}</span>
+            {amount === max ? <span className="show-wager__tag">{WORDS.allIn}</span> : null}
+            {amount === 0 ? <span className="show-wager__tag">{WORDS.nothing}</span> : null}
+          </Button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Results({ level, result, onDone, doneLabel }: { level: ShowLevel; result: ShowResult; onDone?: (result: ShowResult) => void; doneLabel: string }) {
+  const line = closingLine(result.band, level.day);
+  const finalLine = result.final.correct
+    ? `Final clue: right! +${pointsLabel(result.final.wager)}`
+    : `Final clue: not this time. -${pointsLabel(Math.min(result.final.wager, result.boardScore))}`;
+  return (
+    <div className="show-results">
+      <HostSprite reaction={line.reaction} scale={4} className="show-results__host" />
+      <p className="show-results__line" role="status">
+        {line.text}
+      </p>
+      <Panel centered className="show-results__score">
+        <p className="show-results__label">Final score</p>
+        <p className="show-results__value">{pointsLabel(result.score)}</p>
+        <p className="show-results__sub">{`${result.correctCount} of 9 on the board, ${pointsLabel(result.boardScore)} points`}</p>
+        <p className="show-results__sub">{finalLine}</p>
+      </Panel>
+      <ul className="show-summary" aria-label="By Category">
+        {level.categories.map((column, c) => {
+          const clues = result.clues.filter((clue) => clue.column === c);
+          const points = clues.reduce((sum, clue) => sum + (clue.correct ? clue.value : 0), 0);
+          return (
+            <li className="show-summary__row" key={c}>
+              <span className="show-summary__title">{column.title}</span>
+              <span className="show-summary__marks" aria-label={`${clues.filter((x) => x.correct).length} of 3 right`}>
+                {clues.map((clue) => (
+                  <span key={clue.row} aria-hidden className={cx('show-summary__mark', clue.correct ? 'is-right' : 'is-wrong')}>
+                    {clue.correct ? '✓' : '✗'}
+                  </span>
+                ))}
+              </span>
+              <span className="show-summary__points">{pointsLabel(points)}</span>
+            </li>
+          );
+        })}
+      </ul>
+      {onDone ? (
+        <Button block onClick={() => onDone(result)}>
+          {doneLabel}
+        </Button>
+      ) : null}
+    </div>
+  );
+}

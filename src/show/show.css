@@ -1,0 +1,540 @@
+/*
+ * The Blueberry Show. Every screen fits one phone screen (375x812 with safe areas)
+ * without scrolling; on a very small screen the column scrolls rather than clipping.
+ * Colors, type and spacing come from the kit tokens in src/ui/theme.css.
+ */
+
+.show {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-4));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-4));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-4));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-4));
+  overflow-y: auto;
+  /* Pixel fonts can draw "fi" as one odd glyph; spell every word out. */
+  font-variant-ligatures: none;
+  font-feature-settings: 'liga' 0, 'clig' 0;
+}
+
+.show button {
+  font-variant-ligatures: none;
+  font-feature-settings: 'liga' 0, 'clig' 0;
+}
+
+.show__column {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.show__column > * {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Each screen slides up one art pixel step and fades in. */
+@media (prefers-reduced-motion: no-preference) {
+  .show__column {
+    animation: show-enter 240ms steps(3, end) both;
+  }
+
+  .show-tile:not(.show-tile--played):active,
+  .show-choice--open:active {
+    transform: translateY(var(--px));
+  }
+
+  .show-choice--answer {
+    animation: show-pop 300ms steps(3, end) both;
+  }
+}
+
+@keyframes show-enter {
+  from {
+    transform: translateY(calc(var(--px) * 3));
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes show-pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Blueberry and his soft backdrop. */
+.show-host {
+  --sprite-backdrop: #9fc6ef;
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  align-self: flex-start;
+}
+
+.show-host__backdrop {
+  position: absolute;
+  z-index: -1;
+  max-width: none;
+  fill: var(--sprite-backdrop);
+  pointer-events: none;
+}
+
+/* Title and intro */
+.show-title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  text-shadow:
+    0 var(--px) 0 var(--bb-pink),
+    var(--px) var(--px) 0 var(--bb-pink);
+}
+
+.show-intro {
+  justify-content: center;
+  gap: var(--space-5) !important;
+}
+
+.show-intro__host {
+  align-self: center;
+  margin: var(--space-2) 0;
+}
+
+.show-intro__panel {
+  gap: var(--space-3);
+}
+
+.show-intro__welcome {
+  font-size: var(--text-md);
+  font-weight: 700;
+}
+
+.show-intro__rules {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+/* Speech bubble next to a small Blueberry */
+.show-says {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding-left: var(--space-1);
+}
+
+.show-says__bubble {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--px);
+}
+
+.show-says__text {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.show-says__note {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  line-height: 1.25;
+  color: var(--bb-surface-text-muted);
+}
+
+/* Top bar on the board */
+.show-topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-left: var(--space-1);
+}
+
+.show-topbar__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.show-topbar__name {
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.show-topbar__sub {
+  font-size: var(--text-sm);
+  color: var(--bb-page-text-muted);
+}
+
+.show-score {
+  flex: none;
+  font-size: var(--text-sm);
+  line-height: 1.1;
+  text-align: right;
+}
+
+.show-score__label {
+  display: block;
+  color: var(--bb-page-text-muted);
+}
+
+.show-score__value {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+/* The board: three columns, a heading and three value tiles each */
+.show-board {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.show-board__column {
+  display: grid;
+  grid-template-rows: minmax(var(--space-12), auto) repeat(3, minmax(calc(var(--bb-touch) * 1.5), calc(var(--bb-touch) * 3.2)));
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.show-board__heading {
+  --frame-fill: var(--bb-blue-deep);
+  --frame-hi: var(--bb-blue);
+  --frame-lo: var(--bb-navy);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-1);
+  text-align: center;
+  color: #ffffff;
+}
+
+.show-board__category {
+  font-size: var(--text-sm);
+  line-height: 1.1;
+  color: #dbeafb;
+}
+
+.show-board__title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.show-tile {
+  --frame-fill: var(--bb-blue);
+  --frame-hi: var(--bb-blue-light);
+  --frame-lo: rgb(31 47 79 / 0.35);
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--px);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--bb-rare);
+  text-shadow: var(--px) var(--px) 0 var(--bb-navy);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.show-tile--played {
+  --frame-outline: #8fa3bf;
+  --frame-hi: transparent;
+  --frame-lo: transparent;
+  --frame-depth: 0px;
+  cursor: default;
+  text-shadow: none;
+  transform: translateY(var(--px));
+}
+
+.show-tile--right {
+  --frame-fill: var(--bb-success);
+  color: var(--bb-success-strong);
+}
+
+.show-tile--wrong {
+  --frame-fill: var(--bb-pink-light);
+  color: var(--bb-miss-strong);
+}
+
+.show-tile__value {
+  font-size: var(--text-sm);
+  opacity: 0.75;
+  text-decoration: line-through;
+}
+
+.show-tile__mark {
+  font-size: var(--text-lg);
+  line-height: 1;
+}
+
+/* A clue */
+.show-clue {
+  padding: var(--space-3) var(--space-4);
+  gap: var(--space-2);
+}
+
+.show-clue__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.show-clue__stake {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--bb-rose);
+}
+
+.show-clue__title {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+.show-clue__text {
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.show-choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.show-choice {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: calc(var(--bb-touch) * 1.3);
+  margin-bottom: var(--px);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-md);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+  color: var(--bb-navy);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.show-choice:disabled {
+  cursor: default;
+}
+
+.show-choice__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.show-choice__mark {
+  flex: none;
+  font-size: var(--text-lg);
+  line-height: 1;
+}
+
+/* Revealed: the answer is green with a check, her wrong pick pink with a cross and struck through. */
+.show-choice--answer {
+  --frame-outline: var(--bb-success-strong);
+  --frame-fill: var(--bb-success);
+  --frame-hi: #d4f2cf;
+}
+
+.show-choice--picked-wrong {
+  --frame-outline: var(--bb-miss-strong);
+  --frame-fill: var(--bb-miss);
+  --frame-hi: #fcd3d8;
+}
+
+.show-choice--picked-wrong .show-choice__text {
+  text-decoration: line-through;
+}
+
+.show-choice--other {
+  --frame-outline: #8fa3bf;
+  --frame-hi: transparent;
+  --frame-depth: 0px;
+  color: var(--bb-slate);
+  opacity: 0.7;
+}
+
+.show-clue-screen__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: auto;
+}
+
+.show-clue-screen__footer .show-score {
+  text-align: left;
+}
+
+.show-next {
+  flex: 1 1 auto;
+  max-width: 70%;
+}
+
+/* Wager */
+.show-wager {
+  gap: var(--space-2);
+}
+
+.show-wager__eyebrow {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+.show-wager__badge {
+  align-self: center;
+}
+
+.show-wager__title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.show-wager .show-score {
+  text-align: center;
+}
+
+.show-wager__options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.show-wager__option {
+  flex-direction: column;
+  gap: 0;
+  min-height: calc(var(--bb-touch) * 1.6);
+  font-size: var(--text-lg);
+}
+
+.show-wager__tag {
+  font-size: var(--text-sm);
+  font-weight: 400;
+}
+
+/* Results */
+.show-results {
+  align-items: stretch;
+}
+
+.show-results__host {
+  align-self: center;
+  margin-top: var(--space-2);
+}
+
+.show-results__line {
+  font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.show-results__score {
+  padding: var(--space-3) var(--space-4);
+  gap: var(--space-1);
+}
+
+.show-results__label,
+.show-results__sub {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+}
+
+.show-results__value {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.show-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.show-summary__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.show-summary__title {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-weight: 700;
+}
+
+.show-summary__marks {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.show-summary__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-6);
+  height: var(--space-6);
+  font-weight: 700;
+}
+
+.show-summary__mark.is-right {
+  background: var(--bb-success);
+  color: var(--bb-success-strong);
+}
+
+.show-summary__mark.is-wrong {
+  background: var(--bb-pink-light);
+  color: var(--bb-miss-strong);
+}
+
+.show-summary__points {
+  flex: none;
+  min-width: 3.5em;
+  text-align: right;
+  font-weight: 700;
+}
+
+.show-results > .bb-button {
+  margin-top: auto;
+}
