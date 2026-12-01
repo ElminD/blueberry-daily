@@ -2,7 +2,7 @@
  * The shared Blueberry palette. Every sprite grid is made of these single characters.
  *
  * Colors are picked from the reference photos of Blueberry: a brown-grey mackerel tabby
- * with a warm tawny belly, white muzzle, brick-pink nose and yellow-green eyes.
+ * with a warm tawny belly, white muzzle and chin, a brick-pink nose and olive-gold eyes.
  * Each color family has 2 to 3 shades so the sprites stay readable at small sizes.
  */
 
@@ -19,6 +19,7 @@ export const PALETTE: Readonly<Record<string, string>> = {
   // Fur (brown-grey agouti)
   G: '#857563', // base fur
   L: '#ad9d86', // light fur, highlights and eye rims
+  A: '#866650', // warm brown nose bridge
   // Tawny belly
   T: '#c48a55', // tawny
   t: '#9c6a42', // tawny shadow
@@ -30,8 +31,9 @@ export const PALETTE: Readonly<Record<string, string>> = {
   p: '#b4807a', // inner ear pink-brown
   C: '#e89a95', // blush, tongue
   // Eyes
-  E: '#c9cf5c', // yellow-green iris
-  e: '#8c9a3c', // iris shadow
+  E: '#bfc24a', // olive-gold iris, middle
+  e: '#6f7030', // dark olive, top of the iris under the lashes
+  I: '#e4e98a', // light yellow-green, bottom of the iris where it glows
   B: '#140d0c', // pupil
   // Tie (navy with light blue stripes)
   N: '#24305f', // navy

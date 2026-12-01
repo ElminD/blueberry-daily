@@ -6,210 +6,212 @@ import type { Grid } from '../compose';
  */
 
 /**
- * Sitting, front-facing (photos 3, 9, 13). Striped chest, tawny belly between striped
- * front legs, dark paws, striped tail with a dark tip curling up on the right.
- * Rows 0 to 17 are covered by the head.
+ * Sitting, front-facing (photos 3 and 9): a slim build, necklace stripes on the chest,
+ * striped front legs side by side, round striped haunches and a striped tail with a dark
+ * tip standing up on the right. Rows 0 to 20 are mostly covered by the head.
  */
 export const SIT_BODY: Grid = [
   '................................', // 0
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 1
+  '................................', // 2
+  '................................', // 3
+  '................................', // 4
   '................................', // 5
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 6
+  '................................', // 7
+  '................................', // 8
+  '................................', // 9
   '................................', // 10
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 11
+  '................................', // 12
+  '................................', // 13
+  '................................', // 14
   '................................', // 15
-  '................................',
-  '................................',
-  '........KGGGGGGGGGGGGGGK....KK..', // 18 chest
-  '........KDDDGGGGGGGGDDDK...KDDK.', // 19 tail tip
-  '.......KGGGGGGTTTTGGGGGGK..KDDK.', // 20 tawny belly
-  '.......KDDDGGGTTTTGGGDDDK..KGGK.', // 21
-  '......KGGGKGGGTTTTGGGKGGGK.KDDK.', // 22 legs and haunches
-  '......KDDGKDDDTTTTDDDKGDDK.KGGK.', // 23
-  '......KGDDKGGGtTTtGGGKDDGK.KGDK.', // 24
-  '.....KGGGDKDDDtTTtDDDKDGGGKGDK..', // 25
-  '.....KDDGGKGGGKttKGGGKGGDDKDGK..', // 26
-  '.....KGDDGKGGGKttKGGGKGDDGKGDK..', // 27
-  '.....KGGDDKDDDKttKDDDKDDGGKDK...', // 28 paws
-  '.....KGGGGKDKDKKKKDKDKGGGGKK....', // 29 toes
-  '......KKKKKKKKKKKKKKKKKKKKK.....', // 30
+  '........KKKKKKKKKKKKKKKK........', // 16 chest, behind the head
+  '........KGGGGGGGGGGGGGGK........', // 17
+  '.......KGDDGGGGGGGGGGDDGK...KK..', // 18
+  '.......KGGGDDDGGGGDDDGGGK..KDDK.', // 19 necklace stripes
+  '.......KDGGGGGDDDDGGGGGDK..KDDK.', // 20
+  '......KGGDDGGGGGGGGGGDDGGK..KGGK', // 21
+  '......KGGGKGGGKGGKGGGKGGGK..KDDK', // 22 front legs
+  '......KDGGKDDDKGGKDDDKGGDK..KGGK', // 23
+  '.....KGDGGKGGGKGGKGGGKGGDGK.KDDK', // 24 haunches
+  '.....KGGDGKDDDKGGKDDDKGDGGKKGGK.', // 25
+  '....KGDGGDKGGGKGGKGGGKDGGDGKDDK.', // 26
+  '....KGGDGGKDDDKGGKDDDKGGDGKGGK..', // 27
+  '....KGGGDGKGGGKGGKGGGKGDGGKDK...', // 28
+  '....KDGGGGKGKGKKKKGKGKGGGGKK....', // 29 toes, tail tucked round
+  '.....KKKKKKKKKKKKKKKKKKKKKK.....', // 30
   '................................', // 31
 ];
 
 /**
- * Begging (photo 3): the viewer's-left front paw raised in front of the chest, pads showing.
- * Drawn over the head, starting at BEG_PAW_Y. Below the forearm it repaints the spot where
- * the leg used to stand.
+ * Begging: the viewer's-left front paw raised in front of the chest, light toes up and
+ * pink pads showing. Drawn over the head, starting at BEG_PAW_Y. Below the forearm it
+ * repaints the spot where the leg used to stand.
  */
 export const BEG_PAW: Grid = [
-  '........KKKKK', // 15 raised paw, toes up
-  '.......KLKLKLK',
-  '.......KLLLLLK',
-  '.......KLLLLLK',
-  '........KLLLK',
-  '.........KGGK', // 20 forearm
-  '.........KDDK',
-  '.........KGGK',
-  '..........KDDK',
-  '...........GGG', // 24 where the leg was
-  '...........DDD',
-  '...........GGG',
-  '...........GGG',
-  '...........DDD',
-  '...........GGG',
+  '.........KKKKK', // 19 raised paw in front of the chest, toes up
+  '........KLKLKLK',
+  '........KLLLLLK',
+  '........KLpppLK', // 22 pink toe and paw pads
+  '........KLLpLLK',
+  '.........KLLLK',
+  '..........KDDK', // 25 forearm
+  '..........GKGGG', // 26 where the leg stood
+  '..........GGDGG',
+  '..........GDGGG',
+  '..........GGGGG',
 ];
-export const BEG_PAW_Y = 15;
+export const BEG_PAW_Y = 19;
 
 /**
- * Loaf (photo 13): a rounded body with the paws tucked under, seen from the front.
- * The head sits on top of it, lowered by LOAF_HEAD_Y rows.
+ * Loaf (photo 13): a rounded, striped body wider than the head, with the front paws
+ * tucked under the chest, seen from the front. The head sits in front of it, lowered by
+ * LOAF_HEAD_Y rows.
  */
 export const LOAF_BODY: Grid = [
   '................................', // 0
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 1
+  '................................', // 2
+  '................................', // 3
+  '................................', // 4
   '................................', // 5
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 6
+  '................................', // 7
+  '................................', // 8
+  '................................', // 9
   '................................', // 10
-  '.......KKKKKKKKKKKKKKKKKK.......', // 11 back, behind the head
-  '.....KKGGGGGGGGGGGGGGGGGGKK.....',
-  '...KKGGGGGGGGGGGGGGGGGGGGGGKK...',
-  '..KGGGGGGGGGGGGGGGGGGGGGGGGGGK..',
-  '.KGDGGGGGGGGGGGGGGGGGGGGGGGGDGK.', // 15
-  '.KDGGGGGGGGGGGGGGGGGGGGGGGGGGDK.',
-  '.KGDGGGGGGGGGGGGGGGGGGGGGGGGDGK.',
-  '.KGGDGGGGGGGGGGGGGGGGGGGGGGDGGK.',
-  '.KGDGGGGGGGGGGGGGGGGGGGGGGGGDGK.',
-  '.KDGGGGGGGGGGGGGGGGGGGGGGGGGGDK.', // 20
-  '.KGDGGGGGGGGGGGGGGGGGGGGGGGGDGK.',
-  '.KGGDGGDDDGGGGGGGGGGGGDDDGGDGGK.', // 22 chest stripes under the chin
-  '.KGDGGGGGDDGGGGGGGGGGDDGGGGGDGK.',
-  '.KDGGGDDGGGGGGGGGGGGGGGGDDGGGDK.',
-  '.KGDGGGGDDDGGGGGGGGGGDDDGGGGDGK.', // 25
-  '.KGGDGKKKKKKGGGGGGGGKKKKKKGDGGK.', // 26 tucked paws
-  '.KGDGKDDDDDDKGGGGGGKDDDDDDKGDGK.',
-  '..KGGKDKDKDDKGGGGGGKDDKDKDKGGK..',
+  '................................', // 11
+  '................................', // 12
+  '................................', // 13
+  '................................', // 14
+  '....KKKKKKKKKKKKKKKKKKKKKKKK....', // 15 back, low behind the head so the narrow head stands clear
+  '..KKGGGGGGGGGGGGGGGGGGGGGGGGKK..', // 16
+  '.KGGDGGGGGGGGGGGGGGGGGGGGGGDGGK.', // 17 shoulders
+  '.KGDGGDGGGGGGGGGGGGGGGGGGDGGDGK.', // 18
+  'KGDGGDGGGGGGGGGGGGGGGGGGGGDGGDGK', // 19 stripes curve down the sides
+  'KGGDGGDGGGGGGGGGGGGGGGGGGDGGDGGK', // 20
+  'KDGGDGGGGGGGGGGGGGGGGGGGGGGDGGDK', // 21
+  'KGDGGDGGGGGGGGGGGGGGGGGGGGDGGDGK', // 22
+  'KGGDGGDGGGGGGGGGGGGGGGGGGDGGDGGK', // 23
+  'KDGGDGGGGGGDDGGGGGGDDGGGGGGDGGDK', // 24 chest under the chin
+  'KGDGGGGGGGDGGDDGGDDGGDGGGGGGGDGK', // 25
+  'KGGDGGGKKKKKGGGGGGGGKKKKKGGGDGGK', // 26 tucked front paws
+  '.KDGGDKGGGGGKGGGGGGKGGGGGKDGGDK.', // 27
+  '..KGDGKGKGKGKGGGGGGKGKGKGKGDGK..', // 28
   '...KKKKKKKKKKKKKKKKKKKKKKKKKK...', // 29
   '................................', // 30
-  '................................',
+  '................................', // 31
 ];
 
 /** How far down the head sits in the loaf pose. */
 export const LOAF_HEAD_Y = 4;
 
-/** Replaces the head's jaw line in the loaf pose so the chin flows into the chest. */
-export const LOAF_CHIN: Grid = ['......KKKGGGGWWWWWWGGGGKKK......'];
-
 /**
- * Curled asleep (photo 16): body curled on the left, head resting on the right with
- * closed eyes, paws tucked under the chin and the striped tail wrapped along the front.
+ * Curled asleep (photo 16): a round curl with stripes running round it, the striped tail
+ * wrapped along the front and a paw tucked under the chin. SMALL_SLEEPING_HEAD rests on
+ * the right, at CURLED_HEAD_X and CURLED_HEAD_Y.
  */
 export const SLEEP_CURLED: Grid = [
   '................................', // 0
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 1
+  '................................', // 2
+  '................................', // 3
+  '................................', // 4
   '................................', // 5
-  '................................',
-  '................................',
-  '................................',
-  '................K..........K....', // 9  ear tips
-  '...............KpK........KpK...', // 10
-  '...............KGpKKKKKKKKpGK...', // 11
-  '..........KKKKKKGGGDGDDGDGGGK...', // 12 back, forehead M
-  '.......KKKGGDGGKGGGGDGGDGGGGK...', // 13 stripes radiate from the curl
-  '.....KKGDGGGDGGKGKGGKGGKGGKGK...', // 14 closed eyes
-  '....KGDGGDGGDGGKGGKKGGGGKKGGK...', // 15
-  '...KGGGDGGDGGGGKDGGGKPPKGGGDK...', // 16 nose
-  '..KDGGGGDGGGGGGKGGWWWKKWWWGGK...', // 17 muzzle
-  '..KGDGGGGGGGGGGKGGWWWKKWWWGGKWWW', // 18 mouth, whiskers
-  '..KDDDGGGGGGGGGGKGGWKWWKWGGK.ww.', // 19
-  '.KGGGGGGGGGGGGGGGKKGWWWWGKKGK...', // 20 chin
-  '..KGGDGGGGGGGGGGGGGKKKKKKGGK....', // 21
-  '..KGDGGGGGGGGGGGGKKKKGKKKKGK....', // 22 paws under the chin
-  '..KDGGGGGGGGGGGGGKLLKGKLLKGK....', // 23
-  '...KGGGDGGGGDGGGGKKKKDKKKKK.....', // 24
-  '....KKKKKKKKKKKKKKKKKKKDDK......', // 25 tail wrapped in front, dark tip
-  '....KGGDDGGDDGGDDGGDDDDKK.......', // 26
-  '...KGGDDGGDDGGDDGGDDDDDK........', // 27
-  '....KKKKKKKKKKKKKKKKKKK.........', // 28
-  '................................',
+  '................................', // 6
+  '................................', // 7
+  '................................', // 8
+  '................................', // 9
+  '........KKKKKKKKKKKK............', // 10
+  '......KKLLLLLLLLLLLLKK..........', // 11
+  '....KKLLGGGDGGGDGGGDLLKK........', // 12
+  '...KLLGDGGGDGGGDGGGDGGLLK.......', // 13
+  '..KLGGGDGGGDGGGDGGGDGGGDLK......', // 14
+  '..KGDGGGDGGGDGGGDGGGDGGGDK......', // 15
+  '.KGGDGGGDGGGDGGGDGGGDGGGDGK.....', // 16
+  '.KGGDGGGDGGGGGGGGGGGDGGGDGK.....', // 17
+  '.KGGDGGGDGGGGGGGGGGGDGGGDGK.....', // 18
+  '.KGGDGGGDGGGGGGGGGGGDGGGDGK.....', // 19
+  '.KGGDGGGDGGGGGGGGGGGDGGGDGK.....', // 20
+  '.KGGDGGGDGGGGGGGGGGGDGGGDGK.....', // 21
+  '.KGGDGGGDGGGDGGGDGGGDGGGDGK.....', // 22
+  '..KGDGGGDGGGDGGGDGGGDGGGDK......', // 23
+  '..KKKKKDGGGDGGGDGGKKKKKDGK......', // 24
+  '.KGDDGGKKKKKKKKKKKGKGKGKK.......', // 25
+  '.KDGGDDGGDDGGDDGDDKKKKKK........', // 26
+  '..KKGGDDGGDDGGDDGDDDKK..........', // 27
+  '....KKKKKKKKKKKKKKKK............', // 28
+  '................................', // 29
   '................................', // 30
-  '................................',
+  '................................', // 31
 ];
 
 /**
- * Head for the belly-up pose, drawn upright with closed eyes, 16 wide.
- * The pose flips it upside down, the way he sleeps in photo 11.
+ * The sleeping head, 16 wide: the same narrow face, big ears, long nose bridge and white
+ * chin as HEAD, with the eyes closed. Both sleeping poses rest it on the body.
  */
 export const SMALL_SLEEPING_HEAD: Grid = [
-  '.K............K.',
-  'KpK..........KpK',
-  'KppKKKKKKKKKKppK',
-  'KGGGGDDGGDDGGGGK',
-  'KGGGGGDGGDGGGGGK',
-  'KGKGGKGGGGKGGKGK',
-  'KGGKKGGGGGGKKGGK',
-  'KDGGGGKPPKGGGGDK',
-  'KGGGWWWKKWWWGGGK',
-  'KDGWWWKWWKWWWGDK',
-  '.KGGWWWWWWWWGGK.',
-  '..KKGWWWWWWGKK..',
-  '....KKKKKKKK....',
+  '.K............K.', // 0  ear tips
+  'KGK..........KGK',
+  'KpGK........KGpK',
+  'KppGKKKKKKKKGppK', // 3  top of head
+  'KGGGGDGDDGDGGGGK', // 4  forehead M
+  'KGGGGGGDDGGGGGGK',
+  'KDGGGGGAAGGGGGDK', // 6  nose bridge
+  'KGKGGGKAAKGGGKGK', // 7  closed eyes: lash lines curving down
+  'KDGKKKGAAGKKKGDK',
+  '.KGLLLLAALLLLGK.',
+  '.KGGLwPPPPwLGGK.', // 10 nose
+  'wwwKLwwPPwwLKwww', // 11 whiskers, pale whisker pads
+  '...KwwwKKwwwK...',
+  '....KwWWWWwK....', // 13 white chin
+  '.....KWWWWK.....',
+  '......KKKK......',
 ];
-export const SMALL_HEAD_X = 8;
-export const SMALL_HEAD_Y = 18;
+export const CURLED_HEAD_X = 15;
+export const CURLED_HEAD_Y = 9;
+export const SMALL_HEAD_X = 16;
+export const SMALL_HEAD_Y = 13;
 
 /**
- * Belly up asleep (photo 11): on his back, tawny belly up, hind paws in the air and front
- * paws curled beside the upside-down head. The head goes over the bottom.
+ * Belly up asleep (photo 11): lying on his back seen from the side, the tawny belly on
+ * top, both hind legs in the air with the pink pads showing and the tail out to the left.
+ * SMALL_SLEEPING_HEAD rests upright at the right end, at SMALL_HEAD_X and SMALL_HEAD_Y,
+ * so the sleeping face stays easy to read.
  */
 export const BELLY_UP_BODY: Grid = [
   '................................', // 0
-  '........KKK..........KKK........', // 1  hind paws up
-  '.......KDDDK........KDDDK.......',
-  '.......KDKDK........KDKDK.......',
-  '........KGDK........KDGK........',
-  '......KKKGGKKKKKKKKKKGGKKK......', // 5
-  '.....KDDDGGGGGGGGGGGGGGDDDK.....',
-  '.....KGGGGGTTTTTTTTTTGGGGGK.....',
-  '....KDDDGTTTTTTTTTTTTTTGDDDK....', // 8  belly, striped sides
-  '....KGGGTTTTTTTTTTTTTTTTGGGK....',
-  '....KDDGTTTTTTTTTTTTTTTTGDDK.KK.', // 10 tail tip
-  '....KGGGTTTTTTTTTTTTTTTTGGGKKDDK',
-  '....KDDDGTTTTTTTTTTTTTTGDDDKGGK.',
-  '....KGGGGtTTTTTTTTTTTTtGGGGKDK..',
-  '.....KDDDGtTTTTTTTTTTtGDDDKK....',
-  '.....KGGGGGttTTTTTTttGGGGGK.....', // 15
-  '...KKKDDDDGGGTTTTTTGGGDDDDKKK...', // 16 front paws
-  '..KDDDKGGGGGGGGGGGGGGGGGGKDDDK..',
-  '..KDKDKGGGGGGGGGGGGGGGGGGKDKDK..',
-  '...KKKKGGGGGGGGGGGGGGGGGGKKKK...',
-  '.......KGGGGGGGGGGGGGGGGK.......', // 20
-  '........KKKKKKKKKKKKKKKK........',
-  '................................',
-  '................................',
-  '................................',
-  '................................', // 25
-  '................................',
-  '................................',
-  '................................',
-  '................................',
+  '................................', // 1
+  '................................', // 2
+  '................................', // 3
+  '................................', // 4
+  '................................', // 5
+  '..........KKKK..................', // 6
+  '...KKKK..KpKpKK.................', // 7
+  '..KpKpKK.KGpppK.................', // 8
+  '..KGpppK.KGGGGK.................', // 9
+  '..KGGGGK.KDDGGK.................', // 10
+  '..KDDGGK.KGGGGK.................', // 11
+  '..KGGGGK.KDDGGK.................', // 12
+  '..KDDGGK.KGGGGK.................', // 13
+  '..KGGGGKKKKKKKKK................', // 14
+  '.....KKKTTTtTTTTKKK.............', // 15
+  '...KKTTTtTTTTTTTTTTKK...........', // 16
+  '..KttTTTTTTTTTtTTTTttK..........', // 17
+  '.KGttTTTTTTTTTTTTTTttDK.........', // 18
+  '.KGttTTTTTtTTTTTTTTttDK.........', // 19
+  '.KGDttTTTTTTTTTTTTttGDK.........', // 20
+  'KGGDGtttTTTTTTTTtttGGDGK........', // 21
+  '.KGDGGDttttttttttGDGGDK.........', // 22
+  '.KGDGGDGGDGGDGGDGGDGGDK.........', // 23
+  '.KGDGGDGGDGGDGGDGGDGGDK.........', // 24
+  '.KKKKDGGDGGDGGDGGDGGDK..........', // 25
+  'KDDGGKGGDGGDGGDGGDGKK...........', // 26
+  'KKKGDKKKDGGDGGDGKKK.............', // 27
+  '...KK...KKKKKKKK................', // 28
+  '................................', // 29
   '................................', // 30
-  '................................',
+  '................................', // 31
 ];

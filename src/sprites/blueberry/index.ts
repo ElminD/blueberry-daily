@@ -3,8 +3,9 @@ import {
   BEG_PAW,
   BEG_PAW_Y,
   BELLY_UP_BODY,
+  CURLED_HEAD_X,
+  CURLED_HEAD_Y,
   LOAF_BODY,
-  LOAF_CHIN,
   LOAF_HEAD_Y,
   SIT_BODY,
   SLEEP_CURLED,
@@ -40,8 +41,6 @@ interface PoseDefinition {
   readonly outfits: readonly OutfitName[];
 }
 
-const flipVertical = (grid: Grid): Grid => [...grid].reverse();
-
 const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
   sit: {
     label: 'sitting',
@@ -53,7 +52,6 @@ const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
   loaf: {
     label: 'sitting as a loaf',
     layers: [{ grid: LOAF_BODY }],
-    overLayers: [{ grid: LOAF_CHIN, y: LOAF_HEAD_Y + HEAD.length - 1 }],
     headY: LOAF_HEAD_Y,
     defaultReaction: 'calm',
     outfits: [],
@@ -66,10 +64,14 @@ const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
     defaultReaction: 'awe',
     outfits: [],
   },
-  'sleep-curled': { label: 'curled up asleep', layers: [{ grid: SLEEP_CURLED }], outfits: [] },
+  'sleep-curled': {
+    label: 'curled up asleep',
+    layers: [{ grid: SLEEP_CURLED }, { grid: SMALL_SLEEPING_HEAD, x: CURLED_HEAD_X, y: CURLED_HEAD_Y }],
+    outfits: [],
+  },
   'sleep-belly-up': {
     label: 'asleep belly up',
-    layers: [{ grid: BELLY_UP_BODY }, { grid: flipVertical(SMALL_SLEEPING_HEAD), x: SMALL_HEAD_X, y: SMALL_HEAD_Y }],
+    layers: [{ grid: BELLY_UP_BODY }, { grid: SMALL_SLEEPING_HEAD, x: SMALL_HEAD_X, y: SMALL_HEAD_Y }],
     outfits: [],
   },
 };
@@ -151,5 +153,5 @@ export function allVariations(): BlueberryOptions[] {
 /** Every raw grid, for format tests. */
 export const ALL_GRIDS = {
   base: { SIT_BODY, LOAF_BODY, SLEEP_CURLED, BELLY_UP_BODY, HEAD },
-  overlay: { BEG_PAW, LOAF_CHIN, TIE, PAJAMAS, SMALL_SLEEPING_HEAD },
+  overlay: { BEG_PAW, TIE, PAJAMAS, SMALL_SLEEPING_HEAD },
 } as const;
