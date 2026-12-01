@@ -1,0 +1,332 @@
+/*
+ * Blueberry's Word. Mark colors use the app's own palette:
+ *   right spot      = blue tile, white letter, small square in the corner
+ *   wrong spot      = warm orange tile, navy letter, small round dot in the corner
+ *   not in the word = pale slate tile, slate letter, no corner mark
+ * The corner shapes keep the marks apart without relying on color.
+ */
+:root {
+  --word-right: var(--bb-blue);
+  --word-right-text: #ffffff;
+  --word-elsewhere: var(--bb-orange);
+  --word-elsewhere-text: var(--bb-navy);
+  --word-absent: #c3d2e6;
+  --word-absent-text: var(--bb-slate);
+  --word-empty-edge: #8fa3bf;
+}
+
+/* The play screen fills the phone exactly: header, grid, hint bar and keyboard, no scrolling. */
+.word-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.word-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.word-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-inline: var(--space-2);
+}
+
+.word-header .bb-badge {
+  align-self: center;
+}
+
+.word-board-area {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*
+ * Tile size: as big as fits across the width and down the height left over after the
+ * header, hint bar and keyboard (about 470px with safe areas), between 36px and 60px.
+ */
+.word-board {
+  --tile: clamp(36px, min(calc((100vw - 64px) / 5), calc((100dvh - 470px) / 6)), 60px);
+  display: grid;
+  gap: 6px;
+}
+
+.word-row {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 6px;
+  justify-content: center;
+}
+
+.word-tile {
+  --tile-size: var(--tile, 52px);
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--tile-size);
+  height: var(--tile-size);
+  border: 3px solid var(--word-empty-edge);
+  background: var(--bb-cream);
+  color: var(--bb-navy);
+  font-size: calc(var(--tile-size) * 0.55);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.word-tile--typed {
+  border-color: var(--bb-navy);
+}
+
+/* Blueberry's hint: the letter waits faintly in its spot, with a dashed rose edge. */
+.word-tile--ghost {
+  border-style: dashed;
+  border-color: var(--bb-rose);
+  color: var(--bb-rose);
+  background: var(--bb-pink-light);
+}
+
+.word-tile--small {
+  --tile-size: 28px;
+  border-width: 2px;
+}
+
+/* Marks, shared by tiles and keys. */
+.word-mark.word-mark--right {
+  background: var(--word-right);
+  border-color: var(--bb-navy);
+  color: var(--word-right-text);
+}
+
+.word-mark.word-mark--elsewhere {
+  background: var(--word-elsewhere);
+  border-color: var(--bb-navy);
+  color: var(--word-elsewhere-text);
+}
+
+.word-mark.word-mark--absent {
+  background: var(--word-absent);
+  border-color: var(--word-empty-edge);
+  color: var(--word-absent-text);
+}
+
+.word-mark.word-mark--right::after,
+.word-mark.word-mark--elsewhere::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 6px;
+  height: 6px;
+  pointer-events: none;
+}
+
+.word-mark.word-mark--right::after {
+  background: #ffffff;
+}
+
+.word-mark.word-mark--elsewhere::after {
+  border-radius: 50%;
+  background: var(--bb-navy);
+}
+
+.word-tile--small.word-mark--right::after,
+.word-tile--small.word-mark--elsewhere::after {
+  top: 1px;
+  right: 1px;
+  width: 4px;
+  height: 4px;
+}
+
+/* Hint bar: Blueberry's line (or a gentle "not a word") beside the hint button. */
+.word-hint-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 52px;
+  padding-inline: var(--space-2);
+}
+
+.word-message {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-navy);
+}
+
+.word-hint-button.bb-button {
+  flex: none;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+}
+
+/* Keyboard: keys at least 32px wide and 48px tall on a 375px phone. */
+.word-keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.word-keyboard__row {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+
+.word-keyboard__spacer {
+  flex: 0.5 1 0;
+}
+
+.word-key {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 44px;
+  height: 48px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--bb-navy);
+  border-bottom-width: 4px;
+  background: var(--bb-cream);
+  color: var(--bb-navy);
+  font-size: var(--text-md);
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.word-key--wide {
+  flex: 1.5 1 0;
+  max-width: 66px;
+  font-size: 0.875rem;
+  background: var(--bb-blue-soft);
+}
+
+.word-key__icon {
+  image-rendering: pixelated;
+}
+
+.word-key__icon-x {
+  fill: var(--bb-blue-soft);
+}
+
+.word-key:active:not(:disabled) {
+  border-bottom-width: 2px;
+  transform: translateY(2px);
+}
+
+.word-key:disabled {
+  cursor: default;
+}
+
+/* Results. */
+.word-results .bb-screen__column {
+  gap: var(--space-4);
+}
+
+.word-results__answer {
+  --tile: 48px;
+}
+
+.word-results__summary .sprite-slot {
+  margin-block: var(--space-2);
+}
+
+.word-results__guesses {
+  display: grid;
+  gap: 4px;
+  justify-content: center;
+}
+
+.word-row--small {
+  gap: 4px;
+}
+
+/* Motion, only when the system allows it. */
+@media (prefers-reduced-motion: no-preference) {
+  .word-tile--typed {
+    animation: word-pop 90ms ease-out;
+  }
+
+  .word-tile--reveal {
+    animation: word-flip 300ms ease-in-out backwards;
+  }
+
+  .word-tile--reveal::after {
+    animation: word-marker 300ms steps(1, end) backwards;
+    animation-delay: inherit;
+  }
+
+  .word-row--shake {
+    animation: word-shake 280ms steps(6, end);
+  }
+}
+
+@keyframes word-pop {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes word-flip {
+  0% {
+    transform: rotateX(0);
+    background: var(--bb-cream);
+    color: var(--bb-navy);
+    border-color: var(--bb-navy);
+  }
+  50% {
+    transform: rotateX(90deg);
+    background: var(--bb-cream);
+    color: var(--bb-navy);
+    border-color: var(--bb-navy);
+  }
+  100% {
+    transform: rotateX(0);
+  }
+}
+
+@keyframes word-marker {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes word-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
