@@ -138,8 +138,25 @@
 }
 
 .daily-today.bb-panel {
-  gap: var(--space-1);
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-4);
   padding: var(--space-3) var(--space-4);
+}
+
+/* Blueberry on the left of the day, his backdrop kept inside the panel. */
+.daily-today__blueberry {
+  margin: var(--space-1);
+}
+
+.daily-today__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  text-align: center;
 }
 
 .daily-games {

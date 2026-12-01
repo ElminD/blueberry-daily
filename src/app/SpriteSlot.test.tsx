@@ -1,6 +1,6 @@
 import { cleanup, render, screen } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
-import { SLOT_SPRITES, SpriteSlot, reactionKindFor, type SpriteKind } from './SpriteSlot';
+import { HEADER_KINDS, SLOT_SPRITES, SpriteSlot, homeKindFor, reactionKindFor, type SpriteKind } from './SpriteSlot';
 
 afterEach(cleanup);
 
@@ -11,6 +11,14 @@ test.each([
   ['greeting', 'Blueberry in his tie, looking happy'],
   ['napping', 'Blueberry, asleep'],
   ['watching', 'Blueberry, watching'],
+  ['cheering', 'Blueberry, happy'],
+  ['sad', 'Blueberry, sad'],
+  ['alert', 'Blueberry, wide-eyed'],
+  ['pouncing', 'Blueberry, ready to pounce'],
+  ['doubtful', 'Blueberry, not convinced'],
+  ['home-start', 'Blueberry, ready for today'],
+  ['home-some', 'Blueberry, pleased with your progress'],
+  ['home-all', 'Blueberry, delighted: all done today'],
   ['reaction-low', "Blueberry's Score Reaction: low"],
   ['reaction-good', "Blueberry's Score Reaction: good"],
   ['reaction-great', "Blueberry's Score Reaction: great"],
@@ -25,8 +33,31 @@ test.each([
   expect(container.querySelector('[data-kind]')?.getAttribute('data-kind')).toBe(kind);
 });
 
+const HOME_KINDS: readonly SpriteKind[] = ['home-start', 'home-some', 'home-all'];
+const SMALL_KINDS: readonly SpriteKind[] = [...HEADER_KINDS, ...HOME_KINDS];
+
+test('every header slot is 64 CSS pixels wide and every home slot 96', () => {
+  for (const kind of HEADER_KINDS) {
+    render(<SpriteSlot kind={kind} />);
+    expect(screen.getByRole('img').getAttribute('width')).toBe('64');
+    cleanup();
+  }
+  for (const kind of HOME_KINDS) {
+    render(<SpriteSlot kind={kind} />);
+    expect(screen.getByRole('img').getAttribute('width')).toBe('96');
+    cleanup();
+  }
+});
+
+test('Blueberry on the home screen gets happier as more of the open Games are done', () => {
+  expect(homeKindFor(0, 5)).toBe('home-start');
+  expect(homeKindFor(0, 0)).toBe('home-start');
+  expect(homeKindFor(2, 5)).toBe('home-some');
+  expect(homeKindFor(4, 4)).toBe('home-all');
+});
+
 test('every big slot is drawn at a whole-number scale, 160 to 192 CSS pixels wide', () => {
-  for (const kind of KINDS.filter((k) => k !== 'watching')) {
+  for (const kind of KINDS.filter((k) => !SMALL_KINDS.includes(k))) {
     render(<SpriteSlot kind={kind} />);
     const width = Number(screen.getByRole('img').getAttribute('width'));
     expect(Number.isInteger(SLOT_SPRITES[kind].scale)).toBe(true);

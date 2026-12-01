@@ -185,6 +185,32 @@ describe('WordLevelPlay', () => {
   });
 });
 
+describe('Blueberry in the Word header', () => {
+  function blueberry(name: string) {
+    return screen.getByRole('img', { name: `Blueberry, ${name}` });
+  }
+
+  test('doubts a rejected word until the letters change, then cheers a win', () => {
+    renderPlay();
+    expect(blueberry('watching')).toBeTruthy();
+    guess('xxxxx');
+    expect(blueberry('not convinced')).toBeTruthy();
+    key('Backspace');
+    expect(blueberry('watching')).toBeTruthy();
+    for (let i = 0; i < 4; i++) key('Backspace');
+    guess('crane');
+    expect(blueberry('happy')).toBeTruthy();
+  });
+
+  test('goes wide-eyed on the last row and sad after a loss', () => {
+    renderPlay();
+    for (const word of ['slate', 'crisp', 'heart', 'earth', 'hater']) guess(word);
+    expect(blueberry('wide-eyed')).toBeTruthy();
+    guess('other');
+    expect(blueberry('sad')).toBeTruthy();
+  });
+});
+
 describe('WordResults', () => {
   test('shows the word, guesses used, the hint and a Score Reaction', () => {
     render(

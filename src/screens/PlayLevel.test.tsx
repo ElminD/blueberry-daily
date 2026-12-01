@@ -209,3 +209,26 @@ test('each outcome shows the dive: how much deeper this answer took him and wher
   expect(screen.getByText('Blueberry stays put, crunching')).toBeTruthy();
   expect(screen.getByRole('img', { name: /Blueberry in the Cheez-It bag, 1 cracker deep of \d+/ })).toBeTruthy();
 });
+
+function blueberry(name: string) {
+  return screen.getByRole('img', { name: `Blueberry, ${name}` });
+}
+
+test('Blueberry watches from the header, sad at a miss, wide-eyed when time runs low', () => {
+  renderPlay({ onBack: () => {} });
+  expect(blueberry('watching')).toBeTruthy();
+  submitWithEnter('Not a dog');
+  expect(blueberry('sad')).toBeTruthy();
+  advance(21_000);
+  expect(blueberry('wide-eyed')).toBeTruthy();
+});
+
+test('Blueberry is happy on a match and sad when time runs out', () => {
+  renderPlay();
+  submitWithEnter('Poodle');
+  expect(blueberry('happy')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+  expect(blueberry('watching')).toBeTruthy();
+  advance(31_000);
+  expect(blueberry('sad')).toBeTruthy();
+});

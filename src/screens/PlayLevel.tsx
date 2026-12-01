@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import { reduce, selectResults, startLevel, type LevelResults, type PlayState } from '../game/play';
 import { levelTotal, maxLevelPoints } from '../game/score';
 import type { Level } from '../levels/types';
+import { SpriteSlot, type HeaderKind } from '../app/SpriteSlot';
 import { Button, Screen } from '../ui';
 import { RARITY_NAMES } from './labels';
 import { OutcomeView } from './OutcomeView';
@@ -77,11 +78,14 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now,
       <div className="bb-visually-hidden" role="status" aria-live="polite">
         <p key={live.key}>{live.text}</p>
       </div>
-      {onBack && state.phase !== 'finished' && (
+      {state.phase !== 'finished' && (
         <header className="play-header">
-          <Button variant="secondary" className="play-back" onClick={onBack}>
-            Back
-          </Button>
+          {onBack && (
+            <Button variant="secondary" className="play-back" onClick={onBack}>
+              Back
+            </Button>
+          )}
+          <SpriteSlot kind={blueberryKind(state)} className="sprite-slot--header play-blueberry" />
         </header>
       )}
       {prompt && state.phase === 'answering' && (
@@ -110,6 +114,20 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now,
       )}
     </Screen>
   );
+}
+
+/** When this little time is left on a Prompt, Blueberry goes wide-eyed. */
+export const LOW_TIME_MS = 10_000;
+
+/** Blueberry in the header: happy on a match, sad on a miss or a timeout, wide-eyed when time runs low. */
+export function blueberryKind(state: PlayState): HeaderKind {
+  if (state.phase === 'outcome') {
+    return state.outcomes[state.promptIndex]?.status === 'answered' ? 'cheering' : 'sad';
+  }
+  if (state.phase !== 'answering') return 'watching';
+  if (state.timeLeftMs <= LOW_TIME_MS) return 'alert';
+  const last = state.lastSubmit;
+  return last && last.result !== 'match' ? 'sad' : 'watching';
 }
 
 interface Announcement {

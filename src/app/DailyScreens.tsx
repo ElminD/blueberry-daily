@@ -7,7 +7,7 @@ import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
 import { FallingFruit } from './FallingFruit';
 import { Wardrobe } from './Wardrobe';
-import { SpriteSlot } from './SpriteSlot';
+import { SpriteSlot, homeKindFor } from './SpriteSlot';
 import './daily.css';
 
 const COUNTDOWN_UNITS = [
@@ -90,16 +90,21 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  * starts until she taps, so no clock runs the moment the app opens.
  */
 export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProps) {
+  const open = games.filter((game) => game.status !== 'napping').length;
+  const done = games.filter((game) => game.status === 'done').length;
   return (
     <>
       <FallingFruit />
       <Screen className="daily-screen daily-home">
-        <Panel tone="blue" centered className="daily-today">
-          <Heading level={1} size="lg">
-            Day {day}
-          </Heading>
-          <Text>{dayDateLabel(day)}</Text>
-          {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
+        <Panel tone="blue" className="daily-today">
+          <SpriteSlot kind={homeKindFor(done, open)} className="daily-today__blueberry" />
+          <div className="daily-today__text">
+            <Heading level={1} size="lg">
+              Day {day}
+            </Heading>
+            <Text>{dayDateLabel(day)}</Text>
+            {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
+          </div>
         </Panel>
         <ul className="daily-games" aria-label="Today's Games">
           {games.map((game) => (

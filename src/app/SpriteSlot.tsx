@@ -12,6 +12,14 @@ export type SpriteKind =
   | 'greeting'
   | 'napping'
   | 'watching'
+  | 'cheering'
+  | 'sad'
+  | 'alert'
+  | 'pouncing'
+  | 'doubtful'
+  | 'home-start'
+  | 'home-some'
+  | 'home-all'
   | 'reaction-low'
   | 'reaction-good'
   | 'reaction-great';
@@ -35,6 +43,16 @@ export const SLOT_SPRITES: Readonly<Record<SpriteKind, SlotSprite>> = {
   napping: { label: 'Blueberry, asleep', sprite: { pose: 'sleep-curled' }, scale: 6 },
   // Small, in the corner of the Sudoku screen: keeping her company while she solves.
   watching: { label: 'Blueberry, watching', sprite: { pose: 'sit', reaction: 'calm' }, scale: 2 },
+  // The same small size, for the other play screen headers: how the last move went.
+  cheering: { label: 'Blueberry, happy', sprite: { pose: 'sit', reaction: 'blissful' }, scale: 2 },
+  sad: { label: 'Blueberry, sad', sprite: { pose: 'sit', reaction: 'sad' }, scale: 2 },
+  alert: { label: 'Blueberry, wide-eyed', sprite: { pose: 'sit', reaction: 'wide-eyed' }, scale: 2 },
+  pouncing: { label: 'Blueberry, ready to pounce', sprite: { pose: 'sit', reaction: 'pounce' }, scale: 2 },
+  doubtful: { label: 'Blueberry, not convinced', sprite: { pose: 'sit', reaction: 'unimpressed' }, scale: 2 },
+  // Beside the day on the home screen, happier as more of today's Games are done.
+  'home-start': { label: 'Blueberry, ready for today', sprite: { pose: 'loaf', reaction: 'calm' }, scale: 3 },
+  'home-some': { label: 'Blueberry, pleased with your progress', sprite: { pose: 'sit', reaction: 'smug' }, scale: 3 },
+  'home-all': { label: 'Blueberry, delighted: all done today', sprite: { pose: 'sit', reaction: 'blissful' }, scale: 3 },
   // A flat, heavy-lidded look: not cross, just not dazzled.
   'reaction-low': { label: "Blueberry's Score Reaction: low", sprite: { pose: 'sit', reaction: 'unimpressed' }, scale: 5 },
   // Half-closed eyes and a small smile: quietly pleased.
@@ -42,6 +60,16 @@ export const SLOT_SPRITES: Readonly<Record<SpriteKind, SlotSprite>> = {
   // Sparkling eyes and an open mouth: amazed.
   'reaction-great': { label: "Blueberry's Score Reaction: great", sprite: { pose: 'sit', reaction: 'awe' }, scale: 5 },
 };
+
+/** The small slots that fit in a play screen header. */
+export const HEADER_KINDS = ['watching', 'cheering', 'sad', 'alert', 'pouncing', 'doubtful'] as const satisfies readonly SpriteKind[];
+export type HeaderKind = (typeof HEADER_KINDS)[number];
+
+/** The home screen slot for how many of today's open Games are done. */
+export function homeKindFor(done: number, open: number): SpriteKind {
+  if (open > 0 && done >= open) return 'home-all';
+  return done > 0 ? 'home-some' : 'home-start';
+}
 
 /** The Score Reaction slot for a results band. */
 export function reactionKindFor(band: ScoreBand): SpriteKind {

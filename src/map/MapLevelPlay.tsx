@@ -2,6 +2,7 @@
 // the middle, Confirm (or the reveal and Next) at the bottom. The Level in
 // progress is saved after every confirmed place so it resumes after a reload.
 import { useEffect, useMemo, useReducer, useRef } from 'react';
+import { SpriteSlot, type HeaderKind } from '../app/SpriteSlot';
 import { Badge, Button } from '../ui';
 import { milesLabel } from './geo';
 import { mapLevelResult, mapPlayReducer, restoreMapProgress, serializeMapProgress, startMapLevel, type MapPlayState } from './play';
@@ -67,9 +68,12 @@ export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressK
             {runningTotal(state)} pts
           </span>
         </div>
-        <h1 className="map-play__question" aria-live="polite">
-          {revealed ? placeLabel(place) : question}
-        </h1>
+        <div className="map-play__ask">
+          <SpriteSlot kind={mapBlueberryKind(state)} className="sprite-slot--header map-play__blueberry" />
+          <h1 className="map-play__question" aria-live="polite">
+            {revealed ? placeLabel(place) : question}
+          </h1>
+        </div>
       </header>
 
       <MapView
@@ -110,6 +114,18 @@ export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressK
       </footer>
     </main>
   );
+}
+
+/** A reveal this close or closer makes Blueberry happy; further off, he is sad. */
+export const HAPPY_POINTS = 50;
+
+/** Blueberry beside the question: ready to pounce once a pin is down, then happy or sad at the reveal. */
+export function mapBlueberryKind(state: MapPlayState): HeaderKind {
+  if (state.phase === 'revealed') {
+    const points = state.results[state.index]?.points ?? 0;
+    return points >= HAPPY_POINTS ? 'cheering' : 'sad';
+  }
+  return state.pin ? 'pouncing' : 'watching';
 }
 
 function runningTotal(state: MapPlayState): number {
