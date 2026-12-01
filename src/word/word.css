@@ -47,6 +47,11 @@
   padding-inline: var(--space-2);
 }
 
+.word-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+}
+
 .word-header .bb-badge {
   align-self: center;
 }
