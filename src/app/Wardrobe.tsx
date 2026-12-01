@@ -1,4 +1,5 @@
-// Blueberry and Lemon on the countdown screen. Tap either cat to change their outfit; the arrows
+// The cats on the countdown screen: Blueberry on top, with Lemon, Coconut and Fig in a row under
+// him. Tap any cat to change their outfit; the arrows
 // either side of Blueberry go through his faces. What they wore last is remembered on this phone;
 // that is only a nicety, so if storage is unavailable they simply start out with no outfit.
 import { useState } from 'react';
@@ -13,6 +14,8 @@ import {
   type ReactionName,
 } from '../sprites';
 import { Button, Text } from '../ui';
+import { CoconutCorner } from './CoconutCorner';
+import { FigCorner } from './FigCorner';
 import { BLUEBERRY_LOOKS, LEMON_LOOKS, loadWorn, next, outfitOf, saveWorn, type Worn } from './wardrobeStore';
 import './Wardrobe.css';
 
@@ -47,7 +50,9 @@ export function Wardrobe() {
   const update = (change: (current: Worn) => Worn) =>
     setWorn((current) => {
       const updated = change(current);
-      saveWorn(updated);
+      // Coconut and Fig save their own looks, so read those fresh instead of overwriting them.
+      const { coconut, fig } = loadWorn();
+      saveWorn({ ...updated, coconut, fig });
       return updated;
     });
 
@@ -88,6 +93,9 @@ export function Wardrobe() {
             </Text>
           </div>
         </section>
+      </div>
+      {/* The side characters: his sister Lemon, and the sisters Coconut and Fig. */}
+      <div className="wardrobe__others">
         <section className="wardrobe__cat" aria-label="Lemon">
           <button
             type="button"
@@ -95,14 +103,16 @@ export function Wardrobe() {
             aria-label="Change Lemon's outfit"
             onClick={() => update((w) => ({ ...w, lemon: next(LEMON_LOOKS, w.lemon, 1) }))}
           >
-            <LemonSprite name="sit" outfit={outfitOf<LemonOutfitName>(worn.lemon)} scale={4} />
+            <LemonSprite name="sit" outfit={outfitOf<LemonOutfitName>(worn.lemon)} scale={3} />
           </button>
-          <div aria-live="polite">
+          <div aria-live="polite" className="bb-visually-hidden">
             <Text size="sm" center>
               {OUTFIT_WORDS[worn.lemon]}
             </Text>
           </div>
         </section>
+        <CoconutCorner />
+        <FigCorner />
       </div>
       <Text size="sm" muted center>
         Tap a cat to change their outfit

@@ -46,8 +46,11 @@ describe('composing Fig', () => {
     for (let y = 8; y <= 14; y++) for (let x = 8; x <= 23; x++) expect(dressed[y * 32 + x]).toBe(plain[y * 32 + x]);
   });
 
-  test('her harness is blue and magenta', () => {
+  test('her harness is blue and magenta, with her blue cord running down to the floor and off to the side', () => {
     const pixels = composeFig({ pose: 'sit', outfit: 'harness' }).pixels;
+    // The cord reaches the bottom row and the right edge.
+    expect('US').toContain(pixels[31 * 32 + 31] ?? '');
+    expect(count(pixels.slice(26 * 32), 'US')).toBeGreaterThanOrEqual(8);
     expect(count(pixels, '7')).toBeGreaterThan(20);
     expect(count(pixels.slice(21 * 32), 'S')).toBeGreaterThan(5);
   });

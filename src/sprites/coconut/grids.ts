@@ -1,7 +1,7 @@
 import type { Grid } from '../compose';
 
 // Coconut's grids. The head and the toys are drawn by hand from her photos; the bodies are
-// Blueberry's body shapes (src/sprites/blueberry/bodies.ts) with her ginger patches added.
+// The head, the fat sitting body and the toys are hers; the loaf is Blueberry's with her ginger patches.
 // Edit them directly.
 
 /**
@@ -37,8 +37,8 @@ export const COCONUT_HEAD: Grid = [
 ];
 
 /**
- * Sitting, front-facing: Blueberry's striped sitting shape with ginger patches on her chest, a
- * haunch, a front leg and her tail.
+ * Sitting, front-facing. She is the fat one: the same height as the others, but her striped body
+ * is as wide as the canvas, with ginger on her chest and both haunches. Her tail is tucked behind.
  */
 export const COCONUT_SIT_BODY: Grid = [
   '................................', // 0
@@ -57,22 +57,21 @@ export const COCONUT_SIT_BODY: Grid = [
   '................................', // 13
   '................................', // 14
   '................................', // 15
-  '........KKKKKKKKKKKKKKKK........', // 16
-  '........KGGGGGGGGGGGGGGK........', // 17
-  '.......KGDDGGGgggggggDDGK...KK..', // 18
-  '.......KGGGDDDggoodddGGGK..KDDK.', // 19
-  '.......KDGGGGGddddoggGGDK..KDDK.', // 20
-  '......KggdDGGGgggggggDDGGK..KggK', // 21
-  '......KgggKGGGKGGKGGGKGGGK..KddK', // 22
-  '......KdggKDDDKGGKDDDKGGDK..KggK', // 23
-  '.....KGDGGKGGGKGGKGGgKggdgK.KddK', // 24
-  '.....KGGDGKDDDKGGKDDdKgdggKKGGK.', // 25
-  '....KGDGGDKgggKGGKGGgKdggdGKDDK.', // 26
-  '....KGGDGGKdddKGGKDDdKggdgKGGK..', // 27
-  '....KGGGDGKgggKGGKGGgKgdggKDK...', // 28
-  '....KDGGGGKGKGKKKKGKGKGGGGKK....', // 29
-  '.....KKKKKKKKKKKKKKKKKKKKKK.....', // 30
-  '................................', // 31
+  '................................', // 16
+  '.....KKKGGGGGGGGGGGGGGGGKKK.....', // 17
+  '...KKGGGDGGGGGGGGGGGGGGDGGGKK...', // 18
+  '..KGGGDGGGGGGGggggGGGGGGGDGGGK..', // 19
+  '..KGGDGGGGGGGGggggGGGGGGGGDGGK..', // 20
+  '..KGGDDGGGGGGGggggGGGGGGGDDGGK..', // 21
+  '.KGGGGKGGGKGGGGGGGGGKGGGKGGGGGK.', // 22
+  '.KDGGGKDDDKGGGGGGGGGKDDDKGGGDDK.', // 23
+  'KGDGGGKGGGKGGGGGGGGGKGGGKGGGGDGK', // 24
+  'KGGDGGKDDDKGGGGGGGGGKDDDKGGDGGGK', // 25
+  'KggDGGKGGGKGGGGGGGGGKGGGKGGDgggK', // 26
+  'KgggDGKDDDKGGGGGGGGGKDDDKGDggggK', // 27
+  'KGggGGKGGGKGGGGGGGGGKGGGKGGgggGK', // 28
+  '.KGGGGKGKGKKKKKKKKKKKGKGKGGGGGK.', // 29
+  '..KKKKKKKKKKKKKKKKKKKKKKKKKKKK..', // 30
 ];
 
 /**
@@ -138,4 +137,44 @@ export const COCONUT_TOY_ORANGE: Grid = [
   '.......KOKOZOZOZOZOZOZKOK.......', // 1
   '.......KZKZOZOZOZOZOZOKZK.......', // 2
   '.......KKK............KKK.......', // 3
+];
+
+/**
+ * Her teeth, bared round the toy. Drawn over the toy, at COCONUT_TOY_Y.
+ */
+export const COCONUT_TEETH: Grid = [
+  '..........KWKW....WKWK..........', // 0
+  '................................', // 1
+  '................................', // 2
+  '..........WKWK....KWKW..........', // 3
+];
+
+/**
+ * Growling eyes, the viewer's-left one: the lid slants down to the nose. At x 8, y 6 on the head.
+ */
+export const COCONUT_GROWL_LEFT: Grid = [
+  '.......', // 0
+  'KK.....', // 1
+  'KKKK...', // 2
+  'KWWKKK.', // 3
+  'KWWBBKK', // 4
+  'KEBBBEK', // 5
+  'KEBBWIK', // 6
+  '.IIIII.', // 7
+  '..DDD..', // 8
+];
+
+/**
+ * The other growling eye, at x 17, y 6 on the head.
+ */
+export const COCONUT_GROWL_RIGHT: Grid = [
+  '.......', // 0
+  '.....KK', // 1
+  '...KKKK', // 2
+  '.KKKWWK', // 3
+  'KKBBWWK', // 4
+  'KEBBBEK', // 5
+  'KIWBBEK', // 6
+  '.IIIII.', // 7
+  '..DDD..', // 8
 ];

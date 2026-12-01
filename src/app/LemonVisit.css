@@ -1,17 +1,17 @@
-/* Lemon's strip at the bottom of the home screen. */
+/* Lemon's spot in the cats' row on the home screen. */
 .lemon-visit {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-1);
-  /* The chase runs off the sides of the strip, not across the whole page. */
-  overflow: hidden;
-  padding-block: var(--space-2);
+  /* In front of the sisters while she is chased across the row. */
+  position: relative;
+  z-index: 2;
 }
 
+/* Her spot keeps its size while she is away, so the row does not jump. */
 .lemon-visit__stage {
   position: relative;
-  width: 100%;
+  width: 96px;
   height: 96px;
   display: flex;
   justify-content: center;
@@ -37,7 +37,7 @@
 
 /* Cuddling: curled up side by side, Lemon tucked a little into Blueberry. */
 .lemon-visit--cuddling .lemon-visit__lemon {
-  margin-left: -18px;
+  margin-left: -12px;
 }
 
 .lemon-visit__heart {

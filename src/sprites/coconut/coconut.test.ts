@@ -51,7 +51,35 @@ describe('composing Coconut', () => {
     expect(count(blueberry, 'god')).toBe(0);
   });
 
-  test('her toy goes in her mouth and her hat on her head, without touching her eyes', () => {
+  test('she is the fat one: no taller than Blueberry, but wider', () => {
+    const width = (pixels: readonly (string | null)[]) => {
+      const xs = pixels.flatMap((p, i) => (p === null || i < 21 * 32 ? [] : [i % 32]));
+      return Math.max(...xs) - Math.min(...xs) + 1;
+    };
+    const top = (pixels: readonly (string | null)[]) => Math.floor(pixels.findIndex((p) => p !== null) / 32);
+    const coconut = composeCoconut({ pose: 'sit' }).pixels;
+    const blueberry = composeBlueberry({ pose: 'sit' }).pixels;
+    expect(top(coconut)).toBe(top(blueberry));
+    expect(width(coconut)).toBe(32);
+    // His body below the head, without the tail, is 23 wide.
+    expect(width(blueberry.map((p, i) => (i % 32 >= 27 ? null : p)))).toBeLessThan(26);
+  });
+
+  test('with her toy she growls: slanted lids and teeth round the toy', () => {
+    const calm = composeCoconut({ pose: 'sit' }).pixels;
+    const growling = composeCoconut({ pose: 'sit', toy: 'red' }).pixels;
+    const row = (pixels: readonly (string | null)[], y: number) => pixels.slice(y * 32, (y + 1) * 32).join('');
+    // The lids come down over the top of each eye.
+    expect(row(growling, 8)).not.toBe(row(calm, 8));
+    expect(growling[8 * 32 + 11]).toBe('K');
+    expect(calm[8 * 32 + 11]).not.toBe('K');
+    // A row of bared teeth above and below the toy.
+    expect(row(growling, 16)).toContain('KWKW');
+    expect(row(growling, 19)).toContain('WKWK');
+    expect(coconutLabel({ toy: 'red' })).toBe('Coconut sitting, growling, carrying her red and white finger trap');
+  });
+
+  test('her toy goes in her mouth and her hat on her head', () => {
     const plain = composeCoconut({ pose: 'sit' }).pixels;
     const dressed = composeCoconut({ pose: 'sit', hat: true, toy: 'red' }).pixels;
     const row = (pixels: readonly (string | null)[], y: number) => pixels.slice(y * 32, (y + 1) * 32).join('');
@@ -60,14 +88,15 @@ describe('composing Coconut', () => {
     expect(row(dressed, 18)).toContain('WRWR');
     // The hat: pink on the top rows.
     expect(count(dressed.slice(0, 7 * 32), 'h')).toBeGreaterThan(20);
-    // Eyes (rows 8 to 14) are as they were.
-    for (let y = 8; y <= 14; y++) expect(row(dressed, y)).toBe(row(plain, y));
+    // The hat alone leaves her face as it was.
+    const hatOnly = composeCoconut({ pose: 'sit', hat: true }).pixels;
+    for (let y = 8; y <= 19; y++) expect(row(hatOnly, y)).toBe(row(plain, y));
     expect(row(composeCoconut({ pose: 'sit', toy: 'orange' }).pixels, 17)).toContain('OZOZ');
   });
 
   test('labels, and combinations that are not drawn', () => {
     expect(coconutLabel()).toBe('Coconut sitting, calm');
-    expect(coconutLabel({ hat: true, toy: 'orange' })).toBe('Coconut sitting, calm, in a pink cowboy hat, carrying her orange finger trap');
+    expect(coconutLabel({ hat: true, toy: 'orange' })).toBe('Coconut sitting, growling, in a pink cowboy hat, carrying her orange finger trap');
     expect(() => composeCoconut({ pose: 'loaf', hat: true })).toThrow();
   });
 });

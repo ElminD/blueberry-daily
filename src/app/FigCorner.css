@@ -30,6 +30,16 @@
   outline-offset: 2px;
 }
 
+/* The cord: one art pixel thick, braided in two blues, running on from her sprite's bottom-right corner. */
+.fig-corner__cord {
+  position: absolute;
+  left: 100%;
+  bottom: 0;
+  width: 30px;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, #3f4f9e 0 3px, #8fb6e6 3px 6px);
+}
+
 /* The butterfly, up by her right ear, with a generous area to tap. */
 .fig-corner__butterfly {
   position: absolute;

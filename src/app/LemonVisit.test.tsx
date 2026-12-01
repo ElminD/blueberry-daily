@@ -1,6 +1,6 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
-import { CHASE_MS, LemonVisit, lemonMoodFor } from './LemonVisit';
+import { AWAY_MS, CHASE_MS, LemonVisit, lemonMoodFor } from './LemonVisit';
 
 beforeEach(() => vi.useFakeTimers());
 afterEach(() => {
@@ -27,6 +27,12 @@ test('on a visit she loafs until tapped, then Blueberry chases her off', () => {
   });
   expect(screen.queryByRole('button')).toBeNull();
   expect(screen.getByRole('status').textContent).toBe("Blueberry chased Lemon off. She'll be back.");
+
+  // A few seconds later she is back in her spot.
+  act(() => {
+    vi.advanceTimersByTime(AWAY_MS);
+  });
+  expect(screen.getByRole('img', { name: 'Lemon, loafing' })).toBeTruthy();
 });
 
 test('on a cuddle day they sleep together and a tap gets a heart', () => {
