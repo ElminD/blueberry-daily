@@ -1,5 +1,4 @@
-// The standalone ?show route, until The Blueberry Show is wired into the home
-// screen (issue #88).
+// The standalone ?show test route (the Game is also on the home screen).
 //
 //   ?show        today's Level (day 1 before the Birthday, the last Level after the run)
 //   ?show=5      the Level for day 5
@@ -14,10 +13,7 @@ import { ShowLevelPlay } from './ShowLevelPlay';
 import { browserShowStorage, clearShowState } from './storage';
 import type { ShowLevel } from './types';
 
-/** True when the address asks for The Blueberry Show. */
-export function isShowRoute(search: string): boolean {
-  return new URLSearchParams(search).has('show');
-}
+export { isShowRoute } from './route';
 
 /** The day ?show asks for, or null for "today". */
 export function requestedShowDay(search: string): number | null {

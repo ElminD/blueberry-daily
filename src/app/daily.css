@@ -126,30 +126,68 @@
   gap: var(--space-3);
 }
 
-/* Home: one card per Game. */
+/* Home: the day on top, then one compact card per Game, so most of them fit on a phone screen. */
+.daily-home .bb-screen__column {
+  gap: var(--space-3);
+}
+
+.daily-today.bb-panel {
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+}
+
 .daily-games {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+/* The name and a short line across the top; where it stands on the left of the button below. */
 .daily-game.bb-panel {
-  gap: var(--space-3);
-  padding: var(--space-4);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'name name'
+    'detail detail'
+    'status action';
+  align-items: center;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
 }
 
-/* Name, then the badge on its own line, so both cards look alike whatever the name's length. */
-.daily-game__head {
+.daily-game__name {
+  grid-area: name;
+  line-height: 1.1;
+}
+
+.daily-game__detail {
+  grid-area: detail;
+  line-height: 1.2;
+}
+
+.daily-game__status {
+  grid-area: status;
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-2);
+  justify-content: flex-start;
+}
+
+.daily-game__action.bb-button {
+  grid-area: action;
+  padding-inline: var(--space-3);
+}
+
+.daily-game--napping.bb-panel {
+  grid-template-areas:
+    'name name'
+    'napping napping';
 }
 
 .daily-game__napping {
+  grid-area: napping;
   display: flex;
   align-items: center;
   gap: var(--space-3);
@@ -160,4 +198,10 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-2);
+}
+
+/* Five Game names in two columns: smaller type so each fits on one line. */
+.daily-tabs .bb-button {
+  padding-inline: var(--space-2);
+  font-size: var(--text-sm);
 }

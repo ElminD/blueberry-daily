@@ -22,7 +22,7 @@ import {
   type ShowResult,
   type ShowState,
 } from './play';
-import { browserShowStorage, loadShowState, saveShowState, type ShowStorage } from './storage';
+import { browserShowStorage, loadShowState, saveShowState, SHOW_STORAGE_KEY, type ShowStorage } from './storage';
 import { answerIndex, type ShowLevel } from './types';
 import {
   closingLine,
@@ -49,15 +49,27 @@ export interface ShowLevelPlayProps {
   onDone?: (result: ShowResult) => void;
   /** Text of the Done button. */
   doneLabel?: string;
+  /** The key the play in progress is saved under. Defaults to SHOW_STORAGE_KEY (one slot for any day). */
+  storageKey?: string;
+  /** Shows a Back button above the play (not on the results) that calls this. Every step is already saved. */
+  onBack?: () => void;
 }
 
-export function ShowLevelPlay({ level, storage, onFinished, onDone, doneLabel = WORDS.done }: ShowLevelPlayProps) {
+export function ShowLevelPlay({
+  level,
+  storage,
+  onFinished,
+  onDone,
+  doneLabel = WORDS.done,
+  storageKey = SHOW_STORAGE_KEY,
+  onBack,
+}: ShowLevelPlayProps) {
   const [store] = useState(() => (storage === undefined ? browserShowStorage() : storage));
-  const [state, setState] = useState<ShowState>(() => loadShowState(store, level) ?? startShow(level));
+  const [state, setState] = useState<ShowState>(() => loadShowState(store, level, storageKey) ?? startShow(level));
 
   useEffect(() => {
-    saveShowState(store, state);
-  }, [store, state]);
+    saveShowState(store, state, storageKey);
+  }, [store, state, storageKey]);
 
   // Plain sky behind the show, like a Level of the first Game (theme.css).
   useEffect(() => {
@@ -79,6 +91,13 @@ export function ShowLevelPlay({ level, storage, onFinished, onDone, doneLabel = 
 
   return (
     <main className="show" data-phase={state.phase}>
+      {onBack && state.phase !== 'finished' && (
+        <div className="show__back">
+          <Button variant="secondary" className="show__back-button" onClick={onBack}>
+            {WORDS.back}
+          </Button>
+        </div>
+      )}
       <div className="show__column" key={`${state.phase}:${state.current ?? ''}`}>
         <Phase level={level} state={state} dispatch={dispatch} onDone={onDone} doneLabel={doneLabel} />
       </div>
@@ -311,7 +330,33 @@ function Wager({ level, state, onWager }: { level: ShowLevel; state: ShowState; 
   );
 }
 
-function Results({ level, result, onDone, doneLabel }: { level: ShowLevel; result: ShowResult; onDone?: (result: ShowResult) => void; doneLabel: string }) {
+/**
+ * The results of a finished Level on their own, for showing a saved result again.
+ * `footer` goes under the summary (the daily app's Reward Photo and buttons).
+ */
+export function ShowResults({ level, result, footer }: { level: ShowLevel; result: ShowResult; footer?: ReactNode }) {
+  return (
+    <main className="show" data-phase="finished">
+      <div className="show__column">
+        <Results level={level} result={result} footer={footer} doneLabel={WORDS.done} />
+      </div>
+    </main>
+  );
+}
+
+function Results({
+  level,
+  result,
+  onDone,
+  doneLabel,
+  footer,
+}: {
+  level: ShowLevel;
+  result: ShowResult;
+  onDone?: (result: ShowResult) => void;
+  doneLabel: string;
+  footer?: ReactNode;
+}) {
   const line = closingLine(result.band, level.day);
   const finalLine = result.final.correct
     ? `Final clue: right! +${pointsLabel(result.final.wager)}`
@@ -352,6 +397,7 @@ function Results({ level, result, onDone, doneLabel }: { level: ShowLevel; resul
           {doneLabel}
         </Button>
       ) : null}
+      {footer}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 // Display words for the daily flow, kept together so they are easy to change.
 import { dateForDay } from '../daily/calendar';
-import type { DayResult, MapDayResult, SudokuResult, WordDayResult } from '../daily/progress';
+import type { DayResult, MapDayResult, ShowDayResult, SudokuResult, WordDayResult } from '../daily/progress';
 import { DIFFICULTY_NAMES, type Difficulty } from '../sudoku/difficulty';
 import { formatDuration } from '../sudoku/play';
 
@@ -30,6 +30,11 @@ export function mapScoreLabel(result: Pick<MapDayResult, 'total' | 'max'>): stri
   return `${result.total} of ${result.max}`;
 }
 
+/** "1,400 points" for a saved Blueberry Show result. */
+export function showScoreLabel(result: Pick<ShowDayResult, 'score'>): string {
+  return `${result.score.toLocaleString('en-US')} points`;
+}
+
 /** "Easy 9x9 Sudoku" */
 export function sudokuDetail(difficulty: Difficulty): string {
   return `${DIFFICULTY_NAMES[difficulty]} 9x9 Sudoku`;
@@ -42,9 +47,11 @@ export const WORDS = {
   sudoku: 'Sudoku',
   word: "Blueberry's Word",
   map: "Where's Blueberry?",
+  show: 'The Blueberry Show',
   promptsLine: '7 Prompts, 30 seconds each',
   wordLine: 'Find the word in 6 guesses',
   mapLine: '5 places on the world map',
+  showLine: 'Nine clues and a final wager',
   play: 'Play',
   continue: 'Continue',
   seeResults: 'See results',

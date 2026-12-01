@@ -77,6 +77,8 @@ html {
   text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
   background: var(--bb-page-bg);
+  /* An installed app: no double-tap zoom anywhere (the viewport meta also turns off pinch zoom). */
+  touch-action: manipulation;
 }
 
 body {

@@ -7,6 +7,7 @@ import { countdownTo, dayNumberFor, type Countdown } from './calendar';
 import {
   daysWithACompletion,
   mapResultFor,
+  showResultFor,
   resultFor,
   sudokuInProgressFor,
   sudokuResultFor,
@@ -14,6 +15,7 @@ import {
   type DayResult,
   type MapDayResult,
   type Progress,
+  type ShowDayResult,
   type SudokuResult,
   type WordDayResult,
 } from './progress';
@@ -47,7 +49,7 @@ export type SudokuToday = GameToday<SudokuLevel, SudokuResult, SudokuPlayState>;
 
 /**
  * A Game whose Levels load only when played and which keeps its own part-played
- * saves (Blueberry's Word, Where's Blueberry?). The app says which days have a
+ * saves (Blueberry's Word, Where's Blueberry?, The Blueberry Show). The app says which days have a
  * Level and which have a save; completions come from the progress record.
  */
 export interface DaySource {
@@ -90,6 +92,8 @@ export interface HomeToday {
   wordReplayable: ReplayableSavedDay<WordDayResult>[];
   map: SavedGameToday<MapDayResult>;
   mapReplayable: ReplayableSavedDay<MapDayResult>[];
+  show: SavedGameToday<ShowDayResult>;
+  showReplayable: ReplayableSavedDay<ShowDayResult>[];
 }
 
 /** The Birthday Greeting is due; `then` is what shows once she dismisses it. */
@@ -110,6 +114,8 @@ export interface TodayInput {
   word?: DaySource;
   /** Where's Blueberry? days and saves. None if left out. */
   map?: DaySource;
+  /** The Blueberry Show days and saves. None if left out. */
+  show?: DaySource;
   progress: Progress;
 }
 
@@ -140,7 +146,7 @@ export function sudokuResumeFor(progress: Progress, level: SudokuLevel): SudokuP
   return saved && saved.givens === level.givens.replace(/\./g, '0') ? saved : null;
 }
 
-export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_DAYS, map = NO_DAYS, progress }: TodayInput): Today {
+export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_DAYS, map = NO_DAYS, show = NO_DAYS, progress }: TodayInput): Today {
   const day = dayNumberFor(now);
   if (day < 1) return { kind: 'countdown', countdown: countdownTo(now) };
 
@@ -176,19 +182,21 @@ export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_
     wordReplayable: savedGameEarlier(word, day, (d) => wordResultFor(progress, d)),
     map: savedGameToday(map, day, mapResultFor(progress, day)),
     mapReplayable: savedGameEarlier(map, day, (d) => mapResultFor(progress, d)),
+    show: savedGameToday(show, day, showResultFor(progress, day)),
+    showReplayable: savedGameEarlier(show, day, (d) => showResultFor(progress, d)),
   };
   return progress.greetingSeen ? home : { kind: 'greeting', day, then: home };
 }
 
 /** True when no Game has a Daily Level today: the whole home is the Napping Screen. */
 export function allNapping(home: HomeToday): boolean {
-  return [home.rareAnswers, home.sudoku, home.word, home.map].every((game) => game.kind === 'napping');
+  return [home.rareAnswers, home.sudoku, home.word, home.map, home.show].every((game) => game.kind === 'napping');
 }
 
 /**
  * Consecutive days with at least one Game's Daily Level completed, ending today,
  * or ending yesterday if today has none yet (so the streak is still alive until
- * today ends). 0 if neither.
+ * today ends). 0 if none.
  */
 export function currentStreak(progress: Progress, todayDay: number): number {
   const done = new Set(daysWithACompletion(progress));

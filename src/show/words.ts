@@ -89,6 +89,7 @@ export const WORDS = {
   toFinal: 'On to the final clue',
   seeResults: 'See my results',
   done: 'Done',
+  back: 'Back',
   score: 'Score',
   wagerTitle: 'Final clue',
   yourWager: 'Your wager',

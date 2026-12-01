@@ -33,6 +33,9 @@ describe('emptyProgress', () => {
       greetingSeen: false,
       rareAnswers: { results: {}, inProgress: null },
       sudoku: { results: {}, inProgress: {} },
+      word: { results: {} },
+      map: { results: {} },
+      show: { results: {} },
     });
   });
 });

@@ -7,13 +7,14 @@
 // missing, the version 1 record is read and carried over. The old key is never
 // written or deleted, so an older build of the app still finds its record.
 //
-// Blueberry's Word and Where's Blueberry? joined later in version 2: a record
+// Blueberry's Word, Where's Blueberry? and The Blueberry Show joined later in version 2: a record
 // without their sections loads with them empty. Their part-played Levels are
 // kept by each Game under its own per-day key (see src/app/gameSaves.ts); only
 // completions live here.
 import { selectResults, type PlayState, type PromptOutcome } from '../game/play';
 import type { ScoreBand } from '../game/score';
 import type { MapPlaceResult } from '../map/types';
+import type { ShowResult } from '../show/play';
 import type { Difficulty } from '../sudoku/difficulty';
 import { isSudokuPlayState, type SudokuPlayState } from '../sudoku/play';
 import type { WordResult } from '../word/rules';
@@ -93,6 +94,9 @@ export interface MapDayResult {
   completedAt: string;
 }
 
+/** Her Blueberry Show result for one day: the first finished play, as the Game reports it, plus when. */
+export type ShowDayResult = ShowResult & { completedAt: string };
+
 /** A Game whose part-played Levels are saved elsewhere: only its first completions, by day. */
 export interface ResultsOnly<R> {
   results: Record<string, R>;
@@ -105,6 +109,7 @@ export interface Progress {
   sudoku: SudokuProgress;
   word: ResultsOnly<WordDayResult>;
   map: ResultsOnly<MapDayResult>;
+  show: ResultsOnly<ShowDayResult>;
 }
 
 export function emptyProgress(): Progress {
@@ -115,6 +120,7 @@ export function emptyProgress(): Progress {
     sudoku: { results: {}, inProgress: {} },
     word: { results: {} },
     map: { results: {} },
+    show: { results: {} },
   };
 }
 
@@ -264,6 +270,17 @@ export function mapResultFor(progress: Progress, day: number): MapDayResult | nu
   return entryFor(progress.map.results, day);
 }
 
+/** Records a finished Blueberry Show. The first finish of a day is her score; a replay never changes it. */
+export function recordShowCompletion(progress: Progress, day: number, result: ShowResult, completedAt: Date): Progress {
+  const results = withFirst(progress.show.results, day, { ...result, completedAt: completedAt.toISOString() });
+  return results ? { ...progress, show: { results } } : progress;
+}
+
+/** Her saved Blueberry Show score for a day, or null if she has not finished it. */
+export function showResultFor(progress: Progress, day: number): ShowDayResult | null {
+  return entryFor(progress.show.results, day);
+}
+
 // --- All Games ---
 
 function sortedDays(record: Record<string, unknown>): number[] {
@@ -279,6 +296,7 @@ export function daysWithACompletion(progress: Progress): number[] {
     ...sortedDays(progress.sudoku.results),
     ...sortedDays(progress.word.results),
     ...sortedDays(progress.map.results),
+    ...sortedDays(progress.show.results),
   ]);
   return [...days].sort((a, b) => a - b);
 }
@@ -366,6 +384,25 @@ function isMapDayResult(value: unknown): value is MapDayResult {
   );
 }
 
+function isShowDayResult(value: unknown): value is ShowDayResult {
+  return (
+    isRecord(value) &&
+    typeof value.day === 'number' &&
+    typeof value.score === 'number' &&
+    typeof value.boardScore === 'number' &&
+    typeof value.boardMax === 'number' &&
+    typeof value.maxPossible === 'number' &&
+    BANDS.includes(value.band) &&
+    typeof value.correctCount === 'number' &&
+    Array.isArray(value.clues) &&
+    value.clues.every((clue) => isRecord(clue) && typeof clue.column === 'number' && typeof clue.row === 'number' && typeof clue.correct === 'boolean') &&
+    isRecord(value.final) &&
+    typeof value.final.wager === 'number' &&
+    typeof value.final.correct === 'boolean' &&
+    typeof value.completedAt === 'string'
+  );
+}
+
 /** A results-only section. Missing (a version 2 record from before the Game existed) reads as empty. */
 function readResultsOnly<R>(value: unknown, check: (entry: unknown) => entry is R): ResultsOnly<R> {
   return { results: byDay(isRecord(value) ? value.results : undefined, check) };
@@ -418,6 +455,7 @@ export function loadProgress(storage: StorageLike | null | undefined): Progress 
         sudoku: { results: byDay(sudoku.results, isSudokuResult), inProgress: byDay(sudoku.inProgress, isSudokuPlayState) },
         word: readResultsOnly(current.word, isWordDayResult),
         map: readResultsOnly(current.map, isMapDayResult),
+        show: readResultsOnly(current.show, isShowDayResult),
       };
     }
     const legacy = readJson(storage, LEGACY_PROGRESS_STORAGE_KEY);

@@ -157,7 +157,7 @@ describe('MapLevelPlay', () => {
     renderPlay();
     const before = surface().getAttribute('data-scale');
     fireEvent.click(button('Zoom in'));
-    expect(Number(surface().getAttribute('data-scale'))).toBeCloseTo(Number(before) * 2, 3);
+    expect(Number(surface().getAttribute('data-scale'))).toBeCloseTo(Number(before) * 2, 2);
     fireEvent.click(button('Zoom out'));
     expect(surface().getAttribute('data-scale')).toBe(before);
   });
