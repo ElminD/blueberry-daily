@@ -1,8 +1,10 @@
 // The 3D globe for "Where's Blueberry?": NASA's December Blue Marble satellite image on a sphere,
-// with faint country borders and no labels, so it never gives an answer away. Drag to spin, pinch,
-// double-tap, scroll or use +/- to zoom, tap to drop the paw-print pin. The pin, the blueberry and
-// the line between them are the same pixel-art markers as the flat map, drawn over the globe.
-// Fully offline: the image is bundled. Without WebGL it calls onUnsupported and the flat map is used.
+// with faint country borders on a see-through layer just above it and no labels, so it never gives
+// an answer away. Drag to spin, pinch, double-tap, scroll or use +/- to zoom, tap to drop the
+// paw-print pin. The pin, the blueberry and the line between them are the same pixel-art markers
+// as the flat map, drawn over the globe. Fully offline: the images are bundled (8192 wide where the
+// phone's graphics chip can take it, 4096 otherwise). Without WebGL it calls onUnsupported and the
+// flat map is used.
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import {
   BackSide,
@@ -12,8 +14,10 @@ import {
   SRGBColorSpace,
   Scene,
   SphereGeometry,
+  Texture,
   WebGLRenderer,
 } from 'three';
+import earthSharpImageUrl from './data/blue-marble-december-8k.jpg';
 import earthImageUrl from './data/blue-marble-december.jpg';
 import { BORDER_PATH } from './data/world-map';
 import type { LonLat } from './geo';
@@ -39,8 +43,11 @@ import './Globe.css';
 const FIT_ANIMATION_MS = 700;
 /** Used until the element has been measured (and in tests, where nothing has a size). */
 const FALLBACK_SIZE: Size = { width: 360, height: 480 };
-const TEXTURE_WIDTH = 4096;
-const TEXTURE_HEIGHT = 2048;
+/** The border layer's size. A canvas, so it stays inside the iPhone canvas limit (about 16.7 million pixels). */
+const BORDERS_WIDTH = 4096;
+const BORDERS_HEIGHT = 2048;
+/** The sharp satellite image is this wide; phones whose graphics chip cannot take it get the 4096 one. */
+const SHARP_IMAGE_WIDTH = 8192;
 
 /** True when this browser can draw the globe. Checked once; jsdom and very old phones say no. */
 let webglSupport: boolean | null = null;
@@ -56,18 +63,16 @@ export function canUseWebGL(): boolean {
   return webglSupport;
 }
 
-/** The satellite image with the country borders drawn on top, faint, as the globe's texture. */
-function earthTexture(image: HTMLImageElement): HTMLCanvasElement {
+/** The country borders, faint white on a see-through sheet, wrapped just above the satellite image. */
+function bordersCanvas(): HTMLCanvasElement {
   const canvas = document.createElement('canvas');
-  canvas.width = TEXTURE_WIDTH;
-  canvas.height = TEXTURE_HEIGHT;
+  canvas.width = BORDERS_WIDTH;
+  canvas.height = BORDERS_HEIGHT;
   const context = canvas.getContext('2d')!;
-  context.drawImage(image, 0, 0, TEXTURE_WIDTH, TEXTURE_HEIGHT);
   // Border paths are in tenths of a degree, x = (lon + 180) * 10, y = (90 - lat) * 10.
   const borders = new Path2D(BORDER_PATH);
-  context.save();
-  context.scale(TEXTURE_WIDTH / 3600, TEXTURE_HEIGHT / 1800);
-  context.strokeStyle = 'rgba(255, 255, 255, 0.45)';
+  context.scale(BORDERS_WIDTH / 3600, BORDERS_HEIGHT / 1800);
+  context.strokeStyle = 'rgba(255, 255, 255, 0.5)';
   context.lineWidth = 2;
   context.lineJoin = 'round';
   // A few shapes run past the date line, so draw once more shifted a full turn west.
@@ -77,7 +82,6 @@ function earthTexture(image: HTMLImageElement): HTMLCanvasElement {
     context.stroke(borders);
     context.restore();
   }
-  context.restore();
   return canvas;
 }
 
@@ -92,6 +96,8 @@ export function Globe({ pin, answer = null, onTap, fitTo, fitKey, label, onUnsup
   const [view, setView] = useState<GlobeView>(() => startGlobeView(FALLBACK_SIZE));
   const measured = useRef(false);
   const [loaded, setLoaded] = useState(false);
+  /** Width of the satellite image in use (8192 sharp, 4096 otherwise), for checking from outside. */
+  const [imageWidth, setImageWidth] = useState(0);
   const sizeRef = useRef(size);
   sizeRef.current = size;
   const viewRef = useRef(view);
@@ -142,37 +148,59 @@ export function Globe({ pin, answer = null, onTap, fitTo, fitKey, label, onUnsup
     // A deep ocean blue until the image arrives.
     const material = new MeshBasicMaterial({ color: '#1c3f73' });
     scene.add(new Mesh(geometry, material));
+    // The borders float a hair above the surface, so the satellite image itself is never redrawn.
+    const bordersGeometry = new SphereGeometry(1.0008, 128, 64);
+    const bordersTexture = new CanvasTexture(bordersCanvas());
+    bordersTexture.colorSpace = SRGBColorSpace;
+    bordersTexture.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    const bordersMaterial = new MeshBasicMaterial({ map: bordersTexture, transparent: true, depthWrite: false });
+    const bordersMesh = new Mesh(bordersGeometry, bordersMaterial);
+    bordersMesh.visible = false;
+    scene.add(bordersMesh);
     // A thin glow of atmosphere round the edge.
     const haloGeometry = new SphereGeometry(1.035, 64, 48);
     const haloMaterial = new MeshBasicMaterial({ color: '#9fd0ff', transparent: true, opacity: 0.22, side: BackSide });
     scene.add(new Mesh(haloGeometry, haloMaterial));
     gl.current = { renderer, scene };
 
-    let texture: CanvasTexture | null = null;
+    let texture: Texture | null = null;
     let cancelled = false;
     const image = new Image();
     image.decoding = 'async';
+    const sharp = renderer.capabilities.maxTextureSize >= SHARP_IMAGE_WIDTH;
+    image.onerror = () => {
+      // The sharp image did not load or decode: fall back to the smaller one, once.
+      if (cancelled || image.src.endsWith(earthImageUrl)) return;
+      image.src = earthImageUrl;
+    };
     image.onload = () => {
       if (cancelled) return;
-      texture = new CanvasTexture(earthTexture(image));
+      texture = new Texture(image);
+      texture.needsUpdate = true;
       texture.colorSpace = SRGBColorSpace;
       texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
       material.map = texture;
       material.color.set('#ffffff');
       material.needsUpdate = true;
+      bordersMesh.visible = true;
+      setImageWidth(image.naturalWidth);
       setLoaded(true);
       draw();
     };
-    image.src = earthImageUrl;
+    image.src = sharp ? earthSharpImageUrl : earthImageUrl;
     draw();
 
     return () => {
       cancelled = true;
       image.onload = null;
+      image.onerror = null;
       gl.current = null;
       texture?.dispose();
       geometry.dispose();
       material.dispose();
+      bordersGeometry.dispose();
+      bordersTexture.dispose();
+      bordersMaterial.dispose();
       haloGeometry.dispose();
       haloMaterial.dispose();
       renderer.dispose();
@@ -313,6 +341,7 @@ export function Globe({ pin, answer = null, onTap, fitTo, fitKey, label, onUnsup
         aria-label={label}
         aria-busy={!loaded}
         data-distance={view.distance.toFixed(3)}
+        data-image-width={imageWidth}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
