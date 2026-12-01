@@ -10,6 +10,7 @@ test.each([
   ['countdown', 'Blueberry, waiting'],
   ['greeting', 'Blueberry in his tie, looking happy'],
   ['napping', 'Blueberry, asleep'],
+  ['watching', 'Blueberry, watching'],
   ['reaction-low', "Blueberry's Score Reaction: low"],
   ['reaction-good', "Blueberry's Score Reaction: good"],
   ['reaction-great', "Blueberry's Score Reaction: great"],
@@ -24,8 +25,8 @@ test.each([
   expect(container.querySelector('[data-kind]')?.getAttribute('data-kind')).toBe(kind);
 });
 
-test('every slot is drawn at a whole-number scale, 160 to 192 CSS pixels wide', () => {
-  for (const kind of KINDS) {
+test('every big slot is drawn at a whole-number scale, 160 to 192 CSS pixels wide', () => {
+  for (const kind of KINDS.filter((k) => k !== 'watching')) {
     render(<SpriteSlot kind={kind} />);
     const width = Number(screen.getByRole('img').getAttribute('width'));
     expect(Number.isInteger(SLOT_SPRITES[kind].scale)).toBe(true);
@@ -39,5 +40,6 @@ test('each score band has its own reaction', () => {
   expect(SLOT_SPRITES[reactionKindFor('great')].sprite.reaction).toBe('awe');
   expect(SLOT_SPRITES[reactionKindFor('good')].sprite.reaction).toBe('smug');
   expect(SLOT_SPRITES[reactionKindFor('low')].sprite.reaction).toBe('unimpressed');
+  expect(SLOT_SPRITES.watching.scale).toBe(2);
   expect(SLOT_SPRITES.greeting.sprite).toEqual({ pose: 'sit', reaction: 'blissful', outfit: 'tie' });
 });

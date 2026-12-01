@@ -7,13 +7,20 @@ import { backdropFor } from '../sprites/backdrop';
 import { cx } from '../ui/cx';
 import './SpriteSlot.css';
 
-export type SpriteKind = 'countdown' | 'greeting' | 'napping' | 'reaction-low' | 'reaction-good' | 'reaction-great';
+export type SpriteKind =
+  | 'countdown'
+  | 'greeting'
+  | 'napping'
+  | 'watching'
+  | 'reaction-low'
+  | 'reaction-good'
+  | 'reaction-great';
 
 interface SlotSprite {
   /** What the slot shows, read aloud by VoiceOver. */
   readonly label: string;
   readonly sprite: BlueberryOptions;
-  /** Whole-number zoom: 5 draws the 32-pixel sprite 160 CSS pixels wide, 6 draws it 192. */
+  /** Whole-number zoom: 5 draws the 32-pixel sprite 160 CSS pixels wide, 6 draws it 192, 2 draws it 64. */
   readonly scale: number;
 }
 
@@ -26,6 +33,8 @@ export const SLOT_SPRITES: Readonly<Record<SpriteKind, SlotSprite>> = {
     scale: 5,
   },
   napping: { label: 'Blueberry, asleep', sprite: { pose: 'sleep-curled' }, scale: 6 },
+  // Small, in the corner of the Sudoku screen: keeping her company while she solves.
+  watching: { label: 'Blueberry, watching', sprite: { pose: 'sit', reaction: 'calm' }, scale: 2 },
   // A flat, heavy-lidded look: not cross, just not dazzled.
   'reaction-low': { label: "Blueberry's Score Reaction: low", sprite: { pose: 'sit', reaction: 'unimpressed' }, scale: 5 },
   // Half-closed eyes and a small smile: quietly pleased.

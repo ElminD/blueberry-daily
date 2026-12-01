@@ -12,7 +12,7 @@ test('the Sprites section shows every drawn Blueberry combination, the slots and
     (sum, pose) => sum + Math.max(1, reactionsFor(pose).length) * (1 + outfitsFor(pose).length),
     0,
   );
-  const slots = 6 + 2; // every slot on the page, then two in a cream panel
+  const slots = 7 + 2; // every slot on the page, then two in a cream panel
   const fruit = 4 * 3; // on the page, in a cream panel and in a blue panel
   expect(images).toHaveLength(combinations + slots + fruit);
   expect(within(section).getByRole('img', { name: 'Blueberry sitting, blissful, wearing a navy tie' })).toBeTruthy();
