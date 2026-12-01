@@ -46,6 +46,29 @@ const mouth = (grid: Grid): Layer => at(MOUTH_X, MOUTH_Y, grid);
 
 const blush = (): Layer[] => [at(8, 15, ['CC']), at(22, 15, ['CC'])];
 
+/** True for the two eye layers of a reaction, which a blink swaps for CLOSED_EYES. */
+export const isEyeLayer = (layer: Layer): boolean =>
+  layer.y === EYE_Y && (layer.x === LEFT_EYE_X || layer.x === RIGHT_EYE_X);
+
+/**
+ * Eyes shut for a blink: a relaxed lash line curving down across the middle of the eye. Drawn
+ * in place of a reaction's eye layers, so the head's own fur shows above and below it.
+ */
+export const CLOSED_EYES: readonly Layer[] = eyes([
+  '.......',
+  '.......',
+  '.......',
+  '.......',
+  'K.....K',
+  '.KKKKK.',
+  '.......',
+  '.......',
+  '.......',
+]);
+
+/** Faces whose eyes are already shut, so they do not blink. */
+export const EYES_SHUT: ReadonlySet<string> = new Set(['blissful']);
+
 export const REACTION_NAMES = [
   'calm',
   'wide-eyed',

@@ -18,20 +18,3 @@
   fill: var(--sprite-backdrop);
   pointer-events: none;
 }
-
-/* The countdown sprite bobs up by one art pixel and back, slowly, while she waits. */
-@media (prefers-reduced-motion: no-preference) {
-  .sprite-slot--countdown .sprite-slot__sprite {
-    animation: sprite-slot-bob 2.4s steps(1, end) infinite;
-  }
-}
-
-@keyframes sprite-slot-bob {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(calc(var(--px) * -1.5));
-  }
-}

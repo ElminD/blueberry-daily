@@ -1,5 +1,7 @@
 export { Sprite, type SpriteProps } from './Sprite';
 export { PixelImage, type PixelImageProps } from './PixelImage';
+export { LemonSprite, type LemonSpriteProps } from './LemonSprite';
+export { FRAME_NAMES, animatedRuns, type FrameName, type SpriteFrame, type SpriteMood, type SpriteMotion } from './motion';
 export { Fruit, type FruitProps } from './fruit/Fruit';
 export { FRUIT_NAMES, composeFruit, fruitLabel, type FruitName } from './fruit';
 export { composeLayers, toRgba, toRuns, type ComposedSprite, type Grid, type Layer, type RgbaImage } from './compose';
@@ -12,6 +14,7 @@ export {
   allVariations,
   blueberryLabel,
   blueberryLayers,
+  blueberryMotion,
   composeBlueberry,
   outfitsFor,
   reactionsFor,
@@ -26,6 +29,7 @@ export {
   LEMON_REACTION_NAMES,
   allLemonVariations,
   composeLemon,
+  lemonMotion,
   lemonLabel,
   lemonLayers,
   lemonOutfitsFor,

@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import {
   blueberryLabel,
+  blueberryMotion,
   composeBlueberry,
   type OutfitName,
   type PoseName,
@@ -20,12 +21,14 @@ export interface SpriteProps {
   className?: string;
 }
 
-/** Draws a Blueberry Sprite as crisp inline SVG with a readable label. */
+/** Draws a Blueberry Sprite as crisp inline SVG with a readable label, gently animated (see ./motion.ts). */
 export function Sprite({ name = 'sit', reaction, outfit, scale = 4, label, className }: SpriteProps) {
   const sprite = useMemo(() => composeBlueberry({ pose: name, reaction, outfit }), [name, reaction, outfit]);
+  const motion = useMemo(() => blueberryMotion({ pose: name, reaction, outfit }), [name, reaction, outfit]);
   return (
     <PixelImage
       sprite={sprite}
+      motion={motion}
       scale={scale}
       label={label ?? blueberryLabel({ pose: name, reaction, outfit })}
       className={className}

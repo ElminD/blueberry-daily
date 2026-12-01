@@ -1,0 +1,281 @@
+/*
+ * Idle animations for the cat sprites (see src/sprites/motion.ts and PixelImage).
+ *
+ * Everything moves in whole art pixels with step-end timing, so the art stays crisp: frame
+ * groups switch on and off, and the body moves by 1 or 2 SVG user units (one art pixel each).
+ * Cycle lengths differ (9s, 11s, 13s) and every sprite starts at a random point in them
+ * (--sprite-seed), so the blinks, ear twitches and tail flicks never fall into a pattern.
+ *
+ * Nothing moves when the phone asks for reduced motion. While a Level is being played
+ * (body.bb-page--calm) the cats only blink.
+ */
+
+.pixel-sprite {
+  /* A hop lifts the ear tips above the top row. */
+  overflow: visible;
+}
+
+.pixel-sprite__on {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Blink: once, then later a quick double blink. */
+  .pixel-sprite__on[data-frame='blink'] {
+    animation: pixel-blink-on 9s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -9s);
+  }
+
+  .pixel-sprite__off[data-frame='blink'] {
+    animation: pixel-blink-off 9s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -9s);
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite__on[data-frame='ear'] {
+    animation: pixel-ear-on 13s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -13s);
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite__off[data-frame='ear'] {
+    animation: pixel-ear-off 13s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -13s);
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite__on[data-frame='tail'] {
+    animation: pixel-tail-on 11s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -11s);
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite__off[data-frame='tail'] {
+    animation: pixel-tail-off 11s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -11s);
+  }
+
+  /* Two z's float up in turn above a sleeping cat. */
+  body:not(.bb-page--calm) .pixel-sprite__on[data-frame='z1'] {
+    animation: pixel-z1-on 5s step-end infinite;
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite__on[data-frame='z2'] {
+    animation: pixel-z2-on 5s step-end infinite;
+  }
+
+  /* Breathing: the body settles one art pixel and back, slower when asleep. */
+  body:not(.bb-page--calm) .pixel-sprite[data-mood='awake'] .pixel-sprite__breath,
+  body:not(.bb-page--calm) .pixel-sprite[data-mood='happy'] .pixel-sprite__breath {
+    animation: pixel-breath 4.4s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -4.4s);
+  }
+
+  body:not(.bb-page--calm) .pixel-sprite[data-mood='asleep'] .pixel-sprite__breath {
+    animation: pixel-breath 6s step-end infinite;
+  }
+
+  /* A happy face (awe, blissful) gives a little hop now and then. */
+  body:not(.bb-page--calm) .pixel-sprite[data-mood='happy'] .pixel-sprite__hop {
+    animation: pixel-hop 7s step-end infinite;
+    animation-delay: calc(var(--sprite-seed, 0) * -7s);
+  }
+
+  /* One hop when the sprite changes: a new face, a new outfit, a tap on the countdown. */
+  body:not(.bb-page--calm) .pixel-sprite--pop .pixel-sprite__pop {
+    animation: pixel-pop 360ms step-end;
+  }
+}
+
+@keyframes pixel-blink-on {
+  0% {
+    opacity: 0;
+  }
+  31% {
+    opacity: 1;
+  }
+  32.6% {
+    opacity: 0;
+  }
+  86% {
+    opacity: 1;
+  }
+  87.6% {
+    opacity: 0;
+  }
+  89.4% {
+    opacity: 1;
+  }
+  91%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixel-blink-off {
+  0% {
+    opacity: 1;
+  }
+  31% {
+    opacity: 0;
+  }
+  32.6% {
+    opacity: 1;
+  }
+  86% {
+    opacity: 0;
+  }
+  87.6% {
+    opacity: 1;
+  }
+  89.4% {
+    opacity: 0;
+  }
+  91%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes pixel-ear-on {
+  0% {
+    opacity: 0;
+  }
+  62% {
+    opacity: 1;
+  }
+  64.5% {
+    opacity: 0;
+  }
+  66% {
+    opacity: 1;
+  }
+  67.5%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixel-ear-off {
+  0% {
+    opacity: 1;
+  }
+  62% {
+    opacity: 0;
+  }
+  64.5% {
+    opacity: 1;
+  }
+  66% {
+    opacity: 0;
+  }
+  67.5%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes pixel-tail-on {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  23% {
+    opacity: 0;
+  }
+  26% {
+    opacity: 1;
+  }
+  29%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixel-tail-off {
+  0% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 0;
+  }
+  23% {
+    opacity: 1;
+  }
+  26% {
+    opacity: 0;
+  }
+  29%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes pixel-z1-on {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  60%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixel-z2-on {
+  0% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  90%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pixel-breath {
+  0% {
+    transform: none;
+  }
+  55%,
+  100% {
+    transform: translateY(1px);
+  }
+}
+
+@keyframes pixel-hop {
+  0% {
+    transform: none;
+  }
+  80% {
+    transform: translateY(-1px);
+  }
+  81.5% {
+    transform: translateY(-2px);
+  }
+  83% {
+    transform: translateY(-1px);
+  }
+  84.5%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes pixel-pop {
+  0% {
+    transform: translateY(-1px);
+  }
+  25% {
+    transform: translateY(-2px);
+  }
+  50% {
+    transform: translateY(-1px);
+  }
+  75%,
+  100% {
+    transform: none;
+  }
+}
