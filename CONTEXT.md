@@ -84,7 +84,7 @@ _Avoid_: clue, help, reveal
 
 ## Where's Blueberry? (the fourth Game)
 
-A map Game: each Level asks for 5 Places, and the Recipient drops a pin on the world map where she thinks each one is. A closer pin scores more, up to 100 per Place, so 500 per Level.
+A map Game: each Level asks for 5 Places, and the Recipient drops a pin on a 3D satellite globe (NASA's December Blue Marble, with faint borders and no labels) where she thinks each one is. A closer pin scores more, up to 100 per Place, so 500 per Level. Phones that cannot draw 3D get the flat map instead.
 
 **Place**:
 One city or spot a Level asks her to find, such as "Lisbon, Portugal".

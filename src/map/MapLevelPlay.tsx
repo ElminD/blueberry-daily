@@ -7,7 +7,7 @@ import { milesLabel } from './geo';
 import { mapLevelResult, mapPlayReducer, restoreMapProgress, serializeMapProgress, startMapLevel, type MapPlayState } from './play';
 import { browserMapStorage, clearMapProgress, mapProgressKey, readMapProgress, writeMapProgress, type MapStorage } from './storage';
 import { placeLabel, type MapLevel, type MapLevelResult } from './types';
-import { WorldMap } from './WorldMap';
+import { MapView } from './MapView';
 import { pointsWord } from './labels';
 import './map.css';
 
@@ -72,7 +72,7 @@ export function MapLevelPlay({ level, onDone, storage, storageKey = mapProgressK
         </h1>
       </header>
 
-      <WorldMap
+      <MapView
         // A fresh map (the whole world) for each place; the reveal keeps the same one.
         key={state.index}
         label={question}
