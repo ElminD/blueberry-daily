@@ -125,4 +125,13 @@ describe('checkLevelFolder', () => {
       'levels/drafts: unexpected entry; the folder may only hold Level files named day-NNN.json (and .gitkeep)',
     ]);
   });
+
+  test('leaves the sudoku subfolder to its own check, but not a file named sudoku', () => {
+    writeLevels(1);
+    mkdirSync(join(folder, 'sudoku'));
+    expect(checkLevelFolder(folder)).toEqual([]);
+    rmSync(join(folder, 'sudoku'), { recursive: true });
+    writeFile('sudoku', '');
+    expect(checkLevelFolder(folder)).toHaveLength(1);
+  });
 });

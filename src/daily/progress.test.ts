@@ -1,10 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { selectResults } from '../game/play';
 import { makeLevel } from '../levels/test-level';
+import { generateLevel } from '../sudoku/generate';
+import { reduceSudoku, startSudoku, type SudokuPlayState } from '../sudoku/play';
 import {
+  LEGACY_PROGRESS_STORAGE_KEY,
   PROGRESS_STORAGE_KEY,
   PROGRESS_VERSION,
   completedDays,
+  daysWithACompletion,
+  recordSudokuCompletion,
+  saveSudokuInProgress,
+  sudokuInProgressFor,
+  sudokuResultFor,
   emptyProgress,
   loadProgress,
   markGreetingSeen,
@@ -20,7 +28,12 @@ const doneAt = new Date(2026, 11, 6, 20, 30, 0);
 
 describe('emptyProgress', () => {
   it('starts with nothing seen, nothing completed and nothing in progress', () => {
-    expect(emptyProgress()).toEqual({ version: PROGRESS_VERSION, greetingSeen: false, results: {}, inProgress: null });
+    expect(emptyProgress()).toEqual({
+      version: PROGRESS_VERSION,
+      greetingSeen: false,
+      rareAnswers: { results: {}, inProgress: null },
+      sudoku: { results: {}, inProgress: {} },
+    });
   });
 });
 
@@ -73,22 +86,22 @@ describe('recordCompletion', () => {
   it('clears the in-progress state of that day, also when the completion is a replay', () => {
     const first = recordCompletion(emptyProgress(), 1, playThrough(level), doneAt);
     const midReplay = saveInProgress(first, 1, playPartway(level));
-    expect(midReplay.inProgress).not.toBeNull();
+    expect(midReplay.rareAnswers.inProgress).not.toBeNull();
     const replayed = recordCompletion(midReplay, 1, playThrough(level), doneAt);
-    expect(replayed.inProgress).toBeNull();
+    expect(replayed.rareAnswers.inProgress).toBeNull();
     expect(resultFor(replayed, 1)).toEqual(resultFor(first, 1));
   });
 
   it('clears in-progress state on a first completion', () => {
     const midway = saveInProgress(emptyProgress(), 1, playPartway(level));
-    expect(recordCompletion(midway, 1, playThrough(level), doneAt).inProgress).toBeNull();
+    expect(recordCompletion(midway, 1, playThrough(level), doneAt).rareAnswers.inProgress).toBeNull();
   });
 
   it('leaves in-progress state for another day alone', () => {
     const level2 = makeLevel(2);
     const midway = saveInProgress(emptyProgress(), 2, playPartway(level2));
     const after = recordCompletion(midway, 1, playThrough(level), doneAt);
-    expect(after.inProgress?.day).toBe(2);
+    expect(after.rareAnswers.inProgress?.day).toBe(2);
   });
 
   it('ignores a state that is not finished', () => {
@@ -115,8 +128,8 @@ describe('saveInProgress', () => {
   it('remembers one Level at a time, replacing the earlier one', () => {
     const one = saveInProgress(emptyProgress(), 1, playPartway(level));
     const two = saveInProgress(one, 2, playPartway(makeLevel(2)));
-    expect(one.inProgress?.day).toBe(1);
-    expect(two.inProgress?.day).toBe(2);
+    expect(one.rareAnswers.inProgress?.day).toBe(1);
+    expect(two.rareAnswers.inProgress?.day).toBe(2);
   });
 });
 
@@ -161,14 +174,18 @@ describe('loadProgress and saveProgress', () => {
       JSON.stringify({
         version: PROGRESS_VERSION,
         greetingSeen: true,
-        results: { '1': good.results['1'], '2': { total: 'lots' }, x: good.results['1'] },
-        inProgress: { day: 3, state: 'nope' },
+        rareAnswers: {
+          results: { '1': good.rareAnswers.results['1'], '2': { total: 'lots' }, x: good.rareAnswers.results['1'] },
+          inProgress: { day: 3, state: 'nope' },
+        },
+        sudoku: { results: { '1': { elapsedMs: 'fast' } }, inProgress: { '2': { values: [] } } },
       }),
     );
     const loaded = loadProgress(storage);
     expect(loaded.greetingSeen).toBe(true);
     expect(completedDays(loaded)).toEqual([1]);
-    expect(loaded.inProgress).toBeNull();
+    expect(loaded.rareAnswers.inProgress).toBeNull();
+    expect(loaded.sudoku).toEqual({ results: {}, inProgress: {} });
   });
 
   it('gives a fresh record when reading throws or storage is missing', () => {
@@ -192,5 +209,117 @@ describe('loadProgress and saveProgress', () => {
     };
     expect(saveProgress(full, emptyProgress())).toBe(false);
     expect(saveProgress(null, emptyProgress())).toBe(false);
+  });
+});
+
+describe('migrating from version 1', () => {
+  /** The record the app wrote before Sudoku existed. */
+  function versionOne() {
+    let progress = markGreetingSeen(emptyProgress());
+    progress = recordCompletion(progress, 1, playThrough(level), doneAt);
+    progress = saveInProgress(progress, 2, playPartway(makeLevel(2)));
+    return { version: 1, greetingSeen: true, results: progress.rareAnswers.results, inProgress: progress.rareAnswers.inProgress };
+  }
+
+  it('carries over her Rare Answers scores, part-played Level and greeting', () => {
+    const storage = new FakeStorage();
+    const old = versionOne();
+    storage.setItem(LEGACY_PROGRESS_STORAGE_KEY, JSON.stringify(old));
+    const loaded = loadProgress(storage);
+    expect(loaded.version).toBe(2);
+    expect(loaded.greetingSeen).toBe(true);
+    expect(loaded.rareAnswers.results).toEqual(old.results);
+    expect(loaded.rareAnswers.inProgress).toEqual(old.inProgress);
+    expect(loaded.sudoku).toEqual({ results: {}, inProgress: {} });
+  });
+
+  it('writes only the new key and leaves the old record untouched', () => {
+    const storage = new FakeStorage();
+    const raw = JSON.stringify(versionOne());
+    storage.setItem(LEGACY_PROGRESS_STORAGE_KEY, raw);
+    saveProgress(storage, loadProgress(storage));
+    expect(storage.getItem(LEGACY_PROGRESS_STORAGE_KEY)).toBe(raw);
+    expect(JSON.parse(storage.getItem(PROGRESS_STORAGE_KEY)!).version).toBe(2);
+  });
+
+  it('prefers the new record once one exists, so the old one is migrated only once', () => {
+    const storage = new FakeStorage();
+    storage.setItem(LEGACY_PROGRESS_STORAGE_KEY, JSON.stringify(versionOne()));
+    saveProgress(storage, emptyProgress());
+    expect(loadProgress(storage)).toEqual(emptyProgress());
+  });
+
+  it('ignores an old record with an unknown version', () => {
+    const storage = new FakeStorage();
+    storage.setItem(LEGACY_PROGRESS_STORAGE_KEY, JSON.stringify({ ...versionOne(), version: 7 }));
+    expect(loadProgress(storage)).toEqual(emptyProgress());
+  });
+});
+
+describe('Sudoku progress', () => {
+  const sudokuLevel = generateLevel(1);
+  const empties = [...sudokuLevel.givens].flatMap((ch, cell) => (ch === '0' ? [cell] : []));
+
+  function partSolved(): SudokuPlayState {
+    let state = startSudoku(sudokuLevel);
+    state = reduceSudoku(state, { type: 'select', cell: empties[0]! });
+    return reduceSudoku(state, { type: 'digit', digit: Number(sudokuLevel.solution[empties[0]!]) });
+  }
+
+  function solved(elapsedMs = 300_000): SudokuPlayState {
+    let state = reduceSudoku(startSudoku(sudokuLevel), { type: 'tick', elapsedMs });
+    for (const cell of empties) {
+      state = reduceSudoku(state, { type: 'select', cell });
+      state = reduceSudoku(state, { type: 'digit', digit: Number(sudokuLevel.solution[cell]) });
+    }
+    return state;
+  }
+
+  it('keeps a part-solved grid per day, so days never overwrite each other', () => {
+    let progress = saveSudokuInProgress(emptyProgress(), 1, partSolved());
+    progress = saveSudokuInProgress(progress, 3, startSudoku(sudokuLevel));
+    expect(sudokuInProgressFor(progress, 1)).toEqual(partSolved());
+    expect(sudokuInProgressFor(progress, 3)).not.toBeNull();
+    expect(sudokuInProgressFor(progress, 2)).toBeNull();
+  });
+
+  it('records the first solve with its time and clears that day only', () => {
+    let progress = saveSudokuInProgress(emptyProgress(), 1, partSolved());
+    progress = saveSudokuInProgress(progress, 2, partSolved());
+    progress = recordSudokuCompletion(progress, 1, solved(300_000), doneAt);
+    expect(sudokuResultFor(progress, 1)).toEqual({ elapsedMs: 300_000, difficulty: 'easy', completedAt: doneAt.toISOString() });
+    expect(sudokuInProgressFor(progress, 1)).toBeNull();
+    expect(sudokuInProgressFor(progress, 2)).not.toBeNull();
+  });
+
+  it('keeps the first solve: a faster replay does not change it, but clears the replay grid', () => {
+    const first = recordSudokuCompletion(emptyProgress(), 1, solved(600_000), doneAt);
+    expect(recordSudokuCompletion(first, 1, solved(60_000), doneAt)).toBe(first);
+    const midReplay = saveSudokuInProgress(first, 1, partSolved());
+    const replayed = recordSudokuCompletion(midReplay, 1, solved(60_000), doneAt);
+    expect(sudokuResultFor(replayed, 1)?.elapsedMs).toBe(600_000);
+    expect(sudokuInProgressFor(replayed, 1)).toBeNull();
+  });
+
+  it('ignores unfinished states for completion and finished ones for in-progress', () => {
+    const progress = emptyProgress();
+    expect(recordSudokuCompletion(progress, 1, partSolved(), doneAt)).toBe(progress);
+    expect(saveSudokuInProgress(progress, 1, solved())).toBe(progress);
+  });
+
+  it('round-trips through storage', () => {
+    const storage = new FakeStorage();
+    let progress = recordSudokuCompletion(emptyProgress(), 1, solved(), doneAt);
+    progress = saveSudokuInProgress(progress, 2, partSolved());
+    saveProgress(storage, progress);
+    expect(loadProgress(storage)).toEqual(progress);
+  });
+
+  it('counts a day for the streak when either Game was completed', () => {
+    let progress = recordCompletion(emptyProgress(), 1, playThrough(level), doneAt);
+    progress = recordSudokuCompletion(progress, 1, solved(), doneAt);
+    progress = recordSudokuCompletion(progress, 2, solved(), doneAt);
+    progress = recordCompletion(progress, 4, playThrough(makeLevel(4)), doneAt);
+    expect(daysWithACompletion(progress)).toEqual([1, 2, 4]);
   });
 });

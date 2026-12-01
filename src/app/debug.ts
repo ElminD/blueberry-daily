@@ -5,6 +5,7 @@
 //   ?play                     the play screens with a sample Level
 //   ?date=2026-12-06T09:00    pretend "now" is this local time; the clock runs on from there
 //   ?sample=5                 use generated sample Levels for days 1 to 5 instead of the bundled ones
+//                             (Sudoku keeps its real Levels, but only days 1 to 5)
 //   ?reset                    clear saved progress (after a confirm)
 //
 // With ?date or ?sample the app keeps its progress apart from the real record

@@ -30,6 +30,14 @@ _Avoid_: mini-game, app, module
 One playable puzzle within a Game, with fixed content. Levels are produced in bulk, either by code or by Claude, separately from the Game's rules.
 _Avoid_: puzzle, stage, round, board
 
+**Daily Level**:
+The one new Level each Game unlocks each day. Earlier Daily Levels stay replayable.
+_Avoid_: daily puzzle, today's game
+
+**Napping Screen**:
+What the Recipient sees when no Game has a new Daily Level ready: Blueberry asleep, with a note that a new one is coming. A single Game without one naps on its own while the other stays playable.
+_Avoid_: error screen, empty state
+
 ## Rare Answers (the first Game)
 
 A trivia Game where less obvious correct answers score more. Each Level is a set of 7 Prompts with a 30-second timer each.
@@ -50,13 +58,21 @@ _Avoid_: answer key, solutions
 How unlikely an accepted answer is to come to mind. Rarer answers score more. Rarity is set when the Level is made, not measured from players.
 _Avoid_: popularity, obscurity, difficulty
 
-**Daily Level**:
-The one new Level that unlocks each day. Earlier Daily Levels stay replayable.
-_Avoid_: daily puzzle, today's game
+## Sudoku (the second Game)
 
-**Napping Screen**:
-What the Recipient sees when no new Daily Level is ready: Blueberry asleep, with a note that a new one is coming.
-_Avoid_: error screen, empty state
+Classic 9x9 Sudoku with normal digits. Each Daily Level is one puzzle with exactly one solution, made by code. There is no visible timer; the time taken shows only at the end.
+
+**Given**:
+A digit printed in the puzzle from the start. Givens cannot be changed.
+_Avoid_: clue, hint, fixed number
+
+**Notes**:
+Small pencil marks the Recipient adds to an empty cell for digits it might hold.
+_Avoid_: candidates, pencil marks, memos
+
+**Difficulty**:
+How hard a Sudoku Level is: easy, medium or hard, ramping through the week (Monday easy to Saturday hard, Sunday medium). The Birthday is easy.
+_Avoid_: level (that word means one puzzle), hardness
 
 ## Blueberry moments
 
