@@ -13,10 +13,10 @@ import {
   type ReactionName,
 } from '../sprites';
 import { Button, Text } from '../ui';
-import { browserStorage } from './storage';
+import { BLUEBERRY_LOOKS, LEMON_LOOKS, loadWorn, next, outfitOf, saveWorn, type Worn } from './wardrobeStore';
 import './Wardrobe.css';
 
-export const WARDROBE_STORAGE_KEY = 'blueberry-daily:wardrobe';
+export { WARDROBE_STORAGE_KEY } from './wardrobeStore';
 
 /** What each outfit is called under the cat. */
 export const OUTFIT_WORDS: Readonly<Record<string, string>> = {
@@ -41,43 +41,6 @@ export const FACE_WORDS: Readonly<Record<ReactionName, string>> = {
   sad: 'Sad',
   goofy: 'Goofy',
 };
-
-const BLUEBERRY_LOOKS = ['none', ...OUTFIT_NAMES] as const;
-const LEMON_LOOKS = ['none', ...LEMON_OUTFIT_NAMES] as const;
-
-interface Worn {
-  blueberry: string;
-  lemon: string;
-  face: ReactionName;
-}
-
-const START: Worn = { blueberry: 'none', lemon: 'none', face: 'awe' };
-
-function loadWorn(): Worn {
-  try {
-    const saved = JSON.parse(browserStorage()?.getItem(WARDROBE_STORAGE_KEY) ?? '{}') as Partial<Worn>;
-    return {
-      blueberry: BLUEBERRY_LOOKS.includes(saved.blueberry as never) ? saved.blueberry! : START.blueberry,
-      lemon: LEMON_LOOKS.includes(saved.lemon as never) ? saved.lemon! : START.lemon,
-      face: REACTION_NAMES.includes(saved.face as never) ? saved.face! : START.face,
-    };
-  } catch {
-    return START;
-  }
-}
-
-function saveWorn(worn: Worn) {
-  try {
-    browserStorage()?.setItem(WARDROBE_STORAGE_KEY, JSON.stringify(worn));
-  } catch {
-    // Not worth bothering her about; the choice just won't be remembered.
-  }
-}
-
-const next = <T,>(list: readonly T[], current: T, step: number): T =>
-  list[(list.indexOf(current) + step + list.length) % list.length]!;
-
-const outfitOf = <T extends string>(look: string) => (look === 'none' ? undefined : (look as T));
 
 export function Wardrobe() {
   const [worn, setWorn] = useState<Worn>(loadWorn);
