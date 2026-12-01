@@ -27,28 +27,28 @@
 }
 
 .bb-button--primary {
-  --frame-outline: #140b22;
-  --frame-fill: var(--bb-blueberry);
-  --frame-hi: var(--bb-blueberry-light);
-  --frame-lo: rgb(20 11 34 / 0.35);
-  color: var(--bb-cream);
+  --frame-outline: var(--bb-navy);
+  --frame-fill: var(--bb-blue);
+  --frame-hi: var(--bb-blue-light);
+  --frame-lo: rgb(31 47 79 / 0.35);
+  color: #ffffff;
 }
 
 .bb-button--secondary {
-  --frame-outline: var(--bb-ink);
-  --frame-fill: var(--bb-cream);
+  --frame-outline: var(--bb-navy);
+  --frame-fill: var(--bb-pink-light);
   --frame-hi: #ffffff;
-  --frame-lo: var(--bb-tan);
-  color: var(--bb-ink);
+  --frame-lo: var(--bb-pink);
+  color: var(--bb-navy);
 }
 
 @media (hover: hover) {
   .bb-button--primary:hover:not(:disabled) {
-    --frame-fill: #6849b8;
+    --frame-fill: #3566b3;
   }
 
   .bb-button--secondary:hover:not(:disabled) {
-    --frame-fill: #fff7e6;
+    --frame-fill: #fff0f4;
   }
 }
 
@@ -59,23 +59,23 @@
 }
 
 .bb-button--primary:active:not(:disabled) {
-  --frame-hi: rgb(20 11 34 / 0.35);
+  --frame-hi: rgb(31 47 79 / 0.35);
   --frame-lo: transparent;
 }
 
 .bb-button--secondary:active:not(:disabled) {
-  --frame-fill: var(--bb-parchment);
-  --frame-hi: var(--bb-tan);
+  --frame-fill: var(--bb-pink);
+  --frame-hi: var(--bb-rose);
   --frame-lo: transparent;
 }
 
 .bb-button:disabled {
-  --frame-outline: #4a3d5c;
-  --frame-fill: #6f6383;
+  --frame-outline: #8fa3bf;
+  --frame-fill: #c3d2e6;
   --frame-hi: transparent;
   --frame-lo: transparent;
   --frame-depth: 0px;
-  color: #d6cee2;
+  color: #6d7f9b;
   cursor: not-allowed;
   transform: translateY(var(--px));
 }

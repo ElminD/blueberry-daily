@@ -4,21 +4,22 @@
  */
 
 :root {
-  /* Palette: blueberry night and purple */
-  --bb-night: #241536;
-  --bb-plum: #3a2560;
-  --bb-blueberry: #5b3fa8;
-  --bb-blueberry-light: #8a6fd6;
-  --bb-lilac: #d9c9f5;
-  --bb-lilac-soft: #c9b8ef;
+  /* Palette: soft blues */
+  --bb-sky: #cfe8fb;
+  --bb-blue-soft: #b9d8f6;
+  --bb-blue-light: #7fb0ea;
+  --bb-blue: #3a6fbe;
+  --bb-blue-deep: #2f5da6;
+  --bb-navy: #1f2f4f;
+  --bb-slate: #4a6187;
 
-  /* Palette: warm tabby tones */
-  --bb-cream: #fbf1dc;
-  --bb-parchment: #f3e2c0;
-  --bb-ink: #3b2416;
-  --bb-bark: #7a5a44;
-  --bb-tabby: #8a5a34;
-  --bb-tan: #e9b97c;
+  /* Palette: soft pinks */
+  --bb-cream: #fffaf4;
+  --bb-pink-light: #fde4ea;
+  --bb-pink: #f6bccb;
+  --bb-rose: #c2476b;
+
+  /* Palette: warm accent, used sparingly (timer warning) */
   --bb-orange: #f6a04d;
 
   /* Palette: feedback */
@@ -30,14 +31,14 @@
   --bb-rare-strong: #c98a1a;
 
   /* Semantic roles */
-  --bb-page-bg: var(--bb-night);
-  --bb-page-text: var(--bb-cream);
-  --bb-page-text-muted: var(--bb-lilac-soft);
+  --bb-page-bg: var(--bb-sky);
+  --bb-page-text: var(--bb-navy);
+  --bb-page-text-muted: var(--bb-slate);
   --bb-surface: var(--bb-cream);
-  --bb-surface-text: var(--bb-ink);
-  --bb-surface-text-muted: var(--bb-bark);
-  --bb-outline: var(--bb-ink);
-  --bb-focus: var(--bb-orange);
+  --bb-surface-text: var(--bb-navy);
+  --bb-surface-text-muted: var(--bb-slate);
+  --bb-outline: var(--bb-navy);
+  --bb-focus: var(--bb-rose);
 
   /* Pixel grid and spacing scale */
   --px: 4px;
@@ -62,7 +63,7 @@
   --bb-column: 480px;
   --bb-touch: 44px;
 
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 *,
@@ -84,9 +85,9 @@ body {
   background-color: var(--bb-page-bg);
   /* A faint two-tone pixel checker, like a quilt seen from far away. */
   background-image: conic-gradient(
-    rgb(255 255 255 / 0.025) 25%,
+    rgb(255 255 255 / 0.3) 25%,
     transparent 0 50%,
-    rgb(255 255 255 / 0.025) 0 75%,
+    rgb(255 255 255 / 0.3) 0 75%,
     transparent 0
   );
   background-size: calc(var(--px) * 8) calc(var(--px) * 8);
@@ -164,7 +165,7 @@ canvas.pixel-art {
   --frame-outline: var(--bb-outline);
   --frame-fill: var(--bb-surface);
   --frame-hi: rgb(255 255 255 / 0.55);
-  --frame-lo: rgb(59 36 22 / 0.12);
+  --frame-lo: rgb(31 47 79 / 0.12);
   --frame-depth: 0px;
   --s: var(--px);
 }

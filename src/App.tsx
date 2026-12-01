@@ -12,7 +12,7 @@ export default function App() {
 
   return (
     <Screen centered>
-      <Panel tone="night" centered>
+      <Panel tone="blue" centered>
         <Heading level={1}>Blueberry Daily</Heading>
         <Text muted>Blueberry is getting ready.</Text>
       </Panel>

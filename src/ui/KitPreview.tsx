@@ -9,17 +9,17 @@ import { TimerBar } from './TimerBar';
 import './KitPreview.css';
 
 const swatches = [
-  'night',
-  'plum',
-  'blueberry',
-  'blueberry-light',
-  'lilac',
+  'sky',
+  'blue-soft',
+  'blue-light',
+  'blue',
+  'blue-deep',
+  'navy',
+  'slate',
   'cream',
-  'parchment',
-  'ink',
-  'bark',
-  'tabby',
-  'tan',
+  'pink-light',
+  'pink',
+  'rose',
   'orange',
   'success',
   'success-strong',
@@ -83,8 +83,8 @@ export function KitPreview() {
             Muted text inside a panel.
           </Text>
         </Panel>
-        <Panel tone="night">
-          <Heading level={3}>Night panel</Heading>
+        <Panel tone="blue">
+          <Heading level={3}>Blue panel</Heading>
           <Text>A darker box for calm moments, like the Napping Screen.</Text>
         </Panel>
       </section>

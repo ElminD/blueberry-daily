@@ -9,14 +9,15 @@
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: 0.03em;
-  color: var(--bb-ink);
+  color: var(--bb-navy);
   white-space: nowrap;
 }
 
 .bb-badge--category {
-  --frame-fill: var(--bb-tan);
-  --frame-hi: #f6d3a5;
-  --frame-lo: rgb(59 36 22 / 0.15);
+  --frame-outline: var(--bb-blue);
+  --frame-fill: var(--bb-blue-soft);
+  --frame-hi: #e3f0fc;
+  --frame-lo: rgb(31 47 79 / 0.15);
 }
 
 .bb-badge--success {
@@ -33,26 +34,26 @@
 
 /* Rarity tiers: each one warmer and brighter than the last. */
 .bb-badge--tier-1 {
-  --frame-outline: var(--bb-bark);
-  --frame-fill: var(--bb-parchment);
+  --frame-outline: var(--bb-slate);
+  --frame-fill: var(--bb-cream);
   --frame-hi: #fffaf0;
 }
 
 .bb-badge--tier-2 {
-  --frame-outline: var(--bb-blueberry);
-  --frame-fill: var(--bb-lilac);
-  --frame-hi: #f1eafd;
+  --frame-outline: var(--bb-blue);
+  --frame-fill: var(--bb-blue-soft);
+  --frame-hi: #e3f0fc;
 }
 
 .bb-badge--tier-3 {
-  --frame-outline: var(--bb-tabby);
-  --frame-fill: var(--bb-orange);
-  --frame-hi: #ffc98f;
-  --frame-lo: rgb(59 36 22 / 0.2);
+  --frame-outline: var(--bb-rose);
+  --frame-fill: var(--bb-pink);
+  --frame-hi: #fde4ea;
+  --frame-lo: rgb(31 47 79 / 0.2);
 }
 
 .bb-badge--tier-4 {
-  --frame-outline: var(--bb-ink);
+  --frame-outline: var(--bb-navy);
   --frame-fill: var(--bb-rare);
   --frame-hi: #fff3bf;
   --frame-lo: var(--bb-rare-strong);
@@ -80,13 +81,13 @@
   background: #ffffff;
   box-shadow:
     0 calc(var(--d) * -1) 0 0 #ffffff,
-    0 calc(var(--d) * -2) 0 0 var(--bb-ink),
+    0 calc(var(--d) * -2) 0 0 var(--bb-navy),
     0 var(--d) 0 0 #ffffff,
-    0 calc(var(--d) * 2) 0 0 var(--bb-ink),
+    0 calc(var(--d) * 2) 0 0 var(--bb-navy),
     calc(var(--d) * -1) 0 0 0 #ffffff,
-    calc(var(--d) * -2) 0 0 0 var(--bb-ink),
+    calc(var(--d) * -2) 0 0 0 var(--bb-navy),
     var(--d) 0 0 0 #ffffff,
-    calc(var(--d) * 2) 0 0 0 var(--bb-ink);
+    calc(var(--d) * 2) 0 0 0 var(--bb-navy);
   animation: bb-sparkle 1.6s steps(1) infinite;
 }
 

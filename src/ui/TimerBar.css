@@ -1,6 +1,6 @@
 .bb-timer {
-  --frame-outline: var(--bb-ink);
-  --frame-fill: #2b1a1f;
+  --frame-outline: var(--bb-navy);
+  --frame-fill: #16233d;
   --frame-hi: rgb(0 0 0 / 0.35);
   --frame-lo: transparent;
   --seg-on: var(--bb-success);

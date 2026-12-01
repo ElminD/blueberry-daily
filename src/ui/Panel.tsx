@@ -4,8 +4,8 @@ import './Panel.css';
 
 type PanelProps = {
   children: ReactNode;
-  /** "cream" is the default parchment box; "night" is a dark box for the purple background. */
-  tone?: 'cream' | 'night';
+  /** "cream" is the default light box; "blue" is a deeper blue box for calm moments. */
+  tone?: 'cream' | 'blue';
   /** Center the contents and their text. */
   centered?: boolean;
   as?: 'div' | 'section' | 'article';

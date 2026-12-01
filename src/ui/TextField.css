@@ -12,21 +12,21 @@
 
 .bb-field__frame {
   --frame-fill: #fffaf0;
-  --frame-hi: var(--bb-parchment);
+  --frame-hi: var(--bb-pink-light);
   --frame-lo: transparent;
   display: block;
 }
 
-/* The frame lights up in blueberry when the input has focus. */
+/* The frame lights up in blue when the input has focus. */
 .bb-field__frame:focus-within {
-  --frame-outline: var(--bb-blueberry);
+  --frame-outline: var(--bb-blue);
   outline: var(--px) dashed var(--bb-focus);
   outline-offset: var(--px);
 }
 
 .bb-field__frame:has(.bb-field__input:disabled) {
-  --frame-outline: var(--bb-bark);
-  --frame-fill: #d8cbb0;
+  --frame-outline: var(--bb-slate);
+  --frame-fill: #c3d2e6;
   --frame-hi: transparent;
 }
 
@@ -40,14 +40,14 @@
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: var(--bb-ink);
-  caret-color: var(--bb-blueberry);
+  color: var(--bb-navy);
+  caret-color: var(--bb-blue);
   -webkit-appearance: none;
   appearance: none;
 }
 
 .bb-field__input::placeholder {
-  color: var(--bb-bark);
+  color: var(--bb-slate);
   opacity: 1;
 }
 
@@ -57,7 +57,7 @@
 }
 
 .bb-field__input:disabled {
-  color: var(--bb-bark);
+  color: var(--bb-slate);
   cursor: not-allowed;
 }
 

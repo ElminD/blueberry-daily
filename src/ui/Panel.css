@@ -13,10 +13,10 @@
   text-align: center;
 }
 
-.bb-panel--night {
-  --frame-outline: #140b22;
-  --frame-fill: var(--bb-plum);
-  --frame-hi: rgb(201 184 239 / 0.25);
-  --frame-lo: rgb(0 0 0 / 0.2);
-  color: var(--bb-page-text);
+.bb-panel--blue {
+  --frame-outline: var(--bb-navy);
+  --frame-fill: var(--bb-blue);
+  --frame-hi: var(--bb-blue-light);
+  --frame-lo: var(--bb-blue-deep);
+  color: #ffffff;
 }
