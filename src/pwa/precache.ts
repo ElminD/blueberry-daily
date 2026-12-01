@@ -5,16 +5,18 @@ const SKIPPED = [/\.map$/, /(^|\/)sw\.js$/, /(^|\/)_headers$/, /(^|\/)_redirects
 
 /**
  * Turns the files in the build output (paths relative to dist, forward slashes) into the URLs the
- * worker precaches. The shell is "/" (the cached index.html), plus every other built file.
+ * worker precaches. The shell is the base path (the cached index.html), plus every other built
+ * file under it. `base` is Vite's base: "/" at a domain root, "/blueberry-daily/" on GitHub Pages.
  * Output is sorted so the same build always gives the same list.
  */
-export function buildPrecacheList(files: readonly string[]): string[] {
-  const urls = new Set<string>(['/']);
+export function buildPrecacheList(files: readonly string[], base = '/'): string[] {
+  const root = base.endsWith('/') ? base : `${base}/`;
+  const urls = new Set<string>([root]);
   for (const file of files) {
     const path = file.replace(/\\/g, '/').replace(/^\.?\//, '');
     if (SKIPPED.some((pattern) => pattern.test(path))) continue;
     if (path === 'index.html') continue;
-    urls.add(`/${path}`);
+    urls.add(`${root}${path}`);
   }
   return [...urls].sort();
 }

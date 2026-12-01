@@ -21,6 +21,8 @@ const PRECACHE_URLS = __PRECACHE_URLS__;
 const CACHE_PREFIX = 'blueberry-daily-';
 const CACHE_NAME = CACHE_PREFIX + __CACHE_VERSION__;
 const NAVIGATION_TIMEOUT_MS = 4000;
+// The folder the worker is served from: "/" at a domain root, "/blueberry-daily/" on GitHub Pages.
+const BASE_PATH = new URL('./', self.location).pathname;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -46,7 +48,7 @@ self.addEventListener('activate', (event) => {
 function networkFirstWithTimeout(request) {
   return new Promise((resolve) => {
     let settled = false;
-    const fallback = () => caches.match('/', { cacheName: CACHE_NAME });
+    const fallback = () => caches.match(BASE_PATH, { cacheName: CACHE_NAME });
     const settle = (response) => {
       if (settled || !response) return false;
       settled = true;
@@ -75,7 +77,7 @@ function cacheFirst(request) {
     (cached) =>
       cached ||
       fetch(request).then((response) => {
-        if (response.ok && new URL(request.url).pathname.startsWith('/assets/')) {
+        if (response.ok && new URL(request.url).pathname.startsWith(BASE_PATH + 'assets/')) {
           const copy = response.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
         }

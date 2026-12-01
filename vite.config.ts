@@ -19,15 +19,17 @@ function listFiles(dir: string, base = dir): string[] {
  */
 function serviceWorkerPlugin() {
   let outDir = 'dist';
+  let base = '/';
   return {
     name: 'blueberry-service-worker',
     apply: 'build' as const,
-    configResolved(config: { build: { outDir: string }; root: string }) {
+    configResolved(config: { build: { outDir: string }; root: string; base: string }) {
       outDir = resolve(config.root, config.build.outDir);
+      base = config.base;
     },
     closeBundle() {
       const files = listFiles(outDir).map((file) => file.replace(/\\/g, '/'));
-      const urls = buildPrecacheList(files);
+      const urls = buildPrecacheList(files, base);
       const digest = createHash('sha256');
       for (const file of [...files].sort()) {
         if (file === 'sw.js') continue;
@@ -41,6 +43,8 @@ function serviceWorkerPlugin() {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the app from /blueberry-daily/; everywhere else it sits at the root.
+  base: process.env.BASE_PATH ?? '/',
   // vitest 2 bundles vite 5 types while the app uses vite 6, so the plugin type needs a cast.
   plugins: [react() as never, serviceWorkerPlugin() as never],
   test: {
