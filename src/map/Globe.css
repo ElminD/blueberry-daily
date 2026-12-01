@@ -1,0 +1,28 @@
+/* The globe floats in a deep night sky; the rest (frame, zoom buttons, markers) is the flat map's. */
+.globe {
+  --map-margin: #0b1633;
+  background: radial-gradient(circle at 50% 45%, #1d3566 0%, #0b1633 70%);
+}
+
+.globe__surface {
+  cursor: grab;
+}
+
+.globe__surface:active {
+  cursor: grabbing;
+}
+
+.globe__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* On the dark sky and the satellite image, the line between pin and answer is white. */
+.globe__line {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.5px;
+}

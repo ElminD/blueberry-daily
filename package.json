@@ -19,8 +19,7 @@
     "map:build": "node scripts/map/build-map.mjs",
     "map:cities": "node scripts/map/build-cities.mjs",
     "map:generate": "vite-node scripts/map/generate-levels.ts",
-    "check:show": "node scripts/show/check.mjs",
-    "icons": "node scripts/icons/generate.mjs"
+    "check:show": "node scripts/show/check.mjs"
   },
   "engines": {
     "node": ">=22"
@@ -28,7 +27,8 @@
   "dependencies": {
     "@fontsource/jersey-15": "^5.3.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",
@@ -36,6 +36,7 @@
     "@types/node": "^22.20.7",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
     "@vitejs/plugin-react": "^4.3.4",
     "jsdom": "^25.0.1",
     "topojson-client": "^3.1.0",
