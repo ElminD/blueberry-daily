@@ -1,35 +1,38 @@
-// Blueberry in his tie, hosting, with the soft pixel backdrop the app uses
-// behind sprites so his whiskers read on the light background.
+// Blueberry in his tie, hosting from behind his host stand, with a soft pixel spotlight
+// behind him so his whiskers read against the background.
 import { useMemo } from 'react';
-import { composeBlueberry, Sprite, type ReactionName } from '../sprites';
+import { composeBlueberry, PixelImage, type ReactionName } from '../sprites';
 import { backdropFor } from '../sprites/backdrop';
 import { cx } from '../ui/cx';
+import { composeHost, HOST_X, hostLabel } from './host-stand';
 
 interface HostSpriteProps {
   reaction: ReactionName;
-  /** Whole-number zoom of the 32-pixel sprite. */
+  /** Whole-number zoom of the 40-pixel-wide host sprite. */
   scale: number;
   className?: string;
 }
 
 export function HostSprite({ reaction, scale, className }: HostSpriteProps) {
-  const backdrop = useMemo(() => backdropFor(composeBlueberry({ pose: 'sit', reaction, outfit: 'tie' })), [reaction]);
+  const host = useMemo(() => composeHost(reaction), [reaction]);
+  // The spotlight fits round Blueberry alone; the stand is drawn over its lower half.
+  const spotlight = useMemo(() => backdropFor(composeBlueberry({ pose: 'sit', reaction, outfit: 'tie' })), [reaction]);
   return (
     <div className={cx('show-host', className)} data-reaction={reaction}>
       <svg
         aria-hidden
         className="show-host__backdrop"
-        width={backdrop.width * scale}
-        height={backdrop.height * scale}
-        viewBox={`0 0 ${backdrop.width} ${backdrop.height}`}
+        width={spotlight.width * scale}
+        height={spotlight.height * scale}
+        viewBox={`0 0 ${spotlight.width} ${spotlight.height}`}
         shapeRendering="crispEdges"
-        style={{ top: -backdrop.margin * scale, left: -backdrop.margin * scale }}
+        style={{ top: -spotlight.margin * scale, left: (HOST_X - spotlight.margin) * scale }}
       >
-        {backdrop.runs.map((run) => (
+        {spotlight.runs.map((run) => (
           <rect key={run.y} x={run.x} y={run.y} width={run.length} height={1} />
         ))}
       </svg>
-      <Sprite key={reaction} className="show-host__sprite" name="sit" reaction={reaction} outfit="tie" scale={scale} />
+      <PixelImage key={reaction} className="show-host__sprite" sprite={host} scale={scale} label={hostLabel(reaction)} />
     </div>
   );
 }

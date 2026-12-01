@@ -1,7 +1,8 @@
 /*
  * The Blueberry Show. Every screen fits one phone screen (375x812 with safe areas)
  * without scrolling; on a very small screen the column scrolls rather than clipping.
- * Colors, type and spacing come from the kit tokens in src/ui/theme.css.
+ * Colors, type and spacing come from the kit tokens in src/ui/theme.css, plus a few
+ * studio colors for the TV quiz show look: deep blue screens and tiles, gold numbers.
  */
 
 /* Back to the home screen (only when the daily app passes onBack). */
@@ -17,6 +18,18 @@
 }
 
 .show {
+  --show-stage: #141c45;
+  --show-stage-hi: #2a3680;
+  --show-tile: #1f3aa8;
+  --show-tile-hi: #4d68d6;
+  --show-tile-lo: #142877;
+  --show-tile-used: #18245e;
+  --show-gold: #ffd65c;
+  --show-gold-deep: #c98a1a;
+  --show-ink: #0a0f2b;
+  --show-light: #dbe6ff;
+  /* Gold or white text on blue gets a hard one-pixel drop shadow, like TV captions. */
+  --show-text-shadow: var(--px) var(--px) 0 var(--show-ink);
   height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -58,7 +71,8 @@
   }
 
   .show-tile:not(.show-tile--played):active,
-  .show-choice--open:active {
+  .show-choice--open:active,
+  .show-wager__option:active {
     transform: translateY(var(--px));
   }
 
@@ -88,7 +102,7 @@
   }
 }
 
-/* Blueberry and his soft backdrop. */
+/* Blueberry behind his host stand, with a soft spotlight behind his head. */
 .show-host {
   --sprite-backdrop: #9fc6ef;
   position: relative;
@@ -105,25 +119,60 @@
   pointer-events: none;
 }
 
-/* Title and intro */
-.show-title {
+/* Studio panels: dark blue TV screens with a pixel frame. */
+.show-marquee,
+.show-topbar__panel {
+  --frame-outline: var(--show-ink);
+  --frame-fill: var(--show-stage);
+  --frame-hi: var(--show-stage-hi);
+  --frame-lo: var(--show-ink);
+  --frame-depth: var(--px);
+  margin-bottom: var(--px);
+  color: #ffffff;
+}
+
+/* The show name as a marquee: gold letters on studio blue, a row of gold bulbs above and below. */
+.show-marquee {
+  padding: var(--space-5) var(--space-4);
+  text-align: center;
+}
+
+.show-marquee::after {
+  background-image:
+    radial-gradient(circle, var(--show-gold) 0 var(--px), transparent calc(var(--px) + 0.5px)),
+    radial-gradient(circle, var(--show-gold) 0 var(--px), transparent calc(var(--px) + 0.5px));
+  background-size:
+    var(--space-4) var(--space-4),
+    var(--space-4) var(--space-4);
+  background-position:
+    center top,
+    center bottom;
+  background-repeat: repeat-x;
+}
+
+.show-marquee__name {
+  display: block;
   font-size: var(--text-xl);
   font-weight: 700;
   line-height: 1.1;
-  text-align: center;
-  text-shadow:
-    0 var(--px) 0 var(--bb-pink),
-    var(--px) var(--px) 0 var(--bb-pink);
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
+  text-wrap: balance;
 }
 
+/* Intro */
 .show-intro {
   justify-content: center;
   gap: var(--space-5) !important;
 }
 
+.show-stage {
+  display: flex;
+  justify-content: center;
+}
+
 .show-intro__host {
   align-self: center;
-  margin: var(--space-2) 0;
 }
 
 .show-intro__panel {
@@ -140,12 +189,11 @@
   color: var(--bb-surface-text-muted);
 }
 
-/* Speech bubble next to a small Blueberry */
+/* Speech bubble next to a small Blueberry at his stand */
 .show-says {
   display: flex;
   align-items: flex-start;
-  gap: var(--space-4);
-  padding-left: var(--space-1);
+  gap: var(--space-3);
 }
 
 .show-says__bubble {
@@ -170,12 +218,20 @@
   color: var(--bb-surface-text-muted);
 }
 
-/* Top bar on the board */
+/* Top bar on the board: Blueberry at his stand beside a studio panel with the name and score */
 .show-topbar {
   display: flex;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.show-topbar__panel {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
   align-items: center;
-  gap: var(--space-3);
-  padding-left: var(--space-1);
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
 }
 
 .show-topbar__text {
@@ -187,11 +243,13 @@
   font-size: var(--text-md);
   font-weight: 700;
   line-height: 1.15;
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
 }
 
 .show-topbar__sub {
   font-size: var(--text-sm);
-  color: var(--bb-page-text-muted);
+  color: var(--show-light);
 }
 
 .show-score {
@@ -211,102 +269,118 @@
   font-weight: 700;
 }
 
-/* The board: three columns, a heading and three value tiles each */
+.show-topbar__panel .show-score__label,
+.show-wager .show-score__label {
+  color: var(--show-light);
+}
+
+.show-topbar__panel .show-score__value,
+.show-wager .show-score__value {
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
+}
+
+/* The board: a dark studio frame round three columns, a Category heading and three value tiles each */
 .show-board {
+  --frame-outline: var(--show-ink);
+  --frame-fill: var(--show-ink);
+  --frame-hi: var(--show-ink);
+  --frame-lo: var(--show-ink);
+  --frame-depth: var(--px);
   flex: 1 1 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-2);
+  gap: var(--space-1);
+  margin-bottom: var(--px);
+  padding: var(--space-2);
 }
 
 .show-board__column {
   display: grid;
   grid-template-rows: minmax(var(--space-12), auto) repeat(3, minmax(calc(var(--bb-touch) * 1.5), calc(var(--bb-touch) * 3.2)));
   align-content: start;
-  gap: var(--space-2);
+  gap: var(--space-1);
+}
+
+.show-board__heading,
+.show-tile,
+.show-clue,
+.show-wager__option {
+  --frame-outline: var(--show-ink);
+  --frame-fill: var(--show-tile);
+  --frame-hi: var(--show-tile-hi);
+  --frame-lo: var(--show-tile-lo);
 }
 
 .show-board__heading {
-  --frame-fill: var(--bb-blue-deep);
-  --frame-hi: var(--bb-blue);
-  --frame-lo: var(--bb-navy);
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: var(--space-1);
+  margin-bottom: var(--space-1);
   padding: var(--space-2) var(--space-1);
   text-align: center;
   color: #ffffff;
 }
 
-.show-board__category {
-  font-size: var(--text-sm);
-  line-height: 1.1;
-  color: #dbeafb;
-}
-
 .show-board__title {
   font-size: var(--text-sm);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-shadow: var(--show-text-shadow);
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
-/* Cream tiles with rose numbers: the board keeps its own look, not a TV quiz board's. */
+.show-board__category {
+  font-size: var(--text-sm);
+  line-height: 1.05;
+  color: var(--show-light);
+  text-wrap: balance;
+}
+
+/* Value tiles: big gold numbers on TV blue. */
 .show-tile {
-  --frame-fill: var(--bb-cream);
-  --frame-hi: #ffffff;
-  --frame-lo: var(--bb-pink);
-  --frame-depth: var(--px);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: var(--px);
-  font-size: var(--text-lg);
+  padding: 0;
+  font-size: var(--text-xl);
   font-weight: 700;
-  color: var(--bb-rose);
-  text-shadow: none;
+  line-height: 1;
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
   cursor: pointer;
   touch-action: manipulation;
 }
 
+@media (hover: hover) {
+  .show-tile:not(.show-tile--played):hover,
+  .show-wager__option:hover {
+    --frame-fill: #2746c2;
+  }
+}
+
+/* A played tile goes blank: flat, dark and empty. */
 .show-tile--played {
-  --frame-outline: #8fa3bf;
+  --frame-fill: var(--show-tile-used);
   --frame-hi: transparent;
   --frame-lo: transparent;
-  --frame-depth: 0px;
   cursor: default;
-  text-shadow: none;
-  transform: translateY(var(--px));
 }
 
-.show-tile--right {
-  --frame-fill: var(--bb-success);
-  color: var(--bb-success-strong);
-}
-
-.show-tile--wrong {
-  --frame-fill: var(--bb-pink-light);
-  color: var(--bb-miss-strong);
-}
-
-.show-tile__value {
-  font-size: var(--text-sm);
-  opacity: 0.75;
-  text-decoration: line-through;
-}
-
-.show-tile__mark {
-  font-size: var(--text-lg);
-  line-height: 1;
-}
-
-/* A clue */
+/* A clue on its TV screen */
 .show-clue {
-  padding: var(--space-3) var(--space-4);
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
   gap: var(--space-2);
+  margin-bottom: var(--px);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  color: #ffffff;
+  text-align: center;
 }
 
 .show-clue__meta {
@@ -314,24 +388,52 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.show-clue__category {
+  min-width: 0;
+  color: var(--show-light);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  text-align: left;
 }
 
 .show-clue__stake {
-  font-size: var(--text-sm);
-  font-weight: 700;
-  color: var(--bb-rose);
+  flex: none;
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
 }
 
 .show-clue__title {
   font-size: var(--text-sm);
-  color: var(--bb-surface-text-muted);
+  color: var(--show-light);
 }
 
 .show-clue__text {
-  font-size: var(--text-md);
+  font-size: var(--text-lg);
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.15;
+  text-shadow: var(--show-text-shadow);
   overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+/* The Final Clue and the Wager sit on the darker studio screen with a gold frame. */
+.show-clue-screen--final .show-clue,
+.show-wager,
+.show-wager__option--all-in {
+  --frame-outline: var(--show-gold-deep);
+}
+
+.show-clue-screen--final .show-clue {
+  --frame-fill: var(--show-stage);
+  --frame-hi: var(--show-stage-hi);
+}
+
+.show-clue-screen--final .show-clue__category {
+  color: var(--show-gold);
 }
 
 .show-choices {
@@ -348,11 +450,11 @@
   --frame-depth: var(--px);
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-3);
   width: 100%;
   min-height: calc(var(--bb-touch) * 1.3);
   margin-bottom: var(--px);
-  padding: var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
   font-size: var(--text-md);
   font-weight: 700;
   line-height: 1.2;
@@ -372,10 +474,22 @@
   overflow-wrap: anywhere;
 }
 
-.show-choice__mark {
+/* The choice letter on a small blue tile; after the reveal it shows the check or the cross. */
+.show-choice__letter {
   flex: none;
-  font-size: var(--text-lg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-8);
+  height: var(--space-8);
+  background: var(--show-tile);
+  box-shadow:
+    inset 0 var(--px) 0 var(--show-tile-hi),
+    inset 0 calc(var(--px) * -1) 0 var(--show-tile-lo);
+  color: var(--show-gold);
+  font-size: var(--text-md);
   line-height: 1;
+  text-shadow: var(--show-text-shadow);
 }
 
 /* Revealed: the answer is green with a check, her wrong pick pink with a cross and struck through. */
@@ -389,6 +503,21 @@
   --frame-outline: var(--bb-miss-strong);
   --frame-fill: var(--bb-miss);
   --frame-hi: #fcd3d8;
+}
+
+.show-choice--answer .show-choice__letter,
+.show-choice--picked-wrong .show-choice__letter {
+  box-shadow: none;
+  color: #ffffff;
+  text-shadow: none;
+}
+
+.show-choice--answer .show-choice__letter {
+  background: var(--bb-success-strong);
+}
+
+.show-choice--picked-wrong .show-choice__letter {
+  background: var(--bb-miss-strong);
 }
 
 .show-choice--picked-wrong .show-choice__text {
@@ -420,24 +549,42 @@
   max-width: 70%;
 }
 
-/* Wager */
+/* Wager: the Final Clue's Category on the studio screen, then the amounts as board tiles */
 .show-wager {
+  --frame-fill: var(--show-stage);
+  --frame-hi: var(--show-stage-hi);
+  --frame-lo: var(--show-ink);
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   gap: var(--space-2);
+  margin-bottom: var(--px);
+  padding: var(--space-4);
+  color: #ffffff;
+  text-align: center;
 }
 
 .show-wager__eyebrow {
-  font-size: var(--text-sm);
-  color: var(--bb-surface-text-muted);
+  font-size: var(--text-md);
+  font-weight: 700;
+  color: var(--show-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-shadow: var(--show-text-shadow);
 }
 
-.show-wager__badge {
-  align-self: center;
+.show-wager__category {
+  font-size: var(--text-sm);
+  color: var(--show-light);
 }
 
 .show-wager__title {
   font-size: var(--text-lg);
   font-weight: 700;
   line-height: 1.2;
+  text-shadow: var(--show-text-shadow);
+  text-wrap: balance;
 }
 
 .show-wager .show-score {
@@ -451,15 +598,33 @@
 }
 
 .show-wager__option {
+  --frame-depth: var(--px);
+  display: flex;
   flex-direction: column;
-  gap: 0;
-  min-height: calc(var(--bb-touch) * 1.6);
-  font-size: var(--text-lg);
+  align-items: center;
+  justify-content: center;
+  min-height: calc(var(--bb-touch) * 1.7);
+  margin-bottom: var(--px);
+  padding: var(--space-2);
+  color: var(--show-gold);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.show-wager__option:active {
+  --frame-depth: 0px;
+}
+
+.show-wager__amount {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: var(--show-text-shadow);
 }
 
 .show-wager__tag {
   font-size: var(--text-sm);
-  font-weight: 400;
+  color: var(--show-light);
 }
 
 /* Results */
