@@ -1,0 +1,64 @@
+.bb-heading {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.bb-heading--xl {
+  font-size: var(--text-2xl);
+  /* Hard pixel drop shadow, no blur. */
+  text-shadow:
+    0 var(--px) 0 var(--bb-pink),
+    var(--px) var(--px) 0 var(--bb-pink);
+}
+
+.bb-heading--lg {
+  font-size: var(--text-xl);
+}
+
+.bb-heading--md {
+  font-size: var(--text-lg);
+}
+
+/* Inside a cream panel the shadow is soft blue. */
+.bb-panel--cream .bb-heading--xl {
+  text-shadow:
+    0 var(--px) 0 var(--bb-blue-soft),
+    var(--px) var(--px) 0 var(--bb-blue-soft);
+}
+
+.bb-panel--blue .bb-heading--xl {
+  text-shadow:
+    0 var(--px) 0 var(--bb-navy),
+    var(--px) var(--px) 0 var(--bb-navy);
+}
+
+.bb-text--sm {
+  font-size: var(--text-sm);
+}
+
+.bb-text--md {
+  font-size: var(--text-md);
+}
+
+.bb-text--lg {
+  font-size: var(--text-lg);
+  line-height: 1.3;
+}
+
+.bb-text--muted {
+  color: var(--bb-page-text-muted);
+}
+
+.bb-panel--cream .bb-text--muted {
+  color: var(--bb-surface-text-muted);
+}
+
+.bb-text--center {
+  text-align: center;
+}
+
+.bb-panel--blue .bb-text--muted {
+  color: #dbeafb;
+}

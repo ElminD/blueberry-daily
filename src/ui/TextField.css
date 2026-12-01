@@ -1,0 +1,67 @@
+.bb-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.bb-field__label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.bb-field__frame {
+  --frame-fill: #fffaf0;
+  --frame-hi: var(--bb-pink-light);
+  --frame-lo: transparent;
+  display: block;
+}
+
+/* The frame lights up in blue when the input has focus. */
+.bb-field__frame:focus-within {
+  --frame-outline: var(--bb-blue);
+  outline: var(--px) dashed var(--bb-focus);
+  outline-offset: var(--px);
+}
+
+.bb-field__frame:has(.bb-field__input:disabled) {
+  --frame-outline: var(--bb-slate);
+  --frame-fill: #c3d2e6;
+  --frame-hi: transparent;
+}
+
+.bb-field__input {
+  display: block;
+  width: 100%;
+  min-height: calc(var(--bb-touch) + var(--space-2));
+  /* 16px or more so iPhone Safari does not zoom in on focus. */
+  font-size: max(16px, var(--text-md));
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--bb-navy);
+  caret-color: var(--bb-blue);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bb-field__input::placeholder {
+  color: var(--bb-slate);
+  opacity: 1;
+}
+
+/* The frame shows focus, so the input itself does not need a second ring. */
+.bb-field__input:focus-visible {
+  outline: none;
+}
+
+.bb-field__input:disabled {
+  color: var(--bb-slate);
+  cursor: not-allowed;
+}
+
+.bb-field__hint {
+  font-size: var(--text-sm);
+  opacity: 0.85;
+}

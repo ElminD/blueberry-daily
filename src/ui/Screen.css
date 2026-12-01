@@ -1,0 +1,22 @@
+.bb-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-6));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-4));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-6));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-4));
+}
+
+.bb-screen__column {
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.bb-screen--centered {
+  justify-content: center;
+}

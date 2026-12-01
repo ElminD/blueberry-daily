@@ -1,0 +1,48 @@
+.bb-timer {
+  --frame-outline: var(--bb-navy);
+  --frame-fill: #16233d;
+  --frame-hi: rgb(0 0 0 / 0.35);
+  --frame-lo: transparent;
+  --seg-on: var(--bb-success);
+  --seg-on-hi: #d4f2cf;
+  padding: calc(var(--px) * 2);
+}
+
+.bb-timer--low {
+  --seg-on: var(--bb-orange);
+  --seg-on-hi: #ffd3a3;
+}
+
+.bb-timer__track {
+  display: flex;
+  gap: var(--px);
+  height: calc(var(--px) * 4);
+}
+
+.bb-timer__seg {
+  flex: 1 1 0;
+  background: rgb(255 255 255 / 0.08);
+}
+
+.bb-timer__seg--on {
+  background: var(--seg-on);
+  box-shadow: inset 0 var(--px) 0 0 var(--seg-on-hi);
+}
+
+/* A gentle stepped blink when nearly out. Turned off for reduced motion. */
+.bb-timer--low .bb-timer__seg--on {
+  animation: bb-timer-blink 1s steps(1) infinite;
+}
+
+@keyframes bb-timer-blink {
+  50% {
+    background: var(--bb-miss-strong);
+    box-shadow: inset 0 var(--px) 0 0 var(--bb-miss);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-timer--low .bb-timer__seg--on {
+    animation: none;
+  }
+}

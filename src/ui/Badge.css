@@ -1,0 +1,105 @@
+.bb-badge {
+  --s: calc(var(--px) / 2);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  color: var(--bb-navy);
+  white-space: nowrap;
+}
+
+.bb-badge--category {
+  --frame-outline: var(--bb-blue);
+  --frame-fill: var(--bb-blue-soft);
+  --frame-hi: #e3f0fc;
+  --frame-lo: rgb(31 47 79 / 0.15);
+}
+
+.bb-badge--success {
+  --frame-outline: var(--bb-success-strong);
+  --frame-fill: var(--bb-success);
+  --frame-hi: #d4f2cf;
+}
+
+.bb-badge--miss {
+  --frame-outline: var(--bb-miss-strong);
+  --frame-fill: var(--bb-miss);
+  --frame-hi: #fcd3d8;
+}
+
+/* Rarity tiers: each one warmer and brighter than the last. */
+.bb-badge--tier-1 {
+  --frame-outline: var(--bb-slate);
+  --frame-fill: var(--bb-cream);
+  --frame-hi: #fffaf0;
+}
+
+.bb-badge--tier-2 {
+  --frame-outline: var(--bb-blue);
+  --frame-fill: var(--bb-blue-soft);
+  --frame-hi: #e3f0fc;
+}
+
+.bb-badge--tier-3 {
+  --frame-outline: var(--bb-rose);
+  --frame-fill: var(--bb-pink);
+  --frame-hi: #fde4ea;
+  --frame-lo: rgb(31 47 79 / 0.2);
+}
+
+.bb-badge--tier-4 {
+  --frame-outline: var(--bb-navy);
+  --frame-fill: var(--bb-rare);
+  --frame-hi: #fff3bf;
+  --frame-lo: var(--bb-rare-strong);
+  --s: var(--px);
+  padding: var(--space-1) var(--space-3) var(--space-1) var(--space-2);
+  margin-bottom: var(--px);
+}
+
+/* A four-point pixel sparkle drawn from one 2px dot and its box-shadows. */
+.bb-badge__sparkle {
+  --d: calc(var(--px) / 2);
+  position: relative;
+  width: calc(var(--d) * 5);
+  height: calc(var(--d) * 5);
+  flex: none;
+}
+
+.bb-badge__sparkle::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--d) * 2);
+  top: calc(var(--d) * 2);
+  width: var(--d);
+  height: var(--d);
+  background: #ffffff;
+  box-shadow:
+    0 calc(var(--d) * -1) 0 0 #ffffff,
+    0 calc(var(--d) * -2) 0 0 var(--bb-navy),
+    0 var(--d) 0 0 #ffffff,
+    0 calc(var(--d) * 2) 0 0 var(--bb-navy),
+    calc(var(--d) * -1) 0 0 0 #ffffff,
+    calc(var(--d) * -2) 0 0 0 var(--bb-navy),
+    var(--d) 0 0 0 #ffffff,
+    calc(var(--d) * 2) 0 0 0 var(--bb-navy);
+  animation: bb-sparkle 1.6s steps(1) infinite;
+}
+
+@keyframes bb-sparkle {
+  50% {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-badge__sparkle::before {
+    animation: none;
+  }
+}
