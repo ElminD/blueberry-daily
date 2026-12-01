@@ -247,23 +247,21 @@ test('the bag is the whole play screen: hidden from screen readers, and gone onc
   expect(screen.queryByTestId('dive-scene')).toBeNull();
 });
 
-test('the cats in the bag wear their countdown outfits, and a tap changes them and is remembered', () => {
-  localStorage.setItem('blueberry-daily:wardrobe', JSON.stringify({ blueberry: 'tie', lemon: 'none', face: 'awe' }));
+test('Blueberry in the bag wears his countdown outfit, a tap changes it and is remembered, and Lemon is not there', () => {
+  localStorage.setItem('blueberry-daily:wardrobe', JSON.stringify({ blueberry: 'tie', lemon: 'bandana', face: 'awe' }));
   renderPlay();
   const blueberry = screen.getByRole('button', { name: "Change Blueberry's outfit" });
-  const lemon = screen.getByRole('button', { name: "Change Lemon's outfit" });
   expect(blueberry.getAttribute('data-outfit')).toBe('tie');
-  expect(lemon.getAttribute('data-outfit')).toBe('none');
+  expect(screen.queryByRole('button', { name: "Change Lemon's outfit" })).toBeNull();
 
   fireEvent.click(blueberry);
-  fireEvent.click(lemon);
   expect(blueberry.getAttribute('data-outfit')).toBe('pajamas');
-  expect(lemon.getAttribute('data-outfit')).toBe('tie');
-  expect(JSON.parse(localStorage.getItem('blueberry-daily:wardrobe')!)).toEqual({ blueberry: 'pajamas', lemon: 'tie', face: 'awe' });
+  // Her outfit is left alone.
+  expect(JSON.parse(localStorage.getItem('blueberry-daily:wardrobe')!)).toEqual({ blueberry: 'pajamas', lemon: 'bandana', face: 'awe' });
   localStorage.clear();
 });
 
-test('tapping a cat does not take focus from the answer field', () => {
+test('tapping Blueberry does not take focus from the answer field', () => {
   renderPlay();
   const down = new MouseEvent('mousedown', { bubbles: true, cancelable: true });
   screen.getByRole('button', { name: "Change Blueberry's outfit" }).dispatchEvent(down);

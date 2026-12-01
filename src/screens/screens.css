@@ -191,7 +191,7 @@
 .play-screen--dive {
   position: relative;
   z-index: 1;
-  /* The screen covers the whole phone; only its cards take taps, so the cats below them can be tapped. */
+  /* The screen covers the whole phone; only its cards take taps, so Blueberry below them can be tapped. */
   pointer-events: none;
 }
 

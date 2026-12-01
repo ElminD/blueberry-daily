@@ -1,12 +1,12 @@
 // The inside of the Cheez-It bag as the whole Rare Answers play screen: crackers drift up past
 // Blueberry the entire time, as if he is sinking through them, while he munches head down. The
-// bag gets darker the deeper he is, and each new point makes him sink in a rush. Lemon dives beside
-// him. Both wear what they wore on the countdown, and a tap on either cat changes their outfit.
+// bag gets darker the deeper he is, and each new point makes him sink in a rush. He wears
+// what he wore on the countdown, and a tap on him changes his outfit.
 // The scenery is hidden from screen readers and still when the phone asks for reduced motion.
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent } from 'react';
 import { loadWorn, outfitOf, saveWorn, wearNext, type Worn } from '../app/wardrobeStore';
 import { depthLabel, diveShare } from '../game/dive';
-import { PixelImage, composeBlueberry, composeLemon, type LemonOutfitName, type OutfitName } from '../sprites';
+import { PixelImage, composeBlueberry, type OutfitName } from '../sprites';
 import { cx } from '../ui/cx';
 import './DiveScene.css';
 
@@ -96,23 +96,22 @@ export function DiveScene({ depth, max }: DiveSceneProps) {
     };
   }, []);
 
-  // What the cats wear: shared with the countdown, and a tap on a cat here changes it too.
+  // What he wears: shared with the countdown, and a tap on him here changes it too.
   const [worn, setWorn] = useState<Worn>(loadWorn);
-  const change = (cat: 'blueberry' | 'lemon') =>
+  const change = () =>
     setWorn((current) => {
-      const updated = wearNext(current, cat);
+      const updated = wearNext(current, 'blueberry');
       saveWorn(updated);
       return updated;
     });
-  // Keeps the answer field focused (and the phone keyboard up) when a cat is tapped mid-Prompt.
+  // Keeps the answer field focused (and the phone keyboard up) when he is tapped mid-Prompt.
   const keepFocus = (event: MouseEvent) => event.preventDefault();
 
   // Mouth shut and mouth open: swapping between them is the chewing.
   const outfit = outfitOf<OutfitName>(worn.blueberry);
   const closed = useMemo(() => composeBlueberry({ pose: 'sit', reaction: 'calm', outfit }), [outfit]);
   const open = useMemo(() => composeBlueberry({ pose: 'sit', reaction: 'awe', outfit }), [outfit]);
-  const lemonOutfit = outfitOf<LemonOutfitName>(worn.lemon);
-  const lemon = useMemo(() => composeLemon({ pose: 'sit', outfit: lemonOutfit }), [lemonOutfit]);
+
   const share = diveShare(depth, max);
   const style = {
     '--dive-share': share,
@@ -125,20 +124,6 @@ export function DiveScene({ depth, max }: DiveSceneProps) {
     <div className={cx('dive-scene', sinking && 'dive-scene--sinking')} style={style} data-testid="dive-scene" data-depth={depth}>
       <div className="dive-scene__crackers dive-scene__crackers--far" aria-hidden />
       <div className="dive-scene__crackers dive-scene__crackers--near" aria-hidden />
-      {/* Lemon, a little smaller and further back, nibbling her own cracker. */}
-      <button
-        type="button"
-        className="dive-scene__diver dive-scene__diver--lemon"
-        aria-label="Change Lemon's outfit"
-        data-outfit={worn.lemon}
-        onMouseDown={keepFocus}
-        onClick={() => change('lemon')}
-      >
-        <span className="dive-scene__body">
-          <PixelImage sprite={lemon} scale={3} decorative className="dive-scene__face" />
-        </span>
-        <span className="dive-scene__bite" />
-      </button>
       {/* Head first, so the sitting sprite is upside down: his mouth is at the bottom, where the crackers are. */}
       <button
         type="button"
@@ -146,7 +131,7 @@ export function DiveScene({ depth, max }: DiveSceneProps) {
         aria-label="Change Blueberry's outfit"
         data-outfit={worn.blueberry}
         onMouseDown={keepFocus}
-        onClick={() => change('blueberry')}
+        onClick={change}
       >
         <span className="dive-scene__body">
           <PixelImage sprite={closed} scale={4} decorative className="dive-scene__face dive-scene__face--closed" />

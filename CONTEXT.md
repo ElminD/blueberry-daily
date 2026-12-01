@@ -128,6 +128,10 @@ _Avoid_: feedback, result animation
 The pixel-art Blueberry drawn from real photos of him, used for the app icon, Score Reactions and the Napping Screen.
 _Avoid_: avatar, mascot, character
 
+**Lemon's Visit**:
+Lemon's Easter egg at the bottom of the home screen. Most days she loafs there and a tap makes Blueberry chase her off; every third day the two are curled up asleep together and a tap gets a heart. She is not in the Dive: the bag is Blueberry's alone.
+_Avoid_: Lemon mode, second player
+
 **Lemon Sprite**:
 The pixel-art Lemon drawn from real photos of her, in the same style as the Blueberry Sprite: sitting, loaf and curled asleep. Drawn for cameos beside Blueberry.
 _Avoid_: second sprite, Lemon avatar
