@@ -1,0 +1,60 @@
+/* The day's scene of cats at the bottom of the home screen. */
+.cat-scene__tap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cat-scene__tap:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
+}
+
+/* The puddle: everyone squashed in together, each tucked into the next, not quite level. */
+.cat-scene__puddle > * + * {
+  margin-left: -26px;
+}
+
+.cat-scene__puddle > :nth-child(2),
+.cat-scene__puddle > :nth-child(4) {
+  position: relative;
+  z-index: 1;
+  transform: translateY(6px);
+}
+
+.cat-scene__puddle > :nth-child(3) {
+  transform: translateY(-3px);
+}
+
+/* The loaves just touch. */
+.cat-scene__loaves > * + * {
+  margin-left: -4px;
+}
+
+.cat-scene__heart {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  background: var(--bb-pink, #f08cb6);
+  /* A chunky pixel heart. */
+  clip-path: polygon(17% 0, 33% 0, 50% 17%, 67% 0, 83% 0, 100% 17%, 100% 50%, 50% 100%, 0 50%, 0 17%);
+  opacity: 0;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The keyframes live in LemonVisit.css, which every scene with a heart also loads. */
+  .cat-scene__heart {
+    animation: lemon-visit-heart 900ms steps(6, end) forwards;
+  }
+}

@@ -1,6 +1,6 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
-import { AWAY_MS, CHASE_MS, LemonVisit, lemonMoodFor } from './LemonVisit';
+import { AWAY_MS, CHASE_MS, LemonVisit } from './LemonVisit';
 
 beforeEach(() => vi.useFakeTimers());
 afterEach(() => {
@@ -8,12 +8,8 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-test('every third day they cuddle, the other days she visits', () => {
-  expect([1, 2, 3, 4, 5, 6].map(lemonMoodFor)).toEqual(['visiting', 'visiting', 'cuddling', 'visiting', 'visiting', 'cuddling']);
-});
-
 test('on a visit she loafs until tapped, then Blueberry chases her off', () => {
-  render(<LemonVisit day={1} />);
+  render(<LemonVisit mood="visiting" />);
   expect(screen.getByRole('img', { name: 'Lemon, loafing' })).toBeTruthy();
   expect(screen.queryByRole('img', { name: 'Blueberry, chasing Lemon' })).toBeNull();
 
@@ -36,7 +32,7 @@ test('on a visit she loafs until tapped, then Blueberry chases her off', () => {
 });
 
 test('on a cuddle day they sleep together and a tap gets a heart', () => {
-  render(<LemonVisit day={3} />);
+  render(<LemonVisit mood="cuddling" />);
   expect(screen.getByRole('img', { name: 'Blueberry, curled up asleep' })).toBeTruthy();
   expect(screen.getByRole('img', { name: 'Lemon, curled up asleep' })).toBeTruthy();
   expect(document.querySelector('.lemon-visit__heart')).toBeNull();
