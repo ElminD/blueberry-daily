@@ -4,35 +4,47 @@ import type { Grid, Layer } from '../compose';
  * Face reactions, drawn in head coordinates (see HEAD). A pose that has a head places
  * these at its head offset.
  *
- * Eyes are 7 by 7 pixels with the corners cut away so they read round, not boxy: a dark
- * rim that is heavier on the top lid and the outer corner, a thinner shadow rim below,
- * pale olive irises and a vertical pupil. The head draws the pale rim under each eye.
- * Eyes are drawn for the viewer's left eye; the right eye is its mirror image. The left
- * eye sits at x=7 and the right eye at x=18, either side of the nose bridge, at y=7.
- * Half-lidded eyes are the same round eye with a lid cutting across the top.
+ * Eyes are big and cute, 7 wide and up to 9 tall: a thick dark upper lash line with a
+ * small flick at the outer corner, no hard lower outline, an iris that runs from dark
+ * olive at the top to light yellow-green at the bottom (his real olive-gold, made to
+ * glow), a large round pupil with iris still showing round it, a big white highlight
+ * upper left and a small one lower right.
+ *
+ * Eyes are drawn for the viewer's left eye. The right eye mirrors its shape (lids, lashes,
+ * flick) but keeps the inside as drawn, so the highlights sit on the same side in both
+ * eyes, as if lit by one light. The left eye sits at x=8 and the right eye at x=17,
+ * either side of the nose bridge, from y=6.
  *
  * The head's own mouth is the calm upside-down "Y" under the nose; a mouth patch replaces
  * columns 13 to 18 from the nose down (y=17 to 19).
  */
 
-const LEFT_EYE_X = 7;
-const RIGHT_EYE_X = 18;
-const EYE_Y = 7;
+const LEFT_EYE_X = 8;
+const RIGHT_EYE_X = 17;
+const EYE_Y = 6;
 const MOUTH_X = 13;
 const MOUTH_Y = 17;
 
+/** Pixels inside the eye: these keep their place in the right eye instead of mirroring. */
+const INSIDE = new Set(['e', 'E', 'I', 'B', 'W', 'S']);
+
 const at = (x: number, y: number, grid: Grid): Layer => ({ grid, x, y });
 
-const mirror = (grid: Grid): Grid => grid.map((row) => [...row].reverse().join(''));
+/** The right eye: the left eye's shape mirrored, with the inside (highlights, pupil) kept as drawn. */
+const rightEyeOf = (left: Grid): Grid =>
+  left.map((row) => {
+    const mirrored = [...row].reverse();
+    return [...row].map((ch, i) => (INSIDE.has(ch) && INSIDE.has(mirrored[i]) ? ch : mirrored[i])).join('');
+  });
 
-const eyes = (left: Grid, right: Grid = mirror(left)): Layer[] => [
+const eyes = (left: Grid, right: Grid = rightEyeOf(left)): Layer[] => [
   at(LEFT_EYE_X, EYE_Y, left),
   at(RIGHT_EYE_X, EYE_Y, right),
 ];
 
 const mouth = (grid: Grid): Layer => at(MOUTH_X, MOUTH_Y, grid);
 
-const blush = (): Layer[] => [at(7, 14, ['CC']), at(23, 14, ['CC'])];
+const blush = (): Layer[] => [at(8, 15, ['CC']), at(22, 15, ['CC'])];
 
 export const REACTION_NAMES = [
   'calm',
@@ -49,26 +61,30 @@ export const REACTION_NAMES = [
 export type ReactionName = (typeof REACTION_NAMES)[number];
 
 export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
-  // Photos 1 and 13: calm, direct gaze, round eyes with a vertical pupil and one highlight.
+  // Photos 1 and 13: big, bright, sparkly eyes looking straight out.
   calm: eyes([
-    '..KKK..',
-    'KKeEeK.',
-    'KEEBWEK',
-    'KEEBEEK',
-    'KEEBEEK',
-    '.DeBeD.',
+    'K......',
+    '.KKKKK.',
+    'KKeeeKK',
+    'KWWBBeK',
+    'KWWBBEK',
+    'KEBBBEK',
+    'KEBBWIK',
+    '.IIIII.',
     '..DDD..',
   ]),
 
-  // Photo 6: startled, wide round eyes with big round pupils and sparkle marks.
+  // Photo 6: startled, the iris wide open round a small pupil, extra sparkle.
   'wide-eyed': [
     ...eyes([
-      '..KKK..',
-      'KKeEeK.',
-      'KEBBWEK',
-      'KEBBBEK',
-      'KEBBBEK',
-      '.DeBeD.',
+      'K......',
+      '.KKKKK.',
+      'KKeeeKK',
+      'KWWeeeK',
+      'KWEBBEK',
+      'KEEBBEK',
+      'KEEEWIK',
+      '.IIIII.',
       '..DDD..',
     ]),
     at(1, 3, ['W..', '.W.', '..W']),
@@ -80,17 +96,21 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ]),
   ],
 
-  // Photo 9: looking up in awe, pupils filling the eyes, two highlights, mouth open.
+  // Photo 9: looking up in awe, extra shine in the eyes, twinkles round the head, mouth open.
   awe: [
     ...eyes([
-      '..KKK..',
-      'KKBBWK.',
-      'KBBBBBK',
-      'KWBBBBK',
-      'KWBBBBK',
-      '.DEBeD.',
+      'K......',
+      '.KKKKK.',
+      'KKeeeKK',
+      'KWWBBWK',
+      'KWWBBEK',
+      'KEBBBEK',
+      'KEBWBIK',
+      '.IIIII.',
       '..DDD..',
     ]),
+    at(1, 8, ['.W.', 'W.W', '.W.']),
+    at(28, 8, ['.W.', 'W.W', '.W.']),
     mouth([
       'wWKKWw',
       'WKCCKW',
@@ -103,37 +123,30 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ...eyes([
       '.......',
       '.......',
+      '.......',
       '..KKK..',
       '.K...K.',
+      'K.....K',
+      '.......',
       '.......',
       '.......',
     ]),
     ...blush(),
   ],
 
-  // Photo 15: content, the round eye half covered by a lid, glancing sideways, a pleased smile.
+  // Photo 15: pleased with himself, a flat lid over the top half and a sideways glance.
   smug: [
-    ...eyes(
-      [
-        '.......',
-        '.......',
-        'KKKKKKK',
-        'KEEEBBK',
-        'KEEEBBK',
-        '.DEeBD.',
-        '..DDD..',
-      ],
-      // Both eyes glance the same way.
-      [
-        '.......',
-        '.......',
-        'KKKKKKK',
-        'KEEEBBK',
-        'KEEEBBK',
-        '.DEeBD.',
-        '..DDD..',
-      ],
-    ),
+    ...eyes([
+      '.......',
+      '.......',
+      '.......',
+      'KKKKKKK',
+      'KWeeBBK',
+      'KEEEBBK',
+      'KEEEBIK',
+      '.IIIII.',
+      '..DDD..',
+    ]),
     mouth([
       'wWKKWw',
       'KWWWWK',
@@ -142,15 +155,17 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ...blush(),
   ],
 
-  // Photo 5: heavy flat lids over most of the round eye, flat mouth.
+  // Photo 5: flat, heavy lids, "-_-", with a strip of iris still showing.
   unimpressed: [
     ...eyes([
       '.......',
       '.......',
       '.......',
+      '.......',
       'KKKKKKK',
-      'KEEBEEK',
-      '.DeBeD.',
+      'KWeBBeK',
+      'KEEBBIK',
+      '.IIIII.',
       '..DDD..',
     ]),
     mouth([
@@ -160,7 +175,7 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ]),
   ],
 
-  // Photo 14: ears flattened out sideways, lids slanting down to the nose, frown.
+  // Photo 14: ears flattened out sideways, lids angled down to the nose, frown.
   grumpy: [
     {
       grid: [
@@ -177,10 +192,12 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ...eyes([
       '.......',
       'KK.....',
-      'KEKK...',
-      'KEEBKK.',
-      'KEEBEEK',
-      '.DeBeD.',
+      'KKKK...',
+      'KWWKKK.',
+      'KWWBBKK',
+      'KEBBBEK',
+      'KEBBWIK',
+      '.IIIII.',
       '..DDD..',
     ]),
     mouth([
@@ -190,18 +207,20 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ]),
   ],
 
-  // Photo 7: lids slanting up to the nose, big glossy pupils, a tear, a small frown.
+  // Photo 7: big watery eyes, lids rising to the nose, wobbling highlights, a tear.
   sad: [
     ...eyes([
       '.......',
-      '....KK.',
-      '.KKEWEK',
-      'KBBBBEK',
-      'KBBBBEK',
-      '.DBBeD.',
+      '.....KK',
+      '..KKKeK',
+      'KKWWBeK',
+      'KWWBBEK',
+      'KEBBBWK',
+      'KEWBBIK',
+      '.SSSSS.',
       '..DDD..',
     ]),
-    at(9, 13, ['S', 'S']),
+    at(9, 15, ['S', 'S']),
     mouth([
       'wWKKWw',
       'WWKKWW',
@@ -211,15 +230,30 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
 
   // Photo 12: crossed eyes looking at the nose and a tongue blep.
   goofy: [
-    ...eyes([
-      '..KKK..',
-      'KKEEWK.',
-      'KEEEBBK',
-      'KEEEBBK',
-      'KEEEBBK',
-      '.DEeBD.',
-      '..DDD..',
-    ]),
+    ...eyes(
+      [
+        'K......',
+        '.KKKKK.',
+        'KKeeeKK',
+        'KWeeBBK',
+        'KEEEBBK',
+        'KEEEBBK',
+        'KEEEWIK',
+        '.IIIII.',
+        '..DDD..',
+      ],
+      [
+        '......K',
+        '.KKKKK.',
+        'KKeeeKK',
+        'KBBeWWK',
+        'KBBEEEK',
+        'KBBEEEK',
+        'KIWEEEK',
+        '.IIIII.',
+        '..DDD..',
+      ],
+    ),
     mouth([
       'wWKKWw',
       'WKCCKW',

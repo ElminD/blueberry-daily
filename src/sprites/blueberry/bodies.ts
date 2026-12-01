@@ -51,18 +51,19 @@ export const SIT_BODY: Grid = [
  * repaints the spot where the leg used to stand.
  */
 export const BEG_PAW: Grid = [
-  '..........KKKK', // 20 raised paw in front of the chest, toes up
-  '.........KLKLKK',
-  '.........KLLLLK',
-  '.........KLppLK', // 23 pink pads
-  '..........KLLK',
+  '.........KKKKK', // 19 raised paw in front of the chest, toes up
+  '........KLKLKLK',
+  '........KLLLLLK',
+  '........KLpppLK', // 22 pink toe and paw pads
+  '........KLLpLLK',
+  '.........KLLLK',
   '..........KDDK', // 25 forearm
   '..........GKGGG', // 26 where the leg stood
   '..........GGDGG',
   '..........GDGGG',
   '..........GGGGG',
 ];
-export const BEG_PAW_Y = 20;
+export const BEG_PAW_Y = 19;
 
 /**
  * Loaf (photo 13): a rounded, striped body wider than the head, with the front paws

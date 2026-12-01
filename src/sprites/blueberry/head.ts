@@ -7,7 +7,7 @@ import type { Grid } from '../compose';
  * Drawn from photos 1, 5, 6 and 13. What makes it him: a narrow, wedge-shaped face
  * (22 pixels at the cheeks, tapering to a small white chin), big upright ears on the
  * top corners, a long warm-brown nose bridge down to a brick-pink nose, thin forehead
- * "M" stripes, cheek stripes, pale rims under the eyes and a white muzzle and chin.
+ * "M" stripes, cheek stripes, soft pale whisker pads and a white chin.
  */
 export const HEAD: Grid = [
   '.......K................K.......', // 0  ear tips
@@ -24,7 +24,7 @@ export const HEAD: Grid = [
   '.....KDDGGGGGGGAAGGGGGGGDDK.....', // 11
   '.....KGGGGGGGGGAAGGGGGGGGGK.....', // 12
   '.....KDDGGGGGGAAAAGGGGGGDDK.....', // 13
-  '......KDGLLLGLAAAALGLLLGDK......', // 14 pale rims under the eyes
+  '......KDGGGGGGAAAAGGGGGGDK......', // 14
   '.......KGGLLwwPPPPwwLLGGK.......', // 15 nose, pale whisker pads
   '...wwwwwKGLwwwwPPwwwwLGKwwwww...', // 16 whiskers
   '.........KLwwwWKKWwwwLK.........', // 17 mouth
