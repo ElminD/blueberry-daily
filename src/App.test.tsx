@@ -44,9 +44,12 @@ test('?sample uses generated Levels and keeps rehearsal progress apart from the 
   // The real record has seen the greeting, but the rehearsal has not.
   expect(screen.getByRole('heading', { name: 'Happy Birthday!' })).toBeTruthy();
   act(() => screen.getByRole('button', { name: "Let's play" }).click());
+  // Sudoku keeps its real Levels, up to the sample's last day.
+  expect(screen.getByRole('button', { name: 'Play: Sudoku' })).toBeTruthy();
+  act(() => screen.getByRole('button', { name: 'Play: Rare Answers' }).click());
   expect(screen.getByText('Prompt 1 of 7')).toBeTruthy();
-  expect(JSON.parse(window.localStorage.getItem(REHEARSAL_KEY)!).inProgress.day).toBe(3);
-  expect(JSON.parse(window.localStorage.getItem(REAL_KEY)!).inProgress).toBeNull();
+  expect(JSON.parse(window.localStorage.getItem(REHEARSAL_KEY)!).rareAnswers.inProgress.day).toBe(3);
+  expect(JSON.parse(window.localStorage.getItem(REAL_KEY)!).rareAnswers.inProgress).toBeNull();
 });
 
 test('?sample past the last sample day shows the Napping Screen', () => {

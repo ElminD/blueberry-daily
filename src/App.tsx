@@ -7,6 +7,7 @@ import { loadLevels } from './daily/levels';
 import { emptyProgress, saveProgress } from './daily/progress';
 import type { LevelResults as LevelResultsData } from './game/play';
 import { makeLevel } from './levels/test-level';
+import { loadSudokuLevels, sudokuLevelsUpTo } from './sudoku/levels';
 import { LevelResults, PlayLevel } from './screens';
 import { Button } from './ui';
 import { KitPreview } from './ui/KitPreview';
@@ -48,6 +49,8 @@ function DailyRoute({ options }: { options: DebugOptions }) {
       rehearsal,
       storage: rehearsal ? rehearsalStorage(browserStorage()) : browserStorage(),
       levels: options.sampleDays === null ? undefined : loadLevels(sampleLevels(options.sampleDays)),
+      // Sudoku has real Levels for many days ahead; a sample run keeps the same days as its sample Levels.
+      sudokuLevels: options.sampleDays === null ? undefined : sudokuLevelsUpTo(loadSudokuLevels(), options.sampleDays),
       clock: options.date === null ? systemClock : clockStartingAt(options.date),
     };
   });
@@ -67,7 +70,7 @@ function DailyRoute({ options }: { options: DebugOptions }) {
   }, [options.reset, setup]);
 
   if (!ready) return null;
-  return <DailyApp storage={setup.storage} levels={setup.levels} clock={setup.clock} />;
+  return <DailyApp storage={setup.storage} levels={setup.levels} sudokuLevels={setup.sudokuLevels} clock={setup.clock} />;
 }
 
 function sampleLevels(days: number) {
