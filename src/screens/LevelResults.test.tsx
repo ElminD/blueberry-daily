@@ -22,7 +22,7 @@ test('shows the total, the band line and a placeholder for the Score Reaction', 
   expect(screen.getByText('of 35', { exact: false }).textContent).toBe('14 of 35');
   // 14 of 35 is 40 percent: a "good" band.
   expect(screen.getByText('Nicely done! Some lovely finds in there.')).toBeTruthy();
-  expect(screen.getByRole('img', { name: /Score Reaction/ }).getAttribute('data-band')).toBe('good');
+  expect(screen.getByRole('img', { name: /Score Reaction/ }).getAttribute('data-kind')).toBe('reaction-good');
 });
 
 test('lists each Prompt with her answer, tier and points, or Time’s up', () => {
