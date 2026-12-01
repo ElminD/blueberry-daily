@@ -27,7 +27,9 @@ export function ShareButton({ text }: { text: string }) {
 
   return (
     <Button block onClick={() => void share()}>
-      <span aria-live="polite">{LABELS[outcome]}</span>
+      <span aria-live="polite" data-share-outcome={outcome}>
+        {LABELS[outcome]}
+      </span>
     </Button>
   );
 }

@@ -67,6 +67,13 @@ describe('animation frames', () => {
     expect(names(lemonMotion({ outfit: 'cowboy-hat' }))).toEqual(['blink', 'tail']);
   });
 
+  test.each(['sleep-curled', 'sleep-belly-up'] as const)('the z over %s floats in clear air', (pose) => {
+    const base = composeBlueberry({ pose });
+    for (const frame of blueberryMotion({ pose }).frames) {
+      for (const i of changedPixels(base, frame.sprite)) expect(base.pixels[i], frame.name).toBeNull();
+    }
+  });
+
   test('happy faces hop, sleeping cats breathe slowly with floating z', () => {
     expect(blueberryMotion({ reaction: 'awe' }).mood).toBe('happy');
     expect(blueberryMotion({ reaction: 'blissful' }).mood).toBe('happy');

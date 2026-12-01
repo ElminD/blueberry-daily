@@ -279,3 +279,32 @@
     transform: none;
   }
 }
+
+/* Two quick hops, for a cheer (Score Reactions when she shares a result). */
+@keyframes pixel-cheer {
+  0% {
+    transform: translateY(-1px);
+  }
+  12.5% {
+    transform: translateY(-2px);
+  }
+  25% {
+    transform: translateY(-1px);
+  }
+  37.5% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-1px);
+  }
+  62.5% {
+    transform: translateY(-2px);
+  }
+  75% {
+    transform: translateY(-1px);
+  }
+  87.5%,
+  100% {
+    transform: none;
+  }
+}

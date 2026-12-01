@@ -6,6 +6,8 @@
   --cracker: #f2a03a;
   --cracker-edge: #c9742a;
   --diver-size: 32px;
+  /* One art pixel of the diver sprite. */
+  --diver-px: 1px;
   --bag-width: 84px;
   --bag-height: 150px;
   flex-shrink: 0;
@@ -16,6 +18,7 @@
 
 .dive-bag--large {
   --diver-size: 64px;
+  --diver-px: 2px;
   --bag-width: 112px;
   --bag-height: 260px;
 }
@@ -100,5 +103,102 @@
 @media (prefers-reduced-motion: reduce) {
   .dive-bag__diver {
     transition: none;
+  }
+}
+
+/* A cracker crumb puffed up round his head when he lands. Hidden unless it is animating. */
+.dive-crumb {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: calc(var(--diver-px) * 2);
+  height: calc(var(--diver-px) * 2);
+  background: var(--cracker);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/*
+ * The dive, in whole art pixels with stepped timing: while he sinks he wiggles side to side
+ * and paddles his tail; when he lands, crumbs puff up and he settles into the crackers. These
+ * answer what she just did, so they also run on the calm play page. His idle blink and twitch
+ * come from src/sprites/motion.css; his body has no idle bob, which would read upside down.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .dive-bag--sinking .dive-bag__diver {
+    animation: dive-wiggle 300ms step-end infinite;
+  }
+
+  .dive-bag.dive-bag--sinking .dive-bag__diver .pixel-sprite__on[data-frame='tail'] {
+    animation: dive-tail-on 300ms step-end infinite;
+  }
+
+  .dive-bag.dive-bag--sinking .dive-bag__diver .pixel-sprite__off[data-frame='tail'] {
+    animation: dive-tail-off 300ms step-end infinite;
+  }
+
+  .dive-bag--landed .dive-bag__diver {
+    animation: dive-settle 480ms step-end;
+  }
+
+  .dive-bag--landed .dive-crumb {
+    animation: dive-crumb 480ms steps(4, end);
+  }
+}
+
+@keyframes dive-wiggle {
+  0% {
+    transform: translateX(calc(var(--diver-px) * -1));
+  }
+  50%,
+  100% {
+    transform: translateX(var(--diver-px));
+  }
+}
+
+@keyframes dive-tail-on {
+  0% {
+    opacity: 0;
+  }
+  50%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes dive-tail-off {
+  0% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Head first into the crackers, a pixel deeper, then back. */
+@keyframes dive-settle {
+  0% {
+    transform: translateY(var(--diver-px));
+  }
+  33% {
+    transform: translateY(calc(var(--diver-px) * 2));
+  }
+  66% {
+    transform: translateY(var(--diver-px));
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes dive-crumb {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translate(calc(var(--diver-px) * var(--crumb-dx)), calc(var(--diver-px) * var(--crumb-dy) * -1));
   }
 }

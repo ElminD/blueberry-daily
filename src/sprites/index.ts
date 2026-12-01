@@ -15,6 +15,7 @@ export {
   blueberryLabel,
   blueberryLayers,
   blueberryMotion,
+  blueberryMotionLayers,
   composeBlueberry,
   outfitsFor,
   reactionsFor,

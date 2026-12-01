@@ -152,18 +152,30 @@ export function composeBlueberry(options: BlueberryOptions = {}): ComposedSprite
  * floating z's when asleep. Happy faces (awe, blissful) hop now and then.
  */
 export function blueberryMotion(options: BlueberryOptions = {}): SpriteMotion {
+  const { mood, frames } = blueberryMotionLayers(options);
+  return {
+    mood,
+    frames: frames.map(({ name, layers }) => ({ name, sprite: composeLayers(SPRITE_SIZE, SPRITE_SIZE, layers) })),
+  };
+}
+
+/** The layers of each of his animation frames, for sprites that place him on a bigger canvas (the Show's host stand). */
+export function blueberryMotionLayers(options: BlueberryOptions = {}): {
+  mood: SpriteMotion['mood'];
+  frames: { name: SpriteFrame['name']; layers: Layer[] }[];
+} {
   const { pose = 'sit', reaction } = options;
   const def = POSES[pose];
-  const frame = (name: SpriteFrame['name'], extra: readonly Layer[], eyesClosed = false): SpriteFrame => ({
+  const frame = (name: SpriteFrame['name'], extra: readonly Layer[], eyesClosed = false) => ({
     name,
-    sprite: composeLayers(SPRITE_SIZE, SPRITE_SIZE, [...layersOf(options, eyesClosed), ...extra]),
+    layers: [...layersOf(options, eyesClosed), ...extra],
   });
   if (def.headY === undefined) {
     const { z1, z2 } = zLayers(pose as 'sleep-curled' | 'sleep-belly-up');
     return { mood: 'asleep', frames: [frame('z1', [z1]), frame('z2', [z2])] };
   }
   const face = reaction ?? def.defaultReaction ?? 'calm';
-  const frames: SpriteFrame[] = [];
+  const frames = [];
   if (!EYES_SHUT.has(face)) frames.push(frame('blink', [], true));
   // The pounce face flattens the ears, so there is no ear tip to flick.
   if (face !== 'pounce') frames.push(frame('ear', [{ grid: EAR_TWITCH, x: EAR_TWITCH_X, y: def.headY }]));

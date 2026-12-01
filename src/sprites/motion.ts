@@ -8,8 +8,12 @@ import { toRuns, type ComposedSprite, type Grid, type Layer, type PixelRun } fro
 export const FRAME_NAMES = ['blink', 'ear', 'tail', 'z1', 'z2'] as const;
 export type FrameName = (typeof FRAME_NAMES)[number];
 
-/** How the whole sprite moves: a slow breath when awake, a little hop now and then when happy, slower breathing asleep. */
-export type SpriteMood = 'awake' | 'happy' | 'asleep';
+/**
+ * How the whole sprite moves: a slow breath when awake, a little hop now and then when happy,
+ * slower breathing asleep. "still" keeps the body in place (only the frames play), for a sprite
+ * whose screen moves it in its own way, like the upside-down diver in the Cheez-It bag.
+ */
+export type SpriteMood = 'awake' | 'happy' | 'asleep' | 'still';
 
 export interface SpriteFrame {
   readonly name: FrameName;

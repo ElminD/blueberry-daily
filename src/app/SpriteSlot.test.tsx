@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from '@testing-library/react';
+import { act, cleanup, render, screen } from '@testing-library/react';
 import { afterEach, expect, test } from 'vitest';
 import { HEADER_KINDS, SLOT_SPRITES, SpriteSlot, homeKindFor, reactionKindFor, type SpriteKind } from './SpriteSlot';
 
@@ -73,4 +73,12 @@ test('each score band has its own reaction', () => {
   expect(SLOT_SPRITES[reactionKindFor('low')].sprite.reaction).toBe('unimpressed');
   expect(SLOT_SPRITES.watching.scale).toBe(2);
   expect(SLOT_SPRITES.greeting.sprite).toEqual({ pose: 'sit', reaction: 'blissful', outfit: 'tie' });
+});
+
+test('a header Blueberry animates and hops once when his face changes', () => {
+  const { container, rerender } = render(<SpriteSlot kind="watching" className="sprite-slot--header" />);
+  const svg = () => container.querySelector('svg.pixel-sprite')!;
+  expect(svg().classList.contains('pixel-sprite--pop')).toBe(false);
+  act(() => rerender(<SpriteSlot kind="cheering" className="sprite-slot--header" />));
+  expect(svg().classList.contains('pixel-sprite--pop')).toBe(true);
 });
