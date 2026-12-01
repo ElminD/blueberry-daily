@@ -2,6 +2,7 @@
 // draws; DailyApp decides which one shows and what the buttons do.
 import type { Countdown } from '../daily/calendar';
 import type { ReplayableDay } from '../daily/today';
+import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
 import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, savedScoreLabel, streakLabel } from './labels';
@@ -19,7 +20,10 @@ export function CountdownScreen({ countdown }: { countdown: Countdown }) {
   return (
     <Screen centered className="daily-screen">
       <Panel tone="blue" centered>
-        <Heading level={1}>{WORDS.appName}</Heading>
+        <div className="daily-title">
+          <Fruit name="blueberry" scale={5} />
+          <Heading level={1}>{WORDS.appName}</Heading>
+        </div>
         <Text>{WORDS.countdownLine}</Text>
       </Panel>
       <SpriteSlot kind="countdown" />
@@ -43,6 +47,7 @@ export function GreetingScreen({ content, onContinue }: { content: GreetingConte
   return (
     <Screen centered className="daily-screen">
       <Panel centered>
+        <SpriteSlot kind="greeting" />
         <Heading level={1}>{content.heading}</Heading>
         {content.photo && (
           <img className="bb-frame daily-photo" src={content.photo.src} alt={content.photo.alt} />

@@ -17,12 +17,22 @@ function playedResults() {
   return selectResults(events.reduce(reduce, startLevel(makeLevel(1))));
 }
 
-test('shows the total, the band line and a placeholder for the Score Reaction', () => {
+test('shows the total, the band line and Blueberry’s Score Reaction', () => {
   render(<LevelResults results={playedResults()} />);
   expect(screen.getByText('of 35', { exact: false }).textContent).toBe('14 of 35');
   // 14 of 35 is 40 percent: a "good" band.
   expect(screen.getByText('Nicely done! Some lovely finds in there.')).toBeTruthy();
-  expect(screen.getByRole('img', { name: /Score Reaction/ }).getAttribute('data-kind')).toBe('reaction-good');
+  const reaction = screen.getByRole('img', { name: "Blueberry's Score Reaction: good" });
+  expect(reaction.querySelectorAll('rect').length).toBeGreaterThan(0);
+  expect(reaction.closest('[data-kind]')?.getAttribute('data-kind')).toBe('reaction-good');
+});
+
+test('the fruit in the header are decorative and leave the heading alone', () => {
+  render(<LevelResults results={playedResults()} />);
+  expect(screen.getByRole('heading', { level: 1, name: 'Level complete' })).toBeTruthy();
+  // The Score Reaction is the only image a screen reader hears.
+  expect(screen.getAllByRole('img')).toHaveLength(1);
+  expect(document.querySelectorAll('.results-fruit[aria-hidden="true"]')).toHaveLength(2);
 });
 
 test('lists each Prompt with her answer, tier and points, or Time’s up', () => {

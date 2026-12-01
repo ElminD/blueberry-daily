@@ -1,0 +1,21 @@
+/*
+ * Fruit accents in the top corners of the results header. They sit in the corners rather
+ * than beside the heading so "Level complete" keeps its one line on a phone.
+ */
+.results-fruit {
+  position: absolute;
+  top: var(--space-3);
+}
+
+.results-fruit--left {
+  left: var(--space-3);
+}
+
+.results-fruit--right {
+  right: var(--space-3);
+}
+
+/* Room for the sprite backdrop, which reaches a little past the sprite. */
+.results-summary .sprite-slot {
+  margin-block: var(--space-2);
+}

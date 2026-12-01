@@ -1,19 +1,37 @@
-// Where a Blueberry Sprite goes. The sprites are not merged yet, so every slot
-// draws a neutral framed placeholder; swapping in the real sprites is a change
-// to this file only.
+// Where a Blueberry Sprite goes in the daily flow: which pose and face each
+// moment uses, how big it is drawn, and the soft backdrop behind it.
+import { useMemo } from 'react';
 import type { ScoreBand } from '../game/score';
+import { Sprite, composeBlueberry, type BlueberryOptions } from '../sprites';
+import { backdropFor } from '../sprites/backdrop';
 import { cx } from '../ui/cx';
 import './SpriteSlot.css';
 
-export type SpriteKind = 'countdown' | 'napping' | 'reaction-low' | 'reaction-good' | 'reaction-great';
+export type SpriteKind = 'countdown' | 'greeting' | 'napping' | 'reaction-low' | 'reaction-good' | 'reaction-great';
 
-/** What each slot shows, read aloud by VoiceOver. */
-const LABELS: Readonly<Record<SpriteKind, string>> = {
-  countdown: 'Blueberry, waiting',
-  napping: 'Blueberry, asleep',
-  'reaction-low': "Blueberry's Score Reaction: low",
-  'reaction-good': "Blueberry's Score Reaction: good",
-  'reaction-great': "Blueberry's Score Reaction: great",
+interface SlotSprite {
+  /** What the slot shows, read aloud by VoiceOver. */
+  readonly label: string;
+  readonly sprite: BlueberryOptions;
+  /** Whole-number zoom: 5 draws the 32-pixel sprite 160 CSS pixels wide, 6 draws it 192. */
+  readonly scale: number;
+}
+
+export const SLOT_SPRITES: Readonly<Record<SpriteKind, SlotSprite>> = {
+  // Big eyes and an open mouth: waiting for something to arrive.
+  countdown: { label: 'Blueberry, waiting', sprite: { pose: 'sit', reaction: 'awe' }, scale: 6 },
+  greeting: {
+    label: 'Blueberry in his tie, looking happy',
+    sprite: { pose: 'sit', reaction: 'blissful', outfit: 'tie' },
+    scale: 5,
+  },
+  napping: { label: 'Blueberry, asleep', sprite: { pose: 'sleep-curled' }, scale: 6 },
+  // A flat, heavy-lidded look: not cross, just not dazzled.
+  'reaction-low': { label: "Blueberry's Score Reaction: low", sprite: { pose: 'sit', reaction: 'unimpressed' }, scale: 5 },
+  // Half-closed eyes and a small smile: quietly pleased.
+  'reaction-good': { label: "Blueberry's Score Reaction: good", sprite: { pose: 'sit', reaction: 'smug' }, scale: 5 },
+  // Sparkling eyes and an open mouth: amazed.
+  'reaction-great': { label: "Blueberry's Score Reaction: great", sprite: { pose: 'sit', reaction: 'awe' }, scale: 5 },
 };
 
 /** The Score Reaction slot for a results band. */
@@ -27,5 +45,31 @@ interface SpriteSlotProps {
 }
 
 export function SpriteSlot({ kind, className }: SpriteSlotProps) {
-  return <div className={cx('sprite-slot', className)} role="img" aria-label={LABELS[kind]} data-kind={kind} />;
+  const { label, sprite, scale } = SLOT_SPRITES[kind];
+  const backdrop = useMemo(() => backdropFor(composeBlueberry(sprite)), [sprite]);
+  return (
+    <div className={cx('sprite-slot', `sprite-slot--${kind}`, className)} data-kind={kind}>
+      <svg
+        aria-hidden
+        className="sprite-slot__backdrop"
+        width={backdrop.width * scale}
+        height={backdrop.height * scale}
+        viewBox={`0 0 ${backdrop.width} ${backdrop.height}`}
+        shapeRendering="crispEdges"
+        style={{ top: -backdrop.margin * scale, left: -backdrop.margin * scale }}
+      >
+        {backdrop.runs.map((run) => (
+          <rect key={run.y} x={run.x} y={run.y} width={run.length} height={1} />
+        ))}
+      </svg>
+      <Sprite
+        className="sprite-slot__sprite"
+        name={sprite.pose}
+        reaction={sprite.reaction}
+        outfit={sprite.outfit}
+        scale={scale}
+        label={label}
+      />
+    </div>
+  );
 }

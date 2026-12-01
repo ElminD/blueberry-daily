@@ -83,6 +83,13 @@ export function DailyApp({ levels: levelsProp, storage: storageProp, clock = sys
     document.body.scrollTop = 0;
   }, []);
 
+  // While she plays a Level the page drops its fruit scatter, so the Prompts stay calm.
+  const playing = view.kind === 'play-today' || view.kind === 'play-earlier';
+  useEffect(() => {
+    document.body.classList.toggle('bb-page--calm', playing);
+    return () => document.body.classList.remove('bb-page--calm');
+  }, [playing]);
+
   const playToday = useCallback(
     (day: number, level: Level, initial: PlayState | null) => setView({ kind: 'play-today', day, level, initial }),
     [setView],
