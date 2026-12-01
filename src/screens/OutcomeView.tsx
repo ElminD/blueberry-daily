@@ -3,7 +3,6 @@ import type { PromptOutcome } from '../game/play';
 import type { Prompt } from '../levels/types';
 import { depthLabel, diveStepLine } from '../game/dive';
 import { Badge, Button, Heading, Panel, Text } from '../ui';
-import { DiveBag } from './DiveBag';
 import { CATEGORY_NAMES, RARITY_NAMES, pointsLabel } from './labels';
 
 interface OutcomeViewProps {
@@ -62,14 +61,12 @@ export function OutcomeView({ prompt, promptIndex, promptCount, outcome, depthBe
             <Text muted>No answer this time. 0 points.</Text>
           </>
         )}
+        {/* The dive itself plays out in the bag behind the card (DiveScene). */}
         <div className="play-dive">
-          <DiveBag depth={depth} from={depthBefore} max={maxDepth} />
-          <div className="play-dive__words">
-            <Text>{diveStepLine(outcome.points)}</Text>
-            <Text size="sm" muted>
-              Now {depthLabel(depth)}
-            </Text>
-          </div>
+          <Text>{diveStepLine(outcome.points)}</Text>
+          <Text size="sm" muted>
+            Now {depthLabel(depth)} of {maxDepth}
+          </Text>
         </div>
         <div ref={nextRef} className="play-next">
           <Button block onClick={onNext}>

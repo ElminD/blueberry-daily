@@ -6,6 +6,7 @@ import type { Level } from '../levels/types';
 import { SpriteSlot, type HeaderKind } from '../app/SpriteSlot';
 import { Button, Screen } from '../ui';
 import { RARITY_NAMES } from './labels';
+import { DiveScene } from './DiveScene';
 import { OutcomeView } from './OutcomeView';
 import { PromptView, focusAnswerField } from './PromptView';
 import { usePromptClock, type Now } from './usePromptClock';
@@ -73,8 +74,13 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now,
   const promptCount = state.level.prompts.length;
   const live = announcement(state);
 
+  const playing = state.phase !== 'finished';
+
   return (
-    <Screen className="play-screen">
+    <>
+      {/* The inside of the bag behind everything, for as long as she is playing. */}
+      {playing && <DiveScene depth={levelTotal(state.outcomes)} max={maxLevelPoints(state.level)} />}
+      <Screen className={playing ? 'play-screen play-screen--dive' : 'play-screen'}>
       <div className="bb-visually-hidden" role="status" aria-live="polite">
         <p key={live.key}>{live.text}</p>
       </div>
@@ -112,7 +118,8 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now,
           onNext={handleNext}
         />
       )}
-    </Screen>
+      </Screen>
+    </>
   );
 }
 

@@ -180,17 +180,20 @@
   flex-direction: column;
 }
 
-/* The dive on an outcome: the bag, and what this Prompt did to it. */
+/* The dive on an outcome: what this Prompt did to it. The bag itself is the screen behind. */
 .play-dive {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-3);
-}
-
-.play-dive__words {
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
-  text-align: left;
+}
+
+/* While she plays, the screen is the inside of the bag (DiveScene.css); the cards sit on top. */
+.play-screen--dive {
+  position: relative;
+  z-index: 1;
+}
+
+/* Text that sits straight on the dark bag, not in a card. */
+.play-screen--dive .play-prompt > .play-row > .bb-text {
+  color: #ffe9c9;
 }
