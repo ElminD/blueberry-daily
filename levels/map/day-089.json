@@ -1,0 +1,40 @@
+{
+  "day": 89,
+  "places": [
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "manaus-br",
+      "name": "Manaus",
+      "country": "Brazil",
+      "lat": -3.0981,
+      "lon": -60.002
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "valletta-mt",
+      "name": "Valletta",
+      "country": "Malta",
+      "lat": 35.8997,
+      "lon": 14.5147
+    }
+  ]
+}

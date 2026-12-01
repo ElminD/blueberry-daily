@@ -1,0 +1,40 @@
+{
+  "day": 2,
+  "places": [
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "bamako-ml",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.652,
+      "lon": -8.002
+    }
+  ]
+}

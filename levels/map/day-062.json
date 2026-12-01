@@ -1,0 +1,40 @@
+{
+  "day": 62,
+  "places": [
+    {
+      "city": "barcelona-es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3852,
+      "lon": 2.1814
+    },
+    {
+      "city": "dallas-us",
+      "name": "Dallas",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -96.842
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    },
+    {
+      "city": "kunming-cn",
+      "name": "Kunming",
+      "country": "China",
+      "lat": 25.0719,
+      "lon": 102.678
+    },
+    {
+      "city": "amaravati-in",
+      "name": "Amaravati",
+      "country": "India",
+      "lat": 16.5337,
+      "lon": 80.5243
+    }
+  ]
+}

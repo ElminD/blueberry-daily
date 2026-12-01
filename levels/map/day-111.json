@@ -1,0 +1,40 @@
+{
+  "day": 111,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    },
+    {
+      "city": "sofia-bg",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "lat": 42.6853,
+      "lon": 23.3147
+    },
+    {
+      "city": "freetown-sl",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.472,
+      "lon": -13.2362
+    },
+    {
+      "city": "ashgabat-tm",
+      "name": "Ashgabat",
+      "country": "Turkmenistan",
+      "lat": 37.95,
+      "lon": 58.3833
+    }
+  ]
+}

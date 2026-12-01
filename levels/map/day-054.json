@@ -1,0 +1,40 @@
+{
+  "day": 54,
+  "places": [
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "tehran-ir",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6739,
+      "lon": 51.4224
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    },
+    {
+      "city": "sapporo-jp",
+      "name": "Sapporo",
+      "country": "Japan",
+      "lat": 43.0769,
+      "lon": 141.3381
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 116,
+  "places": [
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "chennai-in",
+      "name": "Chennai",
+      "country": "India",
+      "lat": 13.0919,
+      "lon": 80.2781
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "puebla-mx",
+      "name": "Puebla",
+      "country": "Mexico",
+      "lat": 19.0519,
+      "lon": -98.202
+    }
+  ]
+}

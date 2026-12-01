@@ -1,0 +1,40 @@
+{
+  "day": 117,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "belgrade-rs",
+      "name": "Belgrade",
+      "country": "Serbia",
+      "lat": 44.8206,
+      "lon": 20.466
+    },
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "darwin-au",
+      "name": "Darwin",
+      "country": "Australia",
+      "lat": -12.4254,
+      "lon": 130.85
+    }
+  ]
+}

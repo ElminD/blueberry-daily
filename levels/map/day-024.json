@@ -1,0 +1,40 @@
+{
+  "day": 24,
+  "places": [
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "dallas-us",
+      "name": "Dallas",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -96.842
+    },
+    {
+      "city": "doha-qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "lat": 25.2866,
+      "lon": 51.533
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    }
+  ]
+}

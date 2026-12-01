@@ -1,0 +1,40 @@
+{
+  "day": 13,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "venice-it",
+      "name": "Venice",
+      "country": "Italy",
+      "lat": 45.4387,
+      "lon": 12.335
+    },
+    {
+      "city": "ashgabat-tm",
+      "name": "Ashgabat",
+      "country": "Turkmenistan",
+      "lat": 37.95,
+      "lon": 58.3833
+    },
+    {
+      "city": "timbuktu-ml",
+      "name": "Timbuktu",
+      "country": "Mali",
+      "lat": 16.7666,
+      "lon": -3.0166
+    }
+  ]
+}

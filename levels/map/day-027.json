@@ -1,0 +1,40 @@
+{
+  "day": 27,
+  "places": [
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "phnom-penh-kh",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "lat": 11.552,
+      "lon": 104.9147
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "port-moresby-pg",
+      "name": "Port Moresby",
+      "country": "Papua New Guinea",
+      "lat": -9.4647,
+      "lon": 147.1925
+    },
+    {
+      "city": "zanzibar-tz",
+      "name": "Zanzibar",
+      "country": "Tanzania",
+      "lat": -6.16,
+      "lon": 39.2
+    }
+  ]
+}

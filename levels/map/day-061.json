@@ -1,0 +1,40 @@
+{
+  "day": 61,
+  "places": [
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "jerusalem-il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.7784,
+      "lon": 35.2066
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "fortaleza-br",
+      "name": "Fortaleza",
+      "country": "Brazil",
+      "lat": -3.7481,
+      "lon": -38.5819
+    }
+  ]
+}

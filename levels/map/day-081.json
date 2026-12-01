@@ -1,0 +1,40 @@
+{
+  "day": 81,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    },
+    {
+      "city": "las-vegas-us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "lat": 36.2119,
+      "lon": -115.222
+    },
+    {
+      "city": "perth-au",
+      "name": "Perth",
+      "country": "Australia",
+      "lat": -31.9531,
+      "lon": 115.8381
+    }
+  ]
+}

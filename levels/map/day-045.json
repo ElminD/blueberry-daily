@@ -1,0 +1,40 @@
+{
+  "day": 45,
+  "places": [
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "tbilisi-ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "lat": 41.727,
+      "lon": 44.7888
+    },
+    {
+      "city": "cartagena-co",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "lat": 10.4017,
+      "lon": -75.5163
+    }
+  ]
+}

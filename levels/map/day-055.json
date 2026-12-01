@@ -1,0 +1,40 @@
+{
+  "day": 55,
+  "places": [
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "doha-qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "lat": 25.2866,
+      "lon": 51.533
+    },
+    {
+      "city": "marseille-fr",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.2919,
+      "lon": 5.3731
+    },
+    {
+      "city": "maseru-ls",
+      "name": "Maseru",
+      "country": "Lesotho",
+      "lat": -29.3167,
+      "lon": 27.4833
+    },
+    {
+      "city": "guayaquil-ec",
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "lat": -2.2181,
+      "lon": -79.922
+    }
+  ]
+}

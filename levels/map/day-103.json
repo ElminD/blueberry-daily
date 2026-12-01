@@ -1,0 +1,40 @@
+{
+  "day": 103,
+  "places": [
+    {
+      "city": "prague-cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "lat": 50.0853,
+      "lon": 14.464
+    },
+    {
+      "city": "lome-tg",
+      "name": "Lomé",
+      "country": "Togo",
+      "lat": 6.1339,
+      "lon": 1.2208
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "calgary-ca",
+      "name": "Calgary",
+      "country": "Canada",
+      "lat": 51.0849,
+      "lon": -114.0819
+    },
+    {
+      "city": "belo-horizonte-br",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "lat": -19.9131,
+      "lon": -43.9169
+    }
+  ]
+}

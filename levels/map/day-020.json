@@ -1,0 +1,40 @@
+{
+  "day": 20,
+  "places": [
+    {
+      "city": "dublin-ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "lat": 53.335,
+      "lon": -6.2509
+    },
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "dongguan-cn",
+      "name": "Dongguan",
+      "country": "China",
+      "lat": 23.0508,
+      "lon": 113.7428
+    },
+    {
+      "city": "praia-cv",
+      "name": "Praia",
+      "country": "Cape Verde",
+      "lat": 14.9167,
+      "lon": -23.5167
+    }
+  ]
+}

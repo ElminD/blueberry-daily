@@ -1,0 +1,40 @@
+{
+  "day": 23,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 37,
+  "places": [
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    }
+  ]
+}

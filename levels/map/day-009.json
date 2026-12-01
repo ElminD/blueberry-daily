@@ -1,0 +1,40 @@
+{
+  "day": 9,
+  "places": [
+    {
+      "city": "prague-cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "lat": 50.0853,
+      "lon": 14.464
+    },
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    }
+  ]
+}

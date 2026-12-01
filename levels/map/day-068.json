@@ -1,0 +1,40 @@
+{
+  "day": 68,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "belgrade-rs",
+      "name": "Belgrade",
+      "country": "Serbia",
+      "lat": 44.8206,
+      "lon": 20.466
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    },
+    {
+      "city": "cali-co",
+      "name": "Cali",
+      "country": "Colombia",
+      "lat": 3.4019,
+      "lon": -76.5019
+    }
+  ]
+}

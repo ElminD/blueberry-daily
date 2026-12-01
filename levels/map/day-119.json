@@ -1,0 +1,40 @@
+{
+  "day": 119,
+  "places": [
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "portland-us",
+      "name": "Portland",
+      "country": "United States",
+      "lat": 45.522,
+      "lon": -122.6819
+    },
+    {
+      "city": "naha-jp",
+      "name": "Naha",
+      "country": "Japan",
+      "lat": 26.2072,
+      "lon": 127.673
+    },
+    {
+      "city": "tirana-al",
+      "name": "Tirana",
+      "country": "Albania",
+      "lat": 41.3275,
+      "lon": 19.8189
+    }
+  ]
+}

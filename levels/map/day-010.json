@@ -1,0 +1,40 @@
+{
+  "day": 10,
+  "places": [
+    {
+      "city": "zurich-ch",
+      "name": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3819,
+      "lon": 8.5481
+    },
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "pretoria-za",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.705,
+      "lon": 28.2275
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 74,
+  "places": [
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "luxembourg-lu",
+      "name": "Luxembourg",
+      "country": "Luxembourg",
+      "lat": 49.6117,
+      "lon": 6.13
+    }
+  ]
+}

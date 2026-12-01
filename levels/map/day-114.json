@@ -1,0 +1,40 @@
+{
+  "day": 114,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    }
+  ]
+}

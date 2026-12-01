@@ -1,0 +1,40 @@
+{
+  "day": 118,
+  "places": [
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "st-louis-us",
+      "name": "St. Louis",
+      "country": "United States",
+      "lat": 38.637,
+      "lon": -90.2419
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "kunming-cn",
+      "name": "Kunming",
+      "country": "China",
+      "lat": 25.0719,
+      "lon": 102.678
+    },
+    {
+      "city": "bern-ch",
+      "name": "Bern",
+      "country": "Switzerland",
+      "lat": 46.9167,
+      "lon": 7.467
+    }
+  ]
+}

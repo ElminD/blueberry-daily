@@ -1,0 +1,40 @@
+{
+  "day": 85,
+  "places": [
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "chongqing-cn",
+      "name": "Chongqing",
+      "country": "China",
+      "lat": 29.5669,
+      "lon": 106.593
+    },
+    {
+      "city": "abidjan-ci",
+      "name": "Abidjan",
+      "country": "Ivory Coast",
+      "lat": 5.3219,
+      "lon": -4.042
+    },
+    {
+      "city": "curitiba-br",
+      "name": "Curitiba",
+      "country": "Brazil",
+      "lat": -25.4181,
+      "lon": -49.3219
+    }
+  ]
+}

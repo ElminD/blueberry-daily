@@ -1,0 +1,40 @@
+{
+  "day": 93,
+  "places": [
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    }
+  ]
+}

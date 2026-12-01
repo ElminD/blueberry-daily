@@ -1,0 +1,40 @@
+{
+  "day": 53,
+  "places": [
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    },
+    {
+      "city": "austin-us",
+      "name": "Austin",
+      "country": "United States",
+      "lat": 30.2689,
+      "lon": -97.7447
+    },
+    {
+      "city": "recife-br",
+      "name": "Recife",
+      "country": "Brazil",
+      "lat": -8.0737,
+      "lon": -34.9176
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 60,
+  "places": [
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "lyon-fr",
+      "name": "Lyon",
+      "country": "France",
+      "lat": 45.772,
+      "lon": 4.8281
+    },
+    {
+      "city": "portland-us",
+      "name": "Portland",
+      "country": "United States",
+      "lat": 45.522,
+      "lon": -122.6819
+    },
+    {
+      "city": "freetown-sl",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.472,
+      "lon": -13.2362
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 110,
+  "places": [
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "marseille-fr",
+      "name": "Marseille",
+      "country": "France",
+      "lat": 43.2919,
+      "lon": 5.3731
+    },
+    {
+      "city": "tehran-ir",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6739,
+      "lon": 51.4224
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    }
+  ]
+}

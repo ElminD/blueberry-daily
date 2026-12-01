@@ -1,0 +1,40 @@
+{
+  "day": 91,
+  "places": [
+    {
+      "city": "adelaide-au",
+      "name": "Adelaide",
+      "country": "Australia",
+      "lat": -34.933,
+      "lon": 138.5981
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    },
+    {
+      "city": "lilongwe-mw",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "lat": -13.9833,
+      "lon": 33.7833
+    },
+    {
+      "city": "changsha-cn",
+      "name": "Changsha",
+      "country": "China",
+      "lat": 28.2019,
+      "lon": 112.968
+    }
+  ]
+}

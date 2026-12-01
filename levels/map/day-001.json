@@ -1,0 +1,40 @@
+{
+  "day": 1,
+  "places": [
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "vienna-at",
+      "name": "Vienna",
+      "country": "Austria",
+      "lat": 48.202,
+      "lon": 16.3647
+    }
+  ]
+}

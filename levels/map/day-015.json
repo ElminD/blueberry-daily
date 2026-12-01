@@ -1,0 +1,40 @@
+{
+  "day": 15,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "abidjan-ci",
+      "name": "Abidjan",
+      "country": "Ivory Coast",
+      "lat": 5.3219,
+      "lon": -4.042
+    },
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "fairbanks-us",
+      "name": "Fairbanks",
+      "country": "United States",
+      "lat": 64.837,
+      "lon": -147.7107
+    }
+  ]
+}

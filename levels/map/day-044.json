@@ -1,0 +1,40 @@
+{
+  "day": 44,
+  "places": [
+    {
+      "city": "vienna-at",
+      "name": "Vienna",
+      "country": "Austria",
+      "lat": 48.202,
+      "lon": 16.3647
+    },
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    }
+  ]
+}

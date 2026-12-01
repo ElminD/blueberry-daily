@@ -1,0 +1,40 @@
+{
+  "day": 82,
+  "places": [
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "cartagena-co",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "lat": 10.4017,
+      "lon": -75.5163
+    },
+    {
+      "city": "ankara-tr",
+      "name": "Ankara",
+      "country": "Turkey",
+      "lat": 39.9292,
+      "lon": 32.8624
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    },
+    {
+      "city": "ulaanbaatar-mn",
+      "name": "Ulaanbaatar",
+      "country": "Mongolia",
+      "lat": 47.9186,
+      "lon": 106.9147
+    }
+  ]
+}

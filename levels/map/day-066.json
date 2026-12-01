@@ -1,0 +1,40 @@
+{
+  "day": 66,
+  "places": [
+    {
+      "city": "los-angeles-us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9919,
+      "lon": -118.1819
+    },
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "baku-az",
+      "name": "Baku",
+      "country": "Azerbaijan",
+      "lat": 40.3972,
+      "lon": 49.8603
+    },
+    {
+      "city": "florence-it",
+      "name": "Florence",
+      "country": "Italy",
+      "lat": 43.78,
+      "lon": 11.25
+    },
+    {
+      "city": "pretoria-za",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.705,
+      "lon": 28.2275
+    }
+  ]
+}

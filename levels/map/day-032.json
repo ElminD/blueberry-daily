@@ -1,0 +1,40 @@
+{
+  "day": 32,
+  "places": [
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "sanaa-ye",
+      "name": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3567,
+      "lon": 44.2046
+    },
+    {
+      "city": "kansas-city-us",
+      "name": "Kansas City",
+      "country": "United States",
+      "lat": 39.109,
+      "lon": -94.606
+    },
+    {
+      "city": "aswan-eg",
+      "name": "Aswan",
+      "country": "Egypt",
+      "lat": 24.0875,
+      "lon": 32.8989
+    }
+  ]
+}

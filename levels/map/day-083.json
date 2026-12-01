@@ -1,0 +1,40 @@
+{
+  "day": 83,
+  "places": [
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "new-orleans-us",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.9969,
+      "lon": -90.0419
+    },
+    {
+      "city": "accra-gh",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.552,
+      "lon": -0.2187
+    },
+    {
+      "city": "nanning-cn",
+      "name": "Nanning",
+      "country": "China",
+      "lat": 22.8219,
+      "lon": 108.3181
+    },
+    {
+      "city": "colombo-lk",
+      "name": "Colombo",
+      "country": "Sri Lanka",
+      "lat": 6.932,
+      "lon": 79.8578
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 21,
+  "places": [
+    {
+      "city": "manchester-gb",
+      "name": "Manchester",
+      "country": "United Kingdom",
+      "lat": 53.5024,
+      "lon": -2.2499
+    },
+    {
+      "city": "jerusalem-il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.7784,
+      "lon": 35.2066
+    },
+    {
+      "city": "vancouver-ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "lat": 49.2754,
+      "lon": -123.1236
+    },
+    {
+      "city": "changsha-cn",
+      "name": "Changsha",
+      "country": "China",
+      "lat": 28.2019,
+      "lon": 112.968
+    },
+    {
+      "city": "kano-ng",
+      "name": "Kano",
+      "country": "Nigeria",
+      "lat": 12.0019,
+      "lon": 8.5181
+    }
+  ]
+}

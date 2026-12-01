@@ -1,0 +1,40 @@
+{
+  "day": 65,
+  "places": [
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "miami-us",
+      "name": "Miami",
+      "country": "United States",
+      "lat": 25.7896,
+      "lon": -80.2261
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    }
+  ]
+}

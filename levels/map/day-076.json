@@ -1,0 +1,40 @@
+{
+  "day": 76,
+  "places": [
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "hiroshima-jp",
+      "name": "Hiroshima",
+      "country": "Japan",
+      "lat": 34.3898,
+      "lon": 132.441
+    },
+    {
+      "city": "izmir-tr",
+      "name": "Izmir",
+      "country": "Turkey",
+      "lat": 38.4381,
+      "lon": 27.1498
+    }
+  ]
+}

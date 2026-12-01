@@ -1,0 +1,40 @@
+{
+  "day": 70,
+  "places": [
+    {
+      "city": "tunis-tn",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "lat": 36.8028,
+      "lon": 10.1797
+    },
+    {
+      "city": "tianjin-cn",
+      "name": "Tianjin",
+      "country": "China",
+      "lat": 39.132,
+      "lon": 117.1981
+    },
+    {
+      "city": "port-au-prince-ht",
+      "name": "Port-au-Prince",
+      "country": "Haiti",
+      "lat": 18.543,
+      "lon": -72.338
+    },
+    {
+      "city": "aleppo-sy",
+      "name": "Aleppo",
+      "country": "Syria",
+      "lat": 36.2319,
+      "lon": 37.1681
+    },
+    {
+      "city": "belo-horizonte-br",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "lat": -19.9131,
+      "lon": -43.9169
+    }
+  ]
+}

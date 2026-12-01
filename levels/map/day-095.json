@@ -1,0 +1,40 @@
+{
+  "day": 95,
+  "places": [
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "london-gb",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.5019,
+      "lon": -0.1187
+    },
+    {
+      "city": "panama-city-pa",
+      "name": "Panama City",
+      "country": "Panama",
+      "lat": 8.97,
+      "lon": -79.535
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    },
+    {
+      "city": "bandung-id",
+      "name": "Bandung",
+      "country": "Indonesia",
+      "lat": -6.9481,
+      "lon": 107.5681
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 92,
+  "places": [
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "luanda-ao",
+      "name": "Luanda",
+      "country": "Angola",
+      "lat": -8.8363,
+      "lon": 13.2325
+    },
+    {
+      "city": "amman-jo",
+      "name": "Amman",
+      "country": "Jordan",
+      "lat": 31.952,
+      "lon": 35.9314
+    },
+    {
+      "city": "medellin-co",
+      "name": "Medellín",
+      "country": "Colombia",
+      "lat": 6.2769,
+      "lon": -75.577
+    }
+  ]
+}

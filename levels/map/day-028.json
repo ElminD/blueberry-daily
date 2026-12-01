@@ -1,0 +1,40 @@
+{
+  "day": 28,
+  "places": [
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    },
+    {
+      "city": "tampa-us",
+      "name": "Tampa",
+      "country": "United States",
+      "lat": 27.9489,
+      "lon": -82.4606
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "cali-co",
+      "name": "Cali",
+      "country": "Colombia",
+      "lat": 3.4019,
+      "lon": -76.5019
+    },
+    {
+      "city": "podgorica-me",
+      "name": "Podgorica",
+      "country": "Montenegro",
+      "lat": 42.466,
+      "lon": 19.2663
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 108,
+  "places": [
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "kyoto-jp",
+      "name": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0319,
+      "lon": 135.7481
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "edmonton-ca",
+      "name": "Edmonton",
+      "country": "Canada",
+      "lat": 53.552,
+      "lon": -113.5019
+    }
+  ]
+}

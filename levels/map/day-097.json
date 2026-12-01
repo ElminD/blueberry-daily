@@ -1,0 +1,40 @@
+{
+  "day": 97,
+  "places": [
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "austin-us",
+      "name": "Austin",
+      "country": "United States",
+      "lat": 30.2689,
+      "lon": -97.7447
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "suva-fj",
+      "name": "Suva",
+      "country": "Fiji",
+      "lat": -18.133,
+      "lon": 178.4417
+    },
+    {
+      "city": "windhoek-na",
+      "name": "Windhoek",
+      "country": "Namibia",
+      "lat": -22.57,
+      "lon": 17.0835
+    }
+  ]
+}

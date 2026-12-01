@@ -1,0 +1,40 @@
+{
+  "day": 5,
+  "places": [
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "shenzhen-cn",
+      "name": "Shenzhen",
+      "country": "China",
+      "lat": 22.5543,
+      "lon": 114.1202
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    }
+  ]
+}

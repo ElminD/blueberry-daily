@@ -1,0 +1,40 @@
+{
+  "day": 87,
+  "places": [
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "phnom-penh-kh",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "lat": 11.552,
+      "lon": 104.9147
+    },
+    {
+      "city": "kampala-ug",
+      "name": "Kampala",
+      "country": "Uganda",
+      "lat": 0.3186,
+      "lon": 32.5814
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    }
+  ]
+}

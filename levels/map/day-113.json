@@ -1,0 +1,40 @@
+{
+  "day": 113,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    },
+    {
+      "city": "halifax-ca",
+      "name": "Halifax",
+      "country": "Canada",
+      "lat": 44.65,
+      "lon": -63.6
+    }
+  ]
+}

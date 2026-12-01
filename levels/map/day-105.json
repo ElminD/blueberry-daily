@@ -1,0 +1,40 @@
+{
+  "day": 105,
+  "places": [
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    },
+    {
+      "city": "sanaa-ye",
+      "name": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3567,
+      "lon": 44.2046
+    },
+    {
+      "city": "zhengzhou-cn",
+      "name": "Zhengzhou",
+      "country": "China",
+      "lat": 34.7569,
+      "lon": 113.6631
+    },
+    {
+      "city": "managua-ni",
+      "name": "Managua",
+      "country": "Nicaragua",
+      "lat": 12.155,
+      "lon": -86.2704
+    }
+  ]
+}

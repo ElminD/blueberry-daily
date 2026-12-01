@@ -1,0 +1,40 @@
+{
+  "day": 35,
+  "places": [
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    },
+    {
+      "city": "orlando-us",
+      "name": "Orlando",
+      "country": "United States",
+      "lat": 28.5119,
+      "lon": -81.382
+    },
+    {
+      "city": "bamako-ml",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.652,
+      "lon": -8.002
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    },
+    {
+      "city": "lhasa-cn",
+      "name": "Lhasa",
+      "country": "China",
+      "lat": 29.645,
+      "lon": 91.1
+    }
+  ]
+}

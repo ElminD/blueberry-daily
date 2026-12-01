@@ -1,0 +1,40 @@
+{
+  "day": 8,
+  "places": [
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "seattle-us",
+      "name": "Seattle",
+      "country": "United States",
+      "lat": 47.5719,
+      "lon": -122.3419
+    },
+    {
+      "city": "dakar-sn",
+      "name": "Dakar",
+      "country": "Senegal",
+      "lat": 14.7178,
+      "lon": -17.4751
+    },
+    {
+      "city": "bandar-seri-begawan-bn",
+      "name": "Bandar Seri Begawan",
+      "country": "Brunei",
+      "lat": 4.8833,
+      "lon": 114.9333
+    }
+  ]
+}

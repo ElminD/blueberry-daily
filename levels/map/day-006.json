@@ -1,0 +1,40 @@
+{
+  "day": 6,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    },
+    {
+      "city": "darwin-au",
+      "name": "Darwin",
+      "country": "Australia",
+      "lat": -12.4254,
+      "lon": 130.85
+    },
+    {
+      "city": "vientiane-la",
+      "name": "Vientiane",
+      "country": "Laos",
+      "lat": 17.9667,
+      "lon": 102.6
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 33,
+  "places": [
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    },
+    {
+      "city": "quebec-city-ca",
+      "name": "Quebec City",
+      "country": "Canada",
+      "lat": 46.84,
+      "lon": -71.2456
+    },
+    {
+      "city": "ankara-tr",
+      "name": "Ankara",
+      "country": "Turkey",
+      "lat": 39.9292,
+      "lon": 32.8624
+    },
+    {
+      "city": "medellin-co",
+      "name": "Medellín",
+      "country": "Colombia",
+      "lat": 6.2769,
+      "lon": -75.577
+    }
+  ]
+}
