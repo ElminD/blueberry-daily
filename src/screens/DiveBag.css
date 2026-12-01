@@ -1,0 +1,104 @@
+/* A red snack bag with a torn-open top and a window cut down the front. */
+.dive-bag {
+  --bag-red: #d63f2c;
+  --bag-red-dark: #9c2a20;
+  --bag-inside: #4a1a12;
+  --cracker: #f2a03a;
+  --cracker-edge: #c9742a;
+  --diver-size: 32px;
+  --bag-width: 84px;
+  --bag-height: 150px;
+  flex-shrink: 0;
+  width: var(--bag-width);
+  display: flex;
+  flex-direction: column;
+}
+
+.dive-bag--large {
+  --diver-size: 64px;
+  --bag-width: 112px;
+  --bag-height: 260px;
+}
+
+/* The torn opening: a zigzag edge. */
+.dive-bag__top {
+  height: 10px;
+  background: var(--bag-red);
+  clip-path: polygon(0 100%, 0 40%, 10% 0, 20% 50%, 32% 5%, 44% 55%, 56% 0, 68% 50%, 80% 10%, 90% 45%, 100% 0, 100% 100%);
+}
+
+.dive-bag__body {
+  position: relative;
+  height: var(--bag-height);
+  padding: 4px 16px 6px 6px;
+  background: var(--bag-red);
+  border: 2px solid var(--bb-navy);
+  border-top: 0;
+  box-shadow: inset -4px 0 0 var(--bag-red-dark);
+}
+
+.dive-bag__inside {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bag-inside);
+  border: 2px solid var(--bb-navy);
+}
+
+/* One square cracker with a hole in the middle. */
+.dive-cracker {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle, var(--cracker-edge) 0 1.5px, var(--cracker) 2px);
+  border: 1px dashed var(--cracker-edge);
+  opacity: 0.6;
+}
+
+.dive-bag--large .dive-cracker {
+  width: 14px;
+  height: 14px;
+}
+
+/* Cheese dust settled at the very bottom. */
+.dive-bag__dust {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 6px;
+  background: repeating-linear-gradient(90deg, var(--cracker) 0 3px, var(--cracker-edge) 3px 5px);
+}
+
+.dive-bag__diver {
+  position: absolute;
+  left: 50%;
+  width: var(--diver-size);
+  height: var(--diver-size);
+  margin-left: calc(var(--diver-size) / -2);
+  transition: top 900ms steps(12, end);
+}
+
+.dive-bag__sprite {
+  transform: rotate(180deg);
+}
+
+/* Depth marks down the side: 0 at the opening, the Level maximum at the bottom. */
+.dive-bag__scale {
+  position: absolute;
+  top: 4px;
+  right: 1px;
+  bottom: 6px;
+  width: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dive-bag__diver {
+    transition: none;
+  }
+}

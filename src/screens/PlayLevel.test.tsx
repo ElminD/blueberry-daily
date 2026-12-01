@@ -198,3 +198,14 @@ test('Back leaves the Level from a Prompt and from an outcome', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Back' }));
   expect(onBack).toHaveBeenCalledTimes(2);
 });
+
+test('each outcome shows the dive: how much deeper this answer took him and where he is now', () => {
+  renderPlay();
+  submitWithEnter('Labrador');
+  expect(screen.getByText('Blueberry dives 1 cracker deeper')).toBeTruthy();
+  expect(screen.getByText('Now 1 cracker deep')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+  advance(31_000);
+  expect(screen.getByText('Blueberry stays put, crunching')).toBeTruthy();
+  expect(screen.getByRole('img', { name: /Blueberry in the Cheez-It bag, 1 cracker deep of \d+/ })).toBeTruthy();
+});

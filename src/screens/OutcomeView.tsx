@@ -1,7 +1,9 @@
 import { useEffect, useRef } from 'react';
 import type { PromptOutcome } from '../game/play';
 import type { Prompt } from '../levels/types';
+import { depthLabel, diveStepLine } from '../game/dive';
 import { Badge, Button, Heading, Panel, Text } from '../ui';
+import { DiveBag } from './DiveBag';
 import { CATEGORY_NAMES, RARITY_NAMES, pointsLabel } from './labels';
 
 interface OutcomeViewProps {
@@ -9,11 +11,15 @@ interface OutcomeViewProps {
   promptIndex: number;
   promptCount: number;
   outcome: PromptOutcome;
+  /** The dive before this Prompt: points so far, and the Level maximum (the bottom of the bag). */
+  depthBefore: number;
+  maxDepth: number;
   onNext: () => void;
 }
 
 /** The outcome phase: how the Prompt just decided went, until she moves on. */
-export function OutcomeView({ prompt, promptIndex, promptCount, outcome, onNext }: OutcomeViewProps) {
+export function OutcomeView({ prompt, promptIndex, promptCount, outcome, depthBefore, maxDepth, onNext }: OutcomeViewProps) {
+  const depth = depthBefore + outcome.points;
   // The kit's Button does not forward refs, so Next is found through its wrapper.
   const nextRef = useRef<HTMLDivElement>(null);
   const isLast = promptIndex >= promptCount - 1;
@@ -56,6 +62,15 @@ export function OutcomeView({ prompt, promptIndex, promptCount, outcome, onNext 
             <Text muted>No answer this time. 0 points.</Text>
           </>
         )}
+        <div className="play-dive">
+          <DiveBag depth={depth} from={depthBefore} max={maxDepth} />
+          <div className="play-dive__words">
+            <Text>{diveStepLine(outcome.points)}</Text>
+            <Text size="sm" muted>
+              Now {depthLabel(depth)}
+            </Text>
+          </div>
+        </div>
         <div ref={nextRef} className="play-next">
           <Button block onClick={onNext}>
             {isLast ? 'See results' : 'Next'}
