@@ -241,10 +241,11 @@
   text-wrap: balance;
 }
 
+/* Cream tiles with rose numbers: the board keeps its own look, not a TV quiz board's. */
 .show-tile {
-  --frame-fill: var(--bb-blue);
-  --frame-hi: var(--bb-blue-light);
-  --frame-lo: rgb(31 47 79 / 0.35);
+  --frame-fill: var(--bb-cream);
+  --frame-hi: #ffffff;
+  --frame-lo: var(--bb-pink);
   --frame-depth: var(--px);
   display: flex;
   flex-direction: column;
@@ -253,8 +254,8 @@
   margin-bottom: var(--px);
   font-size: var(--text-lg);
   font-weight: 700;
-  color: var(--bb-rare);
-  text-shadow: var(--px) var(--px) 0 var(--bb-navy);
+  color: var(--bb-rose);
+  text-shadow: none;
   cursor: pointer;
   touch-action: manipulation;
 }
