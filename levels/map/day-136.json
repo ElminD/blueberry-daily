@@ -1,0 +1,40 @@
+{
+  "day": 136,
+  "places": [
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    }
+  ]
+}

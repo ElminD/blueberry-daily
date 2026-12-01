@@ -1,0 +1,40 @@
+{
+  "day": 215,
+  "places": [
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "calgary-ca",
+      "name": "Calgary",
+      "country": "Canada",
+      "lat": 51.0849,
+      "lon": -114.0819
+    },
+    {
+      "city": "tianjin-cn",
+      "name": "Tianjin",
+      "country": "China",
+      "lat": 39.132,
+      "lon": 117.1981
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "windhoek-na",
+      "name": "Windhoek",
+      "country": "Namibia",
+      "lat": -22.57,
+      "lon": 17.0835
+    }
+  ]
+}

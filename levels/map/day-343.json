@@ -1,0 +1,40 @@
+{
+  "day": 343,
+  "places": [
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "bamako-ml",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.652,
+      "lon": -8.002
+    },
+    {
+      "city": "changsha-cn",
+      "name": "Changsha",
+      "country": "China",
+      "lat": 28.2019,
+      "lon": 112.968
+    },
+    {
+      "city": "georgetown-gy",
+      "name": "Georgetown",
+      "country": "Guyana",
+      "lat": 6.802,
+      "lon": -58.167
+    }
+  ]
+}

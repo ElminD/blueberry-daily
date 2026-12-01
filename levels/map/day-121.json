@@ -1,0 +1,40 @@
+{
+  "day": 121,
+  "places": [
+    {
+      "city": "brussels-be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8353,
+      "lon": 4.3314
+    },
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "tunis-tn",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "lat": 36.8028,
+      "lon": 10.1797
+    },
+    {
+      "city": "adelaide-au",
+      "name": "Adelaide",
+      "country": "Australia",
+      "lat": -34.933,
+      "lon": 138.5981
+    }
+  ]
+}

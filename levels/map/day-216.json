@@ -1,0 +1,40 @@
+{
+  "day": 216,
+  "places": [
+    {
+      "city": "miami-us",
+      "name": "Miami",
+      "country": "United States",
+      "lat": 25.7896,
+      "lon": -80.2261
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "chongqing-cn",
+      "name": "Chongqing",
+      "country": "China",
+      "lat": 29.5669,
+      "lon": 106.593
+    },
+    {
+      "city": "chisinau-md",
+      "name": "Chișinău",
+      "country": "Moldova",
+      "lat": 47.005,
+      "lon": 28.8577
+    },
+    {
+      "city": "iquitos-pe",
+      "name": "Iquitos",
+      "country": "Peru",
+      "lat": -3.75,
+      "lon": -73.25
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 321,
+  "places": [
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "reykjavik-is",
+      "name": "Reykjavík",
+      "country": "Iceland",
+      "lat": 64.15,
+      "lon": -21.95
+    },
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "punta-arenas-cl",
+      "name": "Punta Arenas",
+      "country": "Chile",
+      "lat": -53.165,
+      "lon": -70.94
+    },
+    {
+      "city": "libreville-ga",
+      "name": "Libreville",
+      "country": "Gabon",
+      "lat": 0.3854,
+      "lon": 9.458
+    }
+  ]
+}

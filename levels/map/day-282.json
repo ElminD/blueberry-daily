@@ -1,0 +1,40 @@
+{
+  "day": 282,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "sanaa-ye",
+      "name": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3567,
+      "lon": 44.2046
+    },
+    {
+      "city": "chongqing-cn",
+      "name": "Chongqing",
+      "country": "China",
+      "lat": 29.5669,
+      "lon": 106.593
+    }
+  ]
+}

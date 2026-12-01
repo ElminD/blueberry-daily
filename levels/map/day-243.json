@@ -1,0 +1,40 @@
+{
+  "day": 243,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "kansas-city-us",
+      "name": "Kansas City",
+      "country": "United States",
+      "lat": 39.109,
+      "lon": -94.606
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "nicosia-cy",
+      "name": "Nicosia",
+      "country": "Cyprus",
+      "lat": 35.1667,
+      "lon": 33.3666
+    }
+  ]
+}

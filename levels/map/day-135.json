@@ -1,0 +1,40 @@
+{
+  "day": 135,
+  "places": [
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "accra-gh",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.552,
+      "lon": -0.2187
+    }
+  ]
+}

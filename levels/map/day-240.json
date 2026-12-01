@@ -1,0 +1,40 @@
+{
+  "day": 240,
+  "places": [
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "new-delhi-in",
+      "name": "New Delhi",
+      "country": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    },
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "abidjan-ci",
+      "name": "Abidjan",
+      "country": "Ivory Coast",
+      "lat": 5.3219,
+      "lon": -4.042
+    }
+  ]
+}

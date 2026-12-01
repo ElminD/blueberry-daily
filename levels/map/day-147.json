@@ -1,0 +1,40 @@
+{
+  "day": 147,
+  "places": [
+    {
+      "city": "chennai-in",
+      "name": "Chennai",
+      "country": "India",
+      "lat": 13.0919,
+      "lon": 80.2781
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "luanda-ao",
+      "name": "Luanda",
+      "country": "Angola",
+      "lat": -8.8363,
+      "lon": 13.2325
+    },
+    {
+      "city": "guayaquil-ec",
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "lat": -2.2181,
+      "lon": -79.922
+    },
+    {
+      "city": "bordeaux-fr",
+      "name": "Bordeaux",
+      "country": "France",
+      "lat": 44.852,
+      "lon": -0.597
+    }
+  ]
+}

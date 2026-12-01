@@ -1,0 +1,40 @@
+{
+  "day": 270,
+  "places": [
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "seattle-us",
+      "name": "Seattle",
+      "country": "United States",
+      "lat": 47.5719,
+      "lon": -122.3419
+    },
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "dili-tl",
+      "name": "Dili",
+      "country": "East Timor",
+      "lat": -8.5594,
+      "lon": 125.5795
+    }
+  ]
+}

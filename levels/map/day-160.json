@@ -1,0 +1,40 @@
+{
+  "day": 160,
+  "places": [
+    {
+      "city": "dublin-ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "lat": 53.335,
+      "lon": -6.2509
+    },
+    {
+      "city": "dallas-us",
+      "name": "Dallas",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -96.842
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "patna-in",
+      "name": "Patna",
+      "country": "India",
+      "lat": 25.6269,
+      "lon": 85.1281
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

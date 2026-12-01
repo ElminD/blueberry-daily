@@ -1,0 +1,40 @@
+{
+  "day": 148,
+  "places": [
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    },
+    {
+      "city": "jinan-cn",
+      "name": "Jinan",
+      "country": "China",
+      "lat": 36.6769,
+      "lon": 116.9931
+    }
+  ]
+}

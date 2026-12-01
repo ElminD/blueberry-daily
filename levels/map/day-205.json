@@ -1,0 +1,40 @@
+{
+  "day": 205,
+  "places": [
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "seoul-kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "lat": 37.5683,
+      "lon": 126.9978
+    },
+    {
+      "city": "karachi-pk",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "lat": 24.8719,
+      "lon": 66.9881
+    },
+    {
+      "city": "minneapolis-us",
+      "name": "Minneapolis",
+      "country": "United States",
+      "lat": 44.9819,
+      "lon": -93.2537
+    }
+  ]
+}

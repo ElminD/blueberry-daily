@@ -1,0 +1,40 @@
+{
+  "day": 328,
+  "places": [
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "denver-us",
+      "name": "Denver",
+      "country": "United States",
+      "lat": 39.7411,
+      "lon": -104.986
+    },
+    {
+      "city": "troms-no",
+      "name": "Tromsø",
+      "country": "Norway",
+      "lat": 69.6351,
+      "lon": 18.992
+    },
+    {
+      "city": "recife-br",
+      "name": "Recife",
+      "country": "Brazil",
+      "lat": -8.0737,
+      "lon": -34.9176
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 255,
+  "places": [
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "bamako-ml",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.652,
+      "lon": -8.002
+    },
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    }
+  ]
+}

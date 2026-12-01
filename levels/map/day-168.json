@@ -1,0 +1,40 @@
+{
+  "day": 168,
+  "places": [
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "port-au-prince-ht",
+      "name": "Port-au-Prince",
+      "country": "Haiti",
+      "lat": 18.543,
+      "lon": -72.338
+    },
+    {
+      "city": "varanasi-in",
+      "name": "Varanasi",
+      "country": "India",
+      "lat": 25.3319,
+      "lon": 82.9981
+    },
+    {
+      "city": "cali-co",
+      "name": "Cali",
+      "country": "Colombia",
+      "lat": 3.4019,
+      "lon": -76.5019
+    }
+  ]
+}

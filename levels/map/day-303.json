@@ -1,0 +1,40 @@
+{
+  "day": 303,
+  "places": [
+    {
+      "city": "prague-cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "lat": 50.0853,
+      "lon": 14.464
+    },
+    {
+      "city": "new-delhi-in",
+      "name": "New Delhi",
+      "country": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    },
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "phoenix-us",
+      "name": "Phoenix",
+      "country": "United States",
+      "lat": 33.5419,
+      "lon": -112.0719
+    }
+  ]
+}

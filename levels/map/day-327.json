@@ -1,0 +1,40 @@
+{
+  "day": 327,
+  "places": [
+    {
+      "city": "brussels-be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8353,
+      "lon": 4.3314
+    },
+    {
+      "city": "rabat-ma",
+      "name": "Rabat",
+      "country": "Morocco",
+      "lat": 34.0253,
+      "lon": -6.8364
+    },
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    },
+    {
+      "city": "vancouver-ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "lat": 49.2754,
+      "lon": -123.1236
+    },
+    {
+      "city": "fortaleza-br",
+      "name": "Fortaleza",
+      "country": "Brazil",
+      "lat": -3.7481,
+      "lon": -38.5819
+    }
+  ]
+}

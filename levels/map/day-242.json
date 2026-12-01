@@ -1,0 +1,40 @@
+{
+  "day": 242,
+  "places": [
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "philadelphia-us",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 40.0019,
+      "lon": -75.1719
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "lanzhou-cn",
+      "name": "Lanzhou",
+      "country": "China",
+      "lat": 36.058,
+      "lon": 103.7901
+    }
+  ]
+}

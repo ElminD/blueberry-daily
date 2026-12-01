@@ -1,0 +1,40 @@
+{
+  "day": 204,
+  "places": [
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "guangzhou-cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "lat": 23.1469,
+      "lon": 113.3231
+    },
+    {
+      "city": "curitiba-br",
+      "name": "Curitiba",
+      "country": "Brazil",
+      "lat": -25.4181,
+      "lon": -49.3219
+    }
+  ]
+}

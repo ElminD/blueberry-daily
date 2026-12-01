@@ -1,0 +1,40 @@
+{
+  "day": 150,
+  "places": [
+    {
+      "city": "athens-gr",
+      "name": "Athens",
+      "country": "Greece",
+      "lat": 37.9853,
+      "lon": 23.7314
+    },
+    {
+      "city": "hong-kong-hk",
+      "name": "Hong Kong",
+      "country": "China",
+      "lat": 22.3069,
+      "lon": 114.1831
+    },
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    }
+  ]
+}

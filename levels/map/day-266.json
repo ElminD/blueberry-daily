@@ -1,0 +1,40 @@
+{
+  "day": 266,
+  "places": [
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "abuja-ng",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.0853,
+      "lon": 7.5314
+    },
+    {
+      "city": "valletta-mt",
+      "name": "Valletta",
+      "country": "Malta",
+      "lat": 35.8997,
+      "lon": 14.5147
+    },
+    {
+      "city": "amaravati-in",
+      "name": "Amaravati",
+      "country": "India",
+      "lat": 16.5337,
+      "lon": 80.5243
+    }
+  ]
+}

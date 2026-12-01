@@ -1,0 +1,40 @@
+{
+  "day": 208,
+  "places": [
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "tehran-ir",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6739,
+      "lon": 51.4224
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "nanchang-cn",
+      "name": "Nanchang",
+      "country": "China",
+      "lat": 28.6819,
+      "lon": 115.8781
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 341,
+  "places": [
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "brasilia-br",
+      "name": "Brasília",
+      "country": "Brazil",
+      "lat": -15.7814,
+      "lon": -47.918
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    },
+    {
+      "city": "pretoria-za",
+      "name": "Pretoria",
+      "country": "South Africa",
+      "lat": -25.705,
+      "lon": 28.2275
+    },
+    {
+      "city": "suva-fj",
+      "name": "Suva",
+      "country": "Fiji",
+      "lat": -18.133,
+      "lon": 178.4417
+    }
+  ]
+}

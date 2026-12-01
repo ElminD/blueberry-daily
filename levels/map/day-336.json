@@ -1,0 +1,40 @@
+{
+  "day": 336,
+  "places": [
+    {
+      "city": "cartagena-co",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "lat": 10.4017,
+      "lon": -75.5163
+    },
+    {
+      "city": "houston-us",
+      "name": "Houston",
+      "country": "United States",
+      "lat": 29.8219,
+      "lon": -95.3419
+    },
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "dongguan-cn",
+      "name": "Dongguan",
+      "country": "China",
+      "lat": 23.0508,
+      "lon": 113.7428
+    },
+    {
+      "city": "izmir-tr",
+      "name": "Izmir",
+      "country": "Turkey",
+      "lat": 38.4381,
+      "lon": 27.1498
+    }
+  ]
+}

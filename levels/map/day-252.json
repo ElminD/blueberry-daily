@@ -1,0 +1,40 @@
+{
+  "day": 252,
+  "places": [
+    {
+      "city": "orlando-us",
+      "name": "Orlando",
+      "country": "United States",
+      "lat": 28.5119,
+      "lon": -81.382
+    },
+    {
+      "city": "yerevan-am",
+      "name": "Yerevan",
+      "country": "Armenia",
+      "lat": 40.1831,
+      "lon": 44.5116
+    },
+    {
+      "city": "chongqing-cn",
+      "name": "Chongqing",
+      "country": "China",
+      "lat": 29.5669,
+      "lon": 106.593
+    },
+    {
+      "city": "iquitos-pe",
+      "name": "Iquitos",
+      "country": "Peru",
+      "lat": -3.75,
+      "lon": -73.25
+    },
+    {
+      "city": "windhoek-na",
+      "name": "Windhoek",
+      "country": "Namibia",
+      "lat": -22.57,
+      "lon": 17.0835
+    }
+  ]
+}

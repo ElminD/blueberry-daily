@@ -1,0 +1,40 @@
+{
+  "day": 314,
+  "places": [
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "anchorage-us",
+      "name": "Anchorage",
+      "country": "United States",
+      "lat": 61.22,
+      "lon": -149.9002
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "taiyuan-cn",
+      "name": "Taiyuan",
+      "country": "China",
+      "lat": 37.877,
+      "lon": 112.5431
+    },
+    {
+      "city": "windhoek-na",
+      "name": "Windhoek",
+      "country": "Namibia",
+      "lat": -22.57,
+      "lon": 17.0835
+    }
+  ]
+}

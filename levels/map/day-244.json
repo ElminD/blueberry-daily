@@ -1,0 +1,40 @@
+{
+  "day": 244,
+  "places": [
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "busan-kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "lat": 35.097,
+      "lon": 129.0081
+    },
+    {
+      "city": "zagreb-hr",
+      "name": "Zagreb",
+      "country": "Croatia",
+      "lat": 45.8,
+      "lon": 16
+    },
+    {
+      "city": "manama-bh",
+      "name": "Manama",
+      "country": "Bahrain",
+      "lat": 26.2361,
+      "lon": 50.5831
+    }
+  ]
+}

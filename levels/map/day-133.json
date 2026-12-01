@@ -1,0 +1,40 @@
+{
+  "day": 133,
+  "places": [
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "krakow-pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "lat": 50.0619,
+      "lon": 19.9581
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "pune-in",
+      "name": "Pune",
+      "country": "India",
+      "lat": 18.532,
+      "lon": 73.8481
+    },
+    {
+      "city": "maracaibo-ve",
+      "name": "Maracaibo",
+      "country": "Venezuela",
+      "lat": 10.7319,
+      "lon": -71.6619
+    }
+  ]
+}

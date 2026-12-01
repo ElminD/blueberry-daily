@@ -1,0 +1,40 @@
+{
+  "day": 197,
+  "places": [
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "paramaribo-sr",
+      "name": "Paramaribo",
+      "country": "Suriname",
+      "lat": 5.835,
+      "lon": -55.167
+    }
+  ]
+}

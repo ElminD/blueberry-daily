@@ -1,0 +1,40 @@
+{
+  "day": 281,
+  "places": [
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "baku-az",
+      "name": "Baku",
+      "country": "Azerbaijan",
+      "lat": 40.3972,
+      "lon": 49.8603
+    },
+    {
+      "city": "bandung-id",
+      "name": "Bandung",
+      "country": "Indonesia",
+      "lat": -6.9481,
+      "lon": 107.5681
+    }
+  ]
+}

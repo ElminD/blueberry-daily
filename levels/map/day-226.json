@@ -1,0 +1,40 @@
+{
+  "day": 226,
+  "places": [
+    {
+      "city": "los-angeles-us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9919,
+      "lon": -118.1819
+    },
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "cartagena-co",
+      "name": "Cartagena",
+      "country": "Colombia",
+      "lat": 10.4017,
+      "lon": -75.5163
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 309,
+  "places": [
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "quebec-city-ca",
+      "name": "Quebec City",
+      "country": "Canada",
+      "lat": 46.84,
+      "lon": -71.2456
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    },
+    {
+      "city": "dili-tl",
+      "name": "Dili",
+      "country": "East Timor",
+      "lat": -8.5594,
+      "lon": 125.5795
+    }
+  ]
+}

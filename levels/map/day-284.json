@@ -1,0 +1,40 @@
+{
+  "day": 284,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "warsaw-pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "lat": 52.2519,
+      "lon": 20.9981
+    },
+    {
+      "city": "lome-tg",
+      "name": "Lomé",
+      "country": "Togo",
+      "lat": 6.1339,
+      "lon": 1.2208
+    },
+    {
+      "city": "dallas-us",
+      "name": "Dallas",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -96.842
+    },
+    {
+      "city": "manama-bh",
+      "name": "Manama",
+      "country": "Bahrain",
+      "lat": 26.2361,
+      "lon": 50.5831
+    }
+  ]
+}

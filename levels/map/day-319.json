@@ -1,0 +1,40 @@
+{
+  "day": 319,
+  "places": [
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "kansas-city-us",
+      "name": "Kansas City",
+      "country": "United States",
+      "lat": 39.109,
+      "lon": -94.606
+    },
+    {
+      "city": "lahore-pk",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "lat": 31.5619,
+      "lon": 74.3481
+    },
+    {
+      "city": "belo-horizonte-br",
+      "name": "Belo Horizonte",
+      "country": "Brazil",
+      "lat": -19.9131,
+      "lon": -43.9169
+    }
+  ]
+}

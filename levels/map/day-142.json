@@ -1,0 +1,40 @@
+{
+  "day": 142,
+  "places": [
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    },
+    {
+      "city": "abu-dhabi-ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4667,
+      "lon": 54.3666
+    }
+  ]
+}

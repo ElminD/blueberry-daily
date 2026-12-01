@@ -1,0 +1,40 @@
+{
+  "day": 315,
+  "places": [
+    {
+      "city": "st-louis-us",
+      "name": "St. Louis",
+      "country": "United States",
+      "lat": 38.637,
+      "lon": -90.2419
+    },
+    {
+      "city": "ankara-tr",
+      "name": "Ankara",
+      "country": "Turkey",
+      "lat": 39.9292,
+      "lon": 32.8624
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    },
+    {
+      "city": "medan-id",
+      "name": "Medan",
+      "country": "Indonesia",
+      "lat": 3.5819,
+      "lon": 98.6481
+    },
+    {
+      "city": "cairns-au",
+      "name": "Cairns",
+      "country": "Australia",
+      "lat": -16.8878,
+      "lon": 145.7633
+    }
+  ]
+}

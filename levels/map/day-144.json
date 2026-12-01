@@ -1,0 +1,40 @@
+{
+  "day": 144,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "halifax-ca",
+      "name": "Halifax",
+      "country": "Canada",
+      "lat": 44.65,
+      "lon": -63.6
+    }
+  ]
+}

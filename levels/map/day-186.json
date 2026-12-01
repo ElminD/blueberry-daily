@@ -1,0 +1,40 @@
+{
+  "day": 186,
+  "places": [
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    },
+    {
+      "city": "ottawa-ca",
+      "name": "Ottawa",
+      "country": "Canada",
+      "lat": 45.4186,
+      "lon": -75.702
+    },
+    {
+      "city": "manama-bh",
+      "name": "Manama",
+      "country": "Bahrain",
+      "lat": 26.2361,
+      "lon": 50.5831
+    }
+  ]
+}

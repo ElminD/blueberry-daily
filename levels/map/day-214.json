@@ -1,0 +1,40 @@
+{
+  "day": 214,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "new-orleans-us",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.9969,
+      "lon": -90.0419
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    },
+    {
+      "city": "islamabad-pk",
+      "name": "Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7019,
+      "lon": 73.1647
+    }
+  ]
+}

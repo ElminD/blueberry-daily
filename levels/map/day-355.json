@@ -1,0 +1,40 @@
+{
+  "day": 355,
+  "places": [
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    },
+    {
+      "city": "orlando-us",
+      "name": "Orlando",
+      "country": "United States",
+      "lat": 28.5119,
+      "lon": -81.382
+    },
+    {
+      "city": "venice-it",
+      "name": "Venice",
+      "country": "Italy",
+      "lat": 45.4387,
+      "lon": 12.335
+    },
+    {
+      "city": "sapporo-jp",
+      "name": "Sapporo",
+      "country": "Japan",
+      "lat": 43.0769,
+      "lon": 141.3381
+    }
+  ]
+}

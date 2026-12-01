@@ -1,0 +1,40 @@
+{
+  "day": 296,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "barcelona-es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3852,
+      "lon": 2.1814
+    },
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    },
+    {
+      "city": "beirut-lb",
+      "name": "Beirut",
+      "country": "Lebanon",
+      "lat": 33.8739,
+      "lon": 35.5078
+    }
+  ]
+}

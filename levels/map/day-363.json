@@ -1,0 +1,40 @@
+{
+  "day": 363,
+  "places": [
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    },
+    {
+      "city": "mashhad-ir",
+      "name": "Mashhad",
+      "country": "Iran",
+      "lat": 36.272,
+      "lon": 59.5681
+    },
+    {
+      "city": "changchun-cn",
+      "name": "Changchun",
+      "country": "China",
+      "lat": 43.867,
+      "lon": 125.338
+    }
+  ]
+}

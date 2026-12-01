@@ -1,0 +1,40 @@
+{
+  "day": 280,
+  "places": [
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "pristina-99",
+      "name": "Pristina",
+      "country": "Kosovo",
+      "lat": 42.6667,
+      "lon": 21.166
+    },
+    {
+      "city": "n-djamena-td",
+      "name": "N'Djamena",
+      "country": "Chad",
+      "lat": 12.115,
+      "lon": 15.0472
+    }
+  ]
+}

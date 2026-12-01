@@ -1,0 +1,40 @@
+{
+  "day": 157,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "calgary-ca",
+      "name": "Calgary",
+      "country": "Canada",
+      "lat": 51.0849,
+      "lon": -114.0819
+    },
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    },
+    {
+      "city": "adelaide-au",
+      "name": "Adelaide",
+      "country": "Australia",
+      "lat": -34.933,
+      "lon": 138.5981
+    }
+  ]
+}

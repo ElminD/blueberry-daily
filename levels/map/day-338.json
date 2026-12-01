@@ -1,0 +1,40 @@
+{
+  "day": 338,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "tbilisi-ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "lat": 41.727,
+      "lon": 44.7888
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    }
+  ]
+}

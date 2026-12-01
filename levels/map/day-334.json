@@ -1,0 +1,40 @@
+{
+  "day": 334,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    },
+    {
+      "city": "wellington-nz",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "lat": -41.3,
+      "lon": 174.7833
+    },
+    {
+      "city": "bangui-cf",
+      "name": "Bangui",
+      "country": "Central African Republic",
+      "lat": 4.3666,
+      "lon": 18.5583
+    }
+  ]
+}

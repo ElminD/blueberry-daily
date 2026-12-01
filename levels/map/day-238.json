@@ -1,0 +1,40 @@
+{
+  "day": 238,
+  "places": [
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "seville-es",
+      "name": "Seville",
+      "country": "Spain",
+      "lat": 37.405,
+      "lon": -5.98
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    },
+    {
+      "city": "xi-an-cn",
+      "name": "Xi'an",
+      "country": "China",
+      "lat": 34.277,
+      "lon": 108.8931
+    },
+    {
+      "city": "timbuktu-ml",
+      "name": "Timbuktu",
+      "country": "Mali",
+      "lat": 16.7666,
+      "lon": -3.0166
+    }
+  ]
+}

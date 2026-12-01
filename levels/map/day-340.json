@@ -1,0 +1,40 @@
+{
+  "day": 340,
+  "places": [
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "baltimore-us",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.3019,
+      "lon": -76.6219
+    },
+    {
+      "city": "luxor-eg",
+      "name": "Luxor",
+      "country": "Egypt",
+      "lat": 25.7,
+      "lon": 32.65
+    },
+    {
+      "city": "jinan-cn",
+      "name": "Jinan",
+      "country": "China",
+      "lat": 36.6769,
+      "lon": 116.9931
+    }
+  ]
+}

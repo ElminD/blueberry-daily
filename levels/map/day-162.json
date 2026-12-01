@@ -1,0 +1,40 @@
+{
+  "day": 162,
+  "places": [
+    {
+      "city": "kolkata-in",
+      "name": "Kolkata",
+      "country": "India",
+      "lat": 22.4969,
+      "lon": 88.3227
+    },
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "portland-us",
+      "name": "Portland",
+      "country": "United States",
+      "lat": 45.522,
+      "lon": -122.6819
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "taiyuan-cn",
+      "name": "Taiyuan",
+      "country": "China",
+      "lat": 37.877,
+      "lon": 112.5431
+    }
+  ]
+}

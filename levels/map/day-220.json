@@ -1,0 +1,40 @@
+{
+  "day": 220,
+  "places": [
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "denver-us",
+      "name": "Denver",
+      "country": "United States",
+      "lat": 39.7411,
+      "lon": -104.986
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    }
+  ]
+}

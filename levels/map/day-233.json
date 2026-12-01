@@ -1,0 +1,40 @@
+{
+  "day": 233,
+  "places": [
+    {
+      "city": "barcelona-es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3852,
+      "lon": 2.1814
+    },
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "lahore-pk",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "lat": 31.5619,
+      "lon": 74.3481
+    },
+    {
+      "city": "ottawa-ca",
+      "name": "Ottawa",
+      "country": "Canada",
+      "lat": 45.4186,
+      "lon": -75.702
+    }
+  ]
+}

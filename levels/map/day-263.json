@@ -1,0 +1,40 @@
+{
+  "day": 263,
+  "places": [
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "hyderabad-in",
+      "name": "Hyderabad",
+      "country": "India",
+      "lat": 17.4019,
+      "lon": 78.478
+    },
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "recife-br",
+      "name": "Recife",
+      "country": "Brazil",
+      "lat": -8.0737,
+      "lon": -34.9176
+    }
+  ]
+}

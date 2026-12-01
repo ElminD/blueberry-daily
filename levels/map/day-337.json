@@ -1,0 +1,40 @@
+{
+  "day": 337,
+  "places": [
+    {
+      "city": "atlanta-us",
+      "name": "Atlanta",
+      "country": "United States",
+      "lat": 33.832,
+      "lon": -84.4019
+    },
+    {
+      "city": "berlin-de",
+      "name": "Berlin",
+      "country": "Germany",
+      "lat": 52.5238,
+      "lon": 13.3996
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    },
+    {
+      "city": "muscat-om",
+      "name": "Muscat",
+      "country": "Oman",
+      "lat": 23.6133,
+      "lon": 58.5933
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 339,
+  "places": [
+    {
+      "city": "barcelona-es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3852,
+      "lon": 2.1814
+    },
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    }
+  ]
+}

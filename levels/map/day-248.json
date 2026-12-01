@@ -1,0 +1,40 @@
+{
+  "day": 248,
+  "places": [
+    {
+      "city": "chicago-us",
+      "name": "Chicago",
+      "country": "United States",
+      "lat": 41.8319,
+      "lon": -87.752
+    },
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "lyon-fr",
+      "name": "Lyon",
+      "country": "France",
+      "lat": 45.772,
+      "lon": 4.8281
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    }
+  ]
+}

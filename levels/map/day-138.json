@@ -1,0 +1,40 @@
+{
+  "day": 138,
+  "places": [
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    },
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "salvador-br",
+      "name": "Salvador",
+      "country": "Brazil",
+      "lat": -12.968,
+      "lon": -38.4819
+    }
+  ]
+}

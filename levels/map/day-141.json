@@ -1,0 +1,40 @@
+{
+  "day": 141,
+  "places": [
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "osaka-jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "lat": 34.752,
+      "lon": 135.4582
+    },
+    {
+      "city": "minneapolis-us",
+      "name": "Minneapolis",
+      "country": "United States",
+      "lat": 44.9819,
+      "lon": -93.2537
+    },
+    {
+      "city": "karachi-pk",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "lat": 24.8719,
+      "lon": 66.9881
+    },
+    {
+      "city": "goiania-br",
+      "name": "Goiânia",
+      "country": "Brazil",
+      "lat": -16.7181,
+      "lon": -49.302
+    }
+  ]
+}

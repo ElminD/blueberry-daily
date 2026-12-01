@@ -1,0 +1,40 @@
+{
+  "day": 359,
+  "places": [
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "jerusalem-il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.7784,
+      "lon": 35.2066
+    }
+  ]
+}

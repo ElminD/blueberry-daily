@@ -1,0 +1,40 @@
+{
+  "day": 213,
+  "places": [
+    {
+      "city": "dublin-ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "lat": 53.335,
+      "lon": -6.2509
+    },
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    },
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    }
+  ]
+}

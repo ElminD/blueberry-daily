@@ -1,0 +1,40 @@
+{
+  "day": 329,
+  "places": [
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "sarajevo-ba",
+      "name": "Sarajevo",
+      "country": "Bosnia and Herzegovina",
+      "lat": 43.85,
+      "lon": 18.383
+    },
+    {
+      "city": "bloemfontein-za",
+      "name": "Bloemfontein",
+      "country": "South Africa",
+      "lat": -29.12,
+      "lon": 26.2299
+    }
+  ]
+}

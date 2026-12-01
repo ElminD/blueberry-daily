@@ -1,0 +1,40 @@
+{
+  "day": 152,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "jerusalem-il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.7784,
+      "lon": 35.2066
+    },
+    {
+      "city": "orlando-us",
+      "name": "Orlando",
+      "country": "United States",
+      "lat": 28.5119,
+      "lon": -81.382
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "naypyidaw-mm",
+      "name": "Naypyidaw",
+      "country": "Myanmar",
+      "lat": 19.7685,
+      "lon": 96.1167
+    }
+  ]
+}

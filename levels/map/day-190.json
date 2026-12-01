@@ -1,0 +1,40 @@
+{
+  "day": 190,
+  "places": [
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "los-angeles-us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9919,
+      "lon": -118.1819
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "yangon-mm",
+      "name": "Yangon",
+      "country": "Myanmar",
+      "lat": 16.7853,
+      "lon": 96.1647
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

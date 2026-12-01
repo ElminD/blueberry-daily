@@ -1,0 +1,40 @@
+{
+  "day": 320,
+  "places": [
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "accra-gh",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.552,
+      "lon": -0.2187
+    },
+    {
+      "city": "phnom-penh-kh",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "lat": 11.552,
+      "lon": 104.9147
+    },
+    {
+      "city": "krakow-pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "lat": 50.0619,
+      "lon": 19.9581
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    }
+  ]
+}

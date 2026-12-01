@@ -1,0 +1,40 @@
+{
+  "day": 167,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "urumqi-cn",
+      "name": "Urumqi",
+      "country": "China",
+      "lat": 43.807,
+      "lon": 87.5731
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "mendoza-ar",
+      "name": "Mendoza",
+      "country": "Argentina",
+      "lat": -32.8814,
+      "lon": -68.8186
+    },
+    {
+      "city": "fez-ma",
+      "name": "Fez",
+      "country": "Morocco",
+      "lat": 34.0565,
+      "lon": -5.0023
+    }
+  ]
+}

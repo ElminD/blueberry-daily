@@ -1,0 +1,40 @@
+{
+  "day": 261,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "athens-gr",
+      "name": "Athens",
+      "country": "Greece",
+      "lat": 37.9853,
+      "lon": 23.7314
+    },
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "tunis-tn",
+      "name": "Tunis",
+      "country": "Tunisia",
+      "lat": 36.8028,
+      "lon": 10.1797
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    }
+  ]
+}

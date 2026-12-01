@@ -1,0 +1,40 @@
+{
+  "day": 246,
+  "places": [
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "sofia-bg",
+      "name": "Sofia",
+      "country": "Bulgaria",
+      "lat": 42.6853,
+      "lon": 23.3147
+    },
+    {
+      "city": "st-louis-us",
+      "name": "St. Louis",
+      "country": "United States",
+      "lat": 38.637,
+      "lon": -90.2419
+    },
+    {
+      "city": "nanchang-cn",
+      "name": "Nanchang",
+      "country": "China",
+      "lat": 28.6819,
+      "lon": 115.8781
+    }
+  ]
+}

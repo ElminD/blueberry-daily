@@ -1,0 +1,40 @@
+{
+  "day": 185,
+  "places": [
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    },
+    {
+      "city": "tbilisi-ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "lat": 41.727,
+      "lon": 44.7888
+    }
+  ]
+}

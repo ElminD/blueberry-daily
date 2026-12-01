@@ -1,0 +1,40 @@
+{
+  "day": 317,
+  "places": [
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "baku-az",
+      "name": "Baku",
+      "country": "Azerbaijan",
+      "lat": 40.3972,
+      "lon": 49.8603
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    }
+  ]
+}

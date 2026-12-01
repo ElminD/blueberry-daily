@@ -1,0 +1,40 @@
+{
+  "day": 127,
+  "places": [
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "riyadh-sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.6428,
+      "lon": 46.7708
+    },
+    {
+      "city": "philadelphia-us",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 40.0019,
+      "lon": -75.1719
+    },
+    {
+      "city": "ouagadougou-bf",
+      "name": "Ouagadougou",
+      "country": "Burkina Faso",
+      "lat": 12.3723,
+      "lon": -1.5267
+    },
+    {
+      "city": "sapporo-jp",
+      "name": "Sapporo",
+      "country": "Japan",
+      "lat": 43.0769,
+      "lon": 141.3381
+    }
+  ]
+}

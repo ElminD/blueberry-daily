@@ -1,0 +1,40 @@
+{
+  "day": 188,
+  "places": [
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "montreal-ca",
+      "name": "Montréal",
+      "country": "Canada",
+      "lat": 45.5019,
+      "lon": -73.5852
+    },
+    {
+      "city": "edinburgh-gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "lat": 55.9483,
+      "lon": -3.2191
+    },
+    {
+      "city": "bishkek-kg",
+      "name": "Bishkek",
+      "country": "Kyrgyzstan",
+      "lat": 42.875,
+      "lon": 74.5833
+    },
+    {
+      "city": "punta-arenas-cl",
+      "name": "Punta Arenas",
+      "country": "Chile",
+      "lat": -53.165,
+      "lon": -70.94
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 228,
+  "places": [
+    {
+      "city": "warsaw-pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "lat": 52.2519,
+      "lon": 20.9981
+    },
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "shenzhen-cn",
+      "name": "Shenzhen",
+      "country": "China",
+      "lat": 22.5543,
+      "lon": 114.1202
+    },
+    {
+      "city": "sucre-bo",
+      "name": "Sucre",
+      "country": "Bolivia",
+      "lat": -19.041,
+      "lon": -65.2595
+    }
+  ]
+}

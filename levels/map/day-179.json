@@ -1,0 +1,40 @@
+{
+  "day": 179,
+  "places": [
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "luanda-ao",
+      "name": "Luanda",
+      "country": "Angola",
+      "lat": -8.8363,
+      "lon": 13.2325
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "fairbanks-us",
+      "name": "Fairbanks",
+      "country": "United States",
+      "lat": 64.837,
+      "lon": -147.7107
+    }
+  ]
+}

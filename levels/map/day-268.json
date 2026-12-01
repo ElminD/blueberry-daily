@@ -1,0 +1,40 @@
+{
+  "day": 268,
+  "places": [
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    },
+    {
+      "city": "edmonton-ca",
+      "name": "Edmonton",
+      "country": "Canada",
+      "lat": 53.552,
+      "lon": -113.5019
+    }
+  ]
+}

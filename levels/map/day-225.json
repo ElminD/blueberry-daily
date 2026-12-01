@@ -1,0 +1,40 @@
+{
+  "day": 225,
+  "places": [
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "kyoto-jp",
+      "name": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0319,
+      "lon": 135.7481
+    },
+    {
+      "city": "lilongwe-mw",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "lat": -13.9833,
+      "lon": 33.7833
+    }
+  ]
+}

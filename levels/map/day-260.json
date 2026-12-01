@@ -1,0 +1,40 @@
+{
+  "day": 260,
+  "places": [
+    {
+      "city": "istanbul-tr",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "lat": 41.1069,
+      "lon": 29.0081
+    },
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "austin-us",
+      "name": "Austin",
+      "country": "United States",
+      "lat": 30.2689,
+      "lon": -97.7447
+    },
+    {
+      "city": "wellington-nz",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "lat": -41.3,
+      "lon": 174.7833
+    },
+    {
+      "city": "nouakchott-mr",
+      "name": "Nouakchott",
+      "country": "Mauritania",
+      "lat": 18.0864,
+      "lon": -15.9753
+    }
+  ]
+}

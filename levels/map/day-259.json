@@ -1,0 +1,40 @@
+{
+  "day": 259,
+  "places": [
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "port-au-prince-ht",
+      "name": "Port-au-Prince",
+      "country": "Haiti",
+      "lat": 18.543,
+      "lon": -72.338
+    },
+    {
+      "city": "varanasi-in",
+      "name": "Varanasi",
+      "country": "India",
+      "lat": 25.3319,
+      "lon": 82.9981
+    },
+    {
+      "city": "belem-br",
+      "name": "Belém",
+      "country": "Brazil",
+      "lat": -1.4481,
+      "lon": -48.482
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 249,
+  "places": [
+    {
+      "city": "helsinki-fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "lat": 60.1775,
+      "lon": 24.9322
+    },
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "khartoum-sd",
+      "name": "Khartoum",
+      "country": "Sudan",
+      "lat": 15.59,
+      "lon": 32.5322
+    },
+    {
+      "city": "nassau-bs",
+      "name": "Nassau",
+      "country": "Bahamas",
+      "lat": 25.0834,
+      "lon": -77.35
+    }
+  ]
+}

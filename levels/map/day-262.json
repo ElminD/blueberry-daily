@@ -1,0 +1,40 @@
+{
+  "day": 262,
+  "places": [
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "milan-it",
+      "name": "Milan",
+      "country": "Italy",
+      "lat": 45.4719,
+      "lon": 9.2031
+    },
+    {
+      "city": "bengaluru-in",
+      "name": "Bengaluru",
+      "country": "India",
+      "lat": 12.9719,
+      "lon": 77.5581
+    },
+    {
+      "city": "kinshasa-cd",
+      "name": "Kinshasa",
+      "country": "DR Congo",
+      "lat": -4.3278,
+      "lon": 15.313
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 137,
+  "places": [
+    {
+      "city": "london-gb",
+      "name": "London",
+      "country": "United Kingdom",
+      "lat": 51.5019,
+      "lon": -0.1187
+    },
+    {
+      "city": "miami-us",
+      "name": "Miami",
+      "country": "United States",
+      "lat": 25.7896,
+      "lon": -80.2261
+    },
+    {
+      "city": "sanaa-ye",
+      "name": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3567,
+      "lon": 44.2046
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "aswan-eg",
+      "name": "Aswan",
+      "country": "Egypt",
+      "lat": 24.0875,
+      "lon": 32.8989
+    }
+  ]
+}

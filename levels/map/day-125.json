@@ -1,0 +1,40 @@
+{
+  "day": 125,
+  "places": [
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "havana-cu",
+      "name": "Havana",
+      "country": "Cuba",
+      "lat": 23.1339,
+      "lon": -82.3661
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "dongguan-cn",
+      "name": "Dongguan",
+      "country": "China",
+      "lat": 23.0508,
+      "lon": 113.7428
+    },
+    {
+      "city": "jaipur-in",
+      "name": "Jaipur",
+      "country": "India",
+      "lat": 26.9231,
+      "lon": 75.808
+    }
+  ]
+}

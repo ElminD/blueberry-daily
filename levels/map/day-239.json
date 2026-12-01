@@ -1,0 +1,40 @@
+{
+  "day": 239,
+  "places": [
+    {
+      "city": "hong-kong-hk",
+      "name": "Hong Kong",
+      "country": "China",
+      "lat": 22.3069,
+      "lon": 114.1831
+    },
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "seattle-us",
+      "name": "Seattle",
+      "country": "United States",
+      "lat": 47.5719,
+      "lon": -122.3419
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    },
+    {
+      "city": "colombo-lk",
+      "name": "Colombo",
+      "country": "Sri Lanka",
+      "lat": 6.932,
+      "lon": 79.8578
+    }
+  ]
+}

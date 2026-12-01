@@ -1,0 +1,40 @@
+{
+  "day": 181,
+  "places": [
+    {
+      "city": "geneva-ch",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "lat": 46.21,
+      "lon": 6.14
+    },
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    },
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "tegucigalpa-hn",
+      "name": "Tegucigalpa",
+      "country": "Honduras",
+      "lat": 14.104,
+      "lon": -87.2195
+    },
+    {
+      "city": "harbin-cn",
+      "name": "Harbin",
+      "country": "China",
+      "lat": 45.7519,
+      "lon": 126.648
+    }
+  ]
+}

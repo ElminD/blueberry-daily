@@ -1,0 +1,40 @@
+{
+  "day": 365,
+  "places": [
+    {
+      "city": "bangkok-th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "lat": 13.7519,
+      "lon": 100.5147
+    },
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "canberra-au",
+      "name": "Canberra",
+      "country": "Australia",
+      "lat": -35.283,
+      "lon": 149.129
+    },
+    {
+      "city": "djibouti-dj",
+      "name": "Djibouti",
+      "country": "Djibouti",
+      "lat": 11.595,
+      "lon": 43.148
+    }
+  ]
+}

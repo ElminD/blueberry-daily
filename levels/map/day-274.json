@@ -1,0 +1,40 @@
+{
+  "day": 274,
+  "places": [
+    {
+      "city": "lisbon-pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "lat": 38.7247,
+      "lon": -9.1468
+    },
+    {
+      "city": "miami-us",
+      "name": "Miami",
+      "country": "United States",
+      "lat": 25.7896,
+      "lon": -80.2261
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    },
+    {
+      "city": "ankara-tr",
+      "name": "Ankara",
+      "country": "Turkey",
+      "lat": 39.9292,
+      "lon": 32.8624
+    },
+    {
+      "city": "medan-id",
+      "name": "Medan",
+      "country": "Indonesia",
+      "lat": 3.5819,
+      "lon": 98.6481
+    }
+  ]
+}

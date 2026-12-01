@@ -1,0 +1,40 @@
+{
+  "day": 300,
+  "places": [
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "las-vegas-us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "lat": 36.2119,
+      "lon": -115.222
+    },
+    {
+      "city": "algiers-dz",
+      "name": "Algiers",
+      "country": "Algeria",
+      "lat": 36.765,
+      "lon": 3.0486
+    },
+    {
+      "city": "islamabad-pk",
+      "name": "Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7019,
+      "lon": 73.1647
+    },
+    {
+      "city": "porto-alegre-br",
+      "name": "Porto Alegre",
+      "country": "Brazil",
+      "lat": -30.0481,
+      "lon": -51.202
+    }
+  ]
+}

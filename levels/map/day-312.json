@@ -1,0 +1,40 @@
+{
+  "day": 312,
+  "places": [
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "jakarta-id",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.1725,
+      "lon": 106.8275
+    },
+    {
+      "city": "tehran-ir",
+      "name": "Tehran",
+      "country": "Iran",
+      "lat": 35.6739,
+      "lon": 51.4224
+    },
+    {
+      "city": "san-diego-us",
+      "name": "San Diego",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -117.1819
+    },
+    {
+      "city": "georgetown-gy",
+      "name": "Georgetown",
+      "country": "Guyana",
+      "lat": 6.802,
+      "lon": -58.167
+    }
+  ]
+}

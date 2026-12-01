@@ -1,0 +1,40 @@
+{
+  "day": 364,
+  "places": [
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "aswan-eg",
+      "name": "Aswan",
+      "country": "Egypt",
+      "lat": 24.0875,
+      "lon": 32.8989
+    },
+    {
+      "city": "baotou-cn",
+      "name": "Baotou",
+      "country": "China",
+      "lat": 40.6542,
+      "lon": 109.8201
+    }
+  ]
+}

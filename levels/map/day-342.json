@@ -1,0 +1,40 @@
+{
+  "day": 342,
+  "places": [
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "san-diego-us",
+      "name": "San Diego",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -117.1819
+    },
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "guayaquil-ec",
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "lat": -2.2181,
+      "lon": -79.922
+    },
+    {
+      "city": "guiyang-cn",
+      "name": "Guiyang",
+      "country": "China",
+      "lat": 26.582,
+      "lon": 106.7181
+    }
+  ]
+}

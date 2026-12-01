@@ -1,0 +1,40 @@
+{
+  "day": 362,
+  "places": [
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "busan-kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "lat": 35.097,
+      "lon": 129.0081
+    },
+    {
+      "city": "cairns-au",
+      "name": "Cairns",
+      "country": "Australia",
+      "lat": -16.8878,
+      "lon": 145.7633
+    }
+  ]
+}

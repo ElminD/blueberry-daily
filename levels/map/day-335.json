@@ -1,0 +1,40 @@
+{
+  "day": 335,
+  "places": [
+    {
+      "city": "hamburg-de",
+      "name": "Hamburg",
+      "country": "Germany",
+      "lat": 53.552,
+      "lon": 9.9981
+    },
+    {
+      "city": "ahmedabad-in",
+      "name": "Ahmedabad",
+      "country": "India",
+      "lat": 23.032,
+      "lon": 72.5781
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "bandar-seri-begawan-bn",
+      "name": "Bandar Seri Begawan",
+      "country": "Brunei",
+      "lat": 4.8833,
+      "lon": 114.9333
+    },
+    {
+      "city": "port-moresby-pg",
+      "name": "Port Moresby",
+      "country": "Papua New Guinea",
+      "lat": -9.4647,
+      "lon": 147.1925
+    }
+  ]
+}

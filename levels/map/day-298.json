@@ -1,0 +1,40 @@
+{
+  "day": 298,
+  "places": [
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "havana-cu",
+      "name": "Havana",
+      "country": "Cuba",
+      "lat": 23.1339,
+      "lon": -82.3661
+    },
+    {
+      "city": "luanda-ao",
+      "name": "Luanda",
+      "country": "Angola",
+      "lat": -8.8363,
+      "lon": 13.2325
+    },
+    {
+      "city": "curitiba-br",
+      "name": "Curitiba",
+      "country": "Brazil",
+      "lat": -25.4181,
+      "lon": -49.3219
+    }
+  ]
+}

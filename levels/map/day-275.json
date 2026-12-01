@@ -1,0 +1,40 @@
+{
+  "day": 275,
+  "places": [
+    {
+      "city": "hong-kong-hk",
+      "name": "Hong Kong",
+      "country": "China",
+      "lat": 22.3069,
+      "lon": 114.1831
+    },
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "montreal-ca",
+      "name": "Montréal",
+      "country": "Canada",
+      "lat": 45.5019,
+      "lon": -73.5852
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    }
+  ]
+}

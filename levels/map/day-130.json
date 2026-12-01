@@ -1,0 +1,40 @@
+{
+  "day": 130,
+  "places": [
+    {
+      "city": "vienna-at",
+      "name": "Vienna",
+      "country": "Austria",
+      "lat": 48.202,
+      "lon": 16.3647
+    },
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "seattle-us",
+      "name": "Seattle",
+      "country": "United States",
+      "lat": 47.5719,
+      "lon": -122.3419
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    },
+    {
+      "city": "taiyuan-cn",
+      "name": "Taiyuan",
+      "country": "China",
+      "lat": 37.877,
+      "lon": 112.5431
+    }
+  ]
+}

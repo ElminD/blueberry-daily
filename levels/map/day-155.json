@@ -1,0 +1,40 @@
+{
+  "day": 155,
+  "places": [
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "salt-lake-city-us",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "lat": 40.777,
+      "lon": -111.932
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "n-djamena-td",
+      "name": "N'Djamena",
+      "country": "Chad",
+      "lat": 12.115,
+      "lon": 15.0472
+    }
+  ]
+}
