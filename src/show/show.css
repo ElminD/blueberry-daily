@@ -119,6 +119,103 @@
   pointer-events: none;
 }
 
+/* Blueberry and his stand are two images on one canvas, the stand on top. */
+.show-host__figure {
+  position: relative;
+}
+
+.show-host__stand {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/*
+ * The host reacts with his whole body, in whole art pixels (--host-px, set by HostSprite):
+ * a bounce for a right answer, a head shake and a slump behind the stand for a wrong one,
+ * and a wind-up when the Final Clue opens. These are one-shot answers to what she did, so
+ * they run on the calm show page; his idle blink comes from src/sprites/motion.css.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .show-host[data-cue='right'] .show-host__sprite {
+    animation: show-host-bounce 640ms step-end;
+  }
+
+  .show-host[data-cue='wrong'] .show-host__sprite {
+    animation: show-host-slump 900ms step-end both;
+  }
+
+  .show-host[data-cue='final'] .show-host__sprite {
+    animation: show-host-ready 1200ms step-end;
+  }
+}
+
+@keyframes show-host-bounce {
+  0% {
+    transform: translateY(calc(var(--host-px) * -1));
+  }
+  12% {
+    transform: translateY(calc(var(--host-px) * -2));
+  }
+  25% {
+    transform: translateY(calc(var(--host-px) * -1));
+  }
+  37% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(calc(var(--host-px) * -1));
+  }
+  62% {
+    transform: translateY(calc(var(--host-px) * -2));
+  }
+  75% {
+    transform: translateY(calc(var(--host-px) * -1));
+  }
+  87%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes show-host-slump {
+  0% {
+    transform: translateX(calc(var(--host-px) * -1));
+  }
+  12% {
+    transform: translateX(var(--host-px));
+  }
+  24% {
+    transform: translateX(calc(var(--host-px) * -1));
+  }
+  36% {
+    transform: none;
+  }
+  60% {
+    transform: translateY(var(--host-px));
+  }
+  75%,
+  100% {
+    transform: translateY(calc(var(--host-px) * 2));
+  }
+}
+
+@keyframes show-host-ready {
+  0% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(var(--host-px));
+  }
+  65% {
+    transform: translateY(calc(var(--host-px) * -1));
+  }
+  80%,
+  100% {
+    transform: none;
+  }
+}
+
 /* Studio panels: dark blue TV screens with a pixel frame. */
 .show-marquee,
 .show-topbar__panel {

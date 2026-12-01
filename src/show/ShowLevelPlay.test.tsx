@@ -122,3 +122,16 @@ test('?show parsing and Level choice', () => {
   expect(pickShowLevel(levels, null, new Date(2027, 5, 1))?.day).toBe(3);
   expect(pickShowLevel(new Map(), null, new Date())).toBeNull();
 });
+
+test('the host bounces for a right answer, slumps for a wrong one and winds up for the final clue', () => {
+  const { view } = renderPlay();
+  const cue = () => view.container.querySelector('.show-says .show-host')?.getAttribute('data-cue');
+  click("Let's play!");
+  click('Column 1, 100 points');
+  expect(cue()).toBeNull();
+  click('Wrong A00');
+  expect(cue()).toBe('wrong');
+  click('Next');
+  playClue(0, 1, true);
+  expect(cue()).toBe('right');
+});

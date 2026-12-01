@@ -1,7 +1,18 @@
 import { describe, expect, test } from 'vitest';
 import { composeBlueberry, REACTION_NAMES } from '../sprites';
 import { OVERLAY_CHARS } from '../sprites/palette';
-import { composeHost, HOST_HEIGHT, HOST_STAND, HOST_STAND_WIDTH, HOST_STAND_Y, HOST_X, hostLabel } from './host-stand';
+import {
+  composeHost,
+  composeHostBlueberry,
+  composeHostStand,
+  hostMotion,
+  HOST_HEIGHT,
+  HOST_STAND,
+  HOST_STAND_WIDTH,
+  HOST_STAND_Y,
+  HOST_X,
+  hostLabel,
+} from './host-stand';
 
 describe('host stand', () => {
   test('is a full-width grid of palette characters', () => {
@@ -39,5 +50,27 @@ describe('host stand', () => {
 
   test('the label says he is behind his stand, in his tie', () => {
     expect(hostLabel('wide-eyed')).toBe('Blueberry sitting, wide-eyed, wearing a navy tie, behind his host stand');
+  });
+});
+
+describe('host animation', () => {
+  test.each(REACTION_NAMES)('with the %s face, Blueberry and the stand drawn as two images match the single image', (reaction) => {
+    const host = composeHost(reaction);
+    const blueberry = composeHostBlueberry(reaction);
+    const stand = composeHostStand();
+    host.pixels.forEach((ch, i) => expect(stand.pixels[i] ?? blueberry.pixels[i]).toBe(ch));
+  });
+
+  test('his frames sit on the host canvas and the tail flick shows above the desk', () => {
+    const motion = hostMotion('calm');
+    const base = composeHostBlueberry('calm');
+    for (const frame of motion.frames) {
+      expect(frame.sprite.width).toBe(HOST_STAND_WIDTH);
+      expect(frame.sprite.height).toBe(HOST_HEIGHT);
+    }
+    const tail = motion.frames.find((f) => f.name === 'tail')!;
+    const changed = tail.sprite.pixels.flatMap((ch, i) => (ch !== base.pixels[i] ? [Math.floor(i / HOST_STAND_WIDTH)] : []));
+    expect(changed.length).toBeGreaterThan(0);
+    expect(Math.max(...changed)).toBeLessThan(HOST_STAND_Y);
   });
 });

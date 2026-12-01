@@ -23,3 +23,28 @@
 .sprite-slot--header {
   margin: var(--space-1) var(--space-2) 0;
 }
+
+/*
+ * Score Reactions: a good or great result hops once as it appears, and every reaction gives a
+ * double hop when she copies or shares the result (data-share-outcome on the Share button).
+ * Keyframes live in src/sprites/motion.css; the idle animations come from there too.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.bb-page--calm) .sprite-slot--reaction-good .pixel-sprite__pop,
+  body:not(.bb-page--calm) .sprite-slot--reaction-great .pixel-sprite__pop {
+    animation: pixel-pop 360ms step-end 200ms;
+  }
+
+  body:not(.bb-page--calm):has([data-share-outcome='copied'], [data-share-outcome='shared'])
+    .sprite-slot[data-kind^='reaction'] .pixel-sprite__pop {
+    animation: pixel-cheer 720ms step-end;
+  }
+
+  /*
+   * A play screen header Blueberry changes face after each move. The page is calm then, so he
+   * keeps still apart from his blink, but a new face still gets its one small hop.
+   */
+  .sprite-slot--header .pixel-sprite--pop .pixel-sprite__pop {
+    animation: pixel-pop 360ms step-end;
+  }
+}

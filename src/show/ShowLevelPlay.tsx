@@ -4,7 +4,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Button, Panel } from '../ui';
 import { cx } from '../ui/cx';
-import { HostSprite } from './HostSprite';
+import { HostSprite, type HostCue } from './HostSprite';
 import { choiceOrder, FINAL_CLUE_NUMBER } from './order';
 import {
   boardScore,
@@ -137,10 +137,10 @@ function Phase({ level, state, dispatch, onDone, doneLabel }: PhaseProps) {
 }
 
 /** Blueberry with a speech bubble. */
-function HostSays({ line, scale = 2, children }: { line: HostLine; scale?: number; children?: ReactNode }) {
+function HostSays({ line, scale = 2, cue, children }: { line: HostLine; scale?: number; cue?: HostCue; children?: ReactNode }) {
   return (
     <div className="show-says">
-      <HostSprite reaction={line.reaction} scale={scale} />
+      <HostSprite reaction={line.reaction} scale={scale} cue={cue} />
       <div className="show-says__bubble bb-frame" role="status">
         <p className="show-says__text">{line.text}</p>
         {children}
@@ -260,7 +260,9 @@ function ClueView({ level, state, dispatch }: { level: ShowLevel; state: ShowSta
 
   return (
     <div className={cx('show-clue-screen', isFinal && 'show-clue-screen--final')}>
-      <HostSays line={line}>{revealed && clue.note ? <p className="show-says__note">{clue.note}</p> : null}</HostSays>
+      <HostSays line={line} cue={revealed ? (correct ? 'right' : 'wrong') : isFinal ? 'final' : undefined}>
+        {revealed && clue.note ? <p className="show-says__note">{clue.note}</p> : null}
+      </HostSays>
       <section className="show-clue bb-frame" aria-label={isFinal ? WORDS.wagerTitle : title}>
         <div className="show-clue__meta">
           <span className="show-clue__category">{isFinal ? WORDS.wagerTitle : SHOW_CATEGORY_NAMES[category]}</span>
