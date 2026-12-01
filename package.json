@@ -14,7 +14,8 @@
     "check": "npm run typecheck && npm run test && vite build",
     "sprites:sheet": "node scripts/sprites/contact-sheet.mjs",
     "check:drafts": "node scripts/levels/check-drafts.mjs",
-    "icons": "node scripts/icons/generate.mjs"
+    "icons": "node scripts/icons/generate.mjs",
+    "sudoku:generate": "node scripts/sudoku/generate.mjs"
   },
   "engines": {
     "node": ">=22"

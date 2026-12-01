@@ -6,6 +6,8 @@ import { validateLevel } from './validate';
 const LEVEL_FILE_NAME = /^day-(\d{3})\.json$/;
 /** Files allowed in the folder besides Level files. */
 const ALLOWED_OTHER_FILES = ['.gitkeep'];
+/** Subfolders other Games keep their own Levels in, checked by their own tests (src/sudoku/validate.ts). */
+const OTHER_GAME_FOLDERS = ['sudoku'];
 
 export function levelFileName(day: number): string {
   return `day-${String(day).padStart(3, '0')}.json`;
@@ -33,6 +35,7 @@ export function checkLevelFolder(folder: string): string[] {
   for (const entry of entries) {
     const where = `${label}/${entry.name}`;
     if (ALLOWED_OTHER_FILES.includes(entry.name) && entry.isFile()) continue;
+    if (OTHER_GAME_FOLDERS.includes(entry.name) && entry.isDirectory()) continue;
 
     const match = LEVEL_FILE_NAME.exec(entry.name);
     if (!entry.isFile() || !match) {
