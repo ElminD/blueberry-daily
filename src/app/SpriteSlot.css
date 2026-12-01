@@ -18,3 +18,8 @@
   fill: var(--sprite-backdrop);
   pointer-events: none;
 }
+
+/* A small Blueberry in a play screen header: room for the backdrop, which reaches a little past him. */
+.sprite-slot--header {
+  margin: var(--space-1) var(--space-2) 0;
+}

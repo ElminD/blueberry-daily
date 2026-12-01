@@ -45,6 +45,17 @@
   color: var(--bb-surface-text-muted);
 }
 
+/* Blueberry on the left of the question. */
+.map-play__ask {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.map-play__ask .map-play__blueberry {
+  margin: var(--space-1);
+}
+
 .map-play__question {
   font-size: var(--text-lg);
   line-height: 1.2;

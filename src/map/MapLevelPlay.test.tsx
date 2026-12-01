@@ -92,6 +92,21 @@ describe('MapLevelPlay', () => {
     expect(button('Confirm').disabled).toBe(false);
   });
 
+  test('Blueberry watches, gets ready to pounce on a pin, then is happy close and sad far off', () => {
+    renderPlay();
+    const blueberry = (name: string) => screen.getByRole('img', { name: `Blueberry, ${name}` });
+    expect(blueberry('watching')).toBeTruthy();
+    tap(level.places[0]!);
+    expect(blueberry('ready to pounce')).toBeTruthy();
+    fireEvent.click(button('Confirm'));
+    expect(blueberry('happy')).toBeTruthy();
+    fireEvent.click(button('Next place'));
+    expect(blueberry('watching')).toBeTruthy();
+    tap({ lon: 120, lat: -25 });
+    fireEvent.click(button('Confirm'));
+    expect(blueberry('sad')).toBeTruthy();
+  });
+
   test('dragging the map does not drop a pin', () => {
     renderPlay();
     drag(level.places[0]!, 40);

@@ -2,6 +2,7 @@
 // The Level's state is saved after every accepted guess and after the hint, so a
 // half-played Level resumes after the app is closed. Letters being typed are not saved.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { SpriteSlot, type HeaderKind } from '../app/SpriteSlot';
 import { Badge, Button, Heading } from '../ui';
 import {
   GAME_NAME,
@@ -11,6 +12,7 @@ import {
   hintLine,
 } from './labels';
 import {
+  MAX_GUESSES,
   NEW_WORD_STATE,
   WORD_LENGTH,
   canUseHint,
@@ -22,6 +24,7 @@ import {
   type WordLevel,
   type WordResult,
   type WordState,
+  type WordStatus,
 } from './rules';
 import type { WordStore } from './storage';
 import { WordBoard } from './WordBoard';
@@ -46,6 +49,14 @@ export interface WordLevelPlayProps {
   onBack?: () => void;
 }
 
+/** Blueberry in the header: happy on a win, sad on a loss, doubtful at a rejected word, wide-eyed on the last row. */
+export function wordBlueberryKind(status: WordStatus, guessesUsed: number, rejected: boolean): HeaderKind {
+  if (status === 'won') return 'cheering';
+  if (status === 'lost') return 'sad';
+  if (rejected) return 'doubtful';
+  return guessesUsed >= MAX_GUESSES - 1 ? 'alert' : 'watching';
+}
+
 function prefersReducedMotion(): boolean {
   try {
     return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
@@ -62,6 +73,8 @@ export function WordLevelPlay({ level, onFinished, store = null, isWord = isGues
   );
   const [shakeKey, setShakeKey] = useState(0);
   const [revealRow, setRevealRow] = useState<number | null>(null);
+  // True from a rejected guess until she changes the letters.
+  const [rejected, setRejected] = useState(false);
 
   const status = statusOf(game, level.answer);
   const playing = status === 'playing';
@@ -96,11 +109,13 @@ export function WordLevelPlay({ level, onFinished, store = null, isWord = isGues
 
   const addLetter = useCallback((letter: string) => {
     if (!latest.current.playing) return;
+    setRejected(false);
     setTyped((t) => (t.length < WORD_LENGTH ? t + letter : t));
   }, []);
 
   const backspace = useCallback(() => {
     if (!latest.current.playing) return;
+    setRejected(false);
     setTyped((t) => t.slice(0, -1));
   }, []);
 
@@ -112,6 +127,7 @@ export function WordLevelPlay({ level, onFinished, store = null, isWord = isGues
       if (outcome.reason !== 'game-over') {
         setMessage(REJECTION_LINES[outcome.reason]);
         setShakeKey((k) => k + 1);
+        setRejected(true);
       }
       return;
     }
@@ -171,7 +187,13 @@ export function WordLevelPlay({ level, onFinished, store = null, isWord = isGues
           <Heading level={1} size="md">
             {GAME_NAME}
           </Heading>
-          <Badge>Day {level.day}</Badge>
+          <div className="word-header__end">
+            <Badge>Day {level.day}</Badge>
+            <SpriteSlot
+              kind={wordBlueberryKind(status, game.guesses.length, rejected)}
+              className="sprite-slot--header word-blueberry"
+            />
+          </div>
         </header>
 
         <div className="word-board-area">
