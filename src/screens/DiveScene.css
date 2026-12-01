@@ -6,7 +6,7 @@
   inset: 0;
   z-index: 0;
   overflow: hidden;
-  /* Only the cats take taps; everything else lets them through. */
+  /* Only Blueberry takes taps; everything else lets them through. */
   pointer-events: none;
   /* Warm red-brown near the opening, darker the deeper he is. */
   background: color-mix(in srgb, #2a0d08 calc(var(--dive-share) * 100%), #86301f);
@@ -31,7 +31,7 @@
   opacity: 0.6;
 }
 
-/* The cats, low on the screen under the cards, head down. Each is a button: a tap changes the outfit. */
+/* Blueberry, low on the screen under the cards, head down. He is a button: a tap changes his outfit. */
 .dive-scene__diver {
   --diver-size: 128px;
   display: block;
@@ -43,20 +43,13 @@
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   position: absolute;
-  left: 64%;
+  left: 50%;
   /* Low on the screen, or just above the keyboard when it is up. */
   bottom: max(calc(env(safe-area-inset-bottom) + 13vh), calc(var(--dive-keyboard, 0px) + 36px));
   transition: bottom 200ms steps(4, end);
   width: var(--diver-size);
   height: var(--diver-size);
   margin-left: calc(var(--diver-size) / -2);
-}
-
-/* Lemon: smaller, to the left and a little higher, as if further back in the bag. */
-.dive-scene__diver--lemon {
-  --diver-size: 96px;
-  left: 24%;
-  bottom: max(calc(env(safe-area-inset-bottom) + 13vh + 44px), calc(var(--dive-keyboard, 0px) + 60px));
 }
 
 .dive-scene__diver:focus-visible {
@@ -161,15 +154,6 @@
     animation: dive-scene-bob 2.4s steps(4, end) infinite;
   }
 
-  /* Out of step with Blueberry, so they do not move as one. */
-  .dive-scene__diver--lemon {
-    animation-duration: 3.1s;
-  }
-
-  .dive-scene__diver--lemon .dive-scene__bite {
-    animation: dive-scene-bite-lemon 1.7s steps(6, end) infinite;
-  }
-
   .dive-scene--sinking .dive-scene__diver {
     animation: dive-scene-wiggle 300ms step-end infinite;
   }
@@ -262,35 +246,6 @@
     opacity: 0;
   }
   86% {
-    transform: translateY(16px) scale(1);
-    opacity: 0;
-  }
-  100% {
-    transform: translateY(0) scale(1);
-    opacity: 1;
-  }
-}
-
-/* Lemon's mouth is lower on her smaller sprite. */
-@keyframes dive-scene-bite-lemon {
-  0% {
-    transform: translateY(0) scale(1);
-    opacity: 1;
-  }
-  45% {
-    transform: translateY(-62px) scale(1);
-    opacity: 1;
-  }
-  55% {
-    transform: translateY(-68px) scale(0.5);
-    opacity: 1;
-  }
-  60%,
-  88% {
-    transform: translateY(-68px) scale(0);
-    opacity: 0;
-  }
-  89% {
     transform: translateY(16px) scale(1);
     opacity: 0;
   }

@@ -1,0 +1,130 @@
+/* Lemon's strip at the bottom of the home screen. */
+.lemon-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  /* The chase runs off the sides of the strip, not across the whole page. */
+  overflow: hidden;
+  padding-block: var(--space-2);
+}
+
+.lemon-visit__stage {
+  position: relative;
+  width: 100%;
+  height: 96px;
+  display: flex;
+  justify-content: center;
+}
+
+/* The cats are the button: no button chrome. */
+.lemon-visit__tap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lemon-visit__tap:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
+}
+
+/* Cuddling: curled up side by side, Lemon tucked a little into Blueberry. */
+.lemon-visit--cuddling .lemon-visit__lemon {
+  margin-left: -18px;
+}
+
+.lemon-visit__heart {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  background: var(--bb-pink, #f08cb6);
+  /* A chunky pixel heart. */
+  clip-path: polygon(17% 0, 33% 0, 50% 17%, 67% 0, 83% 0, 100% 17%, 100% 50%, 50% 100%, 0 50%, 0 17%);
+  opacity: 0;
+}
+
+/* Blueberry starts off the left edge; he is only drawn during the chase. */
+.lemon-visit__chaser {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform: translateX(-120px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lemon-visit__heart {
+    animation: lemon-visit-heart 900ms steps(6, end) forwards;
+  }
+
+  /* She bolts to the right with little hops; he comes in from the left after her. */
+  .lemon-visit--chased .lemon-visit__runner {
+    animation: lemon-visit-run 1100ms steps(11, end) forwards;
+  }
+
+  .lemon-visit--chased .lemon-visit__chaser {
+    animation: lemon-visit-chase 1500ms steps(15, end) 100ms forwards;
+  }
+}
+
+@keyframes lemon-visit-heart {
+  0% {
+    transform: translateY(8px) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-26px) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes lemon-visit-run {
+  0% {
+    transform: translate(0, 0);
+  }
+  15% {
+    transform: translate(0, -10px);
+  }
+  30% {
+    transform: translate(40px, 0);
+  }
+  45% {
+    transform: translate(90px, -8px);
+  }
+  60% {
+    transform: translate(150px, 0);
+  }
+  100% {
+    transform: translate(120vw, 0);
+  }
+}
+
+@keyframes lemon-visit-chase {
+  0% {
+    transform: translate(-120px, 0);
+  }
+  25% {
+    transform: translate(30vw, -8px);
+  }
+  50% {
+    transform: translate(60vw, 0);
+  }
+  75% {
+    transform: translate(90vw, -8px);
+  }
+  100% {
+    transform: translate(130vw, 0);
+  }
+}
