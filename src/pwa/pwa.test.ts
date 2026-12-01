@@ -30,6 +30,15 @@ describe('buildPrecacheList', () => {
     expect(buildPrecacheList([...files].reverse())).toEqual(buildPrecacheList(files));
     expect(buildPrecacheList(['assets\\a.js'])).toEqual(['/', '/assets/a.js']);
   });
+
+  it('puts every URL under the base path when the app is not at the domain root', () => {
+    expect(buildPrecacheList(['index.html', 'assets/a.js', 'icon-192.png'], '/blueberry-daily/')).toEqual([
+      '/blueberry-daily/',
+      '/blueberry-daily/assets/a.js',
+      '/blueberry-daily/icon-192.png',
+    ]);
+    expect(buildPrecacheList(['assets/a.js'], '/blueberry-daily')).toEqual(['/blueberry-daily/', '/blueberry-daily/assets/a.js']);
+  });
 });
 
 describe('renderWorker', () => {
