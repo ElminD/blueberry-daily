@@ -96,11 +96,15 @@ _Avoid_: question, location, target
 
 ## The Blueberry Show (the fifth Game)
 
-A game-show quiz hosted by Blueberry: a Board of nine multiple-choice clues worth more the harder they are, then a Final Clue with a Wager. Its clues use the same Categories as Rare Answers.
+A game-show quiz hosted by Blueberry: a Board of nine multiple-choice clues worth more the harder they are, then a Final Clue with a Wager. He opens by announcing the three Categories one at a time, and one clue hides the Double Blueberry. Its clues use the same Categories as Rare Answers.
 
 **Board**:
 The nine clues of a Blueberry Show Level, three Categories of three, played in any order.
 _Avoid_: grid, round
+
+**Double Blueberry**:
+One hidden Board clue a day (always a 200 or 300 clue, placed by the day number) where she wagers before seeing it: right wins the wager, wrong loses it. She may wager up to her score so far, or 300 if that is less.
+_Avoid_: daily double, bonus clue
 
 **Final Clue**:
 The last clue of a Blueberry Show Level, answered after the Board, on which she bets her Wager.

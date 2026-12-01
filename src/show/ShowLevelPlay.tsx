@@ -7,12 +7,16 @@ import { cx } from '../ui/cx';
 import { HostSprite, type HostCue } from './HostSprite';
 import { choiceOrder, FINAL_CLUE_NUMBER } from './order';
 import {
+  MIN_WAGER_CAP,
   boardScore,
   clueAt,
   clueKey,
   currentScore,
+  doubleKey,
+  doubleWagerPresets,
+  maxDoubleWager,
   maxWager,
-  MIN_WAGER_CAP,
+  outcomePoints,
   parseClueKey,
   reduceShow,
   showResult,
@@ -25,7 +29,10 @@ import {
 import { browserShowStorage, loadShowState, saveShowState, SHOW_STORAGE_KEY, type ShowStorage } from './storage';
 import { answerIndex, type ShowLevel } from './types';
 import {
+  announceLead,
   closingLine,
+  DOUBLE_CLUE_LINE,
+  DOUBLE_LINE,
   LOW_SCORE_WAGER_LINE,
   pointsLabel,
   revealLine,
@@ -90,7 +97,12 @@ export function ShowLevelPlay({
     onFinished?.(result);
   }, [level, state, onFinished]);
 
-  const dispatch = (event: ShowEvent) => setState((s) => reduceShow(level, s, event));
+  // Blueberry announces the Categories once, right after she starts (not when a play is resumed).
+  const [announce, setAnnounce] = useState(false);
+  const dispatch = (event: ShowEvent) => {
+    if (event.type === 'start') setAnnounce(wantsMotion());
+    setState((s) => reduceShow(level, s, event));
+  };
 
   return (
     <main className="show" data-phase={state.phase}>
@@ -102,7 +114,15 @@ export function ShowLevelPlay({
         </div>
       )}
       <div className="show__column" key={`${state.phase}:${state.current ?? ''}`}>
-        <Phase level={level} state={state} dispatch={dispatch} onDone={onDone} doneLabel={doneLabel} />
+        <Phase
+          level={level}
+          state={state}
+          dispatch={dispatch}
+          onDone={onDone}
+          doneLabel={doneLabel}
+          announce={announce}
+          onAnnounced={() => setAnnounce(false)}
+        />
       </div>
     </main>
   );
@@ -114,14 +134,32 @@ interface PhaseProps {
   dispatch: (event: ShowEvent) => void;
   onDone?: (result: ShowResult) => void;
   doneLabel: string;
+  /** Blueberry is still announcing the Categories. */
+  announce: boolean;
+  onAnnounced: () => void;
 }
 
-function Phase({ level, state, dispatch, onDone, doneLabel }: PhaseProps) {
+/** True when the phone has not asked for reduced motion (and can say so; the test environment cannot). */
+function wantsMotion(): boolean {
+  return typeof window.matchMedia === 'function' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function Phase({ level, state, dispatch, onDone, doneLabel, announce, onAnnounced }: PhaseProps) {
   switch (state.phase) {
     case 'intro':
       return <Intro level={level} onStart={() => dispatch({ type: 'start' })} />;
     case 'board':
-      return <Board level={level} state={state} onOpen={(column, row) => dispatch({ type: 'open', column, row })} />;
+      return (
+        <Board
+          level={level}
+          state={state}
+          onOpen={(column, row) => dispatch({ type: 'open', column, row })}
+          announce={announce}
+          onAnnounced={onAnnounced}
+        />
+      );
+    case 'double':
+      return <DoubleWager level={level} state={state} onWager={(amount) => dispatch({ type: 'double-wager', amount })} />;
     case 'clue':
     case 'reveal':
     case 'final':
@@ -178,23 +216,83 @@ function Intro({ level, onStart }: { level: ShowLevel; onStart: () => void }) {
   );
 }
 
-function Board({ level, state, onOpen }: { level: ShowLevel; state: ShowState; onOpen: (column: number, row: number) => void }) {
+/** How long Blueberry spends on each Category when he announces the board. */
+export const ANNOUNCE_STEP_MS = 1500;
+const ANNOUNCE_REACTIONS = ['smug', 'wide-eyed', 'awe'] as const;
+
+interface BoardProps {
+  level: ShowLevel;
+  state: ShowState;
+  onOpen: (column: number, row: number) => void;
+  announce?: boolean;
+  onAnnounced?: () => void;
+}
+
+function Board({ level, state, onOpen, announce = false, onAnnounced }: BoardProps) {
   const played = Object.keys(state.picks).length;
+  // While he announces, the columns light up one at a time; `step` is the one he is on.
+  const [step, setStep] = useState(0);
+  const announcing = announce && step < level.categories.length;
+  useEffect(() => {
+    if (!announce) return;
+    if (step >= level.categories.length) {
+      onAnnounced?.();
+      return;
+    }
+    const id = setTimeout(() => setStep((current) => current + 1), ANNOUNCE_STEP_MS);
+    return () => clearTimeout(id);
+  }, [announce, step, level.categories.length, onAnnounced]);
+
   return (
-    <div className="show-board-screen">
+    <div className={cx('show-board-screen', announcing && 'show-board-screen--announcing')}>
       <header className="show-topbar">
-        <HostSprite reaction="calm" scale={2} />
+        <HostSprite
+          key={announcing ? `announce-${step}` : 'host'}
+          reaction={announcing ? ANNOUNCE_REACTIONS[step % ANNOUNCE_REACTIONS.length]! : 'calm'}
+          scale={2}
+          cue={announcing ? 'right' : undefined}
+        />
         <div className="show-topbar__panel bb-frame">
-          <div className="show-topbar__text">
-            <p className="show-topbar__name">{SHOW_NAME}</p>
-            <p className="show-topbar__sub">{`${played} of 9 played`}</p>
-          </div>
-          <ScoreChip score={boardScore(level, state)} />
+          {announcing ? (
+            <div className="show-topbar__text" role="status">
+              <p className="show-topbar__sub">{announceLead(step, level.categories.length)}</p>
+              <p className="show-topbar__name show-topbar__name--announce" key={step}>
+                {level.categories[step]!.title}!
+              </p>
+            </div>
+          ) : (
+            <>
+              <div className="show-topbar__text">
+                <p className="show-topbar__name">{SHOW_NAME}</p>
+                <p className="show-topbar__sub">{`${played} of 9 played`}</p>
+              </div>
+              <ScoreChip score={boardScore(level, state)} />
+            </>
+          )}
         </div>
       </header>
-      <div className="show-board bb-frame" aria-label="Board">
+      {/* A tap anywhere on the board while he is announcing skips to the full board. */}
+      <div
+        className="show-board bb-frame"
+        aria-label="Board"
+        onClickCapture={
+          announcing
+            ? (event) => {
+                event.stopPropagation();
+                setStep(level.categories.length);
+              }
+            : undefined
+        }
+      >
         {level.categories.map((column, c) => (
-          <div className="show-board__column" key={c}>
+          <div
+            className={cx(
+              'show-board__column',
+              announcing && c > step && 'show-board__column--waiting',
+              announcing && c === step && 'show-board__column--announced',
+            )}
+            key={c}
+          >
             <div className="show-board__heading bb-frame">
               <span className="show-board__title">{column.title}</span>
               <span className="show-board__category">{SHOW_CATEGORY_NAMES[column.category]}</span>
@@ -233,6 +331,40 @@ function Board({ level, state, onOpen }: { level: ShowLevel; state: ShowState; o
   );
 }
 
+/** She found the Double Blueberry: she picks a wager before seeing the clue. */
+function DoubleWager({ level, state, onWager }: { level: ShowLevel; state: ShowState; onWager: (amount: number) => void }) {
+  const ref = state.current ? parseClueKey(state.current) : null;
+  const column = ref ? level.categories[ref.column] : undefined;
+  if (!column) return null;
+  const score = boardScore(level, state);
+  const max = maxDoubleWager(score);
+  const line: HostLine = { text: DOUBLE_LINE, reaction: 'awe' };
+  return (
+    <div className="show-wager-screen show-double-screen">
+      <HostSays line={line} cue="right" />
+      <section className="show-wager show-double bb-frame" aria-label={WORDS.double}>
+        <p className="show-double__name">{WORDS.double}</p>
+        <p className="show-wager__category">{SHOW_CATEGORY_NAMES[column.category]}</p>
+        <p className="show-wager__title">{column.title}</p>
+        <ScoreChip score={score} />
+      </section>
+      <div className="show-wager__options" role="group" aria-label={WORDS.yourWager}>
+        {doubleWagerPresets(max).map((amount) => (
+          <button
+            key={amount}
+            type="button"
+            className={cx('show-wager__option', 'bb-frame', amount === max && 'show-wager__option--all-in')}
+            onClick={() => onWager(amount)}
+          >
+            <span className="show-wager__amount">{pointsLabel(amount)}</span>
+            {amount === max ? <span className="show-wager__tag">{WORDS.allIn}</span> : null}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** A board clue or the final clue, before and after she answers. */
 function ClueView({ level, state, dispatch }: { level: ShowLevel; state: ShowState; dispatch: (event: ShowEvent) => void }) {
   const isFinal = state.phase === 'final' || state.phase === 'final-reveal';
@@ -250,10 +382,18 @@ function ClueView({ level, state, dispatch }: { level: ShowLevel; state: ShowSta
   const picked = isFinal ? state.finalPick : state.current ? state.picks[state.current] : undefined;
   const correct = picked === answer;
 
-  const stake = isFinal ? `${WORDS.yourWager}: ${pointsLabel(state.wager ?? 0)}` : `${'value' in clue ? clue.value : 0} points`;
+  const isDouble = !isFinal && state.current === doubleKey(level) && state.doubleWager != null;
+  const stake = isFinal
+    ? `${WORDS.yourWager}: ${pointsLabel(state.wager ?? 0)}`
+    : isDouble
+      ? `${WORDS.double}: ${pointsLabel(state.doubleWager ?? 0)}`
+      : `${'value' in clue ? clue.value : 0} points`;
   const line: HostLine = revealed
     ? revealLine(correct, clueNumber, level.day)
-    : { text: isFinal ? 'The final clue. Good luck!' : 'Take your time. No timer on my show.', reaction: 'calm' };
+    : {
+        text: isFinal ? 'The final clue. Good luck!' : isDouble ? DOUBLE_CLUE_LINE : 'Take your time. No timer on my show.',
+        reaction: isDouble ? 'wide-eyed' : 'calm',
+      };
 
   const allPlayed = Object.keys(state.picks).length === 9;
   const nextLabel = isFinal ? WORDS.seeResults : allPlayed ? WORDS.toFinal : WORDS.next;
@@ -371,6 +511,12 @@ function Results({
   const finalLine = result.final.correct
     ? `Final clue: right! +${pointsLabel(result.final.wager)}`
     : `Final clue: not this time. -${pointsLabel(Math.min(result.final.wager, result.boardScore))}`;
+  const double = result.clues.find((clue) => clue.double);
+  const doubleLine = double
+    ? double.correct
+      ? `${WORDS.double}: right! +${pointsLabel(outcomePoints(double))}`
+      : `${WORDS.double}: missed. -${pointsLabel(Math.abs(outcomePoints(double)))}`
+    : null;
   return (
     <div className="show-results">
       <HostSprite reaction={line.reaction} scale={4} className="show-results__host" />
@@ -381,12 +527,13 @@ function Results({
         <p className="show-results__label">Final score</p>
         <p className="show-results__value">{pointsLabel(result.score)}</p>
         <p className="show-results__sub">{`${result.correctCount} of 9 on the board, ${pointsLabel(result.boardScore)} points`}</p>
+        {doubleLine ? <p className="show-results__sub">{doubleLine}</p> : null}
         <p className="show-results__sub">{finalLine}</p>
       </Panel>
       <ul className="show-summary" aria-label="By Category">
         {level.categories.map((column, c) => {
           const clues = result.clues.filter((clue) => clue.column === c);
-          const points = clues.reduce((sum, clue) => sum + (clue.correct ? clue.value : 0), 0);
+          const points = clues.reduce((sum, clue) => sum + outcomePoints(clue), 0);
           return (
             <li className="show-summary__row" key={c}>
               <span className="show-summary__title">{column.title}</span>
