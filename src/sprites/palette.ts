@@ -1,0 +1,58 @@
+/**
+ * The shared Blueberry palette. Every sprite grid is made of these single characters.
+ *
+ * Colors are picked from the reference photos of Blueberry: a brown-grey mackerel tabby
+ * with a warm tawny belly, white muzzle, brick-pink nose and yellow-green eyes.
+ * Each color family has 2 to 3 shades so the sprites stay readable at small sizes.
+ */
+
+/** Fully transparent pixel. In an overlay layer it means "keep what is below". */
+export const TRANSPARENT = '.';
+
+/** Only used in overlay layers: clears the pixel below back to transparent (e.g. to flatten ears). */
+export const CLEAR = '_';
+
+export const PALETTE: Readonly<Record<string, string>> = {
+  // Outline and stripes
+  K: '#2a1d1a', // outline, near black warm brown
+  D: '#4f4038', // dark tabby stripe, dark paws
+  // Fur (brown-grey agouti)
+  G: '#857563', // base fur
+  L: '#ad9d86', // light fur, highlights and eye rims
+  // Tawny belly
+  T: '#c48a55', // tawny
+  t: '#9c6a42', // tawny shadow
+  // White muzzle, chin, whiskers
+  W: '#f6f1e7', // white
+  w: '#d3cabd', // white shadow
+  // Nose and inner ears
+  P: '#cf7b70', // brick-pink nose
+  p: '#b4807a', // inner ear pink-brown
+  C: '#e89a95', // blush, tongue
+  // Eyes
+  E: '#c9cf5c', // yellow-green iris
+  e: '#8c9a3c', // iris shadow
+  B: '#140d0c', // pupil
+  // Tie (navy with light blue stripes)
+  N: '#24305f', // navy
+  n: '#161c3b', // navy shadow
+  S: '#8fb6e6', // light blue stripe, tears
+  // Red satin pajamas
+  R: '#d63f2c', // red
+  r: '#9c2a20', // red shadow
+  O: '#f27a5c', // red sheen
+};
+
+export type PaletteChar = keyof typeof PALETTE;
+
+/** Characters allowed in a base pose grid. */
+export const BASE_CHARS: ReadonlySet<string> = new Set([TRANSPARENT, ...Object.keys(PALETTE)]);
+
+/** Characters allowed in an overlay layer grid (adds CLEAR). */
+export const OVERLAY_CHARS: ReadonlySet<string> = new Set([...BASE_CHARS, CLEAR]);
+
+/** Turns '#rrggbb' into [r, g, b]. */
+export function hexToRgb(hex: string): [number, number, number] {
+  const n = Number.parseInt(hex.slice(1), 16);
+  return [(n >> 16) & 0xff, (n >> 8) & 0xff, n & 0xff];
+}
