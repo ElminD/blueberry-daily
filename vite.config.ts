@@ -6,5 +6,7 @@ export default defineConfig({
   plugins: [react() as never],
   test: {
     environment: 'jsdom',
+    // Local agent worktrees and the old throwaway code live inside the repo folder.
+    exclude: ['**/node_modules/**', '**/dist/**', '.claude/**', 'old/**'],
   },
 });
