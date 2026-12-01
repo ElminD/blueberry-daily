@@ -27,6 +27,9 @@
 
 /* Narrow but full height, so they stay easy to tap. */
 .wardrobe__arrow.bb-button {
+  /* The cat's tap area tucks 10px under each arrow; the arrow wins the tap there. */
+  position: relative;
+  z-index: 1;
   min-width: 0;
   width: 32px;
   padding: 0;

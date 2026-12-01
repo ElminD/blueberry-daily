@@ -44,7 +44,8 @@
   }
   function visible(el) {
     const r = el.getBoundingClientRect();
-    if (r.width === 0 && r.height === 0) return false;
+    // Nothing to see, or screen-reader-only text clipped to a 1px box on purpose.
+    if (r.width <= 1 && r.height <= 1) return false;
     const style = getComputedStyle(el);
     return style.visibility !== 'hidden' && style.display !== 'none' && Number(style.opacity) > 0.05;
   }
@@ -116,7 +117,9 @@
 
   // Screens meant to fit the phone without scrolling (play screens): buttons below the bottom edge.
   const fitsPhone = document.querySelector('.word-screen, .map-play, .sudoku-screen, .play-screen, .show');
-  if (fitsPhone) {
+  // Results pages are long on purpose and scroll.
+  const isResults = document.querySelector('.results-summary, [class*="results"]');
+  if (fitsPhone && !isResults) {
     for (const el of all.filter((e) => e.matches('button'))) {
       const r = el.getBoundingClientRect();
       if (r.bottom > vh + 1) add('below-fold', el, `bottom at ${Math.round(r.bottom)} on an ${vh}px screen`);

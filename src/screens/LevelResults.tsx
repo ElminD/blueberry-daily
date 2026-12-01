@@ -39,6 +39,9 @@ export function LevelResults({ results, footer }: LevelResultsProps) {
         <Text>{BAND_LINES[results.band]}</Text>
       </Panel>
 
+      {/* Share and Back come before the long list of answers, so she never scrolls to find them. */}
+      {footer && <div className="results-footer">{footer}</div>}
+
       <section className="results-prompts" aria-labelledby="results-prompts-heading">
         <Heading level={2} size="md" id="results-prompts-heading">
           Your answers
@@ -52,7 +55,6 @@ export function LevelResults({ results, footer }: LevelResultsProps) {
         </ol>
       </section>
 
-      {footer && <div className="results-footer">{footer}</div>}
     </Screen>
   );
 }
