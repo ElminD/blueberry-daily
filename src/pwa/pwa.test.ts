@@ -10,7 +10,7 @@ describe('buildPrecacheList', () => {
     'assets/index-abc123.js',
     'assets/index-abc123.css',
     'assets/index-abc123.js.map',
-    'assets/pixelify-sans-latin-400-normal-xyz.woff2',
+    'assets/jersey-15-latin-400-normal-xyz.woff2',
     'sw.js',
     '_headers',
   ];
@@ -20,7 +20,7 @@ describe('buildPrecacheList', () => {
       '/',
       '/assets/index-abc123.css',
       '/assets/index-abc123.js',
-      '/assets/pixelify-sans-latin-400-normal-xyz.woff2',
+      '/assets/jersey-15-latin-400-normal-xyz.woff2',
       '/icon-192.png',
       '/manifest.webmanifest',
     ]);
