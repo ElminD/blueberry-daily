@@ -7,7 +7,7 @@ describe('rareAnswersShare', () => {
   it('shows the total and one square per Prompt by Rarity, with a dark square for a timeout', () => {
     const prompts = [1, 2, 3, 4, null, 1, 4].map((rarity) => ({ rarity: rarity as 1 | 2 | 3 | 4 | null }));
     expect(rareAnswersShare(3, { total: 21, max: 35, prompts })).toBe(
-      ['Blueberry Daily · Rare Answers · Day 3', '21/35', '🟦🟩🟪🫐⬛🟦🫐', LINK].join('\n'),
+      ['🫐 Blueberry Daily, Day 3 · Rare Answers', 'Dove 21/35 crackers deep 🧀', '🟦🟩🟪🫐⬛🟦🫐', LINK].join('\n'),
     );
   });
 });
@@ -15,7 +15,7 @@ describe('rareAnswersShare', () => {
 describe('sudokuShare', () => {
   it('shows the difficulty and the time', () => {
     expect(sudokuShare(1, { difficulty: 'medium', elapsedMs: 754_000 })).toBe(
-      ['Blueberry Daily · Sudoku · Day 1', '🧩 Medium, solved in 12:34', LINK].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Sudoku', '🧩 Medium, solved in 12:34', LINK].join('\n'),
     );
   });
 
@@ -27,12 +27,12 @@ describe('sudokuShare', () => {
 describe('wordShare', () => {
   it('shows the guesses used and the colored squares, without letters', () => {
     const text = wordShare(4, { answer: 'paws', guesses: [], solved: true, guessesUsed: 0, hintUsed: false });
-    expect(text.split('\n')[0]).toBe("Blueberry Daily · Blueberry's Word · Day 4");
+    expect(text.split('\n')[0]).toBe("🫐 Blueberry Daily, Day 4 · Blueberry's Word");
   });
 
   it('marks right, elsewhere and absent letters', () => {
     const text = wordShare(2, { answer: 'berry', guesses: ['bread', 'berry'], solved: true, guessesUsed: 2, hintUsed: false });
-    expect(text).toBe(["Blueberry Daily · Blueberry's Word · Day 2", '2/6', '🟩🟨🟨⬛⬛', '🟩🟩🟩🟩🟩', LINK].join('\n'));
+    expect(text).toBe(["🫐 Blueberry Daily, Day 2 · Blueberry's Word", '2/6', '🟩🟨🟨⬛⬛', '🟩🟩🟩🟩🟩', LINK].join('\n'));
     expect(text).not.toMatch(/berry\n|bread/i);
   });
 
@@ -75,7 +75,7 @@ describe('mapShare', () => {
     ];
     expect(mapShare(6, { total: 244, max: 500, places })).toBe(
       [
-        "Blueberry Daily · Where's Blueberry? · Day 6",
+        "🫐 Blueberry Daily, Day 6 · Where's Blueberry?",
         '244/500',
         '🎯🟩🟨🟥⬛',
         '🎯 100 · 12 km',
@@ -101,7 +101,7 @@ describe('showShare', () => {
     const text = showShare(1, { score: 2400, correctCount: 6, clues, final: { wager: 800, correct: true } });
     expect(text).toBe(
       [
-        'Blueberry Daily · The Blueberry Show · Day 1',
+        '🫐 Blueberry Daily, Day 1 · The Blueberry Show',
         '2,400 points',
         'Board 6/9',
         '🟩🟩🟩',

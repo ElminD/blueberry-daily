@@ -289,7 +289,7 @@ describe("today's Rare Answers", () => {
     expect(scoreShown()).toBe('7 of 35');
     expect(screen.queryByRole('button', { name: 'Play again' })).toBeNull();
     expect(await shareText()).toBe(
-      ['Blueberry Daily · Rare Answers · Day 1', '7/35', '🟦🟦🟦🟦🟦🟦🟦', 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Rare Answers', 'Dove 7/35 crackers deep 🧀', '🟦🟦🟦🟦🟦🟦🟦', 'https://elmind.github.io/blueberry-daily/'].join('\n'),
     );
   });
 
@@ -521,7 +521,7 @@ describe('earlier days', () => {
     expect(scoreShown()).toBe('35 of 35');
     expect(screen.getByText("Replays don't change your score. Your score for Day 1 stays 7 of 35.")).toBeTruthy();
     // Shares the replay's own score, under the day it belongs to.
-    expect(await shareText()).toMatch(/^Blueberry Daily · Rare Answers · Day 1\n35\/35\n🫐{7}\n/u);
+    expect(await shareText()).toMatch(/^🫐 Blueberry Daily, Day 1 · Rare Answers\nDove 35\/35 crackers deep 🧀\n🫐{7}\n/u);
     expect(saved().rareAnswers.results['1']?.total).toBe(7);
     // Today's Level is untouched by the replay.
     expect(saved().rareAnswers.results['2']).toBeUndefined();
@@ -586,7 +586,7 @@ describe('earlier days', () => {
     expect(screen.getByText('10:00')).toBeTruthy();
     const difficulty = DIFFICULTY_NAMES[generateLevel(1).difficulty];
     expect(await shareText()).toBe(
-      ['Blueberry Daily · Sudoku · Day 1', `🧩 ${difficulty}, solved in 10:00`, 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Sudoku', `🧩 ${difficulty}, solved in 10:00`, 'https://elmind.github.io/blueberry-daily/'].join('\n'),
     );
     click('Play again');
     advance(65_000);

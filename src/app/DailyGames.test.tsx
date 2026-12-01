@@ -143,7 +143,7 @@ describe("Blueberry's Word from the home screen", () => {
     expect(loadProgress(storage).word.results['1']).toMatchObject({ solved: true, guessesUsed: 2, guesses: [wrongGuess(answer), answer] });
     expect(screen.getByText('The next Daily Level unlocks tomorrow.')).toBeTruthy();
     const shared = await shareText();
-    expect(shared).toMatch(/^Blueberry Daily · Blueberry's Word · Day 1\n2\/6\n[🟩🟨⬛]{5}\n🟩{5}\nhttps:/u);
+    expect(shared).toMatch(/^🫐 Blueberry Daily, Day 1 · Blueberry's Word\n2\/6\n[🟩🟨⬛]{5}\n🟩{5}\nhttps:/u);
 
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(cardBadge("Blueberry's Word")).toBe('Solved in 2');
@@ -172,7 +172,7 @@ describe("Where's Blueberry? from the home screen", () => {
     await screen.findByRole('heading', { name: 'Level complete' }, LOAD);
     expect(loadProgress(storage).map.results['1']).toMatchObject({ total: 500, max: 500 });
     expect(storage.getItem(mapSaveKey(1))).toBeNull();
-    expect(await shareText()).toContain("Where's Blueberry? · Day 1\n500/500\n🎯🎯🎯🎯🎯\n🎯 100 · 0 km\n");
+    expect(await shareText()).toContain("Day 1 · Where's Blueberry?\n500/500\n🎯🎯🎯🎯🎯\n🎯 100 · 0 km\n");
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(cardBadge("Where's Blueberry?")).toBe('500 of 500');
   }, 30_000);
@@ -203,7 +203,7 @@ describe('The Blueberry Show from the home screen', () => {
     expect(saved.score).toBeGreaterThan(0);
     const shared = await shareText();
     expect(shared.split('\n').slice(0, 3)).toEqual([
-      'Blueberry Daily · The Blueberry Show · Day 1',
+      '🫐 Blueberry Daily, Day 1 · The Blueberry Show',
       `${saved.score.toLocaleString('en-US')} points`,
       `Board ${saved.correctCount}/9`,
     ]);
@@ -258,7 +258,7 @@ describe('earlier days with five Games', () => {
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
     await waitFor(() => expect(screen.getByText(/Your result for Day 1 stays Solved in 1\./)).toBeTruthy());
     // Shares the replay's own result, under the day it belongs to.
-    expect(await shareText()).toMatch(/^Blueberry Daily · Blueberry's Word · Day 1\n2\/6\n/);
+    expect(await shareText()).toMatch(/^🫐 Blueberry Daily, Day 1 · Blueberry's Word\n2\/6\n/);
     expect(loadProgress(storage).word.results['1']!.guessesUsed).toBe(1);
   }, 45_000);
 });

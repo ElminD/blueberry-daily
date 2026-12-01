@@ -11,7 +11,7 @@ import { WORDS } from './labels';
 export const SHARE_LINK = 'https://elmind.github.io/blueberry-daily/';
 
 function shareText(game: string, day: number, lines: readonly string[]): string {
-  return [`${WORDS.appName} · ${game} · Day ${day}`, ...lines, SHARE_LINK].join('\n');
+  return [`🫐 ${WORDS.appName}, Day ${day} · ${game}`, ...lines, SHARE_LINK].join('\n');
 }
 
 /** One square per Rarity tier, from the most obvious answer to the rarest. */
@@ -19,13 +19,13 @@ export const RARITY_EMOJI: Readonly<Record<Rarity, string>> = { 1: '🟦', 2: '�
 /** A timed-out Prompt. */
 export const MISS_EMOJI = '⬛';
 
-/** Rare Answers: "21/35", then one square per Prompt by Rarity. */
+/** Rare Answers: how deep Blueberry dove into the bag, "Dove 21/35 crackers deep", then one square per Prompt by Rarity. */
 export function rareAnswersShare(
   day: number,
   results: { total: number; max: number; prompts: ReadonlyArray<{ rarity: Rarity | null }> },
 ): string {
   const row = results.prompts.map((prompt) => (prompt.rarity === null ? MISS_EMOJI : RARITY_EMOJI[prompt.rarity])).join('');
-  return shareText(WORDS.rareAnswers, day, [`${results.total}/${results.max}`, row]);
+  return shareText(WORDS.rareAnswers, day, [`Dove ${results.total}/${results.max} crackers deep 🧀`, row]);
 }
 
 /** Sudoku: the difficulty and the time. */
