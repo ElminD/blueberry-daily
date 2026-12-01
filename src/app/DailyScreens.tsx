@@ -7,6 +7,7 @@ import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
 import { CoconutCorner } from './CoconutCorner';
 import { FallingFruit } from './FallingFruit';
+import { FigCorner } from './FigCorner';
 import { LemonVisit } from './LemonVisit';
 import { Wardrobe } from './Wardrobe';
 import { SpriteSlot, homeKindFor } from './SpriteSlot';
@@ -120,7 +121,15 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
             {WORDS.earlierDays}
           </Button>
         )}
-        <CoconutCorner />
+        <div className="daily-sisters">
+          <div className="daily-sisters__row">
+            <CoconutCorner />
+            <FigCorner />
+          </div>
+          <Text size="sm" muted center>
+            Tap Coconut or Fig to dress her
+          </Text>
+        </div>
         <LemonVisit day={day} />
       </Screen>
     </>

@@ -248,7 +248,7 @@ test('the bag is the whole play screen: hidden from screen readers, and gone onc
 });
 
 test('Blueberry in the bag wears his countdown outfit, a tap changes it and is remembered, and Lemon is not there', () => {
-  localStorage.setItem('blueberry-daily:wardrobe', JSON.stringify({ blueberry: 'tie', lemon: 'bandana', face: 'awe', coconut: 'toy' }));
+  localStorage.setItem('blueberry-daily:wardrobe', JSON.stringify({ blueberry: 'tie', lemon: 'bandana', face: 'awe', coconut: 'toy', fig: 'harness' }));
   renderPlay();
   const blueberry = screen.getByRole('button', { name: "Change Blueberry's outfit" });
   expect(blueberry.getAttribute('data-outfit')).toBe('tie');
@@ -257,7 +257,7 @@ test('Blueberry in the bag wears his countdown outfit, a tap changes it and is r
   fireEvent.click(blueberry);
   expect(blueberry.getAttribute('data-outfit')).toBe('pajamas');
   // Her outfit is left alone.
-  expect(JSON.parse(localStorage.getItem('blueberry-daily:wardrobe')!)).toEqual({ blueberry: 'pajamas', lemon: 'bandana', face: 'awe', coconut: 'toy' });
+  expect(JSON.parse(localStorage.getItem('blueberry-daily:wardrobe')!)).toEqual({ blueberry: 'pajamas', lemon: 'bandana', face: 'awe', coconut: 'toy', fig: 'harness' });
   localStorage.clear();
 });
 

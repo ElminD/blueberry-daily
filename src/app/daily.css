@@ -228,3 +228,24 @@
   padding-inline: var(--space-2);
   font-size: var(--text-sm);
 }
+
+/* Coconut and her sister Fig, side by side under the game cards, standing on the same line. */
+.daily-sisters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+}
+
+.daily-sisters__row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+/* Their captions take the same height, so the cats line up whatever each one says. */
+.daily-sisters__row .bb-text {
+  min-height: 2.8em;
+  max-width: 9.5em;
+}

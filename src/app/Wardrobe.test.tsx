@@ -52,7 +52,7 @@ test('remembers outfits and face, and ignores a broken or unknown save', () => {
   click("Blueberry's previous face");
   click("Change Lemon's outfit");
   first.unmount();
-  expect(JSON.parse(localStorage.getItem(WARDROBE_STORAGE_KEY)!)).toEqual({ blueberry: 'tie', lemon: 'tie', face: 'wide-eyed', coconut: 'toy' });
+  expect(JSON.parse(localStorage.getItem(WARDROBE_STORAGE_KEY)!)).toEqual({ blueberry: 'tie', lemon: 'tie', face: 'wide-eyed', coconut: 'toy', fig: 'harness' });
 
   render(<Wardrobe />);
   expect(within(cat('Blueberry')).getByText('Wide-eyed, tie')).toBeTruthy();

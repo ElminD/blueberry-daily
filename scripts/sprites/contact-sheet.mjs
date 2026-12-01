@@ -96,6 +96,7 @@ async function main() {
     const fruit = await server.ssrLoadModule('/src/sprites/fruit/index.ts');
     const lemon = await server.ssrLoadModule('/src/sprites/lemon/index.ts');
     const coconut = await server.ssrLoadModule('/src/sprites/coconut/index.ts');
+    const fig = await server.ssrLoadModule('/src/sprites/fig/index.ts');
     const cells = [
       ...sprites.allVariations().map((variation) => ({
         label: labelFor(variation),
@@ -112,6 +113,12 @@ async function main() {
       ...coconut.allCoconutVariations().map((variation) => ({
         label: `COCONUT ${[variation.pose, variation.reaction, variation.hat && 'HAT', variation.toy && `TOY ${variation.toy}`].filter(Boolean).join(' ').toUpperCase()}`,
         sprite: coconut.composeCoconut(variation),
+        scale: SCALE,
+        bg: SKY,
+      })),
+      ...fig.allFigVariations().map((variation) => ({
+        label: `FIG ${[variation.pose, variation.reaction, variation.outfit].filter(Boolean).join(' ').toUpperCase()}`,
+        sprite: fig.composeFig(variation),
         scale: SCALE,
         bg: SKY,
       })),
