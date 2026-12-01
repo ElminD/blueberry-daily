@@ -1,9 +1,9 @@
-// Lemon's little Easter egg at the bottom of the home screen. Most days she is loafing there:
-// tap her and Blueberry comes tearing in and chases her off. Every third day the two of them
-// are curled up asleep together instead, and a tap gets a heart. Nothing here is saved or scored.
-import { useState } from 'react';
+// Lemon on the home screen, in the row with Coconut and Fig. Most days she is loafing there: tap
+// her and Blueberry comes tearing in and chases her off across the row, and she slinks back a few
+// seconds later. Every third day she and Blueberry are curled up asleep together instead, and a tap
+// gets a heart. Nothing here is saved or scored, and the words are for screen readers only.
+import { useEffect, useState } from 'react';
 import { LemonSprite, Sprite, type LemonOutfitName } from '../sprites';
-import { Text } from '../ui';
 import { loadWorn, outfitOf } from './wardrobeStore';
 import './LemonVisit.css';
 
@@ -16,6 +16,8 @@ export function lemonMoodFor(day: number): LemonMood {
 
 /** How long the chase runs before the strip is empty; matches LemonVisit.css. */
 export const CHASE_MS = 1600;
+/** How long she stays away before she comes back. */
+export const AWAY_MS = 4000;
 
 type Phase = 'here' | 'chased' | 'gone';
 
@@ -26,6 +28,13 @@ export function LemonVisit({ day }: { day: number }) {
   // She loafs in whatever she wore on the countdown, when that outfit can be worn sitting; loafs go without.
   const [lemonOutfit] = useState(() => outfitOf<LemonOutfitName>(loadWorn().lemon));
 
+  // The chase, then a while away, then she is back in her spot.
+  useEffect(() => {
+    if (phase === 'here') return;
+    const id = setTimeout(() => setPhase(phase === 'chased' ? 'gone' : 'here'), phase === 'chased' ? CHASE_MS : AWAY_MS);
+    return () => clearTimeout(id);
+  }, [phase]);
+
   if (mood === 'cuddling') {
     return (
       <div className="lemon-visit lemon-visit--cuddling">
@@ -35,32 +44,13 @@ export function LemonVisit({ day }: { day: number }) {
           aria-label="Blueberry and Lemon, asleep together. Tap for a heart"
           onClick={() => setHearts((count) => count + 1)}
         >
-          <Sprite name="sleep-curled" scale={3} label="Blueberry, curled up asleep" className="lemon-visit__blueberry" />
-          <LemonSprite name="sleep-curled" scale={3} label="Lemon, curled up asleep" className="lemon-visit__lemon" />
+          <Sprite name="sleep-curled" scale={2} label="Blueberry, curled up asleep" className="lemon-visit__blueberry" />
+          <LemonSprite name="sleep-curled" scale={2} label="Lemon, curled up asleep" className="lemon-visit__lemon" />
           {hearts > 0 && <span key={hearts} className="lemon-visit__heart" aria-hidden />}
         </button>
-        <Text size="sm" muted center>
-          Shh. Nap time.
-        </Text>
       </div>
     );
   }
-
-  if (phase === 'gone') {
-    return (
-      <div className="lemon-visit lemon-visit--gone" role="status">
-        <Text size="sm" muted center>
-          Blueberry chased Lemon off. She'll be back.
-        </Text>
-      </div>
-    );
-  }
-
-  const chase = () => {
-    if (phase !== 'here') return;
-    setPhase('chased');
-    setTimeout(() => setPhase('gone'), CHASE_MS);
-  };
 
   return (
     <div className={phase === 'chased' ? 'lemon-visit lemon-visit--chased' : 'lemon-visit'}>
@@ -68,17 +58,24 @@ export function LemonVisit({ day }: { day: number }) {
         {phase === 'chased' && (
           <Sprite name="sit" reaction="pounce" scale={3} label="Blueberry, chasing Lemon" className="lemon-visit__chaser" />
         )}
-        <button type="button" className="lemon-visit__tap lemon-visit__runner" aria-label="Lemon is visiting. Tap her" onClick={chase}>
-          {phase === 'chased' ? (
-            <LemonSprite name="sit" outfit={lemonOutfit} scale={3} label="Lemon, running off" />
-          ) : (
-            <LemonSprite name="loaf" scale={3} label="Lemon, loafing" />
-          )}
-        </button>
+        {phase !== 'gone' && (
+          <button
+            type="button"
+            className="lemon-visit__tap lemon-visit__runner"
+            aria-label="Lemon is visiting. Tap her"
+            onClick={() => phase === 'here' && setPhase('chased')}
+          >
+            {phase === 'chased' ? (
+              <LemonSprite name="sit" outfit={lemonOutfit} scale={3} label="Lemon, running off" />
+            ) : (
+              <LemonSprite name="loaf" scale={3} label="Lemon, loafing" />
+            )}
+          </button>
+        )}
       </div>
-      <Text size="sm" muted center>
-        {phase === 'chased' ? 'Hey! My spot!' : 'Lemon stopped by.'}
-      </Text>
+      <div className="bb-visually-hidden" role="status">
+        {phase === 'chased' ? 'Hey! My spot!' : phase === 'gone' ? "Blueberry chased Lemon off. She'll be back." : 'Lemon stopped by.'}
+      </div>
     </div>
   );
 }

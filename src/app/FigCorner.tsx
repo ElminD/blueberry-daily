@@ -1,6 +1,7 @@
 // Fig's spot on the home screen, beside her sister Coconut. Tap her to change her outfit (she
 // starts in her blue and magenta harness, ready to go outside). A butterfly flutters by her: tap
 // it and she pounces after it. The outfit is remembered with the other cats'; the hunt is just fun.
+// Her caption is for screen readers only.
 import { useEffect, useMemo, useState } from 'react';
 import { PixelImage, composeButterfly, composeFig, figLabel, type FigOptions, type FigOutfitName } from '../sprites';
 import { Text } from '../ui';
@@ -63,8 +64,10 @@ export function FigCorner() {
         <button type="button" className="fig-corner__tap" aria-label="Change Fig's outfit" data-look={look} onClick={change}>
           <PixelImage sprite={sprite} scale={3} label={figLabel(options)} />
         </button>
+        {/* Her blue cord carries on across the floor from where it leaves her sprite. */}
+        {look === 'harness' && <span className="fig-corner__cord" aria-hidden />}
       </div>
-      <div aria-live="polite">
+      <div aria-live="polite" className="bb-visually-hidden">
         <Text size="sm" center>
           {hunting ? 'Fig is hunting!' : showCount ? `Butterflies chased: ${chased}` : FIG_LOOK_WORDS[look]}
         </Text>

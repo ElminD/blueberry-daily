@@ -116,7 +116,8 @@ export const FIG_LOAF_BODY: Grid = [
 export const FIG_LOAF_HEAD_Y = 4;
 
 /**
- * Her blue and magenta harness for going outside: a magenta strap round the neck and chest, a blue pad between.
+ * Her blue and magenta harness for going outside: a magenta strap round the neck and chest, a blue pad
+ * between, and her blue cord running down to the floor and off to the side.
  */
 export const FIG_HARNESS: Grid = [
   ...EMPTY_ROWS(21),
@@ -125,6 +126,12 @@ export const FIG_HARNESS: Grid = [
   '.............7SWWS7.............', // 23
   '.............7SSSS7.............', // 24
   '........7777777777777777........', // 25
+  '........................U.......', // 26
+  '.........................S......', // 27
+  '..........................U.....', // 28
+  '...........................S....', // 29
+  '............................U...', // 30
+  '.............................SUS', // 31
 ];
 
 /**

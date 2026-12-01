@@ -4,7 +4,7 @@
   gap: var(--space-2);
 }
 
-/* Side by side, even on a 375-pixel phone: Blueberry between his face arrows, then Lemon. */
+/* Blueberry between his face arrows. */
 .wardrobe__cats {
   display: flex;
   justify-content: center;
@@ -58,4 +58,12 @@
 .wardrobe__tap:focus-visible {
   outline: 3px solid var(--bb-navy);
   outline-offset: 2px;
+}
+
+/* Lemon, Coconut and Fig in a row under Blueberry, all standing on the same line. */
+.wardrobe__others {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: var(--space-2);
 }

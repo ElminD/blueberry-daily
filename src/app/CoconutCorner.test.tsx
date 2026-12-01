@@ -10,7 +10,7 @@ const tap = () => fireEvent.click(screen.getByRole('button', { name: "Change Coc
 
 test('she starts out with her finger trap in her mouth', () => {
   render(<CoconutCorner />);
-  expect(screen.getByRole('img', { name: 'Coconut sitting, wide-eyed, carrying her red and white finger trap' })).toBeTruthy();
+  expect(screen.getByRole('img', { name: 'Coconut sitting, growling, carrying her red and white finger trap' })).toBeTruthy();
   expect(screen.getByText('With her finger trap')).toBeTruthy();
 });
 

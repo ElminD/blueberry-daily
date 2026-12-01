@@ -121,16 +121,12 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
             {WORDS.earlierDays}
           </Button>
         )}
-        <div className="daily-sisters">
-          <div className="daily-sisters__row">
-            <CoconutCorner />
-            <FigCorner />
-          </div>
-          <Text size="sm" muted center>
-            Tap Coconut or Fig to dress her
-          </Text>
+        {/* The side characters, hanging out together under the games. */}
+        <div className="daily-cats">
+          <LemonVisit day={day} />
+          <CoconutCorner />
+          <FigCorner />
         </div>
-        <LemonVisit day={day} />
       </Screen>
     </>
   );

@@ -151,11 +151,16 @@ describe('before the Birthday', () => {
     // Blueberry and Lemon wait with it: tap a cat for an outfit, Blueberry's arrows change his face.
     expect(screen.getByRole('img', { name: 'Blueberry sitting, awe' })).toBeTruthy();
     expect(screen.getByRole('img', { name: 'Lemon sitting, calm' })).toBeTruthy();
+    expect(screen.getByRole('img', { name: /^Coconut sitting/ })).toBeTruthy();
+    expect(screen.getByRole('img', { name: /^Fig sitting/ })).toBeTruthy();
     expect(screen.getAllByRole('button').map((b) => b.getAttribute('aria-label'))).toEqual([
       "Blueberry's previous face",
       "Change Blueberry's outfit",
       "Blueberry's next face",
       "Change Lemon's outfit",
+      "Change Coconut's look",
+      'A butterfly. Tap it and Fig hunts',
+      "Change Fig's outfit",
     ]);
   });
 

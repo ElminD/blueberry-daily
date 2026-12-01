@@ -5,8 +5,12 @@ A birthday gift: a themed app built around Blueberry, the cat, made for one spec
 ## Language
 
 **Blueberry**:
-The cat the whole app is themed around: a male tabby. Every theme, character and image in the app refers to him.
+The cat the whole app is themed around: a male tabby. Every theme, character and image in the app refers to him. Blueberry has passed away; the app is his show and he stays at the center of it. He hosts, he dives, he reacts.
 _Avoid_: the cat, mascot
+
+**Side characters**:
+The other three cats: Lemon (Blueberry's sister), and the sisters Coconut and Fig. They are Easter eggs for now, hanging out in a row on the home screen and the countdown, running around, causing mayhem and looking cute. They may host Games of their own as more are added. They never take Blueberry's place.
+_Avoid_: mascots, co-stars
 
 **Lemon**:
 The household's second cat, a tortoiseshell. She appears as a cameo beside Blueberry and in photos, but the app is not themed around her.
