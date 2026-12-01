@@ -1,0 +1,144 @@
+{
+  "day": 4,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Zoo Who",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does a koala mostly eat?",
+          "choices": [
+            "Eucalyptus leaves",
+            "Bamboo",
+            "Grass",
+            "Insects"
+          ],
+          "answer": "Eucalyptus leaves",
+          "note": "Picky eaters. I would never. I eat everything."
+        },
+        {
+          "value": 200,
+          "text": "Dalmatian puppies are born...",
+          "choices": [
+            "Pure white",
+            "Already spotted",
+            "Solid black",
+            "Brown with white spots"
+          ],
+          "answer": "Pure white",
+          "note": "Their spots start showing in the first few weeks."
+        },
+        {
+          "value": 300,
+          "text": "Which compartment of a cow's stomach is called the 'true stomach'?",
+          "choices": [
+            "Abomasum",
+            "Rumen",
+            "Reticulum",
+            "Omasum"
+          ],
+          "answer": "Abomasum",
+          "note": "It works most like a single-chambered stomach, acid and all."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Teen Screen",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Harry Potter films, Harry's snowy owl is named...",
+          "choices": [
+            "Hedwig",
+            "Errol",
+            "Pigwidgeon",
+            "Fawkes"
+          ],
+          "answer": "Hedwig",
+          "note": "A bird who delivers mail. I'd like to meet her. Professionally."
+        },
+        {
+          "value": 200,
+          "text": "In The Hunger Games, Katniss Everdeen volunteers as tribute from which district?",
+          "choices": [
+            "District 12",
+            "District 1",
+            "District 7",
+            "District 13"
+          ],
+          "answer": "District 12",
+          "note": "She volunteers to take her little sister Prim's place."
+        },
+        {
+          "value": 300,
+          "text": "Who voices the narrator, Gossip Girl, in the original series?",
+          "choices": [
+            "Kristen Bell",
+            "Blake Lively",
+            "Leighton Meester",
+            "Kristen Stewart"
+          ],
+          "answer": "Kristen Bell",
+          "note": "You know you love me. XOXO, Blueberry."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Rose Ceremony",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Bachelor, what does the lead hand out to the people he wants to keep?",
+          "choices": [
+            "Roses",
+            "Keys",
+            "Rings",
+            "Lockets"
+          ],
+          "answer": "Roses",
+          "note": "If he handed out Cheez-Its, I'd apply."
+        },
+        {
+          "value": 200,
+          "text": "Who hosted The Bachelor from its 2002 debut until 2021?",
+          "choices": [
+            "Chris Harrison",
+            "Jesse Palmer",
+            "Ryan Seacrest",
+            "Mario Lopez"
+          ],
+          "answer": "Chris Harrison",
+          "note": "Jesse Palmer took over as host after him."
+        },
+        {
+          "value": 300,
+          "text": "Who was the very first Golden Bachelor, in 2023?",
+          "choices": [
+            "Gerry Turner",
+            "Joan Vassos",
+            "Arie Luyendyk Jr.",
+            "Clayton Echard"
+          ],
+          "answer": "Gerry Turner",
+          "note": "Joan Vassos later became the first Golden Bachelorette."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Going Viral",
+    "text": "In 2012, which video became the first on YouTube to reach one billion views?",
+    "choices": [
+      "Gangnam Style",
+      "Baby",
+      "Charlie Bit My Finger",
+      "Friday"
+    ],
+    "answer": "Gangnam Style",
+    "note": "Psy got there in December 2012."
+  }
+}

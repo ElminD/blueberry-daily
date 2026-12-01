@@ -1,0 +1,144 @@
+{
+  "day": 13,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Brand Origins",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Nike is named after the Greek goddess of...",
+          "choices": [
+            "Victory",
+            "Love",
+            "Wisdom",
+            "The hunt"
+          ],
+          "answer": "Victory",
+          "note": "Fitting for a winner like you."
+        },
+        {
+          "value": 200,
+          "text": "Fast-fashion brand Zara was founded in which country?",
+          "choices": [
+            "Spain",
+            "Italy",
+            "France",
+            "Sweden"
+          ],
+          "answer": "Spain",
+          "note": "H&M is the Swedish one."
+        },
+        {
+          "value": 300,
+          "text": "The Met Gala raises money for which part of the Metropolitan Museum of Art?",
+          "choices": [
+            "The Costume Institute",
+            "The Egyptian Wing",
+            "The Sculpture Garden",
+            "The Photography Archive"
+          ],
+          "answer": "The Costume Institute",
+          "note": "Fashion for a good cause. I'd go in my tie."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Meme Museum",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Being 'Rickrolled' means getting tricked into watching a music video by...",
+          "choices": [
+            "Rick Astley",
+            "Rick Springfield",
+            "Rick James",
+            "Ricky Martin"
+          ],
+          "answer": "Rick Astley",
+          "note": "The song is 'Never Gonna Give You Up,' from 1987."
+        },
+        {
+          "value": 200,
+          "text": "The 2015 viral photo 'The Dress' showed a dress that was really which colors?",
+          "choices": [
+            "Blue and black",
+            "White and gold",
+            "Pink and gray",
+            "Green and gold"
+          ],
+          "answer": "Blue and black",
+          "note": "Many people saw white and gold. The dress was blue and black."
+        },
+        {
+          "value": 300,
+          "text": "In 2019, an Instagram account broke the record for most-liked post with a photo of a plain...",
+          "choices": [
+            "Egg",
+            "Potato",
+            "Rock",
+            "Glass of water"
+          ],
+          "answer": "Egg",
+          "note": "It beat a photo posted by Kylie Jenner. An egg!"
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Under the Sea",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A shark's skeleton is made mostly of...",
+          "choices": [
+            "Cartilage",
+            "Bone",
+            "Keratin",
+            "Chitin"
+          ],
+          "answer": "Cartilage",
+          "note": "Same stuff as your ears and nose."
+        },
+        {
+          "value": 200,
+          "text": "A narwhal's long tusk is actually a...",
+          "choices": [
+            "Tooth",
+            "Horn",
+            "Nose bone",
+            "Fin ray"
+          ],
+          "answer": "Tooth",
+          "note": "An extra-long canine tooth that grows in a spiral."
+        },
+        {
+          "value": 300,
+          "text": "The ribbon of tiny teeth that snails use to scrape up food is called the...",
+          "choices": [
+            "Radula",
+            "Mantle",
+            "Siphon",
+            "Operculum"
+          ],
+          "answer": "Radula",
+          "note": "The operculum is the trapdoor some snails use to close their shell."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Toe Beans",
+    "text": "How many toes does a typical cat have in total, front and back paws together?",
+    "choices": [
+      "18",
+      "16",
+      "20",
+      "22"
+    ],
+    "answer": "18",
+    "note": "Five on each front paw, dewclaws included, and four on each back paw."
+  }
+}

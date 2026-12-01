@@ -1,0 +1,144 @@
+{
+  "day": 8,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Whisker Wisdom",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Almost all kittens are born with eyes of which color?",
+          "choices": [
+            "Blue",
+            "Green",
+            "Yellow",
+            "Brown"
+          ],
+          "answer": "Blue",
+          "note": "The adult color usually settles in over the first few months."
+        },
+        {
+          "value": 200,
+          "text": "The tiny backward-facing spines on a cat's tongue are called...",
+          "choices": [
+            "Papillae",
+            "Vibrissae",
+            "Cilia",
+            "Villi"
+          ],
+          "answer": "Papillae",
+          "note": "Built-in hairbrush. Also great for licking the Cheez-It dust."
+        },
+        {
+          "value": 300,
+          "text": "Cats also have whiskers on the back of their front legs. What are they called?",
+          "choices": [
+            "Carpal whiskers",
+            "Tarsal whiskers",
+            "Pastern whiskers",
+            "Fetlock whiskers"
+          ],
+          "answer": "Carpal whiskers",
+          "note": "They help a cat feel prey it's holding. Or a stolen chip."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Snacks on Screen",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Stranger Things, Eleven's favorite food is...",
+          "choices": [
+            "Eggo waffles",
+            "Pop-Tarts",
+            "Pizza Rolls",
+            "Lucky Charms"
+          ],
+          "answer": "Eggo waffles",
+          "note": "A girl after my own heart."
+        },
+        {
+          "value": 200,
+          "text": "In Gilmore Girls, Lorelai and Rory get their coffee at...",
+          "choices": [
+            "Luke's Diner",
+            "Central Perk",
+            "Monk's Café",
+            "The Peach Pit"
+          ],
+          "answer": "Luke's Diner",
+          "note": "Central Perk is Friends, Monk's is Seinfeld, the Peach Pit is 90210."
+        },
+        {
+          "value": 300,
+          "text": "Lady Whistledown, the gossip narrator of Bridgerton, is voiced by which star?",
+          "choices": [
+            "Julie Andrews",
+            "Judi Dench",
+            "Maggie Smith",
+            "Helen Mirren"
+          ],
+          "answer": "Julie Andrews",
+          "note": "The same Julie Andrews who played the queen of Genovia."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Fabric Facts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cashmere wool comes from which animal?",
+          "choices": [
+            "Goat",
+            "Sheep",
+            "Rabbit",
+            "Llama"
+          ],
+          "answer": "Goat",
+          "note": "It comes from the soft undercoat of cashmere goats."
+        },
+        {
+          "value": 200,
+          "text": "Silk is spun by the caterpillar of which insect?",
+          "choices": [
+            "Moth",
+            "Butterfly",
+            "Beetle",
+            "Wasp"
+          ],
+          "answer": "Moth",
+          "note": "Silkworms are moth caterpillars. Not for chasing, apparently."
+        },
+        {
+          "value": 300,
+          "text": "Mohair comes from which animal?",
+          "choices": [
+            "Angora goat",
+            "Angora rabbit",
+            "Alpaca",
+            "Merino sheep"
+          ],
+          "answer": "Angora goat",
+          "note": "Angora rabbits give angora wool. Mohair is all goat."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Pearly Whites",
+    "text": "How many permanent teeth does an adult cat have?",
+    "choices": [
+      "30",
+      "42",
+      "28",
+      "32"
+    ],
+    "answer": "30",
+    "note": "Kittens have 26 baby teeth. Adult dogs have 42."
+  }
+}

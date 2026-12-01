@@ -1,0 +1,144 @@
+{
+  "day": 2,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Bravo, Bravo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The very first Real Housewives series was set in which place?",
+          "choices": [
+            "Orange County",
+            "New York City",
+            "Atlanta",
+            "Beverly Hills"
+          ],
+          "answer": "Orange County",
+          "note": "It premiered on Bravo in 2006. The rest is reunion history."
+        },
+        {
+          "value": 200,
+          "text": "In the opening credits of The Real Housewives of Atlanta, each Housewife famously holds a...",
+          "choices": [
+            "Peach",
+            "Diamond",
+            "Apple",
+            "Champagne flute"
+          ],
+          "answer": "Peach",
+          "note": "Holding the peach means you're a full-time Housewife."
+        },
+        {
+          "value": 300,
+          "text": "On RHOBH, Lisa Vanderpump's famous Pomeranian was named...",
+          "choices": [
+            "Giggy",
+            "Bruiser",
+            "Bitsy",
+            "Gizmo"
+          ],
+          "answer": "Giggy",
+          "note": "Giggy had quite the wardrobe. I relate. I own a tie."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Game Night",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which planet is known as the Red Planet?",
+          "choices": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Mercury"
+          ],
+          "answer": "Mars",
+          "note": "The red comes from iron oxide. Rust, basically."
+        },
+        {
+          "value": 200,
+          "text": "How many keys are on a standard piano?",
+          "choices": [
+            "88",
+            "76",
+            "92",
+            "100"
+          ],
+          "answer": "88",
+          "note": "52 white keys and 36 black keys."
+        },
+        {
+          "value": 300,
+          "text": "In what year did the Titanic sink?",
+          "choices": [
+            "1912",
+            "1905",
+            "1921",
+            "1898"
+          ],
+          "answer": "1912",
+          "note": "It sank in April 1912, on its very first voyage."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Wednesdays in Pink",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Mean Girls, what color do the Plastics wear on Wednesdays?",
+          "choices": [
+            "Pink",
+            "Black",
+            "White",
+            "Red"
+          ],
+          "answer": "Pink",
+          "note": "My stripes go with everything, any day of the week."
+        },
+        {
+          "value": 200,
+          "text": "In Legally Blonde, Elle Woods's Chihuahua is named...",
+          "choices": [
+            "Bruiser",
+            "Tinkerbell",
+            "Peanut",
+            "Rufus"
+          ],
+          "answer": "Bruiser",
+          "note": "A small dog with a big wardrobe. Respect."
+        },
+        {
+          "value": 300,
+          "text": "In The Princess Diaries, Mia Thermopolis learns she is heir to the throne of...",
+          "choices": [
+            "Genovia",
+            "Aldovia",
+            "Arendelle",
+            "Monaco"
+          ],
+          "answer": "Genovia",
+          "note": "Her grandmother, the queen, was played by Julie Andrews."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Tall Order",
+    "text": "How many vertebrae are in a giraffe's neck?",
+    "choices": [
+      "7",
+      "12",
+      "18",
+      "24"
+    ],
+    "answer": "7",
+    "note": "Same as yours! Each one is just extremely long."
+  }
+}

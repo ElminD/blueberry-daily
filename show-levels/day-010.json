@@ -1,0 +1,144 @@
+{
+  "day": 10,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Number Crunch",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many is a baker's dozen?",
+          "choices": [
+            "13",
+            "12",
+            "14",
+            "24"
+          ],
+          "answer": "13",
+          "note": "One extra, like the extra cookie I take."
+        },
+        {
+          "value": 200,
+          "text": "At sea level, water boils at what temperature in Fahrenheit?",
+          "choices": [
+            "212°F",
+            "100°F",
+            "180°F",
+            "232°F"
+          ],
+          "answer": "212°F",
+          "note": "That's 100°C. Too hot for paws."
+        },
+        {
+          "value": 300,
+          "text": "How many bones are in the adult human body?",
+          "choices": [
+            "206",
+            "186",
+            "226",
+            "256"
+          ],
+          "answer": "206",
+          "note": "Babies are born with more, and some fuse as they grow."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Iconic Looks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 2010 MTV VMAs, Lady Gaga wore a famous dress made of...",
+          "choices": [
+            "Raw meat",
+            "Bubble wrap",
+            "Candy",
+            "Playing cards"
+          ],
+          "answer": "Raw meat",
+          "note": "The only outfit I've ever wanted to eat."
+        },
+        {
+          "value": 200,
+          "text": "Carrie Bradshaw's blue wedding shoes in the 2008 Sex and the City movie were made by...",
+          "choices": [
+            "Manolo Blahnik",
+            "Christian Louboutin",
+            "Jimmy Choo",
+            "Stuart Weitzman"
+          ],
+          "answer": "Manolo Blahnik",
+          "note": "Blue satin with a jeweled buckle. Very sparkly. Very batable."
+        },
+        {
+          "value": 300,
+          "text": "Audrey Hepburn's little black dress in Breakfast at Tiffany's was designed by...",
+          "choices": [
+            "Hubert de Givenchy",
+            "Coco Chanel",
+            "Christian Dior",
+            "Yves Saint Laurent"
+          ],
+          "answer": "Hubert de Givenchy",
+          "note": "A little black dress that never goes out of style."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Not for Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A group of cats is called a...",
+          "choices": [
+            "Clowder",
+            "Gaggle",
+            "Pod",
+            "Murder"
+          ],
+          "answer": "Clowder",
+          "note": "Two cats is a clowder too, if Lemon and I say so."
+        },
+        {
+          "value": 200,
+          "text": "Chocolate is dangerous for cats mainly because of which compound?",
+          "choices": [
+            "Theobromine",
+            "Lactose",
+            "Gluten",
+            "Capsaicin"
+          ],
+          "answer": "Theobromine",
+          "note": "Dark chocolate has more than milk chocolate. Keep the brownies out of reach."
+        },
+        {
+          "value": 300,
+          "text": "Garlic bread is off-limits too: garlic and onions damage a cat's...",
+          "choices": [
+            "Red blood cells",
+            "Tooth enamel",
+            "Hair follicles",
+            "Eardrums"
+          ],
+          "answer": "Red blood cells",
+          "note": "They cause Heinz body anemia. No garlic knots for me, sadly."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Name Game",
+    "text": "Taylor Swift named her cat Olivia Benson after a character from which TV show?",
+    "choices": [
+      "Law & Order: SVU",
+      "Grey's Anatomy",
+      "Criminal Minds",
+      "Chicago P.D."
+    ],
+    "answer": "Law & Order: SVU",
+    "note": "Her cat Meredith Grey is named after the star of Grey's Anatomy."
+  }
+}

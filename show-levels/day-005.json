@@ -1,0 +1,144 @@
+{
+  "day": 5,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Spin to Win",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Wheel of Fortune, Vanna White is famous for...",
+          "choices": [
+            "Revealing the puzzle letters",
+            "Spinning the wheel",
+            "Reading the clues",
+            "Keeping score"
+          ],
+          "answer": "Revealing the puzzle letters",
+          "note": "Graceful, elegant, always on her paws. Er, feet."
+        },
+        {
+          "value": 200,
+          "text": "On Family Feud, the answers on the board come from a survey of how many people?",
+          "choices": [
+            "100",
+            "50",
+            "500",
+            "1,000"
+          ],
+          "answer": "100",
+          "note": "We surveyed 100 cats. All of them said 'more snacks.'"
+        },
+        {
+          "value": 300,
+          "text": "In the Wheel of Fortune bonus round, players get R, S, T, L, N and which vowel?",
+          "choices": [
+            "E",
+            "A",
+            "I",
+            "O"
+          ],
+          "answer": "E",
+          "note": "Then they pick three more consonants and one more vowel."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Cats and Dogs Online",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 'Doge' meme stars a dog of which breed?",
+          "choices": [
+            "Shiba Inu",
+            "Akita",
+            "Corgi",
+            "Pomeranian"
+          ],
+          "answer": "Shiba Inu",
+          "note": "Much meme. Very famous. Wow."
+        },
+        {
+          "value": 200,
+          "text": "Nyan Cat flies through space with a body made of a...",
+          "choices": [
+            "Pop-Tart",
+            "Waffle",
+            "Slice of toast",
+            "Cookie"
+          ],
+          "answer": "Pop-Tart",
+          "note": "A cat made of breakfast pastry. Finally, a role model."
+        },
+        {
+          "value": 300,
+          "text": "Maru, the YouTube-famous cat who loves squeezing into boxes, is from which country?",
+          "choices": [
+            "Japan",
+            "South Korea",
+            "Canada",
+            "Sweden"
+          ],
+          "answer": "Japan",
+          "note": "Maru is a Scottish Fold, and a box is a box no matter the size."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Purr-fessor Blueberry",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat slowly blinks at you, it usually means...",
+          "choices": [
+            "He feels relaxed with you",
+            "He's about to pounce",
+            "He wants you to leave",
+            "He spotted a bird"
+          ],
+          "answer": "He feels relaxed with you",
+          "note": "Try slow-blinking back. It's a cat compliment."
+        },
+        {
+          "value": 200,
+          "text": "Kneading soft blankets with their paws is a habit cats start as...",
+          "choices": [
+            "Nursing kittens",
+            "Senior cats",
+            "Hunting adults",
+            "Teething kittens"
+          ],
+          "answer": "Nursing kittens",
+          "note": "Kittens knead to get milk flowing. Grown cats call it making biscuits."
+        },
+        {
+          "value": 300,
+          "text": "The chemical in catnip that makes many cats roll and rub is called...",
+          "choices": [
+            "Nepetalactone",
+            "Melatonin",
+            "Capsaicin",
+            "Theobromine"
+          ],
+          "answer": "Nepetalactone",
+          "note": "Not every cat reacts to it. The response is inherited."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Denim Origins",
+    "text": "Copper rivets on blue jeans were patented in 1873 by tailor Jacob Davis and which businessman?",
+    "choices": [
+      "Levi Strauss",
+      "Calvin Klein",
+      "Ralph Lauren",
+      "Tommy Hilfiger"
+    ],
+    "answer": "Levi Strauss",
+    "note": "Rivets made work pants stronger at the pockets. Very sturdy for napping on."
+  }
+}
