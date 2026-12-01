@@ -99,7 +99,8 @@ The game is a gift. Everything should feel warm and fun.
 - Never mock a real person. Listing a real person as an answer is fine; writing a Prompt about their scandal, health, body, weight, legal trouble, addiction or relationships is not. Keep to neutral, well-known facts (cast of a show, models, influencers). Leave out people mainly known for criminal cases or recent controversy, and don't use deadnames.
 - Nothing sexual, in Prompts or answers. Leave out show titles and terms that are explicit or crude.
 - Nothing gruesome. Animal anatomy is fine; injuries, euthanasia, disease close-ups and death are not.
-- She is a vet. In `blueberry` Prompts, don't list foods or plants that are toxic to cats (chocolate, grapes, raisins, onions, garlic, lilies) or present hazards as something to do.
+- She is a vet, and she finds it funny that cats go for things they shouldn't have. In `blueberry` Prompts about what a cat would steal or get into, do accept foods that are bad for cats (chocolate, grapes, raisins, onions, garlic bread): she will type them, and a correct answer scoring nothing feels unfair. Still don't write a Prompt whose point is harming a cat.
+- In animal Prompts, accept what a vet would naturally type even when it isn't a formal member of the category. For "A cat breed", Domestic Shorthair (DSH), Domestic Longhair (DLH) and Domestic Medium Hair (DMH) are accepted, with Domestic Shorthair as a common answer. Ask what she would say first at work, and make sure it's in the Answer Bank.
 - Avoid politics and religion as topics.
 
 ## Variety
@@ -146,7 +147,7 @@ That example is cut short: a real Level has exactly 7 Prompts, each with at leas
 
 **Good: "A bone in a cat's skeleton"** (animals, 62 answers). Anyone can say skull, rib or femur (tier 1). The rare tiers are real anatomy a vet knows and a trivia fan doesn't: fabella, hyoid, the ossicles. Everyday names are aliases of the anatomical ones ("Kneecap" for "Patella", "Shoulder blade" for "Scapula"), and irregular plurals are listed ("Vertebrae"). The os penis is left out on tone grounds.
 
-**Good: "A snack Blueberry would steal off the counter"** (blueberry, 76 answers). A broad, plausible list of snack foods, with his real favorites (Cheez-It, SunChips, cookie cake) at tier 1 because she'll think of them first. Chocolate and grapes are left out because they are toxic to cats.
+**Good: "A snack Blueberry would steal off the counter"** (blueberry, 76 answers). A broad, plausible list of snack foods, with his real favorites (Cheez-It, SunChips, cookie cake) at tier 1 because she'll think of them first. Chocolate and grapes are accepted too: cats do go for them, and she'll type them.
 
 ## Self-check loop
 
