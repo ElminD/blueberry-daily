@@ -52,3 +52,17 @@ export {
   type CoconutReactionName,
   type CoconutToyName,
 } from './coconut';
+export {
+  FIG_OUTFIT_NAMES,
+  FIG_POSE_NAMES,
+  FIG_REACTION_NAMES,
+  allFigVariations,
+  composeButterfly,
+  composeFig,
+  figLabel,
+  figLayers,
+  type FigOptions,
+  type FigOutfitName,
+  type FigPoseName,
+  type FigReactionName,
+} from './fig';

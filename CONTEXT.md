@@ -136,6 +136,10 @@ _Avoid_: avatar, mascot, character
 The household's third cat, a torbie (tortoiseshell colors with tabby stripes) and the biggest of the three. She has her own spot on the home screen, where a tap changes her look: her pink cowboy hat, her finger-trap toy carried in her mouth (red and white, or orange), or both.
 _Avoid_: the third cat, the big cat
 
+**Fig**:
+Coconut's sister and the household's fourth cat, a dilute tortoiseshell (blue-grey and cream). She sits beside Coconut on the home screen. A tap changes her outfit: her blue and magenta harness for going outside (where she starts), the Christmas sweater, the pumpkin costume, the pink cowboy hat or a bow tie. A butterfly flutters by her, and a tap on it sends her hunting.
+_Avoid_: the fourth cat, the grey cat
+
 **Lemon's Visit**:
 Lemon's Easter egg at the bottom of the home screen. Most days she loafs there and a tap makes Blueberry chase her off; every third day the two are curled up asleep together and a tap gets a heart. She is not in the Dive: the bag is Blueberry's alone.
 _Avoid_: Lemon mode, second player

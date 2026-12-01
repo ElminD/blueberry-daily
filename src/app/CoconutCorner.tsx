@@ -47,9 +47,6 @@ export function CoconutCorner() {
           {COCONUT_LOOK_WORDS[look]}
         </Text>
       </div>
-      <Text size="sm" muted center>
-        Tap Coconut to dress her
-      </Text>
     </div>
   );
 }

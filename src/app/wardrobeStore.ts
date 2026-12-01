@@ -1,4 +1,4 @@
-// What Blueberry, Lemon and Coconut are wearing, remembered on this phone. The countdown screen and the
+// What Blueberry, Lemon, Coconut and Fig are wearing, remembered on this phone. The countdown screen and the
 // Rare Answers dive both read and change it, so an outfit picked in one shows up in the other.
 // It is only a nicety: if storage is unavailable they simply start out with no outfit.
 import { LEMON_OUTFIT_NAMES, OUTFIT_NAMES, REACTION_NAMES, type ReactionName } from '../sprites';
@@ -12,6 +12,9 @@ export const LEMON_LOOKS = ['none', ...LEMON_OUTFIT_NAMES] as const;
 /** Coconut's looks: her pink cowboy hat, her finger-trap toy (red and white, or orange), or both. */
 export const COCONUT_LOOKS = ['toy', 'hat', 'hat-toy', 'toy-orange', 'hat-toy-orange', 'none'] as const;
 export type CoconutLook = (typeof COCONUT_LOOKS)[number];
+/** Fig's outfits. She starts in her harness, ready to go outside. */
+export const FIG_LOOKS = ['harness', 'sweater', 'pumpkin', 'cowboy-hat', 'bow-tie', 'none'] as const;
+export type FigLook = (typeof FIG_LOOKS)[number];
 
 export interface Worn {
   blueberry: string;
@@ -20,9 +23,11 @@ export interface Worn {
   face: ReactionName;
   /** Coconut's look on the home screen. She starts out with her toy. */
   coconut: CoconutLook;
+  /** Fig's outfit on the home screen. */
+  fig: FigLook;
 }
 
-export const START_WORN: Worn = { blueberry: 'none', lemon: 'none', face: 'awe', coconut: 'toy' };
+export const START_WORN: Worn = { blueberry: 'none', lemon: 'none', face: 'awe', coconut: 'toy', fig: 'harness' };
 
 export function loadWorn(): Worn {
   try {
@@ -32,6 +37,7 @@ export function loadWorn(): Worn {
       lemon: LEMON_LOOKS.includes(saved.lemon as never) ? saved.lemon! : START_WORN.lemon,
       face: REACTION_NAMES.includes(saved.face as never) ? saved.face! : START_WORN.face,
       coconut: COCONUT_LOOKS.includes(saved.coconut as never) ? saved.coconut! : START_WORN.coconut,
+      fig: FIG_LOOKS.includes(saved.fig as never) ? saved.fig! : START_WORN.fig,
     };
   } catch {
     return START_WORN;

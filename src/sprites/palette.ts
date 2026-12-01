@@ -53,6 +53,15 @@ export const PALETTE: Readonly<Record<string, string>> = {
   o: '#cf8d58', // light ginger, the blaze and muzzle highlights
   d: '#6f4129', // ginger shadow, where ginger and black mix
 
+  // Fig (src/sprites/fig): a dilute tortoiseshell, soft blue-grey and cream, with her things.
+  '1': '#8e8f9d', // blue-grey coat
+  '2': '#74758a', // faint darker stripes
+  '3': '#b4b5c0', // pale grey, muzzle and nose line
+  '4': '#e6c29c', // cream patches
+  '5': '#c9a07c', // cream shadow
+  '6': '#f28a2e', // pumpkin costume orange
+  '7': '#d6337f', // magenta, her harness
+
   // Fruit (src/sprites/fruit). Soft, slightly dusty colors that sit next to the app's sky blue and pink.
   // Blueberry: indigo with a powdery bloom
   Q: '#262c5e', // blueberry outline and crown

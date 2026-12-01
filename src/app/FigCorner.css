@@ -1,0 +1,109 @@
+/* Fig's spot on the home screen, beside Coconut. */
+.fig-corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* Room above her for the butterfly, and for her to leap. */
+.fig-corner__stage {
+  position: relative;
+  padding-top: 32px;
+}
+
+/* She is the button: no button chrome, just the sprite. */
+.fig-corner__tap,
+.fig-corner__butterfly {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fig-corner__tap:focus-visible,
+.fig-corner__butterfly:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
+}
+
+/* The butterfly, up by her right ear, with a generous area to tap. */
+.fig-corner__butterfly {
+  position: absolute;
+  top: 0;
+  right: -14px;
+  padding: 10px;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fig-corner__butterfly svg {
+    animation: fig-flutter 1.6s steps(4, end) infinite;
+  }
+
+  /* The hunt: the butterfly darts up and away, she leaps after it and lands. */
+  .fig-corner--hunting .fig-corner__butterfly {
+    animation: fig-butterfly-flee 1400ms steps(14, end);
+  }
+
+  .fig-corner--hunting .fig-corner__tap {
+    animation: fig-pounce 1400ms steps(14, end);
+  }
+}
+
+@keyframes fig-flutter {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-3px, -3px);
+  }
+  50% {
+    transform: translate(0, -6px);
+  }
+  75% {
+    transform: translate(3px, -3px);
+  }
+}
+
+@keyframes fig-butterfly-flee {
+  0% {
+    transform: translate(0, 0);
+  }
+  30% {
+    transform: translate(18px, -22px);
+  }
+  55% {
+    transform: translate(-30px, -30px);
+  }
+  80% {
+    transform: translate(-12px, -12px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+/* A crouch, a leap up toward the butterfly, and a landing. */
+@keyframes fig-pounce {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  12% {
+    transform: translate(0, 4px);
+  }
+  35% {
+    transform: translate(10px, -24px);
+  }
+  55% {
+    transform: translate(-8px, -18px);
+  }
+  75% {
+    transform: translate(0, 2px);
+  }
+}

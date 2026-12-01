@@ -40,7 +40,7 @@ test("her look is remembered and leaves the other cats' outfits alone", () => {
   const first = render(<CoconutCorner />);
   tap();
   first.unmount();
-  expect(JSON.parse(localStorage.getItem(WARDROBE_STORAGE_KEY)!)).toEqual({ blueberry: 'tie', lemon: 'bandana', face: 'smug', coconut: 'hat' });
+  expect(JSON.parse(localStorage.getItem(WARDROBE_STORAGE_KEY)!)).toEqual({ blueberry: 'tie', lemon: 'bandana', face: 'smug', coconut: 'hat', fig: 'harness' });
   render(<CoconutCorner />);
   expect(screen.getByText('Pink cowboy hat')).toBeTruthy();
 });
