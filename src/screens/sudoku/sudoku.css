@@ -89,22 +89,25 @@
   -webkit-user-select: none;
 }
 
-/* Thick lines between the 3x3 boxes. */
+/*
+ * Thick lines between the 3x3 boxes. Each line gets space of its own (a 2px margin plus the 1px
+ * gap) and the shadow fills exactly that, so no neighboring cell can paint over it.
+ */
 .sudoku-cell--box-right {
-  box-shadow: 2px 0 0 0 var(--bb-navy);
-  z-index: 1;
+  margin-right: 2px;
+  box-shadow: 3px 0 0 0 var(--bb-navy);
 }
 
 .sudoku-cell--box-bottom {
-  box-shadow: 0 2px 0 0 var(--bb-navy);
-  z-index: 1;
+  margin-bottom: 2px;
+  box-shadow: 0 3px 0 0 var(--bb-navy);
 }
 
 .sudoku-cell--box-right.sudoku-cell--box-bottom {
   box-shadow:
-    2px 0 0 0 var(--bb-navy),
-    0 2px 0 0 var(--bb-navy),
-    2px 2px 0 0 var(--bb-navy);
+    3px 0 0 0 var(--bb-navy),
+    0 3px 0 0 var(--bb-navy),
+    3px 3px 0 0 var(--bb-navy);
 }
 
 /* Givens: bold navy on a slightly bluer square, so they read as part of the puzzle. */
