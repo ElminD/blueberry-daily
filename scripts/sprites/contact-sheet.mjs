@@ -1,4 +1,4 @@
-// Writes a PNG contact sheet of every Blueberry Sprite variation at 6x scale, each labeled,
+// Writes a PNG contact sheet of every Blueberry and Lemon Sprite variation at 6x scale, each labeled,
 // then the pixel fruit at twice that scale (they are about half the size), on the app's
 // sky blue and on the cream panel color.
 //
@@ -94,10 +94,17 @@ async function main() {
     const sprites = await server.ssrLoadModule('/src/sprites/blueberry/index.ts');
     const { toRgba } = await server.ssrLoadModule('/src/sprites/compose.ts');
     const fruit = await server.ssrLoadModule('/src/sprites/fruit/index.ts');
+    const lemon = await server.ssrLoadModule('/src/sprites/lemon/index.ts');
     const cells = [
       ...sprites.allVariations().map((variation) => ({
         label: labelFor(variation),
         sprite: sprites.composeBlueberry(variation),
+        scale: SCALE,
+        bg: SKY,
+      })),
+      ...lemon.allLemonVariations().map((variation) => ({
+        label: `LEMON ${labelFor(variation)}`,
+        sprite: lemon.composeLemon(variation),
         scale: SCALE,
         bg: SKY,
       })),

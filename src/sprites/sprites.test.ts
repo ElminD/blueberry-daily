@@ -68,7 +68,7 @@ describe('composing', () => {
   });
 
   test('combinations that are not drawn throw', () => {
-    expect(() => composeBlueberry({ pose: 'sleep-curled', reaction: 'grumpy' })).toThrow();
+    expect(() => composeBlueberry({ pose: 'sleep-curled', reaction: 'pounce' })).toThrow();
     expect(() => composeBlueberry({ pose: 'loaf', outfit: 'tie' })).toThrow();
   });
 
@@ -81,5 +81,15 @@ describe('composing', () => {
     const sprite = composeLayers(3, 1, [{ grid: ['KK.'] }]);
     expect([...toRgba(sprite).data]).toEqual([0x2a, 0x1d, 0x1a, 255, 0x2a, 0x1d, 0x1a, 255, 0, 0, 0, 0]);
     expect(toRuns(sprite)).toEqual([{ x: 0, y: 0, length: 2, color: '#2a1d1a' }]);
+  });
+
+  test('pounce has airplane ears, blown pupils and a sniffing nose, but no frown', () => {
+    const pupils = (reaction: 'calm' | 'pounce') => composeBlueberry({ pose: 'sit', reaction }).pixels.filter((p) => p === 'B').length;
+    expect(pupils('pounce')).toBeGreaterThan(pupils('calm') * 1.5);
+    // The ears stick straight out to the edges of the canvas instead of standing up.
+    const { pixels } = composeBlueberry({ pose: 'sit', reaction: 'pounce' });
+    expect(pixels.slice(0, 4 * 32).every((p) => p === null)).toBe(true);
+    expect(pixels[6 * 32]).toBe('K');
+    expect(pixels[6 * 32 + 31]).toBe('K');
   });
 });

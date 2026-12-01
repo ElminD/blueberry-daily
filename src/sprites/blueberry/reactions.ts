@@ -53,7 +53,7 @@ export const REACTION_NAMES = [
   'blissful',
   'smug',
   'unimpressed',
-  'grumpy',
+  'pounce',
   'sad',
   'goofy',
 ] as const;
@@ -175,8 +175,9 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ]),
   ],
 
-  // Photo 14: ears flattened out sideways, lids angled down to the nose, frown.
-  grumpy: [
+  // Photo 14: ready to pounce. Airplane ears flattened straight out sideways, wide round eyes with
+  // the pupils blown huge, and the nose flared, sniffing. Alert and excited, not angry.
+  pounce: [
     {
       grid: [
         '________________________________',
@@ -184,26 +185,29 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
         '________________________________',
         '________________________________',
         '_______KKKKKKKKKKKKKKKKKK_______',
-        '.KKKKKGGGGGDGDGDDGDGDGGGGGKKKKK.',
-        'KGppGGGGGGGDGDGDDGDGDGGGGGGGppGK',
-        '.KKKKKGGGGGGGGGDDGGGGGGGGGKKKKK.',
+        'KKKKKKKGGGGDGDGDDGDGDGGGGKKKKKKK',
+        'KGpppGGGGGGDGDGDDGDGDGGGGGGpppGK',
+        'KKKKKKKGGGGGGGGDDGGGGGGGGKKKKKKK',
       ],
     },
+    // Open, round lids (no angry brow) and pupils blown wide, just a rim of green left.
     ...eyes([
-      '.......',
-      'KK.....',
-      'KKKK...',
-      'KWWKKK.',
-      'KWWBBKK',
-      'KEBBBEK',
-      'KEBBWIK',
-      '.IIIII.',
+      'K......',
+      '.KKKKK.',
+      'KKBBBKK',
+      'KWWBBBK',
+      'KWBBBBK',
+      'KBBBBBK',
+      'KBBBBWK',
+      '.IBBBI.',
       '..DDD..',
     ]),
+    // Sniffing: nostrils flared on the nose, mouth closed and relaxed.
+    at(14, 15, ['PKKP']),
     mouth([
       'wWKKWw',
-      'WKKKKW',
-      'WKWWKW',
+      'WwwwwW',
+      'WWWWWW',
     ]),
   ],
 
