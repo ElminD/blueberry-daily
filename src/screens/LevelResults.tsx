@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react';
 import { SpriteSlot, reactionKindFor } from '../app/SpriteSlot';
+import { DIVE_ZONE_NAMES, diveResultLine, diveZone } from '../game/dive';
 import type { LevelResults as LevelResultsData, PromptResult } from '../game/play';
 import { Fruit } from '../sprites';
 import { Badge, Heading, Panel, Screen, Text } from '../ui';
+import { DiveBag } from './DiveBag';
 import { BAND_LINES, CATEGORY_NAMES, RARITY_NAMES, pointsLabel } from './labels';
 import './screens.css';
 import './LevelResults.css';
@@ -26,7 +28,14 @@ export function LevelResults({ results, footer }: LevelResultsProps) {
         <p className="results-total">
           <span className="results-total__score">{results.total}</span> of {results.max}
         </p>
-        <SpriteSlot kind={reactionKindFor(results.band)} />
+        <div className="results-dive">
+          <SpriteSlot kind={reactionKindFor(results.band)} />
+          <DiveBag depth={results.total} from={0} max={results.max} size="large" />
+        </div>
+        <Text className="results-dive__line">{diveResultLine(results.total, results.max)}</Text>
+        <Text size="sm" muted>
+          {DIVE_ZONE_NAMES[diveZone(results.total, results.max)]}
+        </Text>
         <Text>{BAND_LINES[results.band]}</Text>
       </Panel>
 

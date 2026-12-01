@@ -7,7 +7,8 @@ export const RARITY_NAMES: Readonly<Record<Rarity, string>> = {
   1: 'Common',
   2: 'Uncommon',
   3: 'Rare',
-  4: 'Legendary',
+  // The rarest finds: one in a million, but make it Blueberry.
+  4: 'One in a blueberry',
 };
 
 /** Name of each Category as shown on its badge. */
@@ -23,9 +24,9 @@ export const CATEGORY_NAMES: Readonly<Record<Category, string>> = {
 
 /** The short line under the score on the results screen, by band. */
 export const BAND_LINES: Readonly<Record<ScoreBand, string>> = {
-  low: 'A gentle warm-up. Tomorrow brings new Prompts.',
-  good: 'Nicely done! Some lovely finds in there.',
-  great: 'Wonderful! What a rare mind.',
+  low: 'A few crackers off the top. Tomorrow he dives again.',
+  good: 'Nicely done! Halfway to the cheese dust.',
+  great: 'Wonderful! He is deep in the good crumbs.',
 };
 
 /** "+3" style points label. */

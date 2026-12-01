@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useReducer, useRef } from 'react';
 import { flushSync } from 'react-dom';
 import { reduce, selectResults, startLevel, type LevelResults, type PlayState } from '../game/play';
+import { levelTotal, maxLevelPoints } from '../game/score';
 import type { Level } from '../levels/types';
 import { Button, Screen } from '../ui';
 import { RARITY_NAMES } from './labels';
@@ -102,6 +103,8 @@ export function PlayLevel({ level, onFinished, initialState, onStateChange, now,
           promptIndex={state.promptIndex}
           promptCount={promptCount}
           outcome={outcome}
+          depthBefore={levelTotal(state.outcomes.slice(0, state.promptIndex))}
+          maxDepth={maxLevelPoints(state.level)}
           onNext={handleNext}
         />
       )}

@@ -55,8 +55,12 @@ The full list of accepted answers for one Prompt, each with a Rarity. An answer 
 _Avoid_: answer key, solutions
 
 **Rarity**:
-How unlikely an accepted answer is to come to mind. Rarer answers score more. Rarity is set when the Level is made, not measured from players.
-_Avoid_: popularity, obscurity, difficulty
+How unlikely an accepted answer is to come to mind. Rarer answers score more. Rarity is set when the Level is made, not measured from players. The four tiers are Common, Uncommon, Rare and One in a blueberry.
+_Avoid_: popularity, obscurity, difficulty, legendary
+
+**Dive**:
+How Rare Answers shows the score: Blueberry dives into the Cheez-It bag, one cracker deeper per point. The opening is 0 and the bottom of the bag is the Level's maximum, so only a perfect Level reaches the cheese dust.
+_Avoid_: progress bar, meter
 
 ## Sudoku (the second Game)
 

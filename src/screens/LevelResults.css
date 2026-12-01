@@ -19,3 +19,15 @@
 .results-summary .sprite-slot {
   margin-block: var(--space-2);
 }
+
+/* Blueberry's Score Reaction beside the bag he dove into. */
+.results-dive {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.results-dive__line {
+  font-weight: 700;
+}

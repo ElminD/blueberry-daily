@@ -21,7 +21,7 @@ test('shows the total, the band line and Blueberry’s Score Reaction', () => {
   render(<LevelResults results={playedResults()} />);
   expect(screen.getByText('of 35', { exact: false }).textContent).toBe('14 of 35');
   // 14 of 35 is 40 percent: a "good" band.
-  expect(screen.getByText('Nicely done! Some lovely finds in there.')).toBeTruthy();
+  expect(screen.getByText('Nicely done! Halfway to the cheese dust.')).toBeTruthy();
   const reaction = screen.getByRole('img', { name: "Blueberry's Score Reaction: good" });
   expect(reaction.querySelectorAll('rect').length).toBeGreaterThan(0);
   expect(reaction.closest('[data-kind]')?.getAttribute('data-kind')).toBe('reaction-good');
@@ -30,8 +30,8 @@ test('shows the total, the band line and Blueberry’s Score Reaction', () => {
 test('the fruit in the header are decorative and leave the heading alone', () => {
   render(<LevelResults results={playedResults()} />);
   expect(screen.getByRole('heading', { level: 1, name: 'Level complete' })).toBeTruthy();
-  // The Score Reaction is the only image a screen reader hears.
-  expect(screen.getAllByRole('img')).toHaveLength(1);
+  // A screen reader hears two images: the Score Reaction and the bag he dove into.
+  expect(screen.getAllByRole('img')).toHaveLength(2);
   expect(document.querySelectorAll('.results-fruit[aria-hidden="true"]')).toHaveLength(2);
 });
 
@@ -58,10 +58,18 @@ test('shows up to three rarest answers she could have given', () => {
   expect(first.getByText('Lagotto Romagnolo')).toBeTruthy();
   expect(first.getByText('Shiba Inu')).toBeTruthy();
   expect(first.queryByText('Basenji')).toBeNull();
-  expect(first.getAllByText('Legendary')).toHaveLength(2);
+  expect(first.getAllByText('One in a blueberry')).toHaveLength(2);
 });
 
 test('renders the footer action passed in by the parent', () => {
   render(<LevelResults results={playedResults()} footer={<Button>Done</Button>} />);
   expect(screen.getByRole('button', { name: 'Done' })).toBeTruthy();
+});
+
+test('shows the dive: Blueberry in the bag at her score, with how deep he got', () => {
+  const results = playedResults();
+  render(<LevelResults results={results} />);
+  const bag = screen.getByRole('img', { name: `Blueberry in the Cheez-It bag, ${results.total} crackers deep of ${results.max}` });
+  expect(bag.getAttribute('data-depth')).toBe(String(results.total));
+  expect(screen.getByText(`Blueberry dove ${results.total} crackers deep`)).toBeTruthy();
 });

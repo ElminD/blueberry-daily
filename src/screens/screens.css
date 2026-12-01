@@ -173,3 +173,18 @@
   display: flex;
   flex-direction: column;
 }
+
+/* The dive on an outcome: the bag, and what this Prompt did to it. */
+.play-dive {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.play-dive__words {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  text-align: left;
+}
