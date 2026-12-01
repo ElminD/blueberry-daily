@@ -138,7 +138,7 @@ export function Globe({ pin, answer = null, onTap, fitTo, fitKey, label, onUnsup
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(sizeRef.current.width, sizeRef.current.height, false);
     const scene = new Scene();
-    const geometry = new SphereGeometry(1, 128, 96);
+    const geometry = new SphereGeometry(1, 256, 128);
     // A deep ocean blue until the image arrives.
     const material = new MeshBasicMaterial({ color: '#1c3f73' });
     scene.add(new Mesh(geometry, material));

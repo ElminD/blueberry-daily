@@ -1,17 +1,17 @@
 /*
- * Blueberry's Word. Mark colors use the app's own palette:
- *   right spot      = blue tile, white letter, small square in the corner
- *   wrong spot      = warm orange tile, navy letter, small round dot in the corner
- *   not in the word = pale slate tile, slate letter, no corner mark
+ * Blueberry's Word. Mark colors are the classic daily word-game ones:
+ *   right spot      = green tile, white letter, small square in the corner
+ *   wrong spot      = yellow tile, white letter, small round dot in the corner
+ *   not in the word = gray tile, white letter, no corner mark
  * The corner shapes keep the marks apart without relying on color.
  */
 :root {
-  --word-right: var(--bb-blue);
+  --word-right: #6aaa64;
   --word-right-text: #ffffff;
-  --word-elsewhere: var(--bb-orange);
-  --word-elsewhere-text: var(--bb-navy);
-  --word-absent: #c3d2e6;
-  --word-absent-text: var(--bb-slate);
+  --word-elsewhere: #c9b458;
+  --word-elsewhere-text: #ffffff;
+  --word-absent: #787c7e;
+  --word-absent-text: #ffffff;
   --word-empty-edge: #8fa3bf;
 }
 
@@ -137,7 +137,7 @@
 
 .word-mark.word-mark--absent {
   background: var(--word-absent);
-  border-color: var(--word-empty-edge);
+  border-color: var(--bb-navy);
   color: var(--word-absent-text);
 }
 
