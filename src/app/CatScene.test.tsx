@@ -1,8 +1,12 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { afterEach, expect, test } from 'vitest';
-import { CAT_SCENES, CatScene, catSceneFor } from './CatScene';
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, expect, test, vi } from 'vitest';
+import { CAT_SCENES, CatScene, RETURN_MS, catSceneFor } from './CatScene';
+import { CHASE_MS } from './LemonVisit';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+});
 
 test('the scenes take turns, starting with the hangout on day 1', () => {
   expect([1, 2, 3, 4, 5, 6, 7].map(catSceneFor)).toEqual([...CAT_SCENES, 'hangout']);
@@ -39,4 +43,25 @@ test('every scene draws', () => {
     expect(container.querySelectorAll('svg').length).toBeGreaterThan(1);
     unmount();
   }
+});
+
+test('in the hangout a chase clears the row, then Blueberry comes back and sleeps there', () => {
+  vi.useFakeTimers();
+  render(<CatScene day={1} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Lemon is visiting. Tap her' }));
+  expect(document.querySelector('.cat-scene__row--running')).toBeTruthy();
+  expect(screen.getByRole('img', { name: 'Blueberry, chasing Lemon' })).toBeTruthy();
+
+  act(() => {
+    vi.advanceTimersByTime(CHASE_MS);
+  });
+  expect(screen.getByRole('img', { name: 'Blueberry, strolling back' })).toBeTruthy();
+  expect(screen.queryByRole('button')).toBeNull();
+
+  act(() => {
+    vi.advanceTimersByTime(RETURN_MS);
+  });
+  expect(screen.getByRole('img', { name: 'Blueberry, curled up asleep' })).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Blueberry, asleep in the spot he won. Tap for a heart' }));
+  expect(document.querySelector('.cat-scene__heart')).toBeTruthy();
 });

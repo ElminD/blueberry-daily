@@ -68,11 +68,11 @@
 
   /* She bolts to the right with little hops; he comes in from the left after her. */
   .lemon-visit--chased .lemon-visit__runner {
-    animation: lemon-visit-run 1100ms steps(11, end) forwards;
+    animation: lemon-visit-run 2200ms steps(22, end) forwards;
   }
 
   .lemon-visit--chased .lemon-visit__chaser {
-    animation: lemon-visit-chase 1500ms steps(15, end) 100ms forwards;
+    animation: lemon-visit-chase 2700ms steps(27, end) 250ms forwards;
   }
 }
 

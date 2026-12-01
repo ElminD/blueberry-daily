@@ -10,23 +10,27 @@ import './LemonVisit.css';
 export type LemonMood = 'visiting' | 'cuddling';
 
 /** How long the chase runs before the strip is empty; matches LemonVisit.css. */
-export const CHASE_MS = 1600;
+export const CHASE_MS = 3000;
 /** How long she stays away before she comes back. */
 export const AWAY_MS = 4000;
 
-type Phase = 'here' | 'chased' | 'gone';
+export type LemonPhase = 'here' | 'chased' | 'gone';
+type Phase = LemonPhase;
 
-export function LemonVisit({ mood }: { mood: LemonMood }) {
+export function LemonVisit({ mood, onPhase }: { mood: LemonMood; onPhase?: (phase: LemonPhase) => void }) {
   const [phase, setPhase] = useState<Phase>('here');
   const [hearts, setHearts] = useState(0);
   // She loafs in whatever she wore on the countdown, when that outfit can be worn sitting; loafs go without.
   const [lemonOutfit] = useState(() => outfitOf<LemonOutfitName>(loadWorn().lemon));
 
-  // The chase, then a while away, then she is back in her spot.
+  // The chase, then a while away, then she is back in her spot. The scene around her is told each step.
   useEffect(() => {
+    onPhase?.(phase);
     if (phase === 'here') return;
     const id = setTimeout(() => setPhase(phase === 'chased' ? 'gone' : 'here'), phase === 'chased' ? CHASE_MS : AWAY_MS);
     return () => clearTimeout(id);
+    // Only the phase matters here; the callback may be a fresh function each render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase]);
 
   if (mood === 'cuddling') {
