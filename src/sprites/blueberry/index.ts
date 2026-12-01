@@ -41,8 +41,6 @@ interface PoseDefinition {
   readonly outfits: readonly OutfitName[];
 }
 
-const flipVertical = (grid: Grid): Grid => [...grid].reverse();
-
 const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
   sit: {
     label: 'sitting',
@@ -73,7 +71,7 @@ const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
   },
   'sleep-belly-up': {
     label: 'asleep belly up',
-    layers: [{ grid: BELLY_UP_BODY }, { grid: flipVertical(SMALL_SLEEPING_HEAD), x: SMALL_HEAD_X, y: SMALL_HEAD_Y }],
+    layers: [{ grid: BELLY_UP_BODY }, { grid: SMALL_SLEEPING_HEAD, x: SMALL_HEAD_X, y: SMALL_HEAD_Y }],
     outfits: [],
   },
 };

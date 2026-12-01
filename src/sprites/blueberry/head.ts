@@ -23,12 +23,12 @@ export const HEAD: Grid = [
   '.....KGDGGGGGGGAAGGGGGGGDGK.....', // 10
   '.....KDDGGGGGGGAAGGGGGGGDDK.....', // 11
   '.....KGGGGGGGGGAAGGGGGGGGGK.....', // 12
-  '.....KDDGLLLLGAAAAGLLLLGDDK.....', // 13 pale rims under the eyes
-  '......KDGGGGGLAAAALGGGGGDK......', // 14
-  '.......KGGGLLLPPPPLLLGGGK.......', // 15 nose
-  '.WWWWWWWKGLLLLLPPLLLLLGKWWWWWWW.', // 16 whiskers
-  '..www....KLLLLLKKLLLLLK....www..', // 17 mouth
-  '..........KLLLKWWKLLLK..........', // 18
-  '...........KWWWWWWWWK...........', // 19 chin
+  '.....KDDGGGGGGAAAAGGGGGGDDK.....', // 13
+  '......KDGLLLGLAAAALGLLLGDK......', // 14 pale rims under the eyes
+  '.......KGGLLwwPPPPwwLLGGK.......', // 15 nose, pale whisker pads
+  '...wwwwwKGLwwwwPPwwwwLGKwwwww...', // 16 whiskers
+  '.........KLwwwWKKWwwwLK.........', // 17 mouth
+  '..........KwwWKwwKWwwK..........', // 18
+  '...........KwWWWWWWwK...........', // 19 chin
   '............KKKKKKKK............', // 20 jaw line
 ];
