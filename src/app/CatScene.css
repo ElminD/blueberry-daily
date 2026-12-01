@@ -58,3 +58,36 @@
     animation: lemon-visit-heart 900ms steps(6, end) forwards;
   }
 }
+
+/* The hangout row, laid out like the scene itself. */
+.cat-scene__row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* When Blueberry chases Lemon the sisters bolt too, one after the other as he reaches them. */
+  .cat-scene__row--running .coconut-corner {
+    animation: lemon-visit-run 2000ms steps(20, end) 500ms forwards;
+  }
+
+  .cat-scene__row--running .fig-corner {
+    animation: lemon-visit-run 1800ms steps(18, end) 900ms forwards;
+  }
+
+  /* Then he strolls back in from the side they all left by. */
+  .cat-scene__returning {
+    animation: cat-scene-return 1800ms steps(18, end);
+  }
+}
+
+@keyframes cat-scene-return {
+  0% {
+    transform: translate(70vw, 0);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
