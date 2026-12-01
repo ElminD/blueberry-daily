@@ -1,8 +1,8 @@
 // The home screen with all five Games: Blueberry's Word, Where's Blueberry? and The
 // Blueberry Show load lazily, keep their own per-day saves and record completions in
 // the progress record. Real timers, since the Games load with a dynamic import.
-import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { loadLevels } from '../daily/levels';
 import { emptyProgress, loadProgress, markGreetingSeen, saveProgress, type StorageLike } from '../daily/progress';
 import { FakeStorage } from '../daily/test-helpers';
@@ -56,6 +56,17 @@ function cardBadge(game: string) {
 function typeWord(word: string) {
   for (const key of word) fireEvent.keyDown(window, { key });
   fireEvent.keyDown(window, { key: 'Enter' });
+}
+
+/** Presses Share on a results screen and returns what it copied. */
+async function shareText() {
+  const writeText = vi.fn().mockResolvedValue(undefined);
+  Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+  await act(async () => {
+    fireEvent.click(screen.getByRole('button', { name: 'Share' }));
+  });
+  expect(screen.getByRole('button', { name: 'Copied!' })).toBeTruthy();
+  return writeText.mock.calls[0]![0] as string;
 }
 
 /** A five-letter word that is a guess but not the answer. */
@@ -131,6 +142,8 @@ describe("Blueberry's Word from the home screen", () => {
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
     expect(loadProgress(storage).word.results['1']).toMatchObject({ solved: true, guessesUsed: 2, guesses: [wrongGuess(answer), answer] });
     expect(screen.getByText('The next Daily Level unlocks tomorrow.')).toBeTruthy();
+    const shared = await shareText();
+    expect(shared).toMatch(/^🫐 Blueberry Daily, Day 1 · Blueberry's Word\n2\/6\n[🟩🟨⬛]{5}\n🟩{5}\nhttps:/u);
 
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(cardBadge("Blueberry's Word")).toBe('Solved in 2');
@@ -159,6 +172,7 @@ describe("Where's Blueberry? from the home screen", () => {
     await screen.findByRole('heading', { name: 'Level complete' }, LOAD);
     expect(loadProgress(storage).map.results['1']).toMatchObject({ total: 500, max: 500 });
     expect(storage.getItem(mapSaveKey(1))).toBeNull();
+    expect(await shareText()).toContain("Day 1 · Where's Blueberry?\n500/500\n🎯🎯🎯🎯🎯\n🎯 100 · 0 km\n");
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));
     expect(cardBadge("Where's Blueberry?")).toBe('500 of 500');
   }, 30_000);
@@ -187,6 +201,13 @@ describe('The Blueberry Show from the home screen', () => {
     expect(screen.getByText('The next Daily Level unlocks tomorrow.')).toBeTruthy();
     const saved = loadProgress(storage).show.results['1']!;
     expect(saved.score).toBeGreaterThan(0);
+    const shared = await shareText();
+    expect(shared.split('\n').slice(0, 3)).toEqual([
+      '🫐 Blueberry Daily, Day 1 · The Blueberry Show',
+      `${saved.score.toLocaleString('en-US')} points`,
+      `Board ${saved.correctCount}/9`,
+    ]);
+    expect(shared).toMatch(/Final Clue (right, \+0|missed, -0)\n/);
     fireEvent.click(back);
     expect(cardBadge('The Blueberry Show')).toBe(`${saved.score.toLocaleString('en-US')} points`);
   }, 30_000);
@@ -236,6 +257,8 @@ describe('earlier days with five Games', () => {
     typeWord(answer);
     await screen.findByText('You found it!', undefined, { timeout: 5_000 });
     await waitFor(() => expect(screen.getByText(/Your result for Day 1 stays Solved in 1\./)).toBeTruthy());
+    // Shares the replay's own result, under the day it belongs to.
+    expect(await shareText()).toMatch(/^🫐 Blueberry Daily, Day 1 · Blueberry's Word\n2\/6\n/);
     expect(loadProgress(storage).word.results['1']!.guessesUsed).toBe(1);
   }, 45_000);
 });

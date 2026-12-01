@@ -43,6 +43,8 @@ import { SAVED_GAMES, type SavedGame, type SavedGameId, type SavedResult } from 
 import { GREETING } from './greeting';
 import { WORDS, dayDateLabel, savedScoreLabel, sudokuDetail, sudokuTimeLabel } from './labels';
 import { rewardPhotoFor } from './rewardPhotos';
+import { rareAnswersShare, sudokuShare } from './share';
+import { ShareButton } from './ShareButton';
 import { browserStorage } from './storage';
 import './daily.css';
 
@@ -357,10 +359,11 @@ export function DailyApp({
     );
     const shown = replay ?? saved;
     if (shown) {
+      const share = game.share(day, shown);
       let footer: ReactNode;
       if (replay) {
         footer = (
-          <ResultsFooter day={day}>
+          <ResultsFooter day={day} share={share}>
             <Text size="sm" muted center>
               {game.replayNote}.{saved && ` Your ${game.resultWord} for Day ${day} stays ${game.label(saved)}.`}
             </Text>
@@ -369,7 +372,7 @@ export function DailyApp({
         );
       } else {
         footer = (
-          <ResultsFooter day={day}>
+          <ResultsFooter day={day} share={share}>
             {isToday ? (
               <Text center>{WORDS.nextUnlock}</Text>
             ) : justSolved ? (
@@ -400,11 +403,12 @@ export function DailyApp({
     const result = resultFor(progress, day);
     if (level && result) {
       const isToday = day === today.day;
+      const results = resultsForDay(level, result);
       return (
         <LevelResults
-          results={resultsForDay(level, result)}
+          results={results}
           footer={
-            <ResultsFooter day={day}>
+            <ResultsFooter day={day} share={rareAnswersShare(day, results)}>
               {isToday ? (
                 <Text center>{WORDS.nextUnlock}</Text>
               ) : (
@@ -433,7 +437,7 @@ export function DailyApp({
       <LevelResults
         results={results}
         footer={
-          <ResultsFooter day={day}>
+          <ResultsFooter day={day} share={rareAnswersShare(day, results)}>
             {counted ? (
               <Text size="sm" muted center>
                 Saved as your score for Day {day}.
@@ -463,7 +467,7 @@ export function DailyApp({
           difficulty={result.difficulty}
           elapsedMs={result.elapsedMs}
           footer={
-            <ResultsFooter day={day}>
+            <ResultsFooter day={day} share={sudokuShare(day, result)}>
               {isToday ? (
                 <Text center>{WORDS.nextUnlock}</Text>
               ) : justSolved ? (
@@ -498,7 +502,7 @@ export function DailyApp({
         difficulty={difficulty}
         elapsedMs={elapsedMs}
         footer={
-          <ResultsFooter day={day}>
+          <ResultsFooter day={day} share={sudokuShare(day, { difficulty, elapsedMs })}>
             <Text size="sm" muted center>
               {WORDS.sudokuReplayNote}.{saved && ` Your time for Day ${day} stays ${formatDuration(saved.elapsedMs)}.`}
             </Text>
@@ -619,7 +623,7 @@ function sudokuRows(today: HomeToday): EarlierDayRow[] {
 }
 
 /** The day's Reward Photo (if there is one) and its name, above the actions under a results screen. */
-function ResultsFooter({ day, children }: { day: number; children: ReactNode }) {
+function ResultsFooter({ day, share, children }: { day: number; share: string; children: ReactNode }) {
   const photo = rewardPhotoFor(day);
   return (
     <div className="daily-results-footer">
@@ -627,6 +631,7 @@ function ResultsFooter({ day, children }: { day: number; children: ReactNode }) 
       <Text size="sm" muted center>
         Day {day}, {dayDateLabel(day)}
       </Text>
+      <ShareButton text={share} />
       {children}
     </div>
   );

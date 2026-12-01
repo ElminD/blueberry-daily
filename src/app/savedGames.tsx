@@ -26,6 +26,7 @@ import type { MapLevelResult } from '../map/types';
 import type { ShowResult } from '../show/play';
 import type { WordResult } from '../word/rules';
 import { WORDS, mapScoreLabel, showScoreLabel, wordResultLabel } from './labels';
+import { mapShare, showShare, wordShare } from './share';
 
 const WordPlayScreen = lazy(() => import('./WordGameScreens').then((m) => ({ default: m.WordPlayScreen })));
 const WordResultScreen = lazy(() => import('./WordGameScreens').then((m) => ({ default: m.WordResultScreen })));
@@ -64,6 +65,8 @@ export interface SavedGame {
   earlier(home: HomeToday): ReplayableSavedDay<SavedResult>[];
   renderPlay(props: SavedPlayProps): ReactNode;
   renderResult(day: number, result: SavedResult, footer: ReactNode): ReactNode;
+  /** What the Share button copies for a result of a day. */
+  share(day: number, result: SavedResult): string;
 }
 
 export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
@@ -89,6 +92,7 @@ export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
       />
     ),
     renderResult: (day, result, footer) => <WordResultScreen day={day} result={result as WordDayResult} footer={footer} />,
+    share: (day, result) => wordShare(day, result as WordDayResult),
   },
   map: {
     id: 'map',
@@ -109,6 +113,7 @@ export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
       />
     ),
     renderResult: (day, result, footer) => <MapResultScreen day={day} result={result as MapDayResult} footer={footer} />,
+    share: (day, result) => mapShare(day, result as MapDayResult),
   },
   show: {
     id: 'show',
@@ -130,5 +135,6 @@ export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
       />
     ),
     renderResult: (day, result, footer) => <ShowResultScreen day={day} result={result as ShowDayResult} footer={footer} />,
+    share: (day, result) => showShare(day, result as ShowDayResult),
   },
 };
