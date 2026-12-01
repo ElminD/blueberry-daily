@@ -135,7 +135,7 @@
         {"answer":"Ilium","rarity":3},
         {"answer":"Ischium","rarity":3},
         {"answer":"Pubis","rarity":3},
-        {"answer":"Sacrum","rarity":3},
+        {"answer":"Sacrum","aliases":["Sacral vertebrae"],"rarity":3},
         {"answer":"Atlas","rarity":3},
         {"answer":"Axis","rarity":3},
         {"answer":"Cervical vertebrae","aliases":["Neck bones","Cervical vertebra"],"rarity":3},
@@ -169,7 +169,7 @@
         {"answer":"Ulnar carpal","rarity":4},
         {"answer":"Central tarsal bone","aliases":["Central tarsal"],"rarity":4},
         {"answer":"Pterygoid","rarity":4},
-        {"answer":"Tympanic bulla","aliases":["Bulla"],"rarity":4}
+        {"answer":"Tympanic bulla","aliases":["Bulla"],"rarity":3}
       ]
     },
     {
@@ -177,7 +177,7 @@
       "text": "A reality competition show (not a dating show)",
       "answerBank": [
         {"answer":"Survivor","rarity":1},
-        {"answer":"Big Brother","rarity":1},
+        {"answer":"Big Brother","aliases":["Celebrity Big Brother"],"rarity":1},
         {"answer":"American Idol","rarity":1},
         {"answer":"The Voice","rarity":1},
         {"answer":"America's Got Talent","aliases":["AGT"],"rarity":1},
@@ -251,12 +251,19 @@
         {"answer":"Britain's Got Talent","rarity":3},
         {"answer":"I'm a Celebrity... Get Me Out of Here!","rarity":3},
         {"answer":"Wipeout","rarity":3},
+        {"answer":"House of Villains","rarity":3},
+        {"answer":"Special Forces: World's Toughest Test","aliases":["Special Forces"],"rarity":3},
+        {"answer":"Claim to Fame","rarity":3},
+        {"answer":"Deal or No Deal Island","rarity":3},
         {"answer":"Pop Idol","rarity":4},
         {"answer":"Dragula","rarity":4},
         {"answer":"Holey Moley","rarity":4},
         {"answer":"Abby's Ultimate Dance Competition","rarity":4},
         {"answer":"Lip Sync Battle","rarity":4},
-        {"answer":"The Masked Dancer","rarity":4}
+        {"answer":"The Masked Dancer","rarity":4},
+        {"answer":"Tough as Nails","rarity":4},
+        {"answer":"The Glee Project","rarity":4},
+        {"answer":"The Great American Baking Show","rarity":4}
       ]
     },
     {
@@ -270,6 +277,9 @@
         {"answer":"Lady Dior","rarity":1},
         {"answer":"Saddle","aliases":["Saddle bag","Dior Saddle"],"rarity":1},
         {"answer":"Classic Flap","aliases":["Chanel Classic Flap","Chanel Flap","Timeless"],"rarity":1},
+        {"answer":"Tote","aliases":["Tote bag"],"rarity":1},
+        {"answer":"Clutch","rarity":1},
+        {"answer":"Crossbody","aliases":["Crossbody bag"],"rarity":1},
         {"answer":"2.55","aliases":["Chanel 2.55","Reissue"],"rarity":2},
         {"answer":"Baguette","aliases":["Fendi Baguette"],"rarity":2},
         {"answer":"Jackie","aliases":["Jackie 1961","Gucci Jackie"],"rarity":2},
@@ -304,6 +314,10 @@
         {"answer":"Hourglass","aliases":["Balenciaga Hourglass"],"rarity":2},
         {"answer":"Le Cagole","aliases":["Cagole"],"rarity":2},
         {"answer":"Wallet on Chain","aliases":["WOC"],"rarity":2},
+        {"answer":"Hobo","aliases":["Hobo bag"],"rarity":2},
+        {"answer":"Satchel","rarity":2},
+        {"answer":"Bucket bag","aliases":["Bucket"],"rarity":2},
+        {"answer":"Shoulder bag","rarity":2},
         {"answer":"Lindy","rarity":3},
         {"answer":"Picotin","rarity":3},
         {"answer":"Garden Party","rarity":3},
@@ -393,12 +407,16 @@
         {"answer":"Bayswater","rarity":4},
         {"answer":"PS1","rarity":4},
         {"answer":"Saint Louis","aliases":["Goyard Saint Louis","St. Louis tote"],"rarity":3},
+        {"answer":"Brooklyn","aliases":["Coach Brooklyn"],"rarity":3},
+        {"answer":"Lou Camera Bag","aliases":["Lou"],"rarity":3},
         {"answer":"Anjou","aliases":["Goyard Anjou"],"rarity":4},
         {"answer":"Spy","aliases":["Fendi Spy"],"rarity":4},
         {"answer":"Jet Set","aliases":["Michael Kors Jet Set"],"rarity":4},
         {"answer":"Numéro Un","aliases":["Polène Numéro Un"],"rarity":4},
         {"answer":"Margaux","aliases":["The Row Margaux"],"rarity":4},
-        {"answer":"Ava","aliases":["Celine Ava"],"rarity":4}
+        {"answer":"Ava","aliases":["Celine Ava"],"rarity":4},
+        {"answer":"Stam","aliases":["Marc Jacobs Stam"],"rarity":4},
+        {"answer":"Le Teckel","aliases":["Teckel"],"rarity":4}
       ]
     },
     {
@@ -438,8 +456,8 @@
         {"answer":"Tristan Dugray","aliases":["Tristan"],"rarity":3},
         {"answer":"Madeline Lynn","aliases":["Madeline"],"rarity":3},
         {"answer":"Louise Grant","aliases":["Louise"],"rarity":3},
-        {"answer":"Headmaster Charleston","aliases":["Charleston"],"rarity":3},
-        {"answer":"Jason Stiles","aliases":["Digger"],"rarity":3},
+        {"answer":"Headmaster Charleston","aliases":["Charleston","Hanlin Charleston"],"rarity":3},
+        {"answer":"Jason Stiles","aliases":["Digger","Jason"],"rarity":3},
         {"answer":"Trix Gilmore","aliases":["Trix"],"rarity":3},
         {"answer":"Mitchum Huntzberger","aliases":["Mitchum"],"rarity":3},
         {"answer":"Finn","rarity":3},
@@ -455,6 +473,7 @@
         {"answer":"Anna Nardini","aliases":["Anna"],"rarity":4},
         {"answer":"Sherry Tinsdale","aliases":["Sherry"],"rarity":4},
         {"answer":"Gigi","rarity":3},
+        {"answer":"Kyon","rarity":3},
         {"answer":"Andrew","rarity":4},
         {"answer":"Lulu","rarity":4},
         {"answer":"Jimmy Mariano","aliases":["Jimmy"],"rarity":4},
@@ -477,7 +496,11 @@
         {"answer":"Olivia","rarity":4},
         {"answer":"Paul","rarity":4},
         {"answer":"Shane","rarity":4},
-        {"answer":"Sophie Bloom","aliases":["Sophie"],"rarity":4}
+        {"answer":"Sophie Bloom","aliases":["Sophie"],"rarity":4},
+        {"answer":"Henry Cho","aliases":["Henry"],"rarity":3},
+        {"answer":"Drella","rarity":3},
+        {"answer":"Fran Weston","aliases":["Fran"],"rarity":4},
+        {"answer":"Clara Forester","aliases":["Clara"],"rarity":4}
       ]
     },
     {
@@ -501,11 +524,11 @@
         {"answer":"Thomas Sanders","rarity":2},
         {"answer":"Jerome Jarre","rarity":2},
         {"answer":"Marcus Johns","rarity":2},
+        {"answer":"Dolan Twins","aliases":["Ethan Dolan","Grayson Dolan","Ethan and Grayson"],"rarity":2},
         {"answer":"Hayes Grier","rarity":3},
         {"answer":"Jack and Jack","aliases":["Jack Johnson","Jack Gilinsky"],"rarity":3},
         {"answer":"Matt Espinosa","rarity":3},
         {"answer":"Jason Nash","rarity":3},
-        {"answer":"Carter Reynolds","rarity":3},
         {"answer":"Drew Gooden","rarity":3},
         {"answer":"Danny Gonzalez","rarity":3},
         {"answer":"Juanpa Zurita","rarity":3},
@@ -527,7 +550,7 @@
         {"answer":"Zeus","rarity":1},
         {"answer":"Hera","rarity":1},
         {"answer":"Poseidon","rarity":1},
-        {"answer":"Hades","rarity":1},
+        {"answer":"Hades","aliases":["Pluto"],"rarity":1},
         {"answer":"Athena","rarity":1},
         {"answer":"Aphrodite","rarity":1},
         {"answer":"Apollo","rarity":1},
@@ -536,7 +559,7 @@
         {"answer":"Hermes","rarity":2},
         {"answer":"Hephaestus","aliases":["Hephaistos"],"rarity":2},
         {"answer":"Demeter","rarity":2},
-        {"answer":"Dionysus","aliases":["Dionysos"],"rarity":2},
+        {"answer":"Dionysus","aliases":["Dionysos","Bacchus"],"rarity":2},
         {"answer":"Persephone","aliases":["Kore"],"rarity":2},
         {"answer":"Hestia","rarity":2},
         {"answer":"Eros","rarity":2},
@@ -609,7 +632,12 @@
         {"answer":"Thalia","rarity":4},
         {"answer":"Urania","rarity":4},
         {"answer":"Charon","rarity":3},
-        {"answer":"Asteria","rarity":4}
+        {"answer":"Thetis","rarity":3},
+        {"answer":"Circe","rarity":3},
+        {"answer":"Asteria","rarity":4},
+        {"answer":"Eurus","rarity":4},
+        {"answer":"Kratos","rarity":4},
+        {"answer":"Hygieia","aliases":["Hygeia"],"rarity":4}
       ]
     }
   ]

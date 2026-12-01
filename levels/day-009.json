@@ -170,6 +170,7 @@
         {"answer":"Brush turkey","aliases":["Australian brush-turkey"],"rarity":3},
         {"answer":"Australian sea lion","rarity":3},
         {"answer":"Corella","rarity":3},
+        {"answer":"King brown snake","aliases":["Mulga snake"],"rarity":3},
         {"answer":"Potoroo","rarity":4},
         {"answer":"Bettong","rarity":4},
         {"answer":"Antechinus","rarity":4},
@@ -193,7 +194,9 @@
         {"answer":"Bush stone-curlew","rarity":4},
         {"answer":"Noisy miner","rarity":4},
         {"answer":"Willie wagtail","rarity":4},
-        {"answer":"Gang-gang cockatoo","rarity":4}
+        {"answer":"Gang-gang cockatoo","rarity":4},
+        {"answer":"Currawong","rarity":4},
+        {"answer":"Yabby","aliases":["Yabbie"],"rarity":4}
       ]
     },
     {
@@ -208,7 +211,7 @@
         {"answer":"Peter Weber","aliases":["Pilot Pete"],"rarity":1},
         {"answer":"Rachel Lindsay","rarity":1},
         {"answer":"Kaitlyn Bristowe","aliases":["Kaitlyn"],"rarity":1},
-        {"answer":"Ben Higgins","rarity":1},
+        {"answer":"Ben Higgins","aliases":["Ben H"],"rarity":1},
         {"answer":"Nick Viall","rarity":1},
         {"answer":"Arie Luyendyk Jr.","aliases":["Arie","Arie Luyendyk"],"rarity":1},
         {"answer":"Jesse Palmer","rarity":2},
@@ -238,7 +241,7 @@
         {"answer":"Grant Ellis","rarity":3},
         {"answer":"Joan Vassos","rarity":3},
         {"answer":"Mel Owens","rarity":3},
-        {"answer":"Ben Flajnik","rarity":3},
+        {"answer":"Ben Flajnik","aliases":["Ben F"],"rarity":3},
         {"answer":"Jillian Harris","aliases":["Jillian"],"rarity":3},
         {"answer":"Ashley Hebert","rarity":3},
         {"answer":"DeAnna Pappas","aliases":["DeAnna"],"rarity":3},
@@ -306,6 +309,7 @@
         {"answer":"Chignon","rarity":2},
         {"answer":"French twist","rarity":2},
         {"answer":"Beehive","rarity":2},
+        {"answer":"Side ponytail","rarity":2},
         {"answer":"Milkmaid braid","aliases":["Crown braid","Halo braid"],"rarity":3},
         {"answer":"Waterfall braid","rarity":3},
         {"answer":"Bubble braids","rarity":3},
@@ -345,6 +349,8 @@
         {"answer":"Blunt bob","rarity":3},
         {"answer":"Pin-straight","aliases":["Straight hair","Flat ironed"],"rarity":3},
         {"answer":"Ringlets","aliases":["Spiral curls"],"rarity":3},
+        {"answer":"Crimped hair","aliases":["Crimped"],"rarity":3},
+        {"answer":"Hollywood waves","rarity":3},
         {"answer":"Jellyfish cut","rarity":4},
         {"answer":"Octopus cut","rarity":4},
         {"answer":"Italian bob","rarity":4},
@@ -420,6 +426,7 @@
         {"answer":"Matt Rutherford","aliases":["Matt"],"rarity":3},
         {"answer":"Dustin Goolsby","aliases":["Dustin"],"rarity":3},
         {"answer":"Jean Sylvester","aliases":["Jean"],"rarity":3},
+        {"answer":"Roz Washington","aliases":["Coach Roz","Roz"],"rarity":3},
         {"answer":"Adam Crawford","rarity":4},
         {"answer":"Dani","rarity":4},
         {"answer":"Hunter Clarington","aliases":["Hunter"],"rarity":4},
@@ -432,7 +439,16 @@
         {"answer":"Harmony","rarity":4},
         {"answer":"Howard Bamboo","aliases":["Howard"],"rarity":4},
         {"answer":"Beth Corcoran","aliases":["Beth"],"rarity":4},
-        {"answer":"Cooter Menkins","aliases":["Cooter"],"rarity":4}
+        {"answer":"Cooter Menkins","aliases":["Cooter"],"rarity":4},
+        {"answer":"Carmen Tibideaux","rarity":4},
+        {"answer":"Cooper Anderson","aliases":["Cooper"],"rarity":4},
+        {"answer":"Brad","aliases":["Brad the piano player"],"rarity":4},
+        {"answer":"Azimio","rarity":4},
+        {"answer":"Shane Tinsley","rarity":4},
+        {"answer":"Millie Rose","rarity":4},
+        {"answer":"Bree","rarity":4},
+        {"answer":"Doris Sylvester","rarity":4},
+        {"answer":"Rod Remington","rarity":4}
       ]
     },
     {
@@ -662,7 +678,7 @@
         {"answer":"Tunisia","rarity":2},
         {"answer":"Senegal","rarity":2},
         {"answer":"Cameroon","rarity":2},
-        {"answer":"Democratic Republic of the Congo","aliases":["DRC","DR Congo","Congo","Congo-Kinshasa"],"rarity":2},
+        {"answer":"Democratic Republic of the Congo","aliases":["DRC","DR Congo","Congo","Congo-Kinshasa","Zaire"],"rarity":2},
         {"answer":"Namibia","rarity":2},
         {"answer":"Botswana","rarity":2},
         {"answer":"Ivory Coast","aliases":["Cote d'Ivoire"],"rarity":2},

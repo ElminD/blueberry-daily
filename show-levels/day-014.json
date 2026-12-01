@@ -19,7 +19,7 @@
         },
         {
           "value": 200,
-          "text": "In Schitt's Creek, who plays Moira Rose?",
+          "text": "In Schitt's Creek, who played Moira Rose?",
           "choices": [
             "Catherine O'Hara",
             "Jane Lynch",
@@ -27,7 +27,7 @@
             "Annie Murphy"
           ],
           "answer": "Catherine O'Hara",
-          "note": "Annie Murphy plays her daughter, Alexis."
+          "note": "Annie Murphy played her daughter, Alexis."
         },
         {
           "value": 300,
@@ -103,7 +103,7 @@
         },
         {
           "value": 200,
-          "text": "On The Secret Lives of Mormon Wives, the friend group calls itself...",
+          "text": "On the original, Utah-set Secret Lives of Mormon Wives, the friend group calls itself...",
           "choices": [
             "MomTok",
             "WifeTok",

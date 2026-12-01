@@ -147,7 +147,12 @@
         {"answer":"Lilac","rarity":4},
         {"answer":"Silver","rarity":4},
         {"answer":"Silver Marten","rarity":4},
-        {"answer":"Sussex","rarity":4}
+        {"answer":"Sussex","rarity":4},
+        {"answer":"Argente Brun","rarity":4},
+        {"answer":"Dwarf Papillon","rarity":4},
+        {"answer":"Czech Frosty","rarity":4},
+        {"answer":"Blue Holicer","rarity":4},
+        {"answer":"Mini Californian","rarity":4}
       ]
     },
     {
@@ -178,6 +183,7 @@
         {"answer":"Date My Mom","rarity":2},
         {"answer":"The City","rarity":2},
         {"answer":"Rob Dyrdek's Fantasy Factory","aliases":["Fantasy Factory"],"rarity":2},
+        {"answer":"Pimp My Ride","rarity":2},
         {"answer":"Made","rarity":3},
         {"answer":"True Life","rarity":3},
         {"answer":"Parental Control","rarity":3},
@@ -200,6 +206,12 @@
         {"answer":"Exiled","rarity":3},
         {"answer":"Dismissed","rarity":3},
         {"answer":"Buckwild","rarity":3},
+        {"answer":"A Shot at Love with Tila Tequila","aliases":["A Shot at Love"],"rarity":3},
+        {"answer":"Wild 'n Out","rarity":3},
+        {"answer":"Ridiculousness","rarity":3},
+        {"answer":"America's Best Dance Crew","aliases":["ABDC"],"rarity":3},
+        {"answer":"RuPaul's Drag Race","aliases":["Drag Race"],"rarity":3},
+        {"answer":"Singled Out","rarity":3},
         {"answer":"Fraternity Life","rarity":4},
         {"answer":"Scrubbing In","rarity":4},
         {"answer":"From G's to Gents","rarity":4},
@@ -212,7 +224,14 @@
         {"answer":"The Pauly D Project","rarity":4},
         {"answer":"Ghosted: Love Gone Missing","aliases":["Ghosted"],"rarity":4},
         {"answer":"The Buried Life","rarity":4},
-        {"answer":"World of Jenks","rarity":4}
+        {"answer":"World of Jenks","rarity":4},
+        {"answer":"Girl Code","rarity":4},
+        {"answer":"Silent Library","rarity":4},
+        {"answer":"Yo Momma","rarity":4},
+        {"answer":"Boiling Points","rarity":4},
+        {"answer":"I Used to Be Fat","rarity":4},
+        {"answer":"Engaged and Underage","rarity":4},
+        {"answer":"8th & Ocean","rarity":4}
       ]
     },
     {
@@ -223,7 +242,7 @@
         {"answer":"Mascara","rarity":1},
         {"answer":"Foundation","rarity":1},
         {"answer":"Eyeliner","rarity":1},
-        {"answer":"Blush","rarity":1},
+        {"answer":"Blush","aliases":["Rouge"],"rarity":1},
         {"answer":"Eyeshadow","rarity":1},
         {"answer":"Concealer","rarity":1},
         {"answer":"Lip gloss","aliases":["Gloss"],"rarity":1},
@@ -322,7 +341,7 @@
         {"answer":"Diana Payne","aliases":["Diana"],"rarity":3},
         {"answer":"Steven Spence","aliases":["Steven"],"rarity":3},
         {"answer":"Penelope Shafai","aliases":["Penelope"],"rarity":3},
-        {"answer":"Iz","aliases":["Isabel Coates"],"rarity":3},
+        {"answer":"Iz","aliases":["Isabel Coates","Isabel","Is"],"rarity":3},
         {"answer":"Hazel Williams","aliases":["Hazel"],"rarity":3},
         {"answer":"Nelly Yuki","aliases":["Nelly"],"rarity":3},
         {"answer":"Tripp van der Bilt","aliases":["Tripp"],"rarity":3},
@@ -335,6 +354,7 @@
         {"answer":"Vanya","rarity":3},
         {"answer":"Roman","rarity":3},
         {"answer":"Agnes Andrews","aliases":["Agnes"],"rarity":3},
+        {"answer":"The Captain","aliases":["Howard Archibald","Captain Archibald"],"rarity":3},
         {"answer":"Beatrice Grimaldi","aliases":["Beatrice"],"rarity":4},
         {"answer":"Kati Farkas","aliases":["Kati"],"rarity":4},
         {"answer":"Bree Buckley","aliases":["Bree"],"rarity":4},
@@ -350,7 +370,15 @@
         {"answer":"Scott Rosson","aliases":["Scott"],"rarity":4},
         {"answer":"Asher Hornsby","aliases":["Asher"],"rarity":4},
         {"answer":"Rachel Carr","rarity":4},
-        {"answer":"Milo Sparks","aliases":["Milo"],"rarity":4}
+        {"answer":"Milo Sparks","aliases":["Milo"],"rarity":4},
+        {"answer":"Anne Archibald","rarity":4},
+        {"answer":"Grandfather van der Bilt","aliases":["William van der Bilt"],"rarity":4},
+        {"answer":"Jonathan Whitney","aliases":["Jonathan"],"rarity":4},
+        {"answer":"Alison Humphrey","aliases":["Alison"],"rarity":4},
+        {"answer":"Headmistress Queller","aliases":["Queller"],"rarity":4},
+        {"answer":"Max Harding","aliases":["Max"],"rarity":4},
+        {"answer":"Bex Simon","aliases":["Bex"],"rarity":4},
+        {"answer":"Colin Forrester","aliases":["Colin"],"rarity":4}
       ]
     },
     {
@@ -510,7 +538,7 @@
         {"answer":"B&O Railroad","aliases":["B&O","Baltimore and Ohio Railroad"],"rarity":3},
         {"answer":"Short Line","aliases":["Short Line Railroad"],"rarity":3},
         {"answer":"Pennsylvania Railroad","rarity":3},
-        {"answer":"Pennsylvania Avenue","rarity":3},
+        {"answer":"Pennsylvania Avenue","aliases":["Pennsylvania"],"rarity":3},
         {"answer":"New York Avenue","aliases":["New York"],"rarity":3},
         {"answer":"Illinois Avenue","aliases":["Illinois"],"rarity":3},
         {"answer":"Atlantic Avenue","aliases":["Atlantic"],"rarity":3},

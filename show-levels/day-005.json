@@ -73,7 +73,7 @@
         },
         {
           "value": 300,
-          "text": "Maru, the YouTube-famous cat who loves squeezing into boxes, is from which country?",
+          "text": "Maru, the YouTube-famous cat who loved squeezing into boxes, lived in which country?",
           "choices": [
             "Japan",
             "South Korea",
@@ -81,7 +81,7 @@
             "Sweden"
           ],
           "answer": "Japan",
-          "note": "Maru is a Scottish Fold, and a box is a box no matter the size."
+          "note": "A box is a box, no matter the size. Maru was a legend."
         }
       ]
     },
