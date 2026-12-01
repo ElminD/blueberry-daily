@@ -89,9 +89,11 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  */
 export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProps) {
   return (
-    <Screen centered className="daily-screen">
-      <Panel tone="blue" centered>
-        <Heading level={1}>Day {day}</Heading>
+    <Screen className="daily-screen daily-home">
+      <Panel tone="blue" centered className="daily-today">
+        <Heading level={1} size="lg">
+          Day {day}
+        </Heading>
         <Text>{dayDateLabel(day)}</Text>
         {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
       </Panel>
@@ -111,18 +113,14 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
   );
 }
 
+/** One compact card: name, a short line and where it stands on the left; the button on the right. */
 function GameCard({ game }: { game: GameEntry }) {
   const { name, detail, status, doneLabel, onOpen } = game;
   return (
     <Panel as="section" className={`daily-game daily-game--${status}`}>
-      <div className="daily-game__head">
-        <Heading level={2} size="md">
-          {name}
-        </Heading>
-        {status === 'new' && <Badge>{WORDS.notStarted}</Badge>}
-        {status === 'in-progress' && <Badge tone="miss">{WORDS.inProgress}</Badge>}
-        {status === 'done' && <Badge tone="success">{doneLabel ?? 'Done'}</Badge>}
-      </div>
+      <Heading level={2} size="md" className="daily-game__name">
+        {name}
+      </Heading>
       {status === 'napping' ? (
         <div className="daily-game__napping">
           <Fruit name="blueberry" scale={2} />
@@ -130,11 +128,16 @@ function GameCard({ game }: { game: GameEntry }) {
         </div>
       ) : (
         <>
-          <Text size="sm" muted>
+          <Text size="sm" muted className="daily-game__detail">
             {detail}
           </Text>
+          <div className="daily-game__status">
+            {status === 'new' && <Badge>{WORDS.notStarted}</Badge>}
+            {status === 'in-progress' && <Badge tone="miss">{WORDS.inProgress}</Badge>}
+            {status === 'done' && <Badge tone="success">{doneLabel ?? 'Done'}</Badge>}
+          </div>
           <Button
-            block
+            className="daily-game__action"
             variant={status === 'done' ? 'secondary' : 'primary'}
             aria-label={`${ACTION_WORDS[status]}: ${name}`}
             onClick={onOpen}
@@ -175,37 +178,45 @@ export interface EarlierDayRow {
   done: boolean;
 }
 
-export type GameId = 'rare-answers' | 'sudoku';
+/** Every Game, in home screen order. */
+export type GameId = 'rare-answers' | 'sudoku' | 'word' | 'map' | 'show';
 
-const GAME_NAMES: Readonly<Record<GameId, string>> = { 'rare-answers': WORDS.rareAnswers, sudoku: WORDS.sudoku };
+/** A Game the earlier days list can switch to. */
+export interface GameTab {
+  id: GameId;
+  name: string;
+}
 
 interface EarlierDaysScreenProps {
-  game: GameId;
+  game: GameTab;
   rows: EarlierDayRow[];
-  /** Switches the list to another Game. Omitted when only one Game has earlier days. */
+  /** The line under the list, e.g. "Replays don't change your score". */
+  replayNote: string;
+  /** The Games to switch between. Omitted (or fewer than two) when only one Game has earlier days. */
+  tabs?: GameTab[];
   onGameChange?: (game: GameId) => void;
   onOpen: (day: number) => void;
   onBack: () => void;
 }
 
 /** Earlier Daily Levels of one Game, newest first, with her saved score or time for each. */
-export function EarlierDaysScreen({ game, rows, onGameChange, onOpen, onBack }: EarlierDaysScreenProps) {
+export function EarlierDaysScreen({ game, rows, replayNote, tabs = [], onGameChange, onOpen, onBack }: EarlierDaysScreenProps) {
   const newestFirst = [...rows].reverse();
   return (
     <Screen className="daily-screen">
       <Heading level={1} size="lg">
         {WORDS.earlierDays}
       </Heading>
-      {onGameChange && (
+      {onGameChange && tabs.length > 1 && (
         <div className="daily-tabs" role="group" aria-label="Game">
-          {(Object.keys(GAME_NAMES) as GameId[]).map((id) => (
+          {tabs.map(({ id, name }) => (
             <Button
               key={id}
-              variant={id === game ? 'primary' : 'secondary'}
-              aria-pressed={id === game}
+              variant={id === game.id ? 'primary' : 'secondary'}
+              aria-pressed={id === game.id}
               onClick={() => onGameChange(id)}
             >
-              {GAME_NAMES[id]}
+              {name}
             </Button>
           ))}
         </div>
@@ -213,7 +224,7 @@ export function EarlierDaysScreen({ game, rows, onGameChange, onOpen, onBack }: 
       {newestFirst.length === 0 ? (
         <Text muted>{WORDS.noEarlierDays}</Text>
       ) : (
-        <ul className="daily-days" aria-label={`Earlier ${GAME_NAMES[game]} days`}>
+        <ul className="daily-days" aria-label={`Earlier ${game.name} days`}>
           {newestFirst.map(({ day, label, done }) => (
             <li key={day}>
               <button type="button" className="bb-frame daily-day" onClick={() => onOpen(day)}>
@@ -226,7 +237,7 @@ export function EarlierDaysScreen({ game, rows, onGameChange, onOpen, onBack }: 
         </ul>
       )}
       <Text size="sm" muted center>
-        {game === 'sudoku' ? WORDS.sudokuReplayNote : WORDS.replayNote}
+        {replayNote}
       </Text>
       <Button block variant="secondary" onClick={onBack}>
         {WORDS.back}

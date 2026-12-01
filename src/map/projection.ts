@@ -101,6 +101,22 @@ export function initialView(viewport: Size, bounds: Bounds = MAP_BOUNDS): View {
   return clampView({ scale: minScale(viewport, bounds), offsetX: 0, offsetY: 0 }, viewport, bounds);
 }
 
+/** The longitude the first view of each place is centered on. */
+export const START_LON = 10;
+
+/**
+ * How each place starts. On a portrait phone the whole map is a thin strip, so the
+ * map's full height fills the viewport instead and she pans sideways, centered on
+ * START_LON (Europe and Africa). Where the whole map is already taller than that
+ * (a wide screen), this is the whole map. Zooming out still reaches the whole map.
+ */
+export function startView(viewport: Size, bounds: Bounds = MAP_BOUNDS): View {
+  const fillHeight = viewport.height / (bounds.maxY - bounds.minY);
+  const scale = Math.min(MAX_SCALE, Math.max(minScale(viewport, bounds), fillHeight));
+  const centerX = lonLatToMap({ lon: START_LON, lat: 0 }).x;
+  return clampView({ scale, offsetX: viewport.width / 2 - centerX * scale, offsetY: 0 }, viewport, bounds);
+}
+
 /** Zooms by `factor` keeping the map point under `focus` (a screen point) where it is. */
 export function zoomAt(view: View, focus: Point, factor: number, viewport: Size, bounds: Bounds = MAP_BOUNDS): View {
   const anchor = screenToMap(view, focus);

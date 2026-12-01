@@ -1,0 +1,56 @@
+// Which days Blueberry's Word and Where's Blueberry? have a Level, and where each
+// keeps a part-played Level. Both Games save their own Level in progress, one key
+// per day, so an earlier day never overwrites today's. The app hands them the same
+// storage as the progress record, which a rehearsal wraps (storage.ts): there
+// every key gets the rehearsal suffix, so a rehearsal never touches real saves.
+//
+// Kept light on purpose: the home screen reads this without loading either Game.
+import type { StorageLike } from '../daily/progress';
+import { mapProgressKey } from '../map/storage';
+import { WORD_KEY_PREFIX, wordStorageKey } from '../word/storage';
+import { REHEARSAL_KEY_SUFFIX } from './storage';
+
+/** The last day with a bundled Where's Blueberry? Level (levels/map/day-001 to day-120; checked by a test). */
+export const MAP_LAST_DAY = 120;
+
+/** Blueberry's Word never runs out: its word list starts over after the last word. */
+export function hasWordLevel(day: number): boolean {
+  return day >= 1;
+}
+
+export function hasMapLevel(day: number): boolean {
+  return day >= 1 && day <= MAP_LAST_DAY;
+}
+
+/** "blueberry-daily:word:day-5" (the word module's own per-day key). */
+export function wordSaveKey(day: number): string {
+  return wordStorageKey(WORD_KEY_PREFIX, day);
+}
+
+/** "blueberry-daily:map:in-progress:day-5". */
+export function mapSaveKey(day: number): string {
+  return mapProgressKey(`:day-${day}`);
+}
+
+/** True when a part-played (or just finished, not yet recorded) Level is saved under the key. */
+export function hasSave(storage: StorageLike | null, key: string): boolean {
+  try {
+    return storage?.getItem(key) != null;
+  } catch {
+    return false;
+  }
+}
+
+const SAVE_KEY = /^blueberry-daily:(?:word:day-\d+|map:in-progress:day-\d+)(:rehearsal)?$/;
+
+/**
+ * Of every key in localStorage, the per-day Level saves of these two Games that ?reset
+ * clears: the rehearsal ones in a rehearsal, the real ones otherwise. The ?word and ?map
+ * test routes keep their own keys, which are never cleared here.
+ */
+export function gameSaveKeysToReset(keys: readonly string[], rehearsal: boolean): string[] {
+  return keys.filter((key) => {
+    const match = SAVE_KEY.exec(key);
+    return match !== null && (match[1] === REHEARSAL_KEY_SUFFIX) === rehearsal;
+  });
+}

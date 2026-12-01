@@ -15,6 +15,8 @@ import {
   panBy,
   screenToLonLat,
   screenToMap,
+  START_LON,
+  startView,
   zoomAt,
   type View,
 } from './projection';
@@ -87,7 +89,7 @@ describe('screen conversion', () => {
 });
 
 describe('view limits', () => {
-  test('the first view shows the whole map, centered', () => {
+  test('the whole-map view shows the whole map, centered', () => {
     const view = initialView(phone);
     expect(view.scale).toBeCloseTo(minScale(phone), 9);
     const topLeft = mapToScreen(view, { x: MAP_BOUNDS.minX, y: MAP_BOUNDS.minY });
@@ -95,6 +97,26 @@ describe('view limits', () => {
     expect(topLeft.x).toBeCloseTo(0, 9);
     expect(bottomRight.x).toBeCloseTo(phone.width, 9);
     expect(topLeft.y).toBeCloseTo(phone.height - bottomRight.y, 9);
+  });
+
+  test('on a portrait phone each place starts with the map filling the height, centered on START_LON', () => {
+    const view = startView(phone);
+    const top = mapToScreen(view, { x: 0, y: MAP_BOUNDS.minY }).y;
+    const bottom = mapToScreen(view, { x: 0, y: MAP_BOUNDS.maxY }).y;
+    expect(top).toBeCloseTo(0, 9);
+    expect(bottom).toBeCloseTo(phone.height, 9);
+    expect(lonLatToScreen(view, { lon: START_LON, lat: 0 }).x).toBeCloseTo(phone.width / 2, 9);
+    expect(view.scale).toBeGreaterThan(minScale(phone) * 3);
+    // Already legal, so panning sideways works and zooming out reaches the whole map.
+    expect(clampView(view, phone)).toEqual(view);
+    expect(zoomAt(view, { x: 100, y: 100 }, 0.01, phone).scale).toBeCloseTo(minScale(phone), 9);
+    expect(panBy(view, -50, 0, phone).offsetX).toBeCloseTo(view.offsetX - 50, 9);
+    expect(panBy(view, 0, 40, phone).offsetY).toBeCloseTo(view.offsetY, 9);
+  });
+
+  test('on a wide screen the start view is the whole map', () => {
+    const wide = { width: 1200, height: 300 };
+    expect(startView(wide)).toEqual(initialView(wide));
   });
 
   test('zoom stays between the whole map and the closest zoom', () => {

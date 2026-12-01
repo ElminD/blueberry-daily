@@ -10,7 +10,7 @@ import {
   blendViews,
   clampView,
   fitView,
-  initialView,
+  startView,
   isOnMap,
   lonLatToScreen,
   panBy,
@@ -50,7 +50,7 @@ export interface WorldMapProps {
 export function WorldMap({ pin, answer = null, onTap, fitTo, fitKey, label }: WorldMapProps) {
   const frameRef = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState<Size>(FALLBACK_SIZE);
-  const [view, setView] = useState<View>(() => initialView(FALLBACK_SIZE));
+  const [view, setView] = useState<View>(() => startView(FALLBACK_SIZE));
   const sizeRef = useRef(size);
   sizeRef.current = size;
   const viewRef = useRef(view);
@@ -85,7 +85,7 @@ export function WorldMap({ pin, answer = null, onTap, fitTo, fitKey, label }: Wo
       // The footer changes height on the reveal, so a fit in progress is redone for the new size.
       const points = fitting.current;
       if (points && animation.current === null) setView(fitTarget(points));
-      else setView((current) => (measured.current ? clampView(current, next) : initialView(next)));
+      else setView((current) => (measured.current ? clampView(current, next) : startView(next)));
       measured.current = true;
     };
     update();

@@ -51,6 +51,21 @@
   align-self: center;
 }
 
+/* With a Back button (on the home screen): Back, the name in the middle, the day. */
+.word-header--back {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  padding-inline: 0;
+}
+
+.word-header--back .bb-heading {
+  text-align: center;
+}
+
+.word-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
 .word-board-area {
   flex: 1 1 auto;
   display: flex;

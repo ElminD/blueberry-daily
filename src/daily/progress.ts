@@ -6,10 +6,17 @@
 // "blueberry-daily:progress". Version 2 lives under its own key; when it is
 // missing, the version 1 record is read and carried over. The old key is never
 // written or deleted, so an older build of the app still finds its record.
+//
+// Blueberry's Word and Where's Blueberry? joined later in version 2: a record
+// without their sections loads with them empty. Their part-played Levels are
+// kept by each Game under its own per-day key (see src/app/gameSaves.ts); only
+// completions live here.
 import { selectResults, type PlayState, type PromptOutcome } from '../game/play';
 import type { ScoreBand } from '../game/score';
+import type { MapPlaceResult } from '../map/types';
 import type { Difficulty } from '../sudoku/difficulty';
 import { isSudokuPlayState, type SudokuPlayState } from '../sudoku/play';
+import type { WordResult } from '../word/rules';
 
 export const PROGRESS_VERSION = 2;
 export const PROGRESS_STORAGE_KEY = 'blueberry-daily:progress-v2';
@@ -20,6 +27,8 @@ export const LEGACY_PROGRESS_STORAGE_KEY = 'blueberry-daily:progress';
 export interface StorageLike {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
+  /** Used for the Games that keep their own part-played saves. */
+  removeItem?(key: string): void;
 }
 
 /** Her Rare Answers score for one day: the first completed play. */
@@ -60,11 +69,42 @@ export interface SudokuProgress {
   inProgress: Record<string, SudokuPlayState>;
 }
 
+/** Her Blueberry's Word result for one day: the first finished play. */
+export interface WordDayResult {
+  answer: string;
+  /** Her guesses, oldest first, to redraw the little grid on the results. */
+  guesses: string[];
+  solved: boolean;
+  guessesUsed: number;
+  hintUsed: boolean;
+  band: ScoreBand;
+  /** When it was finished, as an ISO 8601 string. */
+  completedAt: string;
+}
+
+/** Her Where's Blueberry? result for one day: the first finished play. */
+export interface MapDayResult {
+  total: number;
+  max: number;
+  band: ScoreBand;
+  /** Each place with her guess, distance and points, to redraw the results. */
+  places: MapPlaceResult[];
+  /** When it was finished, as an ISO 8601 string. */
+  completedAt: string;
+}
+
+/** A Game whose part-played Levels are saved elsewhere: only its first completions, by day. */
+export interface ResultsOnly<R> {
+  results: Record<string, R>;
+}
+
 export interface Progress {
   version: typeof PROGRESS_VERSION;
   greetingSeen: boolean;
   rareAnswers: RareAnswersProgress;
   sudoku: SudokuProgress;
+  word: ResultsOnly<WordDayResult>;
+  map: ResultsOnly<MapDayResult>;
 }
 
 export function emptyProgress(): Progress {
@@ -73,6 +113,8 @@ export function emptyProgress(): Progress {
     greetingSeen: false,
     rareAnswers: { results: {}, inProgress: null },
     sudoku: { results: {}, inProgress: {} },
+    word: { results: {} },
+    map: { results: {} },
   };
 }
 
@@ -162,7 +204,67 @@ export function sudokuResultFor(progress: Progress, day: number): SudokuResult |
   return Object.hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
 }
 
-// --- Both Games ---
+// --- Blueberry's Word and Where's Blueberry? ---
+
+/** The results with `entry` for the day, or null if the day already has one (the first completion wins). */
+function withFirst<R>(results: Record<string, R>, day: number, entry: R): Record<string, R> | null {
+  return Object.hasOwn(results, String(day)) ? null : { ...results, [String(day)]: entry };
+}
+
+function entryFor<R>(results: Record<string, R>, day: number): R | null {
+  return Object.hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
+}
+
+/** Records a finished Blueberry's Word. The first finish of a day is her result; a replay never changes it. */
+export function recordWordCompletion(
+  progress: Progress,
+  day: number,
+  result: WordResult,
+  guesses: readonly string[],
+  completedAt: Date,
+): Progress {
+  const entry: WordDayResult = {
+    answer: result.answer,
+    guesses: [...guesses],
+    solved: result.solved,
+    guessesUsed: result.guessesUsed,
+    hintUsed: result.hintUsed,
+    band: result.band,
+    completedAt: completedAt.toISOString(),
+  };
+  const results = withFirst(progress.word.results, day, entry);
+  return results ? { ...progress, word: { results } } : progress;
+}
+
+/** Her saved Blueberry's Word result for a day, or null if she has not finished it. */
+export function wordResultFor(progress: Progress, day: number): WordDayResult | null {
+  return entryFor(progress.word.results, day);
+}
+
+/** Records a finished Where's Blueberry? Level. The first finish of a day is her score; a replay never changes it. */
+export function recordMapCompletion(
+  progress: Progress,
+  day: number,
+  result: { total: number; max: number; band: ScoreBand; places: readonly MapPlaceResult[] },
+  completedAt: Date,
+): Progress {
+  const entry: MapDayResult = {
+    total: result.total,
+    max: result.max,
+    band: result.band,
+    places: [...result.places],
+    completedAt: completedAt.toISOString(),
+  };
+  const results = withFirst(progress.map.results, day, entry);
+  return results ? { ...progress, map: { results } } : progress;
+}
+
+/** Her saved Where's Blueberry? score for a day, or null if she has not finished it. */
+export function mapResultFor(progress: Progress, day: number): MapDayResult | null {
+  return entryFor(progress.map.results, day);
+}
+
+// --- All Games ---
 
 function sortedDays(record: Record<string, unknown>): number[] {
   return Object.keys(record)
@@ -172,7 +274,12 @@ function sortedDays(record: Record<string, unknown>): number[] {
 
 /** Days on which at least one Game's Level was completed, ascending. This is what the streak counts. */
 export function daysWithACompletion(progress: Progress): number[] {
-  const days = new Set([...sortedDays(progress.rareAnswers.results), ...sortedDays(progress.sudoku.results)]);
+  const days = new Set([
+    ...sortedDays(progress.rareAnswers.results),
+    ...sortedDays(progress.sudoku.results),
+    ...sortedDays(progress.word.results),
+    ...sortedDays(progress.map.results),
+  ]);
   return [...days].sort((a, b) => a - b);
 }
 
@@ -214,6 +321,54 @@ function isSudokuResult(value: unknown): value is SudokuResult {
     (value.difficulty === 'easy' || value.difficulty === 'medium' || value.difficulty === 'hard') &&
     typeof value.completedAt === 'string'
   );
+}
+
+const BANDS: readonly unknown[] = ['low', 'good', 'great'];
+
+function isWordDayResult(value: unknown): value is WordDayResult {
+  return (
+    isRecord(value) &&
+    typeof value.answer === 'string' &&
+    Array.isArray(value.guesses) &&
+    value.guesses.every((guess) => typeof guess === 'string') &&
+    typeof value.solved === 'boolean' &&
+    typeof value.guessesUsed === 'number' &&
+    typeof value.hintUsed === 'boolean' &&
+    BANDS.includes(value.band) &&
+    typeof value.completedAt === 'string'
+  );
+}
+
+function isLonLat(value: unknown): value is { lon: number; lat: number } {
+  return isRecord(value) && typeof value.lon === 'number' && typeof value.lat === 'number';
+}
+
+function isMapPlaceResult(value: unknown): value is MapPlaceResult {
+  return (
+    isRecord(value) &&
+    isLonLat(value.place) &&
+    typeof (value.place as Record<string, unknown>).name === 'string' &&
+    isLonLat(value.guess) &&
+    typeof value.distanceKm === 'number' &&
+    typeof value.points === 'number'
+  );
+}
+
+function isMapDayResult(value: unknown): value is MapDayResult {
+  return (
+    isRecord(value) &&
+    typeof value.total === 'number' &&
+    typeof value.max === 'number' &&
+    BANDS.includes(value.band) &&
+    Array.isArray(value.places) &&
+    value.places.every(isMapPlaceResult) &&
+    typeof value.completedAt === 'string'
+  );
+}
+
+/** A results-only section. Missing (a version 2 record from before the Game existed) reads as empty. */
+function readResultsOnly<R>(value: unknown, check: (entry: unknown) => entry is R): ResultsOnly<R> {
+  return { results: byDay(isRecord(value) ? value.results : undefined, check) };
 }
 
 /** Keeps only entries keyed by a day number whose value passes the check. */
@@ -261,6 +416,8 @@ export function loadProgress(storage: StorageLike | null | undefined): Progress 
         greetingSeen: current.greetingSeen === true,
         rareAnswers: readRareAnswers(isRecord(current.rareAnswers) ? current.rareAnswers : {}),
         sudoku: { results: byDay(sudoku.results, isSudokuResult), inProgress: byDay(sudoku.inProgress, isSudokuPlayState) },
+        word: readResultsOnly(current.word, isWordDayResult),
+        map: readResultsOnly(current.map, isMapDayResult),
       };
     }
     const legacy = readJson(storage, LEGACY_PROGRESS_STORAGE_KEY);

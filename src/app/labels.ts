@@ -1,6 +1,6 @@
 // Display words for the daily flow, kept together so they are easy to change.
 import { dateForDay } from '../daily/calendar';
-import type { DayResult, SudokuResult } from '../daily/progress';
+import type { DayResult, MapDayResult, SudokuResult, WordDayResult } from '../daily/progress';
 import { DIFFICULTY_NAMES, type Difficulty } from '../sudoku/difficulty';
 import { formatDuration } from '../sudoku/play';
 
@@ -19,6 +19,17 @@ export function sudokuTimeLabel(result: Pick<SudokuResult, 'elapsedMs'>): string
   return `Solved in ${formatDuration(result.elapsedMs)}`;
 }
 
+/** "Solved in 4", "Not solved", with " · hint" when Blueberry's hint was used. */
+export function wordResultLabel(result: Pick<WordDayResult, 'solved' | 'guessesUsed' | 'hintUsed'>): string {
+  const base = result.solved ? `Solved in ${result.guessesUsed}` : 'Not solved';
+  return result.hintUsed ? `${base} · hint` : base;
+}
+
+/** "372 of 500" for a saved Where's Blueberry? result. */
+export function mapScoreLabel(result: Pick<MapDayResult, 'total' | 'max'>): string {
+  return `${result.total} of ${result.max}`;
+}
+
 /** "Easy 9x9 Sudoku" */
 export function sudokuDetail(difficulty: Difficulty): string {
   return `${DIFFICULTY_NAMES[difficulty]} 9x9 Sudoku`;
@@ -29,7 +40,11 @@ export const WORDS = {
   countdownLine: 'Something is coming on December 6',
   rareAnswers: 'Rare Answers',
   sudoku: 'Sudoku',
+  word: "Blueberry's Word",
+  map: "Where's Blueberry?",
   promptsLine: '7 Prompts, 30 seconds each',
+  wordLine: 'Find the word in 6 guesses',
+  mapLine: '5 places on the world map',
   play: 'Play',
   continue: 'Continue',
   seeResults: 'See results',
@@ -45,6 +60,7 @@ export const WORDS = {
   gameNappingLine: 'Blueberry is napping. A new one is coming soon.',
   replayNote: "Replays don't change your score",
   sudokuReplayNote: "Replays don't change your time",
+  wordReplayNote: "Replays don't change your result",
   noEarlierDays: 'No earlier Daily Levels yet.',
 } as const;
 
