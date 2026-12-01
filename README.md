@@ -17,3 +17,7 @@ npm run check
 - `CONTEXT.md` defines the vocabulary used in the code and docs.
 - `docs/adr/` holds the architecture decision records.
 - `docs/PLAN.md` describes the build plan.
+
+## UI pass
+
+`scripts/ui/layout-audit.js` checks the screen that is showing for layout problems: sideways scrolling, things off the edge, clipped text, overlapping content, small tap targets, tiny text and buttons below the fold on play screens. Paste the whole file into the browser console (or the browser pane's JavaScript tool) at a phone size; it returns a list of issues with where each one is. The `blueberry-ui-pass` agent runs it on every screen at three iPhone sizes and fixes what it finds.
