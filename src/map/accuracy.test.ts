@@ -107,8 +107,9 @@ describe('the city data', () => {
 
   test('every Place in every Level matches its city in the city list', () => {
     for (const level of loadMapLevels().values()) {
-      for (const place of level.places) {
-        const city = byId.get(place.city);
+      // Hand-placed Places without a city id are checked by the Level validation instead.
+      for (const place of level.places.filter((p) => p.city !== undefined)) {
+        const city = byId.get(place.city!);
         expect(city, place.city).toBeDefined();
         expect(distanceKm(place, city!)).toBeLessThan(0.1);
       }
