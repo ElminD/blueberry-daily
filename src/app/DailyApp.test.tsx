@@ -15,6 +15,7 @@ import {
 } from '../daily/progress';
 import { FakeStorage, playPartway, playThrough } from '../daily/test-helpers';
 import { makeLevel } from '../levels/test-level';
+import { DIFFICULTY_NAMES } from '../sudoku/difficulty';
 import { generateLevel } from '../sudoku/generate';
 import { loadSudokuLevels } from '../sudoku/levels';
 import { SAVE_TIME_EVERY_MS, reduceSudoku, startSudoku } from '../sudoku/play';
@@ -121,6 +122,17 @@ function solvedSudoku(progress: Progress, day: number, elapsedMs: number): Progr
     state = reduceSudoku(state, { type: 'digit', digit: Number(level.solution[cell]) });
   }
   return recordSudokuCompletion(progress, day, state, new Date(2026, 11, 5 + day, 20));
+}
+
+/** Presses Share on a results screen and returns what it copied. */
+async function shareText() {
+  const writeText = vi.fn().mockResolvedValue(undefined);
+  Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+  await act(async () => {
+    fireEvent.click(screen.getByRole('button', { name: 'Share' }));
+  });
+  expect(screen.getByRole('button', { name: 'Copied!' })).toBeTruthy();
+  return writeText.mock.calls[0]![0] as string;
 }
 
 const seen = markGreetingSeen(emptyProgress());
@@ -269,13 +281,16 @@ describe("today's Rare Answers", () => {
     expect(cardBadge('Rare Answers')).toBe('7 of 35');
   });
 
-  it('shows the saved results again when reopened the same day', () => {
+  it('shows the saved results again when reopened the same day, with Share', async () => {
     at(2026, 12, 6, 21);
     seed(completed(seen, 1));
     open();
     click('See results: Rare Answers');
     expect(scoreShown()).toBe('7 of 35');
     expect(screen.queryByRole('button', { name: 'Play again' })).toBeNull();
+    expect(await shareText()).toBe(
+      ['Blueberry Daily · Rare Answers · Day 1', '7/35', '🟦🟦🟦🟦🟦🟦🟦', 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+    );
   });
 
   it('saves a part-played Level and resumes it with the time it had left', () => {
@@ -493,7 +508,7 @@ describe('earlier days', () => {
     expect(screen.getByRole('heading', { name: 'Day 3' })).toBeTruthy();
   });
 
-  it('a replay shows its results but does not change the saved score', () => {
+  it('a replay shows its results but does not change the saved score', async () => {
     at(2026, 12, 7);
     seed(completed(seen, 1));
     open();
@@ -505,6 +520,8 @@ describe('earlier days', () => {
 
     expect(scoreShown()).toBe('35 of 35');
     expect(screen.getByText("Replays don't change your score. Your score for Day 1 stays 7 of 35.")).toBeTruthy();
+    // Shares the replay's own score, under the day it belongs to.
+    expect(await shareText()).toMatch(/^Blueberry Daily · Rare Answers · Day 1\n35\/35\n🫐{7}\n/u);
     expect(saved().rareAnswers.results['1']?.total).toBe(7);
     // Today's Level is untouched by the replay.
     expect(saved().rareAnswers.results['2']).toBeUndefined();
@@ -558,7 +575,7 @@ describe('earlier days', () => {
     );
   });
 
-  it('a Sudoku replay shows its own time but keeps the saved one', () => {
+  it('a Sudoku replay shows its own time but keeps the saved one', async () => {
     at(2026, 12, 7);
     seed(solvedSudoku(seen, 1, 600_000));
     open();
@@ -567,12 +584,17 @@ describe('earlier days', () => {
     click('Sudoku');
     click(/Day 1/);
     expect(screen.getByText('10:00')).toBeTruthy();
+    const difficulty = DIFFICULTY_NAMES[generateLevel(1).difficulty];
+    expect(await shareText()).toBe(
+      ['Blueberry Daily · Sudoku · Day 1', `🧩 ${difficulty}, solved in 10:00`, 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+    );
     click('Play again');
     advance(65_000);
     solveOnScreen(generateLevel(1));
     expect(screen.getByText('1:05')).toBeTruthy();
     expect(screen.getByText("Replays don't change your time. Your time for Day 1 stays 10:00.")).toBeTruthy();
     expect(saved().sudoku.results['1']?.elapsedMs).toBe(600_000);
+    expect(await shareText()).toContain(`🧩 ${difficulty}, solved in 1:05`);
   });
 
   it('a Sudoku left part-way on an earlier day shows In progress and resumes', () => {
