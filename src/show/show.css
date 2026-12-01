@@ -829,3 +829,86 @@
 .show-results > .bb-button {
   margin-top: auto;
 }
+
+/* The Double Blueberry: the wager panel in gold, so it reads as a prize. */
+.show-double.bb-frame {
+  --frame-outline: var(--show-ink);
+  --frame-fill: var(--show-tile);
+  --frame-hi: var(--show-gold);
+  --frame-lo: var(--show-tile-lo);
+}
+
+.show-double__name {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--show-gold);
+  text-shadow: var(--show-text-shadow);
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Announcing the board: columns he has not reached yet are dark; the one he is on drops in. */
+.show-board__column--waiting > * {
+  visibility: hidden;
+}
+
+.show-topbar__name--announce {
+  font-size: var(--text-lg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .show-double__name {
+    animation: show-double-flash 500ms steps(2, end) 3;
+  }
+
+  .show-topbar__name--announce {
+    animation: show-pop 300ms steps(3, end) both;
+  }
+
+  .show-board__column--announced > .show-board__heading {
+    animation: show-pop 300ms steps(3, end) both;
+  }
+
+  .show-board__column--announced > .show-tile {
+    animation: show-drop 360ms steps(4, end) both;
+  }
+
+  .show-board__column--announced > .show-tile:nth-child(2) {
+    animation-delay: 150ms;
+  }
+
+  .show-board__column--announced > .show-tile:nth-child(3) {
+    animation-delay: 300ms;
+  }
+
+  .show-board__column--announced > .show-tile:nth-child(4) {
+    animation-delay: 450ms;
+  }
+}
+
+@keyframes show-double-flash {
+  0%,
+  100% {
+    color: var(--show-gold);
+  }
+  50% {
+    color: #ffffff;
+  }
+}
+
+@keyframes show-drop {
+  from {
+    transform: translateY(calc(var(--px) * -6));
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Three wagers on the Double Blueberry (never "nothing"), so they sit in one row. */
+.show-double-screen .show-wager__options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

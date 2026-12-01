@@ -14,7 +14,7 @@ export interface ShowStorage {
   removeItem?(key: string): void;
 }
 
-const PHASES: readonly ShowPhase[] = ['intro', 'board', 'clue', 'reveal', 'wager', 'final', 'final-reveal', 'finished'];
+const PHASES: readonly ShowPhase[] = ['intro', 'board', 'double', 'clue', 'reveal', 'wager', 'final', 'final-reveal', 'finished'];
 
 export function serializeShowState(state: ShowState): string {
   return JSON.stringify({ version: SHOW_STATE_VERSION, state });
@@ -58,20 +58,32 @@ export function restoreShowState(text: string | null, level: ShowLevel): ShowSta
   if (current !== null && (typeof current !== 'string' || !keys.includes(current))) return null;
   const wager = s.wager;
   if (wager !== null && (typeof wager !== 'number' || !Number.isInteger(wager) || wager < 0)) return null;
+  // Missing in saves from before the Double Blueberry.
+  const doubleWager = s.doubleWager ?? null;
+  if (doubleWager !== null && (typeof doubleWager !== 'number' || !Number.isInteger(doubleWager) || doubleWager <= 0)) return null;
   const finalPick = s.finalPick;
   if (finalPick !== null && !isChoice(finalPick)) return null;
 
   // The fields each phase needs must be there.
-  const needsCurrent = phase === 'clue' || phase === 'reveal';
+  const needsCurrent = phase === 'double' || phase === 'clue' || phase === 'reveal';
   if (needsCurrent !== (current !== null)) return null;
-  if (phase === 'clue' && current !== null && current in picks) return null;
+  if ((phase === 'clue' || phase === 'double') && current !== null && current in picks) return null;
+  if (phase === 'double' && doubleWager !== null) return null;
   if (phase === 'reveal' && current !== null && !(current in picks)) return null;
   const afterBoard = phase === 'wager' || phase === 'final' || phase === 'final-reveal' || phase === 'finished';
   if (afterBoard && !playedAll) return null;
   if ((phase === 'final' || phase === 'final-reveal' || phase === 'finished') !== (wager !== null)) return null;
   if ((phase === 'final-reveal' || phase === 'finished') !== (finalPick !== null)) return null;
 
-  return { day: level.day, phase, current: current as string | null, picks, wager: wager as number | null, finalPick: finalPick as number | null };
+  return {
+    day: level.day,
+    phase,
+    current: current as string | null,
+    picks,
+    doubleWager: doubleWager as number | null,
+    wager: wager as number | null,
+    finalPick: finalPick as number | null,
+  };
 }
 
 /** The browser's localStorage, or null if it cannot be used. */

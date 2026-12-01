@@ -28,7 +28,7 @@ function fakeStorage(): ShowStorage & { data: Map<string, string> } {
 }
 
 const allNine: ShowEvent[] = [{ type: 'start' }];
-for (let c = 0; c < 3; c += 1) for (let r = 0; r < 3; r += 1) allNine.push({ type: 'open', column: c, row: r }, { type: 'answer', choice: 0 }, { type: 'next' });
+for (let c = 0; c < 3; c += 1) for (let r = 0; r < 3; r += 1) allNine.push({ type: 'open', column: c, row: r }, { type: 'double-wager', amount: 100 * (r + 1) }, { type: 'answer', choice: 0 }, { type: 'next' });
 
 test('every phase round-trips', () => {
   const states = [

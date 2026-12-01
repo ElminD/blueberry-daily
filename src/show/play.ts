@@ -8,6 +8,7 @@ import { answerIndex, type ShowLevel } from './types';
 /**
  * - `intro`: Blueberry welcomes her.
  * - `board`: she picks any unplayed clue.
+ * - `double`: she opened the Double Blueberry; she picks a wager before seeing the clue.
  * - `clue`: a board clue is open, waiting for her choice.
  * - `reveal`: her choice is locked in and the correct one is shown.
  * - `wager`: all nine are played; the final Category is shown and she picks a wager.
@@ -15,16 +16,18 @@ import { answerIndex, type ShowLevel } from './types';
  * - `final-reveal`: the final answer is shown.
  * - `finished`: the results.
  */
-export type ShowPhase = 'intro' | 'board' | 'clue' | 'reveal' | 'wager' | 'final' | 'final-reveal' | 'finished';
+export type ShowPhase = 'intro' | 'board' | 'double' | 'clue' | 'reveal' | 'wager' | 'final' | 'final-reveal' | 'finished';
 
 export interface ShowState {
   day: number;
   phase: ShowPhase;
-  /** The open board clue in `clue` and `reveal`, as a clue key ("column-row"). */
+  /** The open board clue in `double`, `clue` and `reveal`, as a clue key ("column-row"). */
   current: string | null;
   /** The choice she picked for each played board clue, as an index into that clue's `choices`. */
   picks: Record<string, number>;
-  /** Her wager, once picked. */
+  /** Her wager on the Double Blueberry, once picked. Null before, and in saves from before it existed. */
+  doubleWager: number | null;
+  /** Her wager on the final clue, once picked. */
   wager: number | null;
   /** Her choice on the final clue, as an index into its `choices`. */
   finalPick: number | null;
@@ -36,6 +39,8 @@ export type ShowEvent =
   /** `choice` is an index into the clue's `choices` as written in the Level. */
   | { type: 'answer'; choice: number }
   | { type: 'next' }
+  /** Her wager on the Double Blueberry, picked before the clue is shown. */
+  | { type: 'double-wager'; amount: number }
   | { type: 'wager'; amount: number };
 
 /** Below this score she may still wager up to this much, so the final always matters. */
@@ -52,7 +57,38 @@ export function parseClueKey(key: string): { column: number; row: number } | nul
 }
 
 export function startShow(level: ShowLevel): ShowState {
-  return { day: level.day, phase: 'intro', current: null, picks: {}, wager: null, finalPick: null };
+  return { day: level.day, phase: 'intro', current: null, picks: {}, doubleWager: null, wager: null, finalPick: null };
+}
+
+/**
+ * The Double Blueberry: one hidden board clue a day where she wagers before seeing it. Right
+ * wins the wager, wrong loses it. It is always a 200 or 300 clue, picked from the day number so
+ * the same day always hides it in the same place.
+ */
+export function doubleKey(level: ShowLevel): string {
+  const candidates = level.categories.flatMap((column, c) => column.clues.map((_, r) => ({ c, r })).filter(({ r }) => r >= 1));
+  const pick = candidates[(level.day * 7 + 3) % candidates.length]!;
+  return clueKey(pick.c, pick.r);
+}
+
+/** The most she may wager on the Double Blueberry: her score so far, or MIN_WAGER_CAP if that is less. */
+export function maxDoubleWager(boardPoints: number): number {
+  return Math.max(boardPoints, MIN_WAGER_CAP);
+}
+
+/** The Double Blueberry wager buttons: about a third, about two thirds, and everything. Never nothing. */
+export function doubleWagerPresets(max: number): number[] {
+  return wagerPresets(max).filter((amount) => amount > 0);
+}
+
+/** Points a played board clue is worth to her: its value, or plus or minus her wager on the Double Blueberry. */
+export function cluePoints(level: ShowLevel, state: Pick<ShowState, 'doubleWager'>, key: string, pick: number): number {
+  const clue = clueAt(level, key);
+  if (!clue) return 0;
+  const right = answerIndex(clue) === pick;
+  // A save from before the Double Blueberry has no wager: that clue scores as an ordinary one.
+  if (key === doubleKey(level) && state.doubleWager != null) return right ? state.doubleWager : -state.doubleWager;
+  return right ? clue.value : 0;
 }
 
 /** The board clue for a key, or undefined. */
@@ -66,14 +102,11 @@ export function isCorrectPick(level: ShowLevel, key: string, pick: number): bool
   return clue !== undefined && answerIndex(clue) === pick;
 }
 
-/** Points from the board alone. */
+/** Points from the board alone. A lost Double Blueberry can cost points, but never below 0. */
 export function boardScore(level: ShowLevel, state: ShowState): number {
   let total = 0;
-  for (const [key, pick] of Object.entries(state.picks)) {
-    const clue = clueAt(level, key);
-    if (clue && answerIndex(clue) === pick) total += clue.value;
-  }
-  return total;
+  for (const [key, pick] of Object.entries(state.picks)) total += cluePoints(level, state, key, pick);
+  return Math.max(0, total);
 }
 
 export function finalCorrect(level: ShowLevel, state: ShowState): boolean | null {
@@ -108,9 +141,14 @@ export function boardMax(level: ShowLevel): number {
   return level.categories.reduce((sum, column) => sum + column.clues.reduce((s, clue) => s + clue.value, 0), 0);
 }
 
-/** The most a Level can score: a perfect board, then wagering it all and winning. */
+/**
+ * The most a Level can score: every other clue right, then the Double Blueberry last with
+ * everything wagered, then wagering it all on the final and winning.
+ */
 export function maxPossible(level: ShowLevel): number {
-  return 2 * boardMax(level);
+  const double = clueAt(level, doubleKey(level));
+  const bestBoard = 2 * (boardMax(level) - (double?.value ?? 0));
+  return 2 * Math.max(bestBoard, boardMax(level));
 }
 
 export function boardKeys(level: ShowLevel): string[] {
@@ -131,7 +169,16 @@ export function reduceShow(level: ShowLevel, state: ShowState, event: ShowEvent)
       if (state.phase !== 'board') return state;
       const key = clueKey(event.column, event.row);
       if (!clueAt(level, key) || key in state.picks) return state;
-      return { ...state, phase: 'clue', current: key };
+      // The Double Blueberry asks for a wager first.
+      const double = key === doubleKey(level) && state.doubleWager == null;
+      return { ...state, phase: double ? 'double' : 'clue', current: key };
+    }
+
+    case 'double-wager': {
+      if (state.phase !== 'double') return state;
+      const max = maxDoubleWager(boardScore(level, state));
+      if (!Number.isInteger(event.amount) || event.amount <= 0 || event.amount > max) return state;
+      return { ...state, phase: 'clue', doubleWager: event.amount };
     }
 
     case 'answer': {
@@ -188,6 +235,15 @@ export interface ShowClueOutcome {
   picked: number;
   answer: number;
   correct: boolean;
+  /** True for the Double Blueberry. Missing in results saved before it existed. */
+  double?: boolean;
+  /** Points this clue won or lost her. Missing in results saved before the Double Blueberry. */
+  points?: number;
+}
+
+/** Points a clue outcome won or lost, for results saved with or without `points`. */
+export function outcomePoints(outcome: Pick<ShowClueOutcome, 'correct' | 'value' | 'points'>): number {
+  return outcome.points ?? (outcome.correct ? outcome.value : 0);
 }
 
 export interface ShowResult {
@@ -214,9 +270,12 @@ export function showResult(level: ShowLevel, state: ShowState): ShowResult | nul
   const clues: ShowClueOutcome[] = [];
   level.categories.forEach((column, c) =>
     column.clues.forEach((clue, r) => {
-      const picked = state.picks[clueKey(c, r)] ?? -1;
+      const key = clueKey(c, r);
+      const picked = state.picks[key] ?? -1;
       const answer = answerIndex(clue);
-      clues.push({ column: c, row: r, category: column.category, value: clue.value, picked, answer, correct: picked === answer });
+      const double = key === doubleKey(level) && state.doubleWager != null;
+      const points = cluePoints(level, state, key, picked);
+      clues.push({ column: c, row: r, category: column.category, value: clue.value, picked, answer, correct: picked === answer, double, points });
     }),
   );
   const score = currentScore(level, state);

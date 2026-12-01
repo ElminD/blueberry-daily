@@ -78,7 +78,7 @@ function finishedShowSave(day: number) {
   const level = loadShowLevels().get(day)!;
   const events: ShowEvent[] = [{ type: 'start' }];
   for (let c = 0; c < 3; c += 1) {
-    for (let r = 0; r < 3; r += 1) events.push({ type: 'open', column: c, row: r }, { type: 'answer', choice: 0 }, { type: 'next' });
+    for (let r = 0; r < 3; r += 1) events.push({ type: 'open', column: c, row: r }, { type: 'double-wager', amount: 100 * (r + 1) }, { type: 'answer', choice: 0 }, { type: 'next' });
   }
   events.push({ type: 'wager', amount: 0 }, { type: 'answer', choice: 0 }, { type: 'next' });
   const state = events.reduce((s, e) => reduceShow(level, s, e), startShow(level));

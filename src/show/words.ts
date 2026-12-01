@@ -94,6 +94,7 @@ export const WORDS = {
   wagerTitle: 'Final clue',
   yourWager: 'Your wager',
   allIn: 'All in',
+  double: 'Double Blueberry',
   nothing: 'Nothing',
   correctMark: 'Correct answer',
   yourPick: 'Your pick',
@@ -103,4 +104,14 @@ export const WORDS = {
 
 export function pointsLabel(points: number): string {
   return points.toLocaleString('en-US');
+}
+
+/** What Blueberry says when she uncovers the Double Blueberry. */
+export const DOUBLE_LINE = 'You found the Double Blueberry! Wager before you see the clue. Right wins it, wrong loses it.';
+export const DOUBLE_CLUE_LINE = 'Double Blueberry! Everything you wagered is riding on this one.';
+
+/** His lead-in to each Category as he announces the board: "First up", "Then", "And finally". */
+export function announceLead(step: number, count: number): string {
+  if (step === 0) return "Today's Categories! First up:";
+  return step >= count - 1 ? 'And finally:' : 'Then:';
 }
