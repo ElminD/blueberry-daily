@@ -109,7 +109,7 @@
       "text": "A bone in a cat's skeleton",
       "answerBank": [
         {"answer":"Skull","aliases":["Cranium"],"rarity":1},
-        {"answer":"Rib","aliases":["Floating rib"],"rarity":1},
+        {"answer":"Rib","aliases":["Floating rib","Ribcage"],"rarity":1},
         {"answer":"Femur","aliases":["Thigh bone"],"rarity":1},
         {"answer":"Vertebra","aliases":["Vertebrae","Spine","Backbone"],"rarity":1},
         {"answer":"Pelvis","aliases":["Hip bone","Hip","Os coxae","Coxal bone"],"rarity":1},
@@ -123,7 +123,7 @@
         {"answer":"Sternum","aliases":["Breastbone"],"rarity":2},
         {"answer":"Patella","aliases":["Kneecap"],"rarity":2},
         {"answer":"Clavicle","aliases":["Collarbone"],"rarity":2},
-        {"answer":"Tail vertebrae","aliases":["Caudal vertebrae","Tailbone","Coccygeal vertebrae","Tail bones"],"rarity":2},
+        {"answer":"Tail vertebrae","aliases":["Caudal vertebrae","Tailbone","Coccygeal vertebrae"],"rarity":2},
         {"answer":"Phalanges","aliases":["Phalanx","Toe bones"],"rarity":2},
         {"answer":"Maxilla","aliases":["Upper jaw"],"rarity":2},
         {"answer":"Carpal","aliases":["Carpus","Wrist bones"],"rarity":3},
@@ -183,7 +183,7 @@
         {"answer":"America's Got Talent","aliases":["AGT"],"rarity":1},
         {"answer":"Dancing with the Stars","aliases":["DWTS"],"rarity":1},
         {"answer":"The Amazing Race","rarity":1},
-        {"answer":"RuPaul's Drag Race","aliases":["Drag Race"],"rarity":1},
+        {"answer":"RuPaul's Drag Race","aliases":["Drag Race","Drag Race All Stars"],"rarity":1},
         {"answer":"Top Chef","rarity":2},
         {"answer":"Project Runway","rarity":2},
         {"answer":"The Challenge","aliases":["Real World Road Rules Challenge"],"rarity":2},
@@ -247,7 +247,16 @@
         {"answer":"Penn & Teller: Fool Us","rarity":4},
         {"answer":"The Four","rarity":4},
         {"answer":"The Contender","rarity":4},
-        {"answer":"Kid Nation","rarity":4}
+        {"answer":"Kid Nation","rarity":4},
+        {"answer":"Britain's Got Talent","rarity":3},
+        {"answer":"I'm a Celebrity... Get Me Out of Here!","rarity":3},
+        {"answer":"Wipeout","rarity":3},
+        {"answer":"Pop Idol","rarity":4},
+        {"answer":"Dragula","rarity":4},
+        {"answer":"Holey Moley","rarity":4},
+        {"answer":"Abby's Ultimate Dance Competition","rarity":4},
+        {"answer":"Lip Sync Battle","rarity":4},
+        {"answer":"The Masked Dancer","rarity":4}
       ]
     },
     {
@@ -312,7 +321,7 @@
         {"answer":"Twist","aliases":["Louis Vuitton Twist"],"rarity":3},
         {"answer":"Pochette Accessoires","aliases":["Pochette"],"rarity":3},
         {"answer":"Multi Pochette","aliases":["Multi Pochette Accessoires"],"rarity":3},
-        {"answer":"OnTheGo","aliases":["On the Go"],"rarity":3},
+        {"answer":"OnTheGo","rarity":3},
         {"answer":"Petite Malle","rarity":3},
         {"answer":"Dauphine","rarity":3},
         {"answer":"Palm Springs","rarity":3},
@@ -382,7 +391,14 @@
         {"answer":"Rocco","rarity":4},
         {"answer":"Alexa","aliases":["Mulberry Alexa"],"rarity":4},
         {"answer":"Bayswater","rarity":4},
-        {"answer":"PS1","rarity":4}
+        {"answer":"PS1","rarity":4},
+        {"answer":"Saint Louis","aliases":["Goyard Saint Louis","St. Louis tote"],"rarity":3},
+        {"answer":"Anjou","aliases":["Goyard Anjou"],"rarity":4},
+        {"answer":"Spy","aliases":["Fendi Spy"],"rarity":4},
+        {"answer":"Jet Set","aliases":["Michael Kors Jet Set"],"rarity":4},
+        {"answer":"Numéro Un","aliases":["Polène Numéro Un"],"rarity":4},
+        {"answer":"Margaux","aliases":["The Row Margaux"],"rarity":4},
+        {"answer":"Ava","aliases":["Celine Ava"],"rarity":4}
       ]
     },
     {
@@ -431,14 +447,14 @@
         {"answer":"Caesar","aliases":["Cesar"],"rarity":3},
         {"answer":"Marty","rarity":3},
         {"answer":"Morey Dell","aliases":["Morey"],"rarity":3},
-        {"answer":"Colin","rarity":4},
+        {"answer":"Colin","rarity":3},
         {"answer":"Honor Huntzberger","aliases":["Honor"],"rarity":4},
         {"answer":"Shira Huntzberger","aliases":["Shira"],"rarity":4},
         {"answer":"Rachel","rarity":4},
         {"answer":"Nicole Leahy","aliases":["Nicole"],"rarity":4},
         {"answer":"Anna Nardini","aliases":["Anna"],"rarity":4},
         {"answer":"Sherry Tinsdale","aliases":["Sherry"],"rarity":4},
-        {"answer":"Gigi","rarity":4},
+        {"answer":"Gigi","rarity":3},
         {"answer":"Andrew","rarity":4},
         {"answer":"Lulu","rarity":4},
         {"answer":"Jimmy Mariano","aliases":["Jimmy"],"rarity":4},
@@ -456,7 +472,12 @@
         {"answer":"Berta","rarity":4},
         {"answer":"Rune","rarity":4},
         {"answer":"Mia","rarity":4},
-        {"answer":"Bootsy","rarity":4}
+        {"answer":"Bootsy","rarity":4},
+        {"answer":"Lucy","rarity":4},
+        {"answer":"Olivia","rarity":4},
+        {"answer":"Paul","rarity":4},
+        {"answer":"Shane","rarity":4},
+        {"answer":"Sophie Bloom","aliases":["Sophie"],"rarity":4}
       ]
     },
     {
@@ -483,7 +504,6 @@
         {"answer":"Hayes Grier","rarity":3},
         {"answer":"Jack and Jack","aliases":["Jack Johnson","Jack Gilinsky"],"rarity":3},
         {"answer":"Matt Espinosa","rarity":3},
-        {"answer":"Destorm Power","aliases":["DeStorm"],"rarity":3},
         {"answer":"Jason Nash","rarity":3},
         {"answer":"Carter Reynolds","rarity":3},
         {"answer":"Drew Gooden","rarity":3},
@@ -517,7 +537,7 @@
         {"answer":"Hephaestus","aliases":["Hephaistos"],"rarity":2},
         {"answer":"Demeter","rarity":2},
         {"answer":"Dionysus","aliases":["Dionysos"],"rarity":2},
-        {"answer":"Persephone","rarity":2},
+        {"answer":"Persephone","aliases":["Kore"],"rarity":2},
         {"answer":"Hestia","rarity":2},
         {"answer":"Eros","rarity":2},
         {"answer":"Nike","rarity":2},
@@ -587,7 +607,9 @@
         {"answer":"Polyhymnia","rarity":4},
         {"answer":"Terpsichore","rarity":4},
         {"answer":"Thalia","rarity":4},
-        {"answer":"Urania","rarity":4}
+        {"answer":"Urania","rarity":4},
+        {"answer":"Charon","rarity":3},
+        {"answer":"Asteria","rarity":4}
       ]
     }
   ]

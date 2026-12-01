@@ -5,7 +5,7 @@
       "category": "blueberry",
       "text": "A snack Blueberry would steal off the counter",
       "answerBank": [
-        {"answer":"Cheez-It","aliases":["Cheez-Its crackers","Cheese-Its"],"rarity":1},
+        {"answer":"Cheez-It","aliases":["Cheese-It"],"rarity":1},
         {"answer":"SunChips","rarity":1},
         {"answer":"Cookie cake","rarity":1},
         {"answer":"Goldfish","aliases":["Goldfish crackers"],"rarity":1},
@@ -56,7 +56,7 @@
         {"answer":"Pizza rolls","rarity":3},
         {"answer":"Mozzarella sticks","rarity":3},
         {"answer":"Pepperoni","rarity":3},
-        {"answer":"Deli meat","aliases":["Lunch meat","Cold cuts"],"rarity":3},
+        {"answer":"Deli meat","aliases":["Lunch meat","Cold cuts","Ham","Turkey"],"rarity":3},
         {"answer":"Butter","rarity":3},
         {"answer":"Cookie dough","rarity":3},
         {"answer":"Fruit snacks","rarity":3},
@@ -73,7 +73,14 @@
         {"answer":"Snickerdoodle","rarity":4},
         {"answer":"Pigs in a blanket","rarity":4},
         {"answer":"Oatmeal cream pie","rarity":4},
-        {"answer":"Cheese straws","rarity":4}
+        {"answer":"Cheese straws","rarity":4},
+        {"answer":"Pizza","rarity":2},
+        {"answer":"Yogurt","rarity":3},
+        {"answer":"Ice cream","rarity":3},
+        {"answer":"Peanuts","rarity":3},
+        {"answer":"Whipped cream","rarity":4},
+        {"answer":"Cream cheese","rarity":4},
+        {"answer":"Hot Pockets","rarity":4}
       ]
     },
     {
@@ -227,10 +234,17 @@
         {"answer":"GCDS","rarity":4},
         {"answer":"Elisabetta Franchi","rarity":4},
         {"answer":"Gianfranco Ferré","aliases":["Ferré"],"rarity":4},
-        {"answer":"Sergio Rossi","rarity":4},
-        {"answer":"Giuseppe Zanotti","aliases":["Zanotti"],"rarity":4},
+        {"answer":"Sergio Rossi","rarity":3},
+        {"answer":"Giuseppe Zanotti","aliases":["Zanotti"],"rarity":3},
         {"answer":"Aquazzura","rarity":4},
-        {"answer":"Gianvito Rossi","rarity":4}
+        {"answer":"Gianvito Rossi","rarity":4},
+        {"answer":"Bulgari","aliases":["Bvlgari"],"rarity":3},
+        {"answer":"Dsquared2","aliases":["Dsquared"],"rarity":3},
+        {"answer":"Alberta Ferretti","rarity":3},
+        {"answer":"Herno","rarity":4},
+        {"answer":"Iceberg","rarity":4},
+        {"answer":"Laura Biagiotti","rarity":4},
+        {"answer":"Marcelo Burlon","rarity":4}
       ]
     },
     {
@@ -308,7 +322,10 @@
         {"answer":"Crying Cat","rarity":4},
         {"answer":"Bingus","rarity":4},
         {"answer":"Chipi Chipi Cat","aliases":["Chipi Chipi Chapa Chapa Cat"],"rarity":4},
-        {"answer":"OIIA Cat","aliases":["Spinning cat"],"rarity":4}
+        {"answer":"OIIA Cat","aliases":["Spinning cat"],"rarity":4},
+        {"answer":"Simon's Cat","rarity":2},
+        {"answer":"Surprised Kitty","rarity":3},
+        {"answer":"Business Cat","rarity":4}
       ]
     },
     {

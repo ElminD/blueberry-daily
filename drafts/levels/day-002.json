@@ -6,7 +6,7 @@
       "text": "Something a cat would knock off a table",
       "answerBank": [
         {"answer":"Glass","aliases":["Drinking glass"],"rarity":1},
-        {"answer":"Cup","rarity":1},
+        {"answer":"Cup","aliases":["Coffee cup"],"rarity":1},
         {"answer":"Mug","aliases":["Coffee mug"],"rarity":1},
         {"answer":"Pen","rarity":1},
         {"answer":"Phone","aliases":["Cell phone","iPhone"],"rarity":1},
@@ -30,7 +30,7 @@
         {"answer":"Book","rarity":2},
         {"answer":"Spoon","rarity":2},
         {"answer":"Fork","rarity":2},
-        {"answer":"Bowl","rarity":2},
+        {"answer":"Bowl","aliases":["Food bowl"],"rarity":2},
         {"answer":"Picture frame","aliases":["Photo frame"],"rarity":2},
         {"answer":"AirPods","aliases":["Earbuds"],"rarity":2},
         {"answer":"Coin","rarity":3},
@@ -87,7 +87,8 @@
         {"answer":"Crayon","rarity":4},
         {"answer":"Hand sanitizer","rarity":4},
         {"answer":"Thimble","rarity":4},
-        {"answer":"Contact lens case","rarity":4}
+        {"answer":"Contact lens case","rarity":4},
+        {"answer":"Stanley","aliases":["Stanley cup","Tumbler"],"rarity":3}
       ]
     },
     {
@@ -202,27 +203,27 @@
         {"answer":"Lagotto Romagnolo","rarity":3},
         {"answer":"Otterhound","rarity":4},
         {"answer":"Azawakh","rarity":4},
-        {"answer":"Komondor","rarity":4},
-        {"answer":"Puli","rarity":4},
+        {"answer":"Komondor","rarity":3},
+        {"answer":"Puli","rarity":3},
         {"answer":"Pumi","rarity":4},
         {"answer":"Mudi","rarity":4},
         {"answer":"Bergamasco","rarity":4},
         {"answer":"Kuvasz","rarity":4},
-        {"answer":"Tibetan Terrier","rarity":4},
+        {"answer":"Tibetan Terrier","rarity":3},
         {"answer":"Tibetan Spaniel","rarity":4},
         {"answer":"Norwegian Elkhound","aliases":["Elkhound"],"rarity":3},
         {"answer":"Finnish Spitz","rarity":4},
         {"answer":"Schipperke","rarity":3},
         {"answer":"Affenpinscher","rarity":3},
-        {"answer":"Bedlington Terrier","rarity":4},
+        {"answer":"Bedlington Terrier","rarity":3},
         {"answer":"Dandie Dinmont Terrier","rarity":4},
         {"answer":"Sealyham Terrier","rarity":4},
         {"answer":"Skye Terrier","rarity":4},
-        {"answer":"Norfolk Terrier","rarity":4},
-        {"answer":"Norwich Terrier","rarity":4},
+        {"answer":"Norfolk Terrier","rarity":3},
+        {"answer":"Norwich Terrier","rarity":3},
         {"answer":"Lakeland Terrier","rarity":4},
         {"answer":"Kerry Blue Terrier","rarity":3},
-        {"answer":"Irish Terrier","rarity":4},
+        {"answer":"Irish Terrier","rarity":3},
         {"answer":"Glen of Imaal Terrier","rarity":4},
         {"answer":"Parson Russell Terrier","rarity":4},
         {"answer":"Manchester Terrier","rarity":4},
@@ -231,13 +232,13 @@
         {"answer":"Sussex Spaniel","rarity":4},
         {"answer":"Field Spaniel","rarity":4},
         {"answer":"Boykin Spaniel","rarity":4},
-        {"answer":"Welsh Springer Spaniel","rarity":4},
+        {"answer":"Welsh Springer Spaniel","rarity":3},
         {"answer":"Irish Water Spaniel","rarity":4},
         {"answer":"Curly-Coated Retriever","rarity":4},
         {"answer":"Wirehaired Pointing Griffon","rarity":4},
         {"answer":"Spinone Italiano","rarity":4},
         {"answer":"Bracco Italiano","rarity":4},
-        {"answer":"Pharaoh Hound","rarity":4},
+        {"answer":"Pharaoh Hound","rarity":3},
         {"answer":"Ibizan Hound","rarity":4},
         {"answer":"Sloughi","rarity":4},
         {"answer":"Plott Hound","aliases":["Plott"],"rarity":4},
@@ -259,8 +260,8 @@
         {"answer":"Polish Lowland Sheepdog","rarity":4},
         {"answer":"Swedish Vallhund","rarity":4},
         {"answer":"Norwegian Lundehund","rarity":4},
-        {"answer":"Neapolitan Mastiff","rarity":4},
-        {"answer":"Boerboel","rarity":4},
+        {"answer":"Neapolitan Mastiff","rarity":3},
+        {"answer":"Boerboel","rarity":3},
         {"answer":"Black Russian Terrier","rarity":4},
         {"answer":"Peruvian Inca Orchid","rarity":4},
         {"answer":"Chinook","rarity":4},
@@ -274,10 +275,21 @@
         {"answer":"Miniature American Shepherd","rarity":4},
         {"answer":"Icelandic Sheepdog","rarity":4},
         {"answer":"German Wirehaired Pointer","rarity":4},
-        {"answer":"Gordon Setter","rarity":4},
+        {"answer":"Gordon Setter","rarity":3},
         {"answer":"Irish Red and White Setter","rarity":4},
         {"answer":"Hovawart","rarity":4},
-        {"answer":"Czechoslovakian Wolfdog","aliases":["Czechoslovakian Vlcak"],"rarity":4}
+        {"answer":"Czechoslovakian Wolfdog","aliases":["Czechoslovakian Vlcak"],"rarity":4},
+        {"answer":"Nederlandse Kooikerhondje","aliases":["Kooikerhondje"],"rarity":4},
+        {"answer":"Russell Terrier","rarity":4},
+        {"answer":"Biewer Terrier","rarity":4},
+        {"answer":"Lancashire Heeler","rarity":4},
+        {"answer":"American Hairless Terrier","rarity":4},
+        {"answer":"Belgian Laekenois","rarity":4},
+        {"answer":"Grand Basset Griffon Vendéen","rarity":4},
+        {"answer":"Spanish Water Dog","rarity":4},
+        {"answer":"Barbet","rarity":4},
+        {"answer":"Dutch Shepherd","rarity":4},
+        {"answer":"German Pinscher","rarity":4}
       ]
     },
     {
@@ -286,7 +298,7 @@
       "answerBank": [
         {"answer":"The Bachelor","rarity":1},
         {"answer":"The Bachelorette","rarity":1},
-        {"answer":"Love Island","aliases":["Love Island USA","Love Island UK"],"rarity":1},
+        {"answer":"Love Island","aliases":["Love Island USA","Love Island UK","Love Island Australia"],"rarity":1},
         {"answer":"Love Is Blind","rarity":1},
         {"answer":"Bachelor in Paradise","rarity":1},
         {"answer":"90 Day Fiancé","aliases":["Ninety Day Fiance"],"rarity":1},
@@ -330,7 +342,9 @@
         {"answer":"Lovestruck High","rarity":4},
         {"answer":"The Proposal","rarity":4},
         {"answer":"The Courtship","rarity":4},
-        {"answer":"Love After Lockup","rarity":4}
+        {"answer":"Love After Lockup","rarity":4},
+        {"answer":"Who Wants to Marry a Multi-Millionaire?","rarity":4},
+        {"answer":"Average Joe","rarity":4}
       ]
     },
     {
@@ -339,7 +353,7 @@
       "answerBank": [
         {"answer":"Nike","rarity":1},
         {"answer":"Adidas","rarity":1},
-        {"answer":"Converse","rarity":1},
+        {"answer":"Converse","aliases":["Chucks","Chuck Taylors"],"rarity":1},
         {"answer":"Vans","rarity":1},
         {"answer":"Christian Louboutin","aliases":["Louboutin"],"rarity":1},
         {"answer":"Jimmy Choo","rarity":1},
@@ -354,7 +368,7 @@
         {"answer":"Puma","rarity":2},
         {"answer":"Skechers","rarity":2},
         {"answer":"Timberland","aliases":["Timbs"],"rarity":2},
-        {"answer":"Air Jordan","aliases":["Jordan","Jordans"],"rarity":2},
+        {"answer":"Air Jordan","aliases":["Jordan"],"rarity":2},
         {"answer":"Stuart Weitzman","rarity":2},
         {"answer":"Sam Edelman","rarity":2},
         {"answer":"Hoka","aliases":["Hoka One One"],"rarity":2},
@@ -411,14 +425,14 @@
         {"answer":"Johnston & Murphy","rarity":4},
         {"answer":"Allen Edmonds","rarity":4},
         {"answer":"Florsheim","rarity":4},
-        {"answer":"G.H. Bass","aliases":["Bass"],"rarity":4},
+        {"answer":"G.H. Bass","aliases":["Bass"],"rarity":3},
         {"answer":"Minnetonka","rarity":4},
         {"answer":"Rainbow Sandals","aliases":["Rainbow"],"rarity":4},
         {"answer":"Bearpaw","rarity":4},
-        {"answer":"Ariat","rarity":4},
+        {"answer":"Ariat","rarity":3},
         {"answer":"Lucchese","rarity":4},
         {"answer":"Tony Lama","rarity":4},
-        {"answer":"Red Wing","rarity":4},
+        {"answer":"Red Wing","rarity":3},
         {"answer":"Danner","rarity":4},
         {"answer":"Rockport","rarity":4},
         {"answer":"Easy Spirit","rarity":4},
@@ -436,7 +450,16 @@
         {"answer":"Bally","rarity":4},
         {"answer":"Jessica Simpson","rarity":4},
         {"answer":"Charles & Keith","rarity":4},
-        {"answer":"Melissa","rarity":4}
+        {"answer":"Melissa","rarity":4},
+        {"answer":"Heelys","rarity":3},
+        {"answer":"Hush Puppies","rarity":3},
+        {"answer":"Marc Fisher","rarity":4},
+        {"answer":"Franco Sarto","rarity":4},
+        {"answer":"Call It Spring","rarity":4},
+        {"answer":"Bata","rarity":4},
+        {"answer":"Stride Rite","rarity":4},
+        {"answer":"Olukai","rarity":4},
+        {"answer":"Reef","rarity":4}
       ]
     },
     {
@@ -494,7 +517,6 @@
         {"answer":"Tony Gardner","rarity":4},
         {"answer":"Devon White","rarity":4},
         {"answer":"Hannah Smoterich-Barr","aliases":["Hannah"],"rarity":4},
-        {"answer":"Jordan Garfield","rarity":4},
         {"answer":"Lonny Collins","aliases":["Lonny"],"rarity":4},
         {"answer":"Madge Madsen","aliases":["Madge"],"rarity":4},
         {"answer":"Hidetoshi Hasagawa","rarity":4},
@@ -503,7 +525,14 @@
         {"answer":"Michael Scarn","aliases":["Agent Michael Scarn"],"rarity":4},
         {"answer":"Goldenface","rarity":4},
         {"answer":"Date Mike","rarity":4},
-        {"answer":"Brian","aliases":["Brian the boom mic guy"],"rarity":4}
+        {"answer":"Brian","aliases":["Brian the boom mic guy"],"rarity":4},
+        {"answer":"Stacy","rarity":4},
+        {"answer":"Phillip","rarity":4},
+        {"answer":"Ravi","rarity":4},
+        {"answer":"Hunter","rarity":4},
+        {"answer":"Kenny Anderson","aliases":["Kenny"],"rarity":4},
+        {"answer":"AJ","rarity":4},
+        {"answer":"Billy Merchant","rarity":4}
       ]
     },
     {
@@ -576,7 +605,10 @@
         {"answer":"Path","rarity":4},
         {"answer":"ICQ","rarity":4},
         {"answer":"Line","rarity":4},
-        {"answer":"Hi5","rarity":4}
+        {"answer":"Hi5","rarity":4},
+        {"answer":"Yahoo Messenger","rarity":3},
+        {"answer":"Google Talk","aliases":["GChat"],"rarity":4},
+        {"answer":"Slack","rarity":4}
       ]
     },
     {
@@ -657,7 +689,10 @@
         {"answer":"The $64,000 Question","rarity":4},
         {"answer":"Beat the Clock","rarity":4},
         {"answer":"Truth or Consequences","rarity":4},
-        {"answer":"You Bet Your Life","rarity":4}
+        {"answer":"You Bet Your Life","rarity":4},
+        {"answer":"Holey Moley","rarity":3},
+        {"answer":"Spin the Wheel","rarity":4},
+        {"answer":"Wild & Crazy Kids","rarity":4}
       ]
     }
   ]

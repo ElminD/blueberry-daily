@@ -61,7 +61,7 @@
     },
     {
       "category": "animals",
-      "text": "A word for a baby animal",
+      "text": "A word for a baby or young animal",
       "answerBank": [
         {"answer":"Kitten","rarity":1},
         {"answer":"Puppy","rarity":1},
@@ -115,7 +115,12 @@
         {"answer":"Hogget","rarity":4},
         {"answer":"Larva","rarity":4},
         {"answer":"Neonate","rarity":4},
-        {"answer":"Weanling","rarity":4}
+        {"answer":"Weanling","rarity":4},
+        {"answer":"Heifer","rarity":3},
+        {"answer":"Gilt","rarity":4},
+        {"answer":"Froglet","rarity":4},
+        {"answer":"Weaner","rarity":4},
+        {"answer":"Infant","rarity":4}
       ]
     },
     {
@@ -157,7 +162,7 @@
         {"answer":"Denim","rarity":1},
         {"answer":"Wool","rarity":1},
         {"answer":"Linen","rarity":1},
-        {"answer":"Polyester","rarity":1},
+        {"answer":"Polyester","aliases":["Poly"],"rarity":1},
         {"answer":"Leather","rarity":1},
         {"answer":"Velvet","rarity":1},
         {"answer":"Satin","rarity":2},
@@ -169,7 +174,7 @@
         {"answer":"Suede","rarity":2},
         {"answer":"Flannel","rarity":2},
         {"answer":"Fleece","rarity":2},
-        {"answer":"Nylon","rarity":2},
+        {"answer":"Nylon","aliases":["Polyamide"],"rarity":2},
         {"answer":"Spandex","aliases":["Lycra","Elastane"],"rarity":2},
         {"answer":"Rayon","aliases":["Viscose"],"rarity":2},
         {"answer":"Jersey","rarity":2},
@@ -210,7 +215,7 @@
         {"answer":"Acrylic","rarity":3},
         {"answer":"Microfiber","rarity":3},
         {"answer":"Sateen","rarity":3},
-        {"answer":"Faux leather","aliases":["Pleather","Vegan leather"],"rarity":3},
+        {"answer":"Faux leather","aliases":["Pleather","Vegan leather","Leatherette"],"rarity":3},
         {"answer":"Gore-Tex","rarity":3},
         {"answer":"Burlap","aliases":["Hessian"],"rarity":3},
         {"answer":"Cheesecloth","rarity":3},
@@ -251,7 +256,20 @@
         {"answer":"Peau de soie","rarity":4},
         {"answer":"Grosgrain","rarity":4},
         {"answer":"Mikado","rarity":4},
-        {"answer":"Duchess satin","rarity":4}
+        {"answer":"Duchess satin","rarity":4},
+        {"answer":"Patent leather","rarity":3},
+        {"answer":"French terry","rarity":3},
+        {"answer":"Acetate","rarity":3},
+        {"answer":"Gauze","rarity":3},
+        {"answer":"Nubuck","rarity":4},
+        {"answer":"Waffle knit","rarity":4},
+        {"answer":"Rib knit","rarity":4},
+        {"answer":"Tricot","rarity":4},
+        {"answer":"Ramie","rarity":4},
+        {"answer":"Cupro","rarity":4},
+        {"answer":"Lurex","rarity":4},
+        {"answer":"Lawn","rarity":4},
+        {"answer":"Faille","rarity":4}
       ]
     },
     {
@@ -309,7 +327,7 @@
         {"answer":"Zafrina","rarity":3},
         {"answer":"Benjamin","rarity":3},
         {"answer":"Nahuel","rarity":3},
-        {"answer":"Carmen","rarity":4},
+        {"answer":"Carmen","rarity":3},
         {"answer":"Eleazar","rarity":4},
         {"answer":"Vladimir","rarity":4},
         {"answer":"Stefan","rarity":4},
@@ -339,12 +357,15 @@
         {"answer":"Gianna","rarity":4},
         {"answer":"J. Jenks","aliases":["Jenks"],"rarity":4},
         {"answer":"Rachel Black","rarity":4},
-        {"answer":"Claire Young","rarity":4}
+        {"answer":"Claire Young","rarity":4},
+        {"answer":"Ben Cheney","aliases":["Ben"],"rarity":4},
+        {"answer":"Maria","rarity":4},
+        {"answer":"Kim","rarity":4}
       ]
     },
     {
       "category": "internet",
-      "text": "A website or online game kids loved in the 2000s",
+      "text": "A website or online game kids loved in the 2000s or early 2010s",
       "answerBank": [
         {"answer":"Neopets","rarity":1},
         {"answer":"Club Penguin","rarity":1},
@@ -417,7 +438,14 @@
         {"answer":"Lego Universe","rarity":4},
         {"answer":"Free Realms","rarity":4},
         {"answer":"Pirate101","rarity":4},
-        {"answer":"Tetris Friends","rarity":4}
+        {"answer":"Tetris Friends","rarity":4},
+        {"answer":"Minecraft","rarity":2},
+        {"answer":"Nick Jr.","rarity":3},
+        {"answer":"Noggin","rarity":3},
+        {"answer":"Candystand","rarity":4},
+        {"answer":"Quizilla","rarity":4},
+        {"answer":"Piczo","rarity":4},
+        {"answer":"Zoog Disney","rarity":4}
       ]
     },
     {

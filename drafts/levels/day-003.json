@@ -118,8 +118,8 @@
         {"answer":"Suffolk Punch","aliases":["Suffolk"],"rarity":3},
         {"answer":"Rocky Mountain Horse","rarity":3},
         {"answer":"Knabstrupper","rarity":3},
-        {"answer":"Dales Pony","aliases":["Dales"],"rarity":4},
-        {"answer":"Cleveland Bay","rarity":4},
+        {"answer":"Dales Pony","aliases":["Dales"],"rarity":3},
+        {"answer":"Cleveland Bay","rarity":3},
         {"answer":"Kladruber","rarity":4},
         {"answer":"Ardennes","aliases":["Ardennais"],"rarity":4},
         {"answer":"Breton","rarity":4},
@@ -153,7 +153,9 @@
         {"answer":"Florida Cracker Horse","rarity":4},
         {"answer":"Marsh Tacky","rarity":4},
         {"answer":"American Cream Draft","rarity":4},
-        {"answer":"Racking Horse","rarity":4}
+        {"answer":"Racking Horse","rarity":4},
+        {"answer":"Spotted Saddle Horse","rarity":4},
+        {"answer":"Newfoundland Pony","rarity":4}
       ]
     },
     {
@@ -166,7 +168,6 @@
         {"answer":"Top Chef","rarity":1},
         {"answer":"Southern Charm","rarity":1},
         {"answer":"Summer House","rarity":1},
-        {"answer":"Watch What Happens Live","aliases":["WWHL"],"rarity":1},
         {"answer":"Below Deck Mediterranean","aliases":["Below Deck Med"],"rarity":2},
         {"answer":"Below Deck Sailing Yacht","rarity":2},
         {"answer":"Below Deck Down Under","rarity":2},
@@ -177,7 +178,6 @@
         {"answer":"Million Dollar Listing","aliases":["Million Dollar Listing Los Angeles","Million Dollar Listing New York","MDL"],"rarity":2},
         {"answer":"Project Runway","rarity":2},
         {"answer":"Queer Eye for the Straight Guy","aliases":["Queer Eye"],"rarity":2},
-        {"answer":"Real Housewives Ultimate Girls Trip","aliases":["Ultimate Girls Trip"],"rarity":2},
         {"answer":"Ladies of London","rarity":2},
         {"answer":"Southern Hospitality","rarity":2},
         {"answer":"The Millionaire Matchmaker","rarity":2},
@@ -210,7 +210,8 @@
         {"answer":"Blood, Sweat & Heels","rarity":4},
         {"answer":"Manzo'd with Children","rarity":4},
         {"answer":"The People's Couch","rarity":4},
-        {"answer":"Newlyweds: The First Year","rarity":4}
+        {"answer":"Newlyweds: The First Year","rarity":4},
+        {"answer":"Real Girlfriends in Paris","rarity":3}
       ]
     },
     {
@@ -221,7 +222,7 @@
         {"answer":"Kate Moss","rarity":1},
         {"answer":"Gisele Bündchen","aliases":["Gisele"],"rarity":1},
         {"answer":"Tyra Banks","aliases":["Tyra"],"rarity":1},
-        {"answer":"Heidi Klum","rarity":1},
+        {"answer":"Heidi Klum","aliases":["Heidi"],"rarity":1},
         {"answer":"Cindy Crawford","rarity":1},
         {"answer":"Gigi Hadid","aliases":["Gigi"],"rarity":1},
         {"answer":"Bella Hadid","aliases":["Bella"],"rarity":1},
@@ -313,7 +314,19 @@
         {"answer":"Peggy Moffitt","rarity":4},
         {"answer":"Dovima","rarity":4},
         {"answer":"Paulina Porizkova","rarity":4},
-        {"answer":"Carmen Dell'Orefice","rarity":4}
+        {"answer":"Carmen Dell'Orefice","rarity":4},
+        {"answer":"Rosie Huntington-Whiteley","rarity":3},
+        {"answer":"Bar Refaeli","rarity":3},
+        {"answer":"Stella Maxwell","rarity":3},
+        {"answer":"Chanel Iman","rarity":3},
+        {"answer":"Jessica Stam","rarity":4},
+        {"answer":"Lily Donaldson","rarity":4},
+        {"answer":"Gemma Ward","rarity":4},
+        {"answer":"Hilary Rhoda","rarity":4},
+        {"answer":"Toni Garrn","rarity":4},
+        {"answer":"Nadja Auermann","rarity":4},
+        {"answer":"Eva Herzigova","rarity":4},
+        {"answer":"Yasmeen Ghauri","rarity":4}
       ]
     },
     {
@@ -353,8 +366,8 @@
         {"answer":"Vernon Dursley","aliases":["Uncle Vernon"],"rarity":2},
         {"answer":"Petunia Dursley","aliases":["Aunt Petunia"],"rarity":2},
         {"answer":"Moaning Myrtle","aliases":["Myrtle"],"rarity":2},
-        {"answer":"Lily Potter","aliases":["Lily Evans"],"rarity":2},
-        {"answer":"James Potter","rarity":2},
+        {"answer":"Lily Potter","aliases":["Lily Evans","Lily"],"rarity":2},
+        {"answer":"James Potter","aliases":["James"],"rarity":2},
         {"answer":"Quirinus Quirrell","aliases":["Quirrell","Professor Quirrell"],"rarity":2},
         {"answer":"Sybill Trelawney","aliases":["Trelawney"],"rarity":2},
         {"answer":"Argus Filch","aliases":["Filch"],"rarity":2},
@@ -418,14 +431,14 @@
         {"answer":"Stan Shunpike","rarity":3},
         {"answer":"The Fat Lady","rarity":3},
         {"answer":"Gabrielle Delacour","rarity":4},
-        {"answer":"Ludo Bagman","rarity":4},
+        {"answer":"Ludo Bagman","rarity":3},
         {"answer":"Rufus Scrimgeour","aliases":["Scrimgeour"],"rarity":3},
         {"answer":"Katie Bell","rarity":3},
         {"answer":"Angelina Johnson","rarity":3},
         {"answer":"Alicia Spinnet","rarity":4},
-        {"answer":"Cormac McLaggen","rarity":4},
-        {"answer":"Ernie Macmillan","rarity":4},
-        {"answer":"Hannah Abbott","rarity":4},
+        {"answer":"Cormac McLaggen","rarity":3},
+        {"answer":"Ernie Macmillan","rarity":3},
+        {"answer":"Hannah Abbott","rarity":3},
         {"answer":"Justin Finch-Fletchley","rarity":4},
         {"answer":"Susan Bones","rarity":4},
         {"answer":"Zacharias Smith","rarity":4},
@@ -485,7 +498,18 @@
         {"answer":"Frank Longbottom","rarity":4},
         {"answer":"Alice Longbottom","rarity":4},
         {"answer":"Augusta Longbottom","rarity":4},
-        {"answer":"Kendra Dumbledore","rarity":4}
+        {"answer":"Kendra Dumbledore","rarity":4},
+        {"answer":"Aunt Marge","aliases":["Marge Dursley"],"rarity":3},
+        {"answer":"Newt Scamander","rarity":3},
+        {"answer":"Professor Binns","rarity":4},
+        {"answer":"Sir Cadogan","rarity":4},
+        {"answer":"Borgin","rarity":4},
+        {"answer":"Ripper","rarity":4},
+        {"answer":"Piers Polkiss","rarity":4},
+        {"answer":"Grubbly-Plank","rarity":4},
+        {"answer":"Gregorovitch","rarity":4},
+        {"answer":"Ignotus Peverell","rarity":4},
+        {"answer":"Hermes","rarity":4}
       ]
     },
     {
@@ -532,7 +556,7 @@
         {"answer":"Samantha Ravndahl","rarity":4},
         {"answer":"Casey Holmes","rarity":4},
         {"answer":"Ingrid Nilsen","rarity":4},
-        {"answer":"Grav3yardgirl","aliases":["Bunny Meyer"],"rarity":4},
+        {"answer":"Grav3yardgirl","aliases":["Bunny Meyer"],"rarity":3},
         {"answer":"Chloe Morello","rarity":4},
         {"answer":"Jamie Genevieve","rarity":4},
         {"answer":"Amanda Ensing","rarity":4},
@@ -545,7 +569,10 @@
         {"answer":"Promise Phan","rarity":4},
         {"answer":"Christen Dominique","rarity":4},
         {"answer":"Nyma Tang","rarity":4},
-        {"answer":"Gabriel Zamora","rarity":4}
+        {"answer":"Gabriel Zamora","rarity":4},
+        {"answer":"Patrick Ta","rarity":3},
+        {"answer":"Sir John","rarity":4},
+        {"answer":"Hung Vanngo","rarity":4}
       ]
     },
     {
