@@ -5,6 +5,7 @@ import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
 import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
+import { CoconutCorner } from './CoconutCorner';
 import { FallingFruit } from './FallingFruit';
 import { LemonVisit } from './LemonVisit';
 import { Wardrobe } from './Wardrobe';
@@ -119,6 +120,7 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
             {WORDS.earlierDays}
           </Button>
         )}
+        <CoconutCorner />
         <LemonVisit day={day} />
       </Screen>
     </>

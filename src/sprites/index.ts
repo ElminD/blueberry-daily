@@ -39,3 +39,16 @@ export {
   type LemonPoseName,
   type LemonReactionName,
 } from './lemon';
+export {
+  COCONUT_POSE_NAMES,
+  COCONUT_REACTION_NAMES,
+  COCONUT_TOY_NAMES,
+  allCoconutVariations,
+  coconutLabel,
+  coconutLayers,
+  composeCoconut,
+  type CoconutOptions,
+  type CoconutPoseName,
+  type CoconutReactionName,
+  type CoconutToyName,
+} from './coconut';

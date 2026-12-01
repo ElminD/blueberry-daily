@@ -1,4 +1,4 @@
-// What Blueberry and Lemon are wearing, remembered on this phone. The countdown screen and the
+// What Blueberry, Lemon and Coconut are wearing, remembered on this phone. The countdown screen and the
 // Rare Answers dive both read and change it, so an outfit picked in one shows up in the other.
 // It is only a nicety: if storage is unavailable they simply start out with no outfit.
 import { LEMON_OUTFIT_NAMES, OUTFIT_NAMES, REACTION_NAMES, type ReactionName } from '../sprites';
@@ -9,15 +9,20 @@ export const WARDROBE_STORAGE_KEY = 'blueberry-daily:wardrobe';
 /** 'none' first, then each outfit in order. */
 export const BLUEBERRY_LOOKS = ['none', ...OUTFIT_NAMES] as const;
 export const LEMON_LOOKS = ['none', ...LEMON_OUTFIT_NAMES] as const;
+/** Coconut's looks: her pink cowboy hat, her finger-trap toy (red and white, or orange), or both. */
+export const COCONUT_LOOKS = ['toy', 'hat', 'hat-toy', 'toy-orange', 'hat-toy-orange', 'none'] as const;
+export type CoconutLook = (typeof COCONUT_LOOKS)[number];
 
 export interface Worn {
   blueberry: string;
   lemon: string;
   /** Blueberry's face on the countdown. */
   face: ReactionName;
+  /** Coconut's look on the home screen. She starts out with her toy. */
+  coconut: CoconutLook;
 }
 
-export const START_WORN: Worn = { blueberry: 'none', lemon: 'none', face: 'awe' };
+export const START_WORN: Worn = { blueberry: 'none', lemon: 'none', face: 'awe', coconut: 'toy' };
 
 export function loadWorn(): Worn {
   try {
@@ -26,6 +31,7 @@ export function loadWorn(): Worn {
       blueberry: BLUEBERRY_LOOKS.includes(saved.blueberry as never) ? saved.blueberry! : START_WORN.blueberry,
       lemon: LEMON_LOOKS.includes(saved.lemon as never) ? saved.lemon! : START_WORN.lemon,
       face: REACTION_NAMES.includes(saved.face as never) ? saved.face! : START_WORN.face,
+      coconut: COCONUT_LOOKS.includes(saved.coconut as never) ? saved.coconut! : START_WORN.coconut,
     };
   } catch {
     return START_WORN;
