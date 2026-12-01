@@ -15,7 +15,17 @@ import {
 } from './bodies';
 import { HEAD } from './head';
 import { HOODIE, PAJAMAS, SWEATER, TIE } from './outfits';
-import { REACTIONS, REACTION_NAMES, type ReactionName } from './reactions';
+import {
+  EAR_TWITCH,
+  EAR_TWITCH_X,
+  TAIL_FLICK_X,
+  TAIL_FLICK_Y,
+  tailFlick,
+  zLayers,
+  type SpriteFrame,
+  type SpriteMotion,
+} from '../motion';
+import { CLOSED_EYES, EYES_SHUT, REACTIONS, REACTION_NAMES, isEyeLayer, type ReactionName } from './reactions';
 
 export { REACTION_NAMES, type ReactionName };
 
@@ -101,7 +111,11 @@ export function outfitsFor(pose: PoseName): readonly OutfitName[] {
 }
 
 /** The layers that make up one Blueberry sprite, bottom to top. Throws on a combination that is not drawn. */
-export function blueberryLayers({ pose = 'sit', reaction, outfit }: BlueberryOptions = {}): Layer[] {
+export function blueberryLayers(options: BlueberryOptions = {}): Layer[] {
+  return layersOf(options, false);
+}
+
+function layersOf({ pose = 'sit', reaction, outfit }: BlueberryOptions, eyesClosed: boolean): Layer[] {
   const def = POSES[pose];
   if (!def) throw new Error(`Unknown pose "${pose}"`);
   const layers: Layer[] = [...def.layers];
@@ -111,7 +125,8 @@ export function blueberryLayers({ pose = 'sit', reaction, outfit }: BlueberryOpt
     const reactionLayers = REACTIONS[face];
     if (!reactionLayers) throw new Error(`Unknown reaction "${face}"`);
     layers.push({ grid: HEAD, y: def.headY });
-    for (const layer of reactionLayers) {
+    const faceLayers = eyesClosed ? [...reactionLayers.filter((l) => !isEyeLayer(l)), ...CLOSED_EYES] : reactionLayers;
+    for (const layer of faceLayers) {
       layers.push({ grid: layer.grid, x: layer.x ?? 0, y: (layer.y ?? 0) + def.headY });
     }
   } else if (reaction !== undefined) {
@@ -130,6 +145,32 @@ export function blueberryLayers({ pose = 'sit', reaction, outfit }: BlueberryOpt
 /** Composes one Blueberry sprite. */
 export function composeBlueberry(options: BlueberryOptions = {}): ComposedSprite {
   return composeLayers(SPRITE_SIZE, SPRITE_SIZE, blueberryLayers(options));
+}
+
+/**
+ * His idle animations: a blink for open eyes, an ear twitch, a tail flick when sitting, and
+ * floating z's when asleep. Happy faces (awe, blissful) hop now and then.
+ */
+export function blueberryMotion(options: BlueberryOptions = {}): SpriteMotion {
+  const { pose = 'sit', reaction } = options;
+  const def = POSES[pose];
+  const frame = (name: SpriteFrame['name'], extra: readonly Layer[], eyesClosed = false): SpriteFrame => ({
+    name,
+    sprite: composeLayers(SPRITE_SIZE, SPRITE_SIZE, [...layersOf(options, eyesClosed), ...extra]),
+  });
+  if (def.headY === undefined) {
+    const { z1, z2 } = zLayers(pose as 'sleep-curled' | 'sleep-belly-up');
+    return { mood: 'asleep', frames: [frame('z1', [z1]), frame('z2', [z2])] };
+  }
+  const face = reaction ?? def.defaultReaction ?? 'calm';
+  const frames: SpriteFrame[] = [];
+  if (!EYES_SHUT.has(face)) frames.push(frame('blink', [], true));
+  // The pounce face flattens the ears, so there is no ear tip to flick.
+  if (face !== 'pounce') frames.push(frame('ear', [{ grid: EAR_TWITCH, x: EAR_TWITCH_X, y: def.headY }]));
+  if (pose === 'sit' || pose === 'beg') {
+    frames.push(frame('tail', [{ grid: tailFlick('D'), x: TAIL_FLICK_X, y: TAIL_FLICK_Y }]));
+  }
+  return { mood: face === 'awe' || face === 'blissful' ? 'happy' : 'awake', frames };
 }
 
 /** A readable description for screen readers, e.g. "Blueberry sitting, pounce, wearing a navy tie". */

@@ -2,7 +2,17 @@
 // Same 32x32 canvas and palette as Blueberry. Her head is drawn in the same frame as his, so
 // his calm eye layer fits her face.
 import { TIE } from '../blueberry/outfits';
-import { REACTIONS } from '../blueberry/reactions';
+import { CLOSED_EYES, REACTIONS, isEyeLayer } from '../blueberry/reactions';
+import {
+  EAR_TWITCH,
+  EAR_TWITCH_X,
+  TAIL_FLICK_X,
+  TAIL_FLICK_Y,
+  tailFlick,
+  zLayers,
+  type SpriteFrame,
+  type SpriteMotion,
+} from '../motion';
 import { composeLayers, type ComposedSprite, type Grid, type Layer } from '../compose';
 import {
   LEMON_CURLED_HEAD_X,
@@ -92,7 +102,11 @@ export function lemonReactionsFor(pose: LemonPoseName): readonly LemonReactionNa
 }
 
 /** The layers that make up one Lemon sprite, bottom to top. Throws on a combination that is not drawn. */
-export function lemonLayers({ pose = 'sit', reaction, outfit }: LemonOptions = {}): Layer[] {
+export function lemonLayers(options: LemonOptions = {}): Layer[] {
+  return layersOf(options, false);
+}
+
+function layersOf({ pose = 'sit', reaction, outfit }: LemonOptions, eyesClosed: boolean): Layer[] {
   const def = POSES[pose];
   if (!def) throw new Error(`Unknown Lemon pose "${pose}"`);
   const layers: Layer[] = [...def.layers];
@@ -100,7 +114,8 @@ export function lemonLayers({ pose = 'sit', reaction, outfit }: LemonOptions = {
     const face = reaction ?? 'calm';
     if (!LEMON_REACTION_NAMES.includes(face)) throw new Error(`Lemon has no "${face}" reaction`);
     layers.push({ grid: LEMON_HEAD, y: def.headY });
-    for (const layer of REACTIONS[face]) {
+    const faceLayers = eyesClosed ? [...REACTIONS[face].filter((l) => !isEyeLayer(l)), ...CLOSED_EYES] : REACTIONS[face];
+    for (const layer of faceLayers) {
       layers.push({
         grid: layer.grid,
         x: layer.x ?? 0,
@@ -120,6 +135,24 @@ export function lemonLayers({ pose = 'sit', reaction, outfit }: LemonOptions = {
 
 export function composeLemon(options: LemonOptions = {}): ComposedSprite {
   return composeLayers(LEMON_SPRITE_SIZE, LEMON_SPRITE_SIZE, lemonLayers(options));
+}
+
+/** Her idle animations: a blink, an ear twitch (unless her hat covers her ears), a tail flick, z's when asleep. */
+export function lemonMotion(options: LemonOptions = {}): SpriteMotion {
+  const { pose = 'sit', outfit } = options;
+  const def = POSES[pose];
+  const frame = (name: SpriteFrame['name'], extra: readonly Layer[], eyesClosed = false): SpriteFrame => ({
+    name,
+    sprite: composeLayers(LEMON_SPRITE_SIZE, LEMON_SPRITE_SIZE, [...layersOf(options, eyesClosed), ...extra]),
+  });
+  if (def.headY === undefined) {
+    const { z1, z2 } = zLayers('sleep-curled');
+    return { mood: 'asleep', frames: [frame('z1', [z1]), frame('z2', [z2])] };
+  }
+  const frames: SpriteFrame[] = [frame('blink', [], true)];
+  if (outfit !== 'cowboy-hat') frames.push(frame('ear', [{ grid: EAR_TWITCH, x: EAR_TWITCH_X, y: def.headY }]));
+  if (pose === 'sit') frames.push(frame('tail', [{ grid: tailFlick('d'), x: TAIL_FLICK_X, y: TAIL_FLICK_Y }]));
+  return { mood: 'awake', frames };
 }
 
 /** A readable description for screen readers, e.g. "Lemon sitting, calm, wearing a red bandana". */

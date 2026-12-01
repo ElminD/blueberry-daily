@@ -1,16 +1,13 @@
 // Blueberry and Lemon on the countdown screen. Tap either cat to change their outfit; the arrows
 // either side of Blueberry go through his faces. What they wore last is remembered on this phone;
 // that is only a nicety, so if storage is unavailable they simply start out with no outfit.
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import {
   LEMON_OUTFIT_NAMES,
+  LemonSprite,
   OUTFIT_NAMES,
-  PixelImage,
   REACTION_NAMES,
-  blueberryLabel,
-  composeBlueberry,
-  composeLemon,
-  lemonLabel,
+  Sprite,
   type LemonOutfitName,
   type OutfitName,
   type ReactionName,
@@ -91,10 +88,6 @@ export function Wardrobe() {
       return updated;
     });
 
-  const blueberry = { pose: 'sit', reaction: worn.face, outfit: outfitOf<OutfitName>(worn.blueberry) } as const;
-  const lemon = { pose: 'sit', outfit: outfitOf<LemonOutfitName>(worn.lemon) } as const;
-  const blueberrySprite = useMemo(() => composeBlueberry(blueberry), [worn.face, worn.blueberry]);
-  const lemonSprite = useMemo(() => composeLemon(lemon), [worn.lemon]);
 
   return (
     <div className="wardrobe">
@@ -115,7 +108,7 @@ export function Wardrobe() {
               aria-label="Change Blueberry's outfit"
               onClick={() => update((w) => ({ ...w, blueberry: next(BLUEBERRY_LOOKS, w.blueberry, 1) }))}
             >
-              <PixelImage sprite={blueberrySprite} scale={4} label={blueberryLabel(blueberry)} />
+              <Sprite name="sit" reaction={worn.face} outfit={outfitOf<OutfitName>(worn.blueberry)} scale={4} />
             </button>
             <Button
               variant="secondary"
@@ -139,7 +132,7 @@ export function Wardrobe() {
             aria-label="Change Lemon's outfit"
             onClick={() => update((w) => ({ ...w, lemon: next(LEMON_LOOKS, w.lemon, 1) }))}
           >
-            <PixelImage sprite={lemonSprite} scale={4} label={lemonLabel(lemon)} />
+            <LemonSprite name="sit" outfit={outfitOf<LemonOutfitName>(worn.lemon)} scale={4} />
           </button>
           <div aria-live="polite">
             <Text size="sm" center>
