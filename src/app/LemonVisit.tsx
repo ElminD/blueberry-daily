@@ -1,18 +1,13 @@
-// Lemon on the home screen, in the row with Coconut and Fig. Most days she is loafing there: tap
+// Lemon on the home screen, in the row with Coconut and Fig. Visiting, she is loafing there: tap
 // her and Blueberry comes tearing in and chases her off across the row, and she slinks back a few
-// seconds later. Every third day she and Blueberry are curled up asleep together instead, and a tap
-// gets a heart. Nothing here is saved or scored, and the words are for screen readers only.
+// seconds later. Cuddling, she and Blueberry are curled up asleep together instead, and a tap gets
+// a heart. CatScene picks which, by the day. The words are for screen readers only.
 import { useEffect, useState } from 'react';
 import { LemonSprite, Sprite, type LemonOutfitName } from '../sprites';
 import { loadWorn, outfitOf } from './wardrobeStore';
 import './LemonVisit.css';
 
 export type LemonMood = 'visiting' | 'cuddling';
-
-/** Every third day they cuddle; the other days she visits on her own. */
-export function lemonMoodFor(day: number): LemonMood {
-  return day % 3 === 0 ? 'cuddling' : 'visiting';
-}
 
 /** How long the chase runs before the strip is empty; matches LemonVisit.css. */
 export const CHASE_MS = 1600;
@@ -21,8 +16,7 @@ export const AWAY_MS = 4000;
 
 type Phase = 'here' | 'chased' | 'gone';
 
-export function LemonVisit({ day }: { day: number }) {
-  const mood = lemonMoodFor(day);
+export function LemonVisit({ mood }: { mood: LemonMood }) {
   const [phase, setPhase] = useState<Phase>('here');
   const [hearts, setHearts] = useState(0);
   // She loafs in whatever she wore on the countdown, when that outfit can be worn sitting; loafs go without.

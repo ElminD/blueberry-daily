@@ -5,10 +5,8 @@ import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
 import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
-import { CoconutCorner } from './CoconutCorner';
+import { CatScene } from './CatScene';
 import { FallingFruit } from './FallingFruit';
-import { FigCorner } from './FigCorner';
-import { LemonVisit } from './LemonVisit';
 import { Wardrobe } from './Wardrobe';
 import { SpriteSlot, homeKindFor } from './SpriteSlot';
 import './daily.css';
@@ -121,12 +119,8 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
             {WORDS.earlierDays}
           </Button>
         )}
-        {/* The side characters, hanging out together under the games. */}
-        <div className="daily-cats">
-          <LemonVisit day={day} />
-          <CoconutCorner />
-          <FigCorner />
-        </div>
+        {/* The cats, under the games: a different scene each day. */}
+        <CatScene day={day} />
       </Screen>
     </>
   );
