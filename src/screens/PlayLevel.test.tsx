@@ -236,7 +236,7 @@ test('Blueberry is happy on a match and sad when time runs out', () => {
 test('the bag is the whole play screen: hidden from screen readers, and gone once the Level is finished', () => {
   const { onFinished } = renderPlay();
   const scene = screen.getByTestId('dive-scene');
-  expect(scene.getAttribute('aria-hidden')).toBe('true');
+  expect(scene.querySelector('.dive-scene__crackers')?.getAttribute('aria-hidden')).toBe('true');
   expect(scene.getAttribute('data-depth')).toBe('0');
   expect(document.querySelector('.play-screen--dive')).toBeTruthy();
   for (let i = 0; i < 7; i++) {
@@ -245,4 +245,27 @@ test('the bag is the whole play screen: hidden from screen readers, and gone onc
   }
   expect(onFinished).toHaveBeenCalled();
   expect(screen.queryByTestId('dive-scene')).toBeNull();
+});
+
+test('the cats in the bag wear their countdown outfits, and a tap changes them and is remembered', () => {
+  localStorage.setItem('blueberry-daily:wardrobe', JSON.stringify({ blueberry: 'tie', lemon: 'none', face: 'awe' }));
+  renderPlay();
+  const blueberry = screen.getByRole('button', { name: "Change Blueberry's outfit" });
+  const lemon = screen.getByRole('button', { name: "Change Lemon's outfit" });
+  expect(blueberry.getAttribute('data-outfit')).toBe('tie');
+  expect(lemon.getAttribute('data-outfit')).toBe('none');
+
+  fireEvent.click(blueberry);
+  fireEvent.click(lemon);
+  expect(blueberry.getAttribute('data-outfit')).toBe('pajamas');
+  expect(lemon.getAttribute('data-outfit')).toBe('tie');
+  expect(JSON.parse(localStorage.getItem('blueberry-daily:wardrobe')!)).toEqual({ blueberry: 'pajamas', lemon: 'tie', face: 'awe' });
+  localStorage.clear();
+});
+
+test('tapping a cat does not take focus from the answer field', () => {
+  renderPlay();
+  const down = new MouseEvent('mousedown', { bubbles: true, cancelable: true });
+  screen.getByRole('button', { name: "Change Blueberry's outfit" }).dispatchEvent(down);
+  expect(down.defaultPrevented).toBe(true);
 });
