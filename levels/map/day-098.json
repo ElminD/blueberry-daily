@@ -1,0 +1,40 @@
+{
+  "day": 98,
+  "places": [
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "san-salvador-sv",
+      "name": "San Salvador",
+      "country": "El Salvador",
+      "lat": 13.7119,
+      "lon": -89.205
+    },
+    {
+      "city": "kyiv-ua",
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.4353,
+      "lon": 30.5147
+    },
+    {
+      "city": "muscat-om",
+      "name": "Muscat",
+      "country": "Oman",
+      "lat": 23.6133,
+      "lon": 58.5933
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

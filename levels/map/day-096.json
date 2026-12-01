@@ -1,0 +1,40 @@
+{
+  "day": 96,
+  "places": [
+    {
+      "city": "dublin-ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "lat": 53.335,
+      "lon": -6.2509
+    },
+    {
+      "city": "yaounde-cm",
+      "name": "Yaoundé",
+      "country": "Cameroon",
+      "lat": 3.8686,
+      "lon": 11.5147
+    },
+    {
+      "city": "vancouver-ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "lat": 49.2754,
+      "lon": -123.1236
+    },
+    {
+      "city": "damascus-sy",
+      "name": "Damascus",
+      "country": "Syria",
+      "lat": 33.502,
+      "lon": 36.2981
+    },
+    {
+      "city": "harbin-cn",
+      "name": "Harbin",
+      "country": "China",
+      "lat": 45.7519,
+      "lon": 126.648
+    }
+  ]
+}

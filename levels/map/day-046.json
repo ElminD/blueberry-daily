@@ -1,0 +1,40 @@
+{
+  "day": 46,
+  "places": [
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "new-york-us",
+      "name": "New York",
+      "country": "United States",
+      "lat": 40.7519,
+      "lon": -73.982
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "quito-ec",
+      "name": "Quito",
+      "country": "Ecuador",
+      "lat": -0.213,
+      "lon": -78.502
+    },
+    {
+      "city": "kigali-rw",
+      "name": "Kigali",
+      "country": "Rwanda",
+      "lat": -1.9516,
+      "lon": 30.0586
+    }
+  ]
+}

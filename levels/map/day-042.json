@@ -1,0 +1,40 @@
+{
+  "day": 42,
+  "places": [
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "san-jose-cr",
+      "name": "San José",
+      "country": "Costa Rica",
+      "lat": 9.937,
+      "lon": -84.086
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "goiania-br",
+      "name": "Goiânia",
+      "country": "Brazil",
+      "lat": -16.7181,
+      "lon": -49.302
+    },
+    {
+      "city": "troms-no",
+      "name": "Tromsø",
+      "country": "Norway",
+      "lat": 69.6351,
+      "lon": 18.992
+    }
+  ]
+}

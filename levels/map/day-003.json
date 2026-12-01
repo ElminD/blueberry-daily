@@ -1,0 +1,40 @@
+{
+  "day": 3,
+  "places": [
+    {
+      "city": "hong-kong-hk",
+      "name": "Hong Kong",
+      "country": "China",
+      "lat": 22.3069,
+      "lon": 114.1831
+    },
+    {
+      "city": "sao-paulo-br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.5567,
+      "lon": -46.627
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "monterrey-mx",
+      "name": "Monterrey",
+      "country": "Mexico",
+      "lat": 25.6719,
+      "lon": -100.3319
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    }
+  ]
+}

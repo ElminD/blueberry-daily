@@ -1,0 +1,40 @@
+{
+  "day": 16,
+  "places": [
+    {
+      "city": "johannesburg-za",
+      "name": "Johannesburg",
+      "country": "South Africa",
+      "lat": -26.1681,
+      "lon": 28.0281
+    },
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "sydney-au",
+      "name": "Sydney",
+      "country": "Australia",
+      "lat": -33.9181,
+      "lon": 151.1832
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "new-orleans-us",
+      "name": "New Orleans",
+      "country": "United States",
+      "lat": 29.9969,
+      "lon": -90.0419
+    }
+  ]
+}

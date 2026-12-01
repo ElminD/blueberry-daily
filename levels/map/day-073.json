@@ -1,0 +1,40 @@
+{
+  "day": 73,
+  "places": [
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "shanghai-cn",
+      "name": "Shanghai",
+      "country": "China",
+      "lat": 31.2184,
+      "lon": 121.4346
+    },
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "lahore-pk",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "lat": 31.5619,
+      "lon": 74.3481
+    },
+    {
+      "city": "edinburgh-gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "lat": 55.9483,
+      "lon": -3.2191
+    }
+  ]
+}

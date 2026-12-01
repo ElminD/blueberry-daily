@@ -1,0 +1,40 @@
+{
+  "day": 67,
+  "places": [
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "shenzhen-cn",
+      "name": "Shenzhen",
+      "country": "China",
+      "lat": 22.5543,
+      "lon": 114.1202
+    },
+    {
+      "city": "dushanbe-tj",
+      "name": "Dushanbe",
+      "country": "Tajikistan",
+      "lat": 38.56,
+      "lon": 68.7739
+    },
+    {
+      "city": "hobart-au",
+      "name": "Hobart",
+      "country": "Australia",
+      "lat": -42.85,
+      "lon": 147.295
+    }
+  ]
+}

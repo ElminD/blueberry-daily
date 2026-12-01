@@ -7,7 +7,7 @@ const LEVEL_FILE_NAME = /^day-(\d{3})\.json$/;
 /** Files allowed in the folder besides Level files. */
 const ALLOWED_OTHER_FILES = ['.gitkeep'];
 /** Subfolders other Games keep their own Levels in, checked by their own tests (src/sudoku/validate.ts). */
-const OTHER_GAME_FOLDERS = ['sudoku'];
+const OTHER_GAME_FOLDERS = ['sudoku', 'map'];
 
 export function levelFileName(day: number): string {
   return `day-${String(day).padStart(3, '0')}.json`;

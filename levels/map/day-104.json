@@ -1,0 +1,40 @@
+{
+  "day": 104,
+  "places": [
+    {
+      "city": "singapore-sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "lat": 1.295,
+      "lon": 103.8539
+    },
+    {
+      "city": "guatemala-city-gt",
+      "name": "Guatemala City",
+      "country": "Guatemala",
+      "lat": 14.6231,
+      "lon": -90.5289
+    },
+    {
+      "city": "abuja-ng",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "lat": 9.0853,
+      "lon": 7.5314
+    },
+    {
+      "city": "chattogram-bd",
+      "name": "Chattogram",
+      "country": "Bangladesh",
+      "lat": 22.3319,
+      "lon": 91.798
+    },
+    {
+      "city": "goiania-br",
+      "name": "Goiânia",
+      "country": "Brazil",
+      "lat": -16.7181,
+      "lon": -49.302
+    }
+  ]
+}

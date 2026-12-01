@@ -1,0 +1,40 @@
+{
+  "day": 36,
+  "places": [
+    {
+      "city": "auckland-nz",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "lat": -36.8481,
+      "lon": 174.763
+    },
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "seville-es",
+      "name": "Seville",
+      "country": "Spain",
+      "lat": 37.405,
+      "lon": -5.98
+    },
+    {
+      "city": "karachi-pk",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "lat": 24.8719,
+      "lon": 66.9881
+    },
+    {
+      "city": "changchun-cn",
+      "name": "Changchun",
+      "country": "China",
+      "lat": 43.867,
+      "lon": 125.338
+    }
+  ]
+}

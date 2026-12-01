@@ -1,0 +1,40 @@
+{
+  "day": 94,
+  "places": [
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "philadelphia-us",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 40.0019,
+      "lon": -75.1719
+    },
+    {
+      "city": "krakow-pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "lat": 50.0619,
+      "lon": 19.9581
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    }
+  ]
+}

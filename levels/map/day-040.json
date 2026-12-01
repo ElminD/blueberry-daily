@@ -1,0 +1,40 @@
+{
+  "day": 40,
+  "places": [
+    {
+      "city": "rio-de-janeiro-br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lat": -22.9231,
+      "lon": -43.227
+    },
+    {
+      "city": "salt-lake-city-us",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "lat": 40.777,
+      "lon": -111.932
+    },
+    {
+      "city": "marrakesh-ma",
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6319,
+      "lon": -8.0019
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    },
+    {
+      "city": "chisinau-md",
+      "name": "Chișinău",
+      "country": "Moldova",
+      "lat": 47.005,
+      "lon": 28.8577
+    }
+  ]
+}

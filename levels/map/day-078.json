@@ -1,0 +1,40 @@
+{
+  "day": 78,
+  "places": [
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "vienna-at",
+      "name": "Vienna",
+      "country": "Austria",
+      "lat": 48.202,
+      "lon": 16.3647
+    },
+    {
+      "city": "guangzhou-cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "lat": 23.1469,
+      "lon": 113.3231
+    },
+    {
+      "city": "quebec-city-ca",
+      "name": "Quebec City",
+      "country": "Canada",
+      "lat": 46.84,
+      "lon": -71.2456
+    },
+    {
+      "city": "cotonou-bj",
+      "name": "Cotonou",
+      "country": "Benin",
+      "lat": 6.402,
+      "lon": 2.518
+    }
+  ]
+}

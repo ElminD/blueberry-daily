@@ -1,0 +1,40 @@
+{
+  "day": 34,
+  "places": [
+    {
+      "city": "miami-us",
+      "name": "Miami",
+      "country": "United States",
+      "lat": 25.7896,
+      "lon": -80.2261
+    },
+    {
+      "city": "wuhan-cn",
+      "name": "Wuhan",
+      "country": "China",
+      "lat": 30.582,
+      "lon": 114.2681
+    },
+    {
+      "city": "manaus-br",
+      "name": "Manaus",
+      "country": "Brazil",
+      "lat": -3.0981,
+      "lon": -60.002
+    },
+    {
+      "city": "fez-ma",
+      "name": "Fez",
+      "country": "Morocco",
+      "lat": 34.0565,
+      "lon": -5.0023
+    },
+    {
+      "city": "hobart-au",
+      "name": "Hobart",
+      "country": "Australia",
+      "lat": -42.85,
+      "lon": 147.295
+    }
+  ]
+}

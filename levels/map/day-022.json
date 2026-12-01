@@ -1,0 +1,40 @@
+{
+  "day": 22,
+  "places": [
+    {
+      "city": "bogota-co",
+      "name": "Bogota",
+      "country": "Colombia",
+      "lat": 4.5984,
+      "lon": -74.0853
+    },
+    {
+      "city": "athens-gr",
+      "name": "Athens",
+      "country": "Greece",
+      "lat": 37.9853,
+      "lon": 23.7314
+    },
+    {
+      "city": "minneapolis-us",
+      "name": "Minneapolis",
+      "country": "United States",
+      "lat": 44.9819,
+      "lon": -93.2537
+    },
+    {
+      "city": "baghdad-iq",
+      "name": "Baghdad",
+      "country": "Iraq",
+      "lat": 33.3406,
+      "lon": 44.3919
+    },
+    {
+      "city": "durban-za",
+      "name": "Durban",
+      "country": "South Africa",
+      "lat": -29.8631,
+      "lon": 30.9781
+    }
+  ]
+}

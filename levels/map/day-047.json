@@ -1,0 +1,40 @@
+{
+  "day": 47,
+  "places": [
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "amman-jo",
+      "name": "Amman",
+      "country": "Jordan",
+      "lat": 31.952,
+      "lon": 35.9314
+    },
+    {
+      "city": "panama-city-pa",
+      "name": "Panama City",
+      "country": "Panama",
+      "lat": 8.97,
+      "lon": -79.535
+    },
+    {
+      "city": "ho-chi-minh-city-vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "lat": 10.782,
+      "lon": 106.6931
+    },
+    {
+      "city": "lilongwe-mw",
+      "name": "Lilongwe",
+      "country": "Malawi",
+      "lat": -13.9833,
+      "lon": 33.7833
+    }
+  ]
+}

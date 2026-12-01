@@ -1,0 +1,145 @@
+/* Layout for "Where's Blueberry?". Colors come from the kit tokens (src/ui/theme.css). */
+
+/* The play screen fills exactly one screen: question, map, footer. Nothing scrolls. */
+.map-play {
+  height: 100dvh;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-3));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-3));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-3));
+  overflow: hidden;
+  /* Outside the map, a double tap must not zoom the page. */
+  touch-action: manipulation;
+}
+
+.map-play__header {
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--px);
+  color: var(--bb-surface-text);
+}
+
+.map-play__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.map-play__running {
+  font-weight: 700;
+  color: var(--bb-surface-text-muted);
+}
+
+.map-play__question {
+  font-size: var(--text-lg);
+  line-height: 1.2;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.map-play__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.map-play__hint {
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--bb-page-text-muted);
+}
+
+.map-play__reveal {
+  --frame-fill: var(--bb-pink-light);
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--px);
+  color: var(--bb-surface-text);
+}
+
+.map-play__distance {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-size: var(--text-md);
+  font-weight: 700;
+}
+
+.map-play__points {
+  font-size: var(--text-lg);
+  color: var(--bb-rose);
+}
+
+.map-play__note {
+  font-size: var(--text-sm);
+  color: var(--bb-surface-text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* Results */
+.map-results .bb-screen__column {
+  gap: var(--space-4);
+}
+
+.map-results__total {
+  font-size: var(--text-lg);
+}
+
+.map-results__score {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+.map-results .sprite-slot {
+  margin-block: var(--space-2);
+}
+
+.map-results__places {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.map-results__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.map-results__card {
+  padding: var(--space-3) var(--space-4);
+  gap: var(--space-1);
+}
+
+.map-results__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.map-results__name {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.map-results__points {
+  font-weight: 700;
+  color: var(--bb-rose);
+}

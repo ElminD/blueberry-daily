@@ -1,0 +1,40 @@
+{
+  "day": 41,
+  "places": [
+    {
+      "city": "warsaw-pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "lat": 52.2519,
+      "lon": 20.9981
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "kathmandu-np",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "lat": 27.7186,
+      "lon": 85.3147
+    },
+    {
+      "city": "nanjing-cn",
+      "name": "Nanjing",
+      "country": "China",
+      "lat": 32.052,
+      "lon": 118.778
+    },
+    {
+      "city": "tegucigalpa-hn",
+      "name": "Tegucigalpa",
+      "country": "Honduras",
+      "lat": 14.104,
+      "lon": -87.2195
+    }
+  ]
+}

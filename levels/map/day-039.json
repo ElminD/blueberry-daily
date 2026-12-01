@@ -1,0 +1,40 @@
+{
+  "day": 39,
+  "places": [
+    {
+      "city": "mumbai-in",
+      "name": "Mumbai",
+      "country": "India",
+      "lat": 19.0189,
+      "lon": 72.855
+    },
+    {
+      "city": "moscow-ru",
+      "name": "Moscow",
+      "country": "Russia",
+      "lat": 55.7541,
+      "lon": 37.6136
+    },
+    {
+      "city": "brisbane-au",
+      "name": "Brisbane",
+      "country": "Australia",
+      "lat": -27.4531,
+      "lon": 153.0331
+    },
+    {
+      "city": "harare-zw",
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lat": -17.8158,
+      "lon": 31.0428
+    },
+    {
+      "city": "fukuoka-jp",
+      "name": "Fukuoka",
+      "country": "Japan",
+      "lat": 33.597,
+      "lon": 130.4081
+    }
+  ]
+}

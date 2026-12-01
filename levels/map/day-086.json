@@ -1,0 +1,40 @@
+{
+  "day": 86,
+  "places": [
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "cairo-eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "lat": 30.0519,
+      "lon": 31.248
+    },
+    {
+      "city": "stockholm-se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "lat": 59.3527,
+      "lon": 18.0954
+    },
+    {
+      "city": "cleveland-us",
+      "name": "Cleveland",
+      "country": "United States",
+      "lat": 41.4719,
+      "lon": -81.6969
+    },
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    }
+  ]
+}

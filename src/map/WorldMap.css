@@ -1,0 +1,110 @@
+.world-map {
+  --map-ocean: #a9cff3;
+  /* Beyond the map's top and bottom edges (85 N, 60 S) is more of the same sea. */
+  --map-margin: var(--map-ocean);
+  --map-land: #eef0cf;
+  --map-coast: #7f9a6e;
+  --map-border: #b7c39a;
+  position: relative;
+  min-height: 0;
+  flex: 1 1 auto;
+  display: flex;
+  border: var(--px) solid var(--bb-navy);
+  background: var(--map-margin);
+}
+
+.world-map__surface {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  /* The map handles every touch itself: no page scroll, no browser zoom, no text selection. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: crosshair;
+}
+
+.world-map__svg {
+  position: absolute;
+  inset: 0;
+  max-width: none;
+}
+
+.world-map__ocean {
+  fill: var(--map-ocean);
+}
+
+.world-map__land {
+  fill: var(--map-land);
+  stroke: var(--map-coast);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+}
+
+.world-map__borders {
+  fill: none;
+  stroke: var(--map-border);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+}
+
+.world-map__line {
+  stroke: var(--bb-navy);
+  stroke-width: 2px;
+  stroke-dasharray: 6 5;
+  stroke-linecap: round;
+}
+
+.map-paw-outline {
+  fill: var(--bb-navy);
+}
+
+.map-paw-fill {
+  fill: var(--bb-pink);
+}
+
+.map-berry-outline {
+  fill: var(--bb-navy);
+}
+
+.map-berry-fill {
+  fill: var(--bb-blue);
+}
+
+.map-berry-ring {
+  fill: rgb(255 255 255 / 0.45);
+  stroke: var(--bb-navy);
+  stroke-width: 2px;
+  stroke-dasharray: 4 4;
+}
+
+.world-map__zoom {
+  position: absolute;
+  right: var(--space-2);
+  bottom: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.world-map__zoom-button {
+  width: var(--bb-touch);
+  height: var(--bb-touch);
+  padding: 0;
+  border: var(--px) solid var(--bb-navy);
+  background: var(--bb-cream);
+  color: var(--bb-navy);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 var(--px) 0 0 var(--bb-navy);
+}
+
+.world-map__zoom-button:active {
+  transform: translateY(var(--px));
+  box-shadow: none;
+}

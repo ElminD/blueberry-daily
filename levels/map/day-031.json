@@ -1,0 +1,40 @@
+{
+  "day": 31,
+  "places": [
+    {
+      "city": "new-delhi-in",
+      "name": "New Delhi",
+      "country": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    },
+    {
+      "city": "mexico-city-mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lat": 19.4444,
+      "lon": -99.1329
+    },
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "florence-it",
+      "name": "Florence",
+      "country": "Italy",
+      "lat": 43.78,
+      "lon": 11.25
+    },
+    {
+      "city": "tianjin-cn",
+      "name": "Tianjin",
+      "country": "China",
+      "lat": 39.132,
+      "lon": 117.1981
+    }
+  ]
+}

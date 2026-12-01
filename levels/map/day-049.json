@@ -1,0 +1,40 @@
+{
+  "day": 49,
+  "places": [
+    {
+      "city": "reykjavik-is",
+      "name": "Reykjavík",
+      "country": "Iceland",
+      "lat": 64.15,
+      "lon": -21.95
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    },
+    {
+      "city": "philadelphia-us",
+      "name": "Philadelphia",
+      "country": "United States",
+      "lat": 40.0019,
+      "lon": -75.1719
+    },
+    {
+      "city": "sucre-bo",
+      "name": "Sucre",
+      "country": "Bolivia",
+      "lat": -19.041,
+      "lon": -65.2595
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

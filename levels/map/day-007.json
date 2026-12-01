@@ -1,0 +1,40 @@
+{
+  "day": 7,
+  "places": [
+    {
+      "city": "tbilisi-ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "lat": 41.727,
+      "lon": 44.7888
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "belgrade-rs",
+      "name": "Belgrade",
+      "country": "Serbia",
+      "lat": 44.8206,
+      "lon": 20.466
+    },
+    {
+      "city": "zibo-cn",
+      "name": "Zibo",
+      "country": "China",
+      "lat": 36.8019,
+      "lon": 118.048
+    },
+    {
+      "city": "juba-ss",
+      "name": "Juba",
+      "country": "South Sudan",
+      "lat": 4.83,
+      "lon": 31.58
+    }
+  ]
+}

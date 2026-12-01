@@ -1,0 +1,40 @@
+{
+  "day": 84,
+  "places": [
+    {
+      "city": "ottawa-ca",
+      "name": "Ottawa",
+      "country": "Canada",
+      "lat": 45.4186,
+      "lon": -75.702
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "montevideo-uy",
+      "name": "Montevideo",
+      "country": "Uruguay",
+      "lat": -34.8561,
+      "lon": -56.173
+    },
+    {
+      "city": "lhasa-cn",
+      "name": "Lhasa",
+      "country": "China",
+      "lat": 29.645,
+      "lon": 91.1
+    },
+    {
+      "city": "asmara-er",
+      "name": "Asmara",
+      "country": "Eritrea",
+      "lat": 15.3333,
+      "lon": 38.9333
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 50,
+  "places": [
+    {
+      "city": "budapest-hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "lat": 47.502,
+      "lon": 19.0814
+    },
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "calgary-ca",
+      "name": "Calgary",
+      "country": "Canada",
+      "lat": 51.0849,
+      "lon": -114.0819
+    },
+    {
+      "city": "maputo-mz",
+      "name": "Maputo",
+      "country": "Mozambique",
+      "lat": -25.9533,
+      "lon": 32.5872
+    },
+    {
+      "city": "bandung-id",
+      "name": "Bandung",
+      "country": "Indonesia",
+      "lat": -6.9481,
+      "lon": 107.5681
+    }
+  ]
+}

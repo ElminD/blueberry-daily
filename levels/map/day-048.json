@@ -1,0 +1,40 @@
+{
+  "day": 48,
+  "places": [
+    {
+      "city": "zurich-ch",
+      "name": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3819,
+      "lon": 8.5481
+    },
+    {
+      "city": "denver-us",
+      "name": "Denver",
+      "country": "United States",
+      "lat": 39.7411,
+      "lon": -104.986
+    },
+    {
+      "city": "accra-gh",
+      "name": "Accra",
+      "country": "Ghana",
+      "lat": 5.552,
+      "lon": -0.2187
+    },
+    {
+      "city": "nur-sultan-kz",
+      "name": "Nur-Sultan",
+      "country": "Kazakhstan",
+      "lat": 51.1811,
+      "lon": 71.4278
+    },
+    {
+      "city": "bandar-seri-begawan-bn",
+      "name": "Bandar Seri Begawan",
+      "country": "Brunei",
+      "lat": 4.8833,
+      "lon": 114.9333
+    }
+  ]
+}

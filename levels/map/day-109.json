@@ -1,0 +1,40 @@
+{
+  "day": 109,
+  "places": [
+    {
+      "city": "beijing-cn",
+      "name": "Beijing",
+      "country": "China",
+      "lat": 39.9308,
+      "lon": 116.3863
+    },
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "santo-domingo-do",
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lat": 18.472,
+      "lon": -69.902
+    },
+    {
+      "city": "tel-aviv-il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0819,
+      "lon": 34.7681
+    },
+    {
+      "city": "georgetown-gy",
+      "name": "Georgetown",
+      "country": "Guyana",
+      "lat": 6.802,
+      "lon": -58.167
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "day": 12,
+  "places": [
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "cancun-mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "lat": 21.17,
+      "lon": -86.83
+    },
+    {
+      "city": "antananarivo-mg",
+      "name": "Antananarivo",
+      "country": "Madagascar",
+      "lat": -18.9147,
+      "lon": 47.5147
+    },
+    {
+      "city": "guangzhou-cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "lat": 23.1469,
+      "lon": 113.3231
+    },
+    {
+      "city": "cardiff-gb",
+      "name": "Cardiff",
+      "country": "United Kingdom",
+      "lat": 51.5,
+      "lon": -3.225
+    }
+  ]
+}

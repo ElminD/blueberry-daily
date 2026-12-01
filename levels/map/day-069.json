@@ -1,0 +1,40 @@
+{
+  "day": 69,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "orlando-us",
+      "name": "Orlando",
+      "country": "United States",
+      "lat": 28.5119,
+      "lon": -81.382
+    },
+    {
+      "city": "karachi-pk",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "lat": 24.8719,
+      "lon": 66.9881
+    },
+    {
+      "city": "libreville-ga",
+      "name": "Libreville",
+      "country": "Gabon",
+      "lat": 0.3854,
+      "lon": 9.458
+    },
+    {
+      "city": "punta-arenas-cl",
+      "name": "Punta Arenas",
+      "country": "Chile",
+      "lat": -53.165,
+      "lon": -70.94
+    }
+  ]
+}

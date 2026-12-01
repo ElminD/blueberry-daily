@@ -1,0 +1,40 @@
+{
+  "day": 75,
+  "places": [
+    {
+      "city": "manila-ph",
+      "name": "Manila",
+      "country": "Philippines",
+      "lat": 14.6061,
+      "lon": 120.9803
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "chennai-in",
+      "name": "Chennai",
+      "country": "India",
+      "lat": 13.0919,
+      "lon": 80.2781
+    },
+    {
+      "city": "salt-lake-city-us",
+      "name": "Salt Lake City",
+      "country": "United States",
+      "lat": 40.777,
+      "lon": -111.932
+    },
+    {
+      "city": "georgetown-gy",
+      "name": "Georgetown",
+      "country": "Guyana",
+      "lat": 6.802,
+      "lon": -58.167
+    }
+  ]
+}

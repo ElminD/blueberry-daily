@@ -1,0 +1,40 @@
+{
+  "day": 56,
+  "places": [
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    },
+    {
+      "city": "lome-tg",
+      "name": "Lomé",
+      "country": "Togo",
+      "lat": 6.1339,
+      "lon": 1.2208
+    },
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    },
+    {
+      "city": "skopje-mk",
+      "name": "Skopje",
+      "country": "North Macedonia",
+      "lat": 42,
+      "lon": 21.4335
+    },
+    {
+      "city": "juneau-us",
+      "name": "Juneau",
+      "country": "United States",
+      "lat": 58.3141,
+      "lon": -134.42
+    }
+  ]
+}

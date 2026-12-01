@@ -1,0 +1,40 @@
+{
+  "day": 100,
+  "places": [
+    {
+      "city": "taipei-tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0358,
+      "lon": 121.5683
+    },
+    {
+      "city": "paris-fr",
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8686,
+      "lon": 2.3314
+    },
+    {
+      "city": "cape-town-za",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "lat": -33.9181,
+      "lon": 18.433
+    },
+    {
+      "city": "pittsburgh-us",
+      "name": "Pittsburgh",
+      "country": "United States",
+      "lat": 40.4319,
+      "lon": -80.0019
+    },
+    {
+      "city": "kuwait-city-kw",
+      "name": "Kuwait City",
+      "country": "Kuwait",
+      "lat": 29.3717,
+      "lon": 47.9764
+    }
+  ]
+}

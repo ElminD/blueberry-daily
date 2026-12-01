@@ -1,0 +1,40 @@
+{
+  "day": 14,
+  "places": [
+    {
+      "city": "havana-cu",
+      "name": "Havana",
+      "country": "Cuba",
+      "lat": 23.1339,
+      "lon": -82.3661
+    },
+    {
+      "city": "kabul-af",
+      "name": "Kabul",
+      "country": "Afghanistan",
+      "lat": 34.5186,
+      "lon": 69.1813
+    },
+    {
+      "city": "lima-pe",
+      "name": "Lima",
+      "country": "Peru",
+      "lat": -12.0461,
+      "lon": -77.052
+    },
+    {
+      "city": "st-petersburg-ru",
+      "name": "St. Petersburg",
+      "country": "Russia",
+      "lat": 59.941,
+      "lon": 30.3141
+    },
+    {
+      "city": "libreville-ga",
+      "name": "Libreville",
+      "country": "Gabon",
+      "lat": 0.3854,
+      "lon": 9.458
+    }
+  ]
+}

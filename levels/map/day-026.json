@@ -1,0 +1,40 @@
+{
+  "day": 26,
+  "places": [
+    {
+      "city": "frankfurt-de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "lat": 50.1,
+      "lon": 8.675
+    },
+    {
+      "city": "dhaka-bd",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lat": 23.725,
+      "lon": 90.4066
+    },
+    {
+      "city": "baltimore-us",
+      "name": "Baltimore",
+      "country": "United States",
+      "lat": 39.3019,
+      "lon": -76.6219
+    },
+    {
+      "city": "brazzaville-cg",
+      "name": "Brazzaville",
+      "country": "Republic of the Congo",
+      "lat": -4.2572,
+      "lon": 15.2827
+    },
+    {
+      "city": "zhengzhou-cn",
+      "name": "Zhengzhou",
+      "country": "China",
+      "lat": 34.7569,
+      "lon": 113.6631
+    }
+  ]
+}

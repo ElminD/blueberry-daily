@@ -1,0 +1,40 @@
+{
+  "day": 57,
+  "places": [
+    {
+      "city": "athens-gr",
+      "name": "Athens",
+      "country": "Greece",
+      "lat": 37.9853,
+      "lon": 23.7314
+    },
+    {
+      "city": "washington-d-c-us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "lat": 38.9015,
+      "lon": -77.0114
+    },
+    {
+      "city": "phnom-penh-kh",
+      "name": "Phnom Penh",
+      "country": "Cambodia",
+      "lat": 11.552,
+      "lon": 104.9147
+    },
+    {
+      "city": "dar-es-salaam-tz",
+      "name": "Dar es Salaam",
+      "country": "Tanzania",
+      "lat": -6.7981,
+      "lon": 39.2664
+    },
+    {
+      "city": "male-mv",
+      "name": "Malé",
+      "country": "Maldives",
+      "lat": 4.1667,
+      "lon": 73.4999
+    }
+  ]
+}

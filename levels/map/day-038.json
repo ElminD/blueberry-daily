@@ -1,0 +1,40 @@
+{
+  "day": 38,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "casablanca-ma",
+      "name": "Casablanca",
+      "country": "Morocco",
+      "lat": 33.6019,
+      "lon": -7.6183
+    },
+    {
+      "city": "bengaluru-in",
+      "name": "Bengaluru",
+      "country": "India",
+      "lat": 12.9719,
+      "lon": 77.5581
+    },
+    {
+      "city": "las-vegas-us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "lat": 36.2119,
+      "lon": -115.222
+    },
+    {
+      "city": "urumqi-cn",
+      "name": "Urumqi",
+      "country": "China",
+      "lat": 43.807,
+      "lon": 87.5731
+    }
+  ]
+}

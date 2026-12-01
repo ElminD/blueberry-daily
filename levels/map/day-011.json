@@ -1,0 +1,40 @@
+{
+  "day": 11,
+  "places": [
+    {
+      "city": "madrid-es",
+      "name": "Madrid",
+      "country": "Spain",
+      "lat": 40.402,
+      "lon": -3.6853
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "wellington-nz",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "lat": -41.3,
+      "lon": 174.7833
+    },
+    {
+      "city": "mogadishu-so",
+      "name": "Mogadishu",
+      "country": "Somalia",
+      "lat": 2.0686,
+      "lon": 45.3647
+    },
+    {
+      "city": "kingston-jm",
+      "name": "Kingston",
+      "country": "Jamaica",
+      "lat": 17.9771,
+      "lon": -76.7674
+    }
+  ]
+}

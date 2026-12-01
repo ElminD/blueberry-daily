@@ -1,0 +1,40 @@
+{
+  "day": 80,
+  "places": [
+    {
+      "city": "buenos-aires-ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "lat": -34.6006,
+      "lon": -58.3995
+    },
+    {
+      "city": "bucharest-ro",
+      "name": "Bucharest",
+      "country": "Romania",
+      "lat": 44.4353,
+      "lon": 26.098
+    },
+    {
+      "city": "st-louis-us",
+      "name": "St. Louis",
+      "country": "United States",
+      "lat": 38.637,
+      "lon": -90.2419
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "chengdu-cn",
+      "name": "Chengdu",
+      "country": "China",
+      "lat": 30.6719,
+      "lon": 104.0681
+    }
+  ]
+}

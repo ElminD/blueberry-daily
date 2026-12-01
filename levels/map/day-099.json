@@ -1,0 +1,40 @@
+{
+  "day": 99,
+  "places": [
+    {
+      "city": "amsterdam-nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3519,
+      "lon": 4.9147
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "nashville-us",
+      "name": "Nashville",
+      "country": "United States",
+      "lat": 36.1719,
+      "lon": -86.7819
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "islamabad-pk",
+      "name": "Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7019,
+      "lon": 73.1647
+    }
+  ]
+}

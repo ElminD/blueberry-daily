@@ -1,0 +1,40 @@
+{
+  "day": 52,
+  "places": [
+    {
+      "city": "san-francisco-us",
+      "name": "San Francisco",
+      "country": "United States",
+      "lat": 37.7692,
+      "lon": -122.4172
+    },
+    {
+      "city": "tokyo-jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.687,
+      "lon": 139.7495
+    },
+    {
+      "city": "tripoli-ly",
+      "name": "Tripoli",
+      "country": "Libya",
+      "lat": 32.8925,
+      "lon": 13.18
+    },
+    {
+      "city": "tashkent-uz",
+      "name": "Tashkent",
+      "country": "Uzbekistan",
+      "lat": 41.3136,
+      "lon": 69.293
+    },
+    {
+      "city": "krakow-pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "lat": 50.0619,
+      "lon": 19.9581
+    }
+  ]
+}

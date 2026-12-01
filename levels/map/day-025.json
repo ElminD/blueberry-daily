@@ -1,0 +1,40 @@
+{
+  "day": 25,
+  "places": [
+    {
+      "city": "oslo-no",
+      "name": "Oslo",
+      "country": "Norway",
+      "lat": 59.9186,
+      "lon": 10.748
+    },
+    {
+      "city": "boston-us",
+      "name": "Boston",
+      "country": "United States",
+      "lat": 42.3319,
+      "lon": -71.072
+    },
+    {
+      "city": "busan-kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "lat": 35.097,
+      "lon": 129.0081
+    },
+    {
+      "city": "chennai-in",
+      "name": "Chennai",
+      "country": "India",
+      "lat": 13.0919,
+      "lon": 80.2781
+    },
+    {
+      "city": "freetown-sl",
+      "name": "Freetown",
+      "country": "Sierra Leone",
+      "lat": 8.472,
+      "lon": -13.2362
+    }
+  ]
+}

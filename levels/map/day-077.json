@@ -1,0 +1,40 @@
+{
+  "day": 77,
+  "places": [
+    {
+      "city": "delhi-in",
+      "name": "Delhi",
+      "country": "India",
+      "lat": 28.6719,
+      "lon": 77.2281
+    },
+    {
+      "city": "monrovia-lr",
+      "name": "Monrovia",
+      "country": "Liberia",
+      "lat": 6.3146,
+      "lon": -10.7997
+    },
+    {
+      "city": "manchester-gb",
+      "name": "Manchester",
+      "country": "United Kingdom",
+      "lat": 53.5024,
+      "lon": -2.2499
+    },
+    {
+      "city": "nassau-bs",
+      "name": "Nassau",
+      "country": "Bahamas",
+      "lat": 25.0834,
+      "lon": -77.35
+    },
+    {
+      "city": "guiyang-cn",
+      "name": "Guiyang",
+      "country": "China",
+      "lat": 26.582,
+      "lon": 106.7181
+    }
+  ]
+}

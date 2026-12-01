@@ -1,0 +1,40 @@
+{
+  "day": 19,
+  "places": [
+    {
+      "city": "santiago-cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "lat": -33.4481,
+      "lon": -70.669
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "san-diego-us",
+      "name": "San Diego",
+      "country": "United States",
+      "lat": 32.822,
+      "lon": -117.1819
+    },
+    {
+      "city": "minsk-by",
+      "name": "Minsk",
+      "country": "Belarus",
+      "lat": 53.9019,
+      "lon": 27.5647
+    },
+    {
+      "city": "nanning-cn",
+      "name": "Nanning",
+      "country": "China",
+      "lat": 22.8219,
+      "lon": 108.3181
+    }
+  ]
+}

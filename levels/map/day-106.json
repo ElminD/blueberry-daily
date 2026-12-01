@@ -1,0 +1,40 @@
+{
+  "day": 106,
+  "places": [
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "dubai-ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2319,
+      "lon": 55.278
+    },
+    {
+      "city": "hanoi-vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.0353,
+      "lon": 105.8481
+    },
+    {
+      "city": "lusaka-zm",
+      "name": "Lusaka",
+      "country": "Zambia",
+      "lat": -15.4147,
+      "lon": 28.2814
+    },
+    {
+      "city": "luxembourg-lu",
+      "name": "Luxembourg",
+      "country": "Luxembourg",
+      "lat": 49.6117,
+      "lon": 6.13
+    }
+  ]
+}

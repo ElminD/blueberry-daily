@@ -1,0 +1,40 @@
+{
+  "day": 63,
+  "places": [
+    {
+      "city": "addis-ababa-et",
+      "name": "Addis Ababa",
+      "country": "Ethiopia",
+      "lat": 9.0353,
+      "lon": 38.6981
+    },
+    {
+      "city": "honolulu-us",
+      "name": "Honolulu",
+      "country": "United States",
+      "lat": 21.3088,
+      "lon": -157.8599
+    },
+    {
+      "city": "pyongyang-kp",
+      "name": "Pyongyang",
+      "country": "North Korea",
+      "lat": 39.0214,
+      "lon": 125.7527
+    },
+    {
+      "city": "pristina-99",
+      "name": "Pristina",
+      "country": "Kosovo",
+      "lat": 42.6667,
+      "lon": 21.166
+    },
+    {
+      "city": "cairns-au",
+      "name": "Cairns",
+      "country": "Australia",
+      "lat": -16.8878,
+      "lon": 145.7633
+    }
+  ]
+}

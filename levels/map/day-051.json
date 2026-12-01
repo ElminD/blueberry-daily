@@ -1,0 +1,40 @@
+{
+  "day": 51,
+  "places": [
+    {
+      "city": "melbourne-au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8181,
+      "lon": 144.9731
+    },
+    {
+      "city": "munich-de",
+      "name": "Munich",
+      "country": "Germany",
+      "lat": 48.1319,
+      "lon": 11.573
+    },
+    {
+      "city": "toronto-ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "lat": 43.7019,
+      "lon": -79.422
+    },
+    {
+      "city": "agra-in",
+      "name": "Agra",
+      "country": "India",
+      "lat": 27.1724,
+      "lon": 78.0131
+    },
+    {
+      "city": "abidjan-ci",
+      "name": "Abidjan",
+      "country": "Ivory Coast",
+      "lat": 5.3219,
+      "lon": -4.042
+    }
+  ]
+}

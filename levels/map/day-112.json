@@ -1,0 +1,40 @@
+{
+  "day": 112,
+  "places": [
+    {
+      "city": "tianjin-cn",
+      "name": "Tianjin",
+      "country": "China",
+      "lat": 39.132,
+      "lon": 117.1981
+    },
+    {
+      "city": "asuncion-py",
+      "name": "Asunción",
+      "country": "Paraguay",
+      "lat": -25.2945,
+      "lon": -57.6435
+    },
+    {
+      "city": "bamako-ml",
+      "name": "Bamako",
+      "country": "Mali",
+      "lat": 12.652,
+      "lon": -8.002
+    },
+    {
+      "city": "naples-it",
+      "name": "Naples",
+      "country": "Italy",
+      "lat": 40.842,
+      "lon": 14.2431
+    },
+    {
+      "city": "amaravati-in",
+      "name": "Amaravati",
+      "country": "India",
+      "lat": 16.5337,
+      "lon": 80.5243
+    }
+  ]
+}

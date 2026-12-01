@@ -1,0 +1,40 @@
+{
+  "day": 59,
+  "places": [
+    {
+      "city": "kuala-lumpur-my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "lat": 3.1686,
+      "lon": 101.698
+    },
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "hyderabad-in",
+      "name": "Hyderabad",
+      "country": "India",
+      "lat": 17.4019,
+      "lon": 78.478
+    },
+    {
+      "city": "anchorage-us",
+      "name": "Anchorage",
+      "country": "United States",
+      "lat": 61.22,
+      "lon": -149.9002
+    },
+    {
+      "city": "la-paz-bo",
+      "name": "La Paz",
+      "country": "Bolivia",
+      "lat": -16.496,
+      "lon": -68.1519
+    }
+  ]
+}

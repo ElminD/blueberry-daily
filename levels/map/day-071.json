@@ -1,0 +1,40 @@
+{
+  "day": 71,
+  "places": [
+    {
+      "city": "copenhagen-dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "lat": 55.6805,
+      "lon": 12.5615
+    },
+    {
+      "city": "nairobi-ke",
+      "name": "Nairobi",
+      "country": "Kenya",
+      "lat": -1.2814,
+      "lon": 36.8147
+    },
+    {
+      "city": "cusco-pe",
+      "name": "Cusco",
+      "country": "Peru",
+      "lat": -13.525,
+      "lon": -71.9722
+    },
+    {
+      "city": "guatemala-city-gt",
+      "name": "Guatemala City",
+      "country": "Guatemala",
+      "lat": 14.6231,
+      "lon": -90.5289
+    },
+    {
+      "city": "jaipur-in",
+      "name": "Jaipur",
+      "country": "India",
+      "lat": 26.9231,
+      "lon": 75.808
+    }
+  ]
+}

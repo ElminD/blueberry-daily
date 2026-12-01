@@ -1,0 +1,40 @@
+{
+  "day": 29,
+  "places": [
+    {
+      "city": "rome-it",
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.8979,
+      "lon": 12.4813
+    },
+    {
+      "city": "caracas-ve",
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lat": 10.5029,
+      "lon": -66.919
+    },
+    {
+      "city": "conakry-gn",
+      "name": "Conakry",
+      "country": "Guinea",
+      "lat": 9.5335,
+      "lon": -13.6822
+    },
+    {
+      "city": "port-au-prince-ht",
+      "name": "Port-au-Prince",
+      "country": "Haiti",
+      "lat": 18.543,
+      "lon": -72.338
+    },
+    {
+      "city": "chattogram-bd",
+      "name": "Chattogram",
+      "country": "Bangladesh",
+      "lat": 22.3319,
+      "lon": 91.798
+    }
+  ]
+}
