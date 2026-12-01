@@ -18,7 +18,9 @@
     "sudoku:generate": "node scripts/sudoku/generate.mjs",
     "map:build": "node scripts/map/build-map.mjs",
     "map:cities": "node scripts/map/build-cities.mjs",
-    "map:generate": "vite-node scripts/map/generate-levels.ts"
+    "map:generate": "vite-node scripts/map/generate-levels.ts",
+    "check:show": "node scripts/show/check.mjs",
+    "icons": "node scripts/icons/generate.mjs"
   },
   "engines": {
     "node": ">=22"

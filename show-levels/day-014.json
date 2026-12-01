@@ -1,0 +1,144 @@
+{
+  "day": 14,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Sitcom Central",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Office, Dunder Mifflin's Scranton branch sells...",
+          "choices": [
+            "Paper",
+            "Printers",
+            "Office chairs",
+            "Staplers"
+          ],
+          "answer": "Paper",
+          "note": "The branch is in Scranton, Pennsylvania."
+        },
+        {
+          "value": 200,
+          "text": "In Schitt's Creek, who plays Moira Rose?",
+          "choices": [
+            "Catherine O'Hara",
+            "Jane Lynch",
+            "Jennifer Coolidge",
+            "Annie Murphy"
+          ],
+          "answer": "Catherine O'Hara",
+          "note": "Annie Murphy plays her daughter, Alexis."
+        },
+        {
+          "value": 300,
+          "text": "Beyoncé's 2008 album introduced which alter ego?",
+          "choices": [
+            "Sasha Fierce",
+            "Roman Zolanski",
+            "Slim Shady",
+            "Chris Gaines"
+          ],
+          "answer": "Sasha Fierce",
+          "note": "Roman is Nicki Minaj's, Slim Shady is Eminem's, Chris Gaines is Garth Brooks's."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Big Money Minds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which was NOT a lifeline on the original Who Wants to Be a Millionaire?",
+          "choices": [
+            "Spin the Wheel",
+            "Phone a Friend",
+            "50:50",
+            "Ask the Audience"
+          ],
+          "answer": "Spin the Wheel",
+          "note": "My lifeline: phone a human, ask for snacks."
+        },
+        {
+          "value": 200,
+          "text": "On Deal or No Deal, who calls in with offers to buy the contestant's case?",
+          "choices": [
+            "The Banker",
+            "The Dealer",
+            "The Broker",
+            "The Judge"
+          ],
+          "answer": "The Banker",
+          "note": "I'd trade any case for a cookie cake."
+        },
+        {
+          "value": 300,
+          "text": "Ken Jennings's 2004 Jeopardy! winning streak lasted how many games?",
+          "choices": [
+            "74",
+            "50",
+            "32",
+            "100"
+          ],
+          "answer": "74",
+          "note": "74 games in a row, back in 2004."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Last Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Is Blind, couples get to know each other without seeing each other in rooms called...",
+          "choices": [
+            "Pods",
+            "Booths",
+            "Bubbles",
+            "Cabins"
+          ],
+          "answer": "Pods",
+          "note": "Love sight unseen. I fell for Cheez-Its by smell alone."
+        },
+        {
+          "value": 200,
+          "text": "On The Secret Lives of Mormon Wives, the friend group calls itself...",
+          "choices": [
+            "MomTok",
+            "WifeTok",
+            "MormonTok",
+            "MomSquad"
+          ],
+          "answer": "MomTok",
+          "note": "They found fame on TikTok before the Hulu show."
+        },
+        {
+          "value": 300,
+          "text": "On The Hills, Lauren Conrad had an internship at which magazine?",
+          "choices": [
+            "Teen Vogue",
+            "Seventeen",
+            "Cosmopolitan",
+            "Elle"
+          ],
+          "answer": "Teen Vogue",
+          "note": "Lisa Love was her boss at Teen Vogue."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Viral Veggie",
+    "text": "In 2022, a young boy went viral in an interview about how much he loves which food?",
+    "choices": [
+      "Corn",
+      "Broccoli",
+      "Pizza",
+      "Mac and cheese"
+    ],
+    "answer": "Corn",
+    "note": "His name is Tariq, and the clip was turned into a hit song. I prefer Cheez-Its."
+  }
+}

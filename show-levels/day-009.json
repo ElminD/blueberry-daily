@@ -1,0 +1,144 @@
+{
+  "day": 9,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Built for Speed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which of these is the fastest land animal?",
+          "choices": [
+            "Cheetah",
+            "Lion",
+            "Greyhound",
+            "Pronghorn"
+          ],
+          "answer": "Cheetah",
+          "note": "Second fastest: me, when the fridge opens."
+        },
+        {
+          "value": 200,
+          "text": "Horses are measured in 'hands.' How many inches is one hand?",
+          "choices": [
+            "4",
+            "2",
+            "6",
+            "12"
+          ],
+          "answer": "4",
+          "note": "A horse under 14.2 hands is usually called a pony."
+        },
+        {
+          "value": 300,
+          "text": "The V-shaped, rubbery pad on the underside of a horse's hoof is called the...",
+          "choices": [
+            "Frog",
+            "Fetlock",
+            "Pastern",
+            "Coronet"
+          ],
+          "answer": "Frog",
+          "note": "It helps absorb shock and pump blood. Nothing to do with frogs."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Network Notes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Keeping Up with the Kardashians aired on which network?",
+          "choices": [
+            "E!",
+            "Bravo",
+            "MTV",
+            "TLC"
+          ],
+          "answer": "E!",
+          "note": "It ran for 20 seasons, from 2007 to 2021."
+        },
+        {
+          "value": 200,
+          "text": "Selling Sunset follows real estate agents at which brokerage?",
+          "choices": [
+            "The Oppenheim Group",
+            "Compass",
+            "Douglas Elliman",
+            "Sotheby's"
+          ],
+          "answer": "The Oppenheim Group",
+          "note": "Houses with infinity pools. I prefer infinity snacks."
+        },
+        {
+          "value": 300,
+          "text": "The Real Housewives of Potomac is set in which state?",
+          "choices": [
+            "Maryland",
+            "Virginia",
+            "Delaware",
+            "Pennsylvania"
+          ],
+          "answer": "Maryland",
+          "note": "Potomac is a suburb of Washington, D.C., on the Maryland side."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Influencer Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "TikToker Keith Lee is best known for reviewing...",
+          "choices": [
+            "Restaurants",
+            "Sneakers",
+            "Video games",
+            "Makeup"
+          ],
+          "answer": "Restaurants",
+          "note": "A food critic. My dream job, minus the paying part."
+        },
+        {
+          "value": 200,
+          "text": "Alix Earle went viral on TikTok while she was a student at which school?",
+          "choices": [
+            "University of Miami",
+            "University of Alabama",
+            "NYU",
+            "UCLA"
+          ],
+          "answer": "University of Miami",
+          "note": "Her get-ready-with-me videos made her famous."
+        },
+        {
+          "value": 300,
+          "text": "Beauty YouTuber NikkieTutorials is from which country?",
+          "choices": [
+            "The Netherlands",
+            "Belgium",
+            "Germany",
+            "Denmark"
+          ],
+          "answer": "The Netherlands",
+          "note": "Her name is Nikkie de Jager."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Pet Project",
+    "text": "Bob Barker ended every Price Is Right episode by reminding viewers to...",
+    "choices": [
+      "Have their pets spayed or neutered",
+      "Adopt a shelter pet",
+      "Brush their pet's teeth",
+      "Microchip their pets"
+    ],
+    "answer": "Have their pets spayed or neutered",
+    "note": "Help control the pet population! Vets everywhere approve."
+  }
+}

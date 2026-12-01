@@ -1,0 +1,144 @@
+{
+  "day": 1,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "The Tabby Files",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Blueberry is a tabby. Tabbies wear a classic forehead marking shaped like which letter?",
+          "choices": [
+            "M",
+            "V",
+            "W",
+            "X"
+          ],
+          "answer": "M",
+          "note": "Every tabby has one. Mine stands for Magnificent."
+        },
+        {
+          "value": 200,
+          "text": "Blueberry still steals the cookie cake, but cats can't taste which flavor?",
+          "choices": [
+            "Sweet",
+            "Salty",
+            "Sour",
+            "Bitter"
+          ],
+          "answer": "Sweet",
+          "note": "Cats lack a working sweet taste receptor. I steal it for the thrill."
+        },
+        {
+          "value": 300,
+          "text": "Lemon is a tortoiseshell. The gene behind her orange patches sits on which chromosome?",
+          "choices": [
+            "The X chromosome",
+            "The Y chromosome",
+            "Chromosome 1",
+            "Chromosome 7"
+          ],
+          "answer": "The X chromosome",
+          "note": "Torties need two X's to wear both colors, so they're nearly always female."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Creature Feature",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A group of lions is called a...",
+          "choices": [
+            "Pride",
+            "Pack",
+            "Herd",
+            "Flock"
+          ],
+          "answer": "Pride",
+          "note": "A group of cats is fancier, but more on that another day."
+        },
+        {
+          "value": 200,
+          "text": "How many hearts does an octopus have?",
+          "choices": [
+            "Three",
+            "One",
+            "Two",
+            "Eight"
+          ],
+          "answer": "Three",
+          "note": "Two pump blood through the gills, and one pumps it to the rest of the body."
+        },
+        {
+          "value": 300,
+          "text": "Which of these is NOT a cat blood type?",
+          "choices": [
+            "O",
+            "A",
+            "B",
+            "AB"
+          ],
+          "answer": "O",
+          "note": "Cats are type A, B or the rare AB. Always type before a transfusion!"
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Birthday Sparkle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Christian Louboutin's famous high heels have soles of which color?",
+          "choices": [
+            "Red",
+            "Gold",
+            "Black",
+            "Pink"
+          ],
+          "answer": "Red",
+          "note": "A red sole for a red-carpet birthday."
+        },
+        {
+          "value": 200,
+          "text": "Which of these is a traditional birthstone for December?",
+          "choices": [
+            "Turquoise",
+            "Garnet",
+            "Emerald",
+            "Ruby"
+          ],
+          "answer": "Turquoise",
+          "note": "Happy birthday month! Tanzanite and zircon count for December too."
+        },
+        {
+          "value": 300,
+          "text": "The Hermès Birkin bag is named after which actress and singer?",
+          "choices": [
+            "Jane Birkin",
+            "Grace Kelly",
+            "Audrey Hepburn",
+            "Brigitte Bardot"
+          ],
+          "answer": "Jane Birkin",
+          "note": "Grace Kelly got her own Hermès bag: the Kelly."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "A Birthday Dress",
+    "text": "At the 2022 Met Gala, Kim Kardashian wore the dress Marilyn Monroe wore to sing 'Happy Birthday' to which president?",
+    "choices": [
+      "John F. Kennedy",
+      "Dwight D. Eisenhower",
+      "Lyndon B. Johnson",
+      "Richard Nixon"
+    ],
+    "answer": "John F. Kennedy",
+    "note": "A birthday dress for a birthday episode. I wore my best tie."
+  }
+}

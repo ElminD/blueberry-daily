@@ -1,0 +1,144 @@
+{
+  "day": 7,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Reality Check",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jersey Shore, 'GTL' stands for gym, tan and...",
+          "choices": [
+            "Laundry",
+            "Lunch",
+            "Lipstick",
+            "Lounge"
+          ],
+          "answer": "Laundry",
+          "note": "Gym, tan, laundry. My version: nap, snack, steal."
+        },
+        {
+          "value": 200,
+          "text": "On Big Brother, the houseguest who nominates others for eviction holds which title?",
+          "choices": [
+            "Head of Household",
+            "Power of Veto",
+            "House Captain",
+            "Top Dog"
+          ],
+          "answer": "Head of Household",
+          "note": "The Power of Veto can save a nominee from the block."
+        },
+        {
+          "value": 300,
+          "text": "On Dance Moms, Abby Lee Miller ranked her dancers each week using a...",
+          "choices": [
+            "Pyramid",
+            "Leaderboard",
+            "Ladder",
+            "Podium"
+          ],
+          "answer": "Pyramid",
+          "note": "Her studio was the Abby Lee Dance Company."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Viral Vault",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Before its 2023 rebrand to X, the app was called...",
+          "choices": [
+            "Twitter",
+            "Tumblr",
+            "Threads",
+            "Vine"
+          ],
+          "answer": "Twitter",
+          "note": "I still call it Twitter. Birds are my favorite topic."
+        },
+        {
+          "value": 200,
+          "text": "The 2014 Ice Bucket Challenge raised money for research into...",
+          "choices": [
+            "ALS",
+            "Breast cancer",
+            "Diabetes",
+            "Alzheimer's disease"
+          ],
+          "answer": "ALS",
+          "note": "Ice water on my head? I would leave the room."
+        },
+        {
+          "value": 300,
+          "text": "TikTok merged with which lip-syncing app in 2018?",
+          "choices": [
+            "Musical.ly",
+            "Dubsmash",
+            "Vine",
+            "Triller"
+          ],
+          "answer": "Musical.ly",
+          "note": "Musical.ly users became TikTok users overnight."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Brain Teasers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What shape is a standard US stop sign?",
+          "choices": [
+            "Octagon",
+            "Hexagon",
+            "Pentagon",
+            "Circle"
+          ],
+          "answer": "Octagon",
+          "note": "Eight sides. I respect a stop sign. I do not respect a closed door."
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of Australia?",
+          "choices": [
+            "Canberra",
+            "Sydney",
+            "Melbourne",
+            "Perth"
+          ],
+          "answer": "Canberra",
+          "note": "Canberra was planned as a compromise between Sydney and Melbourne."
+        },
+        {
+          "value": 300,
+          "text": "What is the Roman numeral for 500?",
+          "choices": [
+            "D",
+            "C",
+            "L",
+            "M"
+          ],
+          "answer": "D",
+          "note": "C is 100, L is 50 and M is 1,000."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Nine Lives",
+    "text": "The reflex that helps a falling cat twist to land on its feet is called the...",
+    "choices": [
+      "Righting reflex",
+      "Startle reflex",
+      "Gag reflex",
+      "Knee-jerk reflex"
+    ],
+    "answer": "Righting reflex",
+    "note": "A flexible spine and a floating collarbone help. Counter landings are my specialty."
+  }
+}
