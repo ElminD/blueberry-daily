@@ -86,7 +86,7 @@ body {
   min-height: 100dvh;
   background-color: var(--bb-page-bg);
   /*
-   * A sparse scatter of tiny pixel blueberries and lemons at low contrast, built from the
+   * A sparse scatter of tiny pixel blueberries, lemons, figs and coconuts at low contrast, built from the
    * fruit sprites (src/sprites/fruit/pattern.ts), at 2 CSS pixels per fruit pixel.
    * Vite inlines the small SVG as a data URL.
    */

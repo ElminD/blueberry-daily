@@ -5,6 +5,8 @@ import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
 import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
+import { FallingFruit } from './FallingFruit';
+import { Wardrobe } from './Wardrobe';
 import { SpriteSlot } from './SpriteSlot';
 import './daily.css';
 
@@ -89,27 +91,31 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  */
 export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProps) {
   return (
-    <Screen className="daily-screen daily-home">
-      <Panel tone="blue" centered className="daily-today">
-        <Heading level={1} size="lg">
-          Day {day}
-        </Heading>
-        <Text>{dayDateLabel(day)}</Text>
-        {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
-      </Panel>
-      <ul className="daily-games" aria-label="Today's Games">
-        {games.map((game) => (
-          <li key={game.name}>
-            <GameCard game={game} />
-          </li>
-        ))}
-      </ul>
-      {onEarlierDays && (
-        <Button block variant="secondary" onClick={onEarlierDays}>
-          {WORDS.earlierDays}
-        </Button>
-      )}
-    </Screen>
+    <>
+      <FallingFruit />
+      <Screen className="daily-screen daily-home">
+        <Panel tone="blue" centered className="daily-today">
+          <Heading level={1} size="lg">
+            Day {day}
+          </Heading>
+          <Text>{dayDateLabel(day)}</Text>
+          {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
+        </Panel>
+        <Wardrobe />
+        <ul className="daily-games" aria-label="Today's Games">
+          {games.map((game) => (
+            <li key={game.name}>
+              <GameCard game={game} />
+            </li>
+          ))}
+        </ul>
+        {onEarlierDays && (
+          <Button block variant="secondary" onClick={onEarlierDays}>
+            {WORDS.earlierDays}
+          </Button>
+        )}
+      </Screen>
+    </>
   );
 }
 

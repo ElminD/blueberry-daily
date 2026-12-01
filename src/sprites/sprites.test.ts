@@ -82,4 +82,14 @@ describe('composing', () => {
     expect([...toRgba(sprite).data]).toEqual([0x2a, 0x1d, 0x1a, 255, 0x2a, 0x1d, 0x1a, 255, 0, 0, 0, 0]);
     expect(toRuns(sprite)).toEqual([{ x: 0, y: 0, length: 2, color: '#2a1d1a' }]);
   });
+
+  test('grumpy has airplane ears and blown pupils, the look before he pounces', () => {
+    const pupils = (reaction: 'calm' | 'grumpy') => composeBlueberry({ pose: 'sit', reaction }).pixels.filter((p) => p === 'B').length;
+    expect(pupils('grumpy')).toBeGreaterThan(pupils('calm') * 1.5);
+    // The ears stick straight out to the edges of the canvas instead of standing up.
+    const { pixels } = composeBlueberry({ pose: 'sit', reaction: 'grumpy' });
+    expect(pixels.slice(0, 4 * 32).every((p) => p === null)).toBe(true);
+    expect(pixels[6 * 32]).toBe('K');
+    expect(pixels[6 * 32 + 31]).toBe('K');
+  });
 });

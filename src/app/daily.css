@@ -131,6 +131,12 @@
   gap: var(--space-3);
 }
 
+/* Above the falling fruit (FallingFruit.css). */
+.daily-home {
+  position: relative;
+  z-index: 1;
+}
+
 .daily-today.bb-panel {
   gap: var(--space-1);
   padding: var(--space-3) var(--space-4);

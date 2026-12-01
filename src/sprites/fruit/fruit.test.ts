@@ -6,7 +6,7 @@ import { ALL_FRUIT_GRIDS, FRUIT_NAMES, composeFruit, fruitDefinition } from '.';
 import { PATTERN_HEIGHT, PATTERN_PLACEMENTS, PATTERN_WIDTH, buildPagePattern, tint } from './pattern';
 import pagePatternFile from './page-pattern.svg?raw';
 
-const FRUIT_CHARS = new Set(['Q', 'U', 'u', 'V', 'H', 'F', 'f', 'X', 'Y', 'y', 'Z', 'J', 'W']);
+const FRUIT_CHARS = new Set(['Q', 'U', 'u', 'V', 'H', 'F', 'f', 'X', 'Y', 'y', 'Z', 'J', 'W', 'c', 'b', 's', 'v', 'x', 'z', 'k']);
 
 describe('fruit grids', () => {
   test.each(Object.entries(ALL_FRUIT_GRIDS))('%s is a rectangle of palette characters', (_name, grid) => {

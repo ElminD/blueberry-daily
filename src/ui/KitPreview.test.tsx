@@ -1,6 +1,6 @@
 import { render, screen, within } from '@testing-library/react';
 import { expect, test } from 'vitest';
-import { POSE_NAMES, outfitsFor, reactionsFor } from '../sprites';
+import { FRUIT_NAMES, POSE_NAMES, outfitsFor, reactionsFor } from '../sprites';
 import { KitPreview } from './KitPreview';
 
 test('the Sprites section shows every drawn Blueberry combination, the slots and the fruit', () => {
@@ -13,7 +13,7 @@ test('the Sprites section shows every drawn Blueberry combination, the slots and
     0,
   );
   const slots = 7 + 2; // every slot on the page, then two in a cream panel
-  const fruit = 4 * 3; // on the page, in a cream panel and in a blue panel
+  const fruit = FRUIT_NAMES.length * 3; // on the page, in a cream panel and in a blue panel
   expect(images).toHaveLength(combinations + slots + fruit);
   expect(within(section).getByRole('img', { name: 'Blueberry sitting, blissful, wearing a navy tie' })).toBeTruthy();
   expect(within(section).getAllByRole('img', { name: 'A lemon' })).toHaveLength(3);

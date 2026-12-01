@@ -14,7 +14,7 @@ import {
   SMALL_SLEEPING_HEAD,
 } from './bodies';
 import { HEAD } from './head';
-import { PAJAMAS, TIE } from './outfits';
+import { HOODIE, PAJAMAS, SWEATER, TIE } from './outfits';
 import { REACTIONS, REACTION_NAMES, type ReactionName } from './reactions';
 
 export { REACTION_NAMES, type ReactionName };
@@ -25,7 +25,7 @@ export const SPRITE_SIZE = 32;
 export const POSE_NAMES = ['sit', 'loaf', 'beg', 'sleep-curled', 'sleep-belly-up'] as const;
 export type PoseName = (typeof POSE_NAMES)[number];
 
-export const OUTFIT_NAMES = ['tie', 'pajamas'] as const;
+export const OUTFIT_NAMES = ['tie', 'pajamas', 'hoodie', 'sweater'] as const;
 export type OutfitName = (typeof OUTFIT_NAMES)[number];
 
 interface PoseDefinition {
@@ -47,7 +47,7 @@ const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
     layers: [{ grid: SIT_BODY }],
     headY: 0,
     defaultReaction: 'calm',
-    outfits: ['tie', 'pajamas'],
+    outfits: OUTFIT_NAMES,
   },
   loaf: {
     label: 'sitting as a loaf',
@@ -79,6 +79,8 @@ const POSES: Readonly<Record<PoseName, PoseDefinition>> = {
 const OUTFITS: Readonly<Record<OutfitName, { readonly label: string; readonly grid: Grid }>> = {
   tie: { label: 'a navy tie', grid: TIE },
   pajamas: { label: 'red pajamas', grid: PAJAMAS },
+  hoodie: { label: 'a coral hoodie', grid: HOODIE },
+  sweater: { label: 'a Christmas sweater', grid: SWEATER },
 };
 
 export interface BlueberryOptions {
@@ -153,5 +155,5 @@ export function allVariations(): BlueberryOptions[] {
 /** Every raw grid, for format tests. */
 export const ALL_GRIDS = {
   base: { SIT_BODY, LOAF_BODY, SLEEP_CURLED, BELLY_UP_BODY, HEAD },
-  overlay: { BEG_PAW, TIE, PAJAMAS, SMALL_SLEEPING_HEAD },
+  overlay: { BEG_PAW, TIE, PAJAMAS, HOODIE, SWEATER, SMALL_SLEEPING_HEAD },
 } as const;

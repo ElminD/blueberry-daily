@@ -30,3 +30,34 @@ export const PAJAMAS: Grid = [
   '.....rRRRR.WWW.RW.WWW.RRRRr.....', // 26 cuffs, button
   '.....WWWWW............WWWWW.....', // 27 hem
 ];
+
+/**
+ * Photo 08: the coral "CUTE" hoodie. The bunched hood shows either side of his chin, the
+ * sleeves come down over the front legs with ribbed cuffs, and the lettering is a row of dots.
+ */
+export const HOODIE: Grid = [
+  ...EMPTY_ROWS(17),
+  '.......qa..............aq.......', // 17 hood behind the head
+  '......qaa..............aaq......',
+  '......qaaa............aaaq......',
+  '......qaaaa..........aaaaq......',
+  '......qaaaaaaaaaaaaaaaaaaq......', // 21 neckline
+  '......qaaqaaaaaaaaaaaaqaaq......',
+  '......qaaqaaaKaKaKaKaaqaaq......', // 23 "CUTE"
+  '......qaaa.aaa.aa.aaa.aaaq......', // 24 sleeves over the front legs
+  '.....qaaaa.aaa.aa.aaa.aaaaq.....',
+  '.....qqqqq.qqq.aa.qqq.qqqqq.....', // 26 ribbed cuffs
+  '.....qqqqq............qqqqq.....', // 27 hem
+];
+
+/** Photo 09: the red Christmas knit with a white diamond pattern, pompoms at the collar and white ribbing. */
+export const SWEATER: Grid = [
+  ...EMPTY_ROWS(21),
+  '.......RRFWRRRRRRRRRRWFRR.......', // 21 collar with green and white pompoms
+  '.......RRWRRRWRRRWRRRWRRR.......', // 22 diamond pattern
+  '.......RWRWRWRWRWRWRWRWRR.......',
+  '......RWRR.RWR.RR.RWR.RRWR......', // 24 sleeves
+  '......rRRR.RRR.RR.RRR.RRRr......',
+  '.....rWWWW.WWW.RR.WWW.WWWWr.....', // 26 white ribbed cuffs
+  '.....WWWWW............WWWWW.....', // 27 hem
+];

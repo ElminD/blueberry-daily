@@ -1,7 +1,7 @@
 import { composeLayers, type ComposedSprite, type Layer } from '../compose';
-import { BLUEBERRY, BLUEBERRY_LEAF, LEMON, LEMON_SLICE, SMALL_BLUEBERRY } from './grids';
+import { BLUEBERRY, BLUEBERRY_LEAF, COCONUT, FIG, LEMON, LEMON_SLICE, SMALL_BLUEBERRY } from './grids';
 
-export const FRUIT_NAMES = ['blueberry', 'blueberries', 'lemon', 'lemon-slice'] as const;
+export const FRUIT_NAMES = ['blueberry', 'blueberries', 'lemon', 'lemon-slice', 'coconut', 'fig'] as const;
 export type FruitName = (typeof FRUIT_NAMES)[number];
 
 interface FruitDefinition {
@@ -26,6 +26,8 @@ const FRUIT: Readonly<Record<FruitName, FruitDefinition>> = {
   },
   lemon: { label: 'A lemon', width: 16, height: 13, layers: [{ grid: LEMON }] },
   'lemon-slice': { label: 'A lemon slice', width: 15, height: 15, layers: [{ grid: LEMON_SLICE }] },
+  coconut: { label: 'Half a coconut', width: 15, height: 12, layers: [{ grid: COCONUT }] },
+  fig: { label: 'A fig', width: 13, height: 14, layers: [{ grid: FIG }] },
 };
 
 /** The layers of one fruit and the canvas they sit on. */
@@ -46,4 +48,4 @@ export function fruitLabel(name: FruitName): string {
 }
 
 /** Every raw fruit grid, for format tests. */
-export const ALL_FRUIT_GRIDS = { BLUEBERRY, SMALL_BLUEBERRY, BLUEBERRY_LEAF, LEMON, LEMON_SLICE } as const;
+export const ALL_FRUIT_GRIDS = { BLUEBERRY, SMALL_BLUEBERRY, BLUEBERRY_LEAF, LEMON, LEMON_SLICE, COCONUT, FIG } as const;

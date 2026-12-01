@@ -2,17 +2,18 @@ import { describe, expect, test } from 'vitest';
 import { BASE_CHARS, OVERLAY_CHARS } from '../palette';
 import {
   ALL_LEMON_GRIDS,
+  LEMON_OUTFIT_NAMES,
   LEMON_POSE_NAMES,
   LEMON_SPRITE_SIZE,
   allLemonVariations,
   composeLemon,
   lemonLabel,
   lemonLayers,
+  lemonOutfitsFor,
   lemonReactionsFor,
 } from '.';
 
-const badChars = (grid: readonly string[], allowed: ReadonlySet<string>) =>
-  [...grid.join('')].filter((ch) => !allowed.has(ch));
+const badChars = (grid: readonly string[], allowed: ReadonlySet<string>) => [...grid.join('')].filter((ch) => !allowed.has(ch));
 
 describe('Lemon grids', () => {
   test.each(Object.entries(ALL_LEMON_GRIDS.base))('%s is a full-width grid of palette characters', (_name, grid) => {
@@ -49,7 +50,7 @@ describe('composing Lemon', () => {
     expect(share('GT')).toBe(0);
   });
 
-  test('her face is split: ginger on the viewer\'s left of the nose, black on the right', () => {
+  test("her face is split: ginger on the viewer's left of the nose, black on the right", () => {
     const { pixels, width } = composeLemon({ pose: 'sit' });
     const row = (y: number) => pixels.slice(y * width, (y + 1) * width);
     const cheeks = [9, 10, 11, 12].flatMap((y) => row(y));
@@ -63,5 +64,22 @@ describe('composing Lemon', () => {
     expect(lemonLabel()).toBe('Lemon sitting, calm');
     expect(lemonLabel({ pose: 'sleep-curled' })).toBe('Lemon curled up asleep');
     expect(() => composeLemon({ pose: 'sleep-curled', reaction: 'calm' })).toThrow();
+  });
+
+  test.each(LEMON_OUTFIT_NAMES)('she can sit in her %s, which changes her look but not her face', (outfit) => {
+    const plain = composeLemon({ pose: 'sit' }).pixels;
+    const dressed = composeLemon({ pose: 'sit', outfit }).pixels;
+    expect(dressed.join()).not.toEqual(plain.join());
+    // The eyes (rows 7 to 13, columns 8 to 23) stay as they are.
+    for (let y = 7; y <= 13; y++) {
+      for (let x = 8; x <= 23; x++) expect(dressed[y * 32 + x]).toBe(plain[y * 32 + x]);
+    }
+  });
+
+  test('outfits only go with sitting', () => {
+    expect(lemonOutfitsFor('sit')).toEqual(LEMON_OUTFIT_NAMES);
+    expect(lemonOutfitsFor('loaf')).toEqual([]);
+    expect(() => composeLemon({ pose: 'loaf', outfit: 'bandana' })).toThrow();
+    expect(lemonLabel({ outfit: 'cowboy-hat' })).toBe('Lemon sitting, calm, wearing a pink cowboy hat');
   });
 });

@@ -1,0 +1,35 @@
+.wardrobe.bb-panel {
+  padding: var(--space-2) var(--space-1) var(--space-3);
+}
+
+/* Side by side, even on a 375-pixel phone: each cat is an arrow, the sprite, then an arrow. */
+.wardrobe__cats {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.wardrobe__cat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.wardrobe__row {
+  display: flex;
+  align-items: center;
+}
+
+/* Narrow but full height, so they stay easy to tap. */
+.wardrobe__arrow.bb-button {
+  min-width: 0;
+  width: 32px;
+  padding: 0;
+}
+
+/* The outer sprite columns are mostly empty, so they can tuck under the arrows. */
+.wardrobe__sprite {
+  flex-shrink: 0;
+  margin-inline: -6px;
+}

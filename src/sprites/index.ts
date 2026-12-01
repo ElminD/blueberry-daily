@@ -21,13 +21,16 @@ export {
   type ReactionName,
 } from './blueberry';
 export {
+  LEMON_OUTFIT_NAMES,
   LEMON_POSE_NAMES,
   LEMON_REACTION_NAMES,
   allLemonVariations,
   composeLemon,
   lemonLabel,
   lemonLayers,
+  lemonOutfitsFor,
   type LemonOptions,
+  type LemonOutfitName,
   type LemonPoseName,
   type LemonReactionName,
 } from './lemon';

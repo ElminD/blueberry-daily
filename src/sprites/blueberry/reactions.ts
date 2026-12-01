@@ -175,7 +175,7 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
     ]),
   ],
 
-  // Photo 14: ears flattened out sideways, lids angled down to the nose, frown.
+  // Photo 14: airplane ears, flattened straight out sideways, lids angled down to the nose, frown.
   grumpy: [
     {
       grid: [
@@ -184,20 +184,21 @@ export const REACTIONS: Readonly<Record<ReactionName, readonly Layer[]>> = {
         '________________________________',
         '________________________________',
         '_______KKKKKKKKKKKKKKKKKK_______',
-        '.KKKKKGGGGGDGDGDDGDGDGGGGGKKKKK.',
-        'KGppGGGGGGGDGDGDDGDGDGGGGGGGppGK',
-        '.KKKKKGGGGGGGGGDDGGGGGGGGGKKKKK.',
+        'KKKKKKKGGGGDGDGDDGDGDGGGGKKKKKKK',
+        'KGpppGGGGGGDGDGDDGDGDGGGGGGpppGK',
+        'KKKKKKKGGGGGGGGDDGGGGGGGGKKKKKKK',
       ],
     },
+    // Pupils blown wide, almost no iris left: the look he gets right before he pounces.
     ...eyes([
       '.......',
       'KK.....',
       'KKKK...',
-      'KWWKKK.',
-      'KWWBBKK',
-      'KEBBBEK',
-      'KEBBWIK',
-      '.IIIII.',
+      'KWBKKK.',
+      'KBBBBKK',
+      'KBBBBBK',
+      'KBBBBWK',
+      '.IBBBI.',
       '..DDD..',
     ]),
     mouth([

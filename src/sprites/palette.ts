@@ -68,6 +68,23 @@ export const PALETTE: Readonly<Record<string, string>> = {
   y: '#e5b948', // lemon shadow, rind
   Z: '#fff5c2', // lemon shine, pulp highlight
   J: '#a37b2c', // lemon outline
+  // Coconut: a half coconut, hairy brown shell round white flesh
+  c: '#8a5a3a', // coconut shell
+  b: '#5a3920', // coconut shell shadow and outline
+  s: '#fbf6ea', // coconut flesh
+  v: '#e6d9bf', // coconut flesh shadow, the hollow
+  // Fig: purple with a green stem
+  x: '#6e4171', // fig skin
+  z: '#9b6f9a', // fig highlight
+  k: '#3b2140', // fig outline and shadow
+
+  // Outfits for both cats (src/sprites/blueberry/outfits.ts, src/sprites/lemon/outfits.ts)
+  a: '#f27b6e', // coral hoodie (Blueberry, photo 08)
+  q: '#c95a50', // coral hoodie shadow
+  h: '#f08cb6', // pink hoodie and cowboy hat (Lemon, photos 06, 07, 10)
+  i: '#c9658f', // pink shadow
+  j: '#ffc3dc', // pink highlight
+  l: '#d4d8e2', // silver star and hatband
 };
 
 export type PaletteChar = keyof typeof PALETTE;

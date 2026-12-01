@@ -48,6 +48,40 @@ export const BLUEBERRY_LEAF: Grid = [
 ];
 
 /** A whole lemon lying on its side: soft yellow, pointed ends and a leaf by the stem. */
+/** A half coconut: white flesh with a shaded hollow, in a hairy brown shell. 15 x 12. */
+export const COCONUT: Grid = [
+  '...bbbbbbbbb...', // 0  rim
+  '.bbsssssssssbb.', // 1  white flesh
+  'bssvvvvvvvvvssb', // 2  the hollow
+  'bsvvvvvvvvvvvsb', // 3
+  'bssvvvvvvvvvssb', // 4
+  'bcssssssssssscb', // 5  flesh meets shell
+  'bccbcccbcccbccb', // 6  hairy shell
+  '.bcccbcccbcccb.', // 7
+  '.bbcccbcccbccb.', // 8
+  '..bcccbcccbcb..', // 9
+  '...bbcccccbb...', // 10
+  '.....bbbbb.....', // 11
+];
+
+/** A fig: a purple teardrop with a stem and a small leaf. 13 x 14. */
+export const FIG: Grid = [
+  '......XFF....', // 0  stem and leaf
+  '.....kXk.....', // 1
+  '.....kxk.....', // 2  neck
+  '....kxxzk....', // 3
+  '...kxxxzzk...', // 4
+  '..kxxxxxzzk..', // 5
+  '.kxxxxxxxzzk.', // 6
+  '.kkxxxxxxxzk.', // 7
+  'kkxxxxxxxxxzk', // 8  round bottom
+  'kkxxxxxxxxxxk', // 9
+  'kkkxxxxxxxxxk', // 10
+  '.kkkxxxxxxxk.', // 11
+  '..kkkkxxxkk..', // 12
+  '...kkkkkkk...', // 13
+];
+
 export const LEMON: Grid = [
   '...........XXX..', // 0  leaf
   '.........XXFFFX.', // 1

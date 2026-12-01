@@ -1,0 +1,50 @@
+/* Behind everything on the home screen; the panels and cards sit on top. */
+.falling-fruit {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.falling-fruit__drop {
+  position: absolute;
+  top: 0;
+  /* Soft, so the fruit stay a background and never compete with the cards. */
+  opacity: 0.55;
+  animation-name: falling-fruit-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.falling-fruit__sway {
+  animation-name: falling-fruit-sway;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes falling-fruit-fall {
+  from {
+    transform: translateY(-15vh);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+@keyframes falling-fruit-sway {
+  from {
+    transform: translateX(calc(var(--px, 2px) * -6)) rotate(-12deg);
+  }
+  to {
+    transform: translateX(calc(var(--px, 2px) * 6)) rotate(12deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .falling-fruit {
+    display: none;
+  }
+}
