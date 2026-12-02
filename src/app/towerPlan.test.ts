@@ -66,8 +66,8 @@ describe('the cat tower plan', () => {
         expect(mine).toBe('open');
         expect(floor.pose).toBeDefined();
       }
-      // The rope is on one of the two posts beside the cat's bay.
-      if (floor.spot === 'scratch') expect([floor.bay, floor.bay + 1]).toContain(floor.sisal);
+      // The rope is on the middle post, beside both bays.
+      if (floor.spot === 'scratch') expect(floor.sisal).toBe(1);
       if (floor.pompom !== undefined) {
         expect(floor.bays[floor.pompom]).toBe('open');
         if (floor.cat) expect(floor.pompom).not.toBe(floor.bay);

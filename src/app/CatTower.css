@@ -14,8 +14,7 @@
 }
 
 /* Hammock cloth, the cubby's front and rope posts go over the cats, and never take a tap. */
-.cat-tower__front,
-.cat-tower__paws {
+.cat-tower__front {
   position: absolute;
   left: 0;
   top: 0;
@@ -23,8 +22,32 @@
   pointer-events: none;
 }
 
-.cat-tower__paws {
+/* A cat at a post stands in front of whatever is in the bays either side. */
+.cat-tower__cat.cat-tower__cat--scratch {
   z-index: 3;
+}
+
+/* The three frames of a cat scratching sit on top of each other; only one shows at a time. */
+.cat-tower__body {
+  position: relative;
+}
+
+.cat-tower__rake {
+  display: block;
+}
+
+/* Mirrored, for a cat by the post on the other side of its bay. The flip is on the frames, not the
+   wrapper that bobs. */
+.cat-tower__flip .cat-tower__rake {
+  transform: scaleX(-1);
+}
+
+.cat-tower__rake--1,
+.cat-tower__rake--2 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
 }
 
 .cat-tower__cat,
@@ -88,11 +111,12 @@
 .cat-tower__heart {
   position: absolute;
   left: 50%;
-  top: 0;
+  /* Above the head, not on the forehead. */
+  top: -18px;
   width: 18px;
   height: 18px;
   margin-left: -9px;
-  background: var(--bb-pink, #f08cb6);
+  background: #ec5f9f;
   /* A chunky pixel heart. */
   clip-path: polygon(17% 0, 33% 0, 50% 17%, 67% 0, 83% 0, 100% 17%, 100% 50%, 50% 100%, 0 50%, 0 17%);
   opacity: 0;
@@ -129,6 +153,11 @@
     animation: cat-tower-rip 1800ms steps(18, end);
   }
 
+  /* She sinks into it as it goes. */
+  .cat-tower__sling--heavy.cat-tower__sling--poked .cat-tower__cat {
+    animation: cat-tower-sink 1800ms steps(18, end);
+  }
+
   /* At a window or in a box: down out of sight, then back up for a look. */
   .cat-tower__cat--window.cat-tower__cat--poked,
   .cat-tower__cat--box.cat-tower__cat--poked {
@@ -140,13 +169,18 @@
     animation: cat-tower-sidle 1600ms steps(16, end);
   }
 
-  /* At the post: the paws rake up and down while the cat shimmies. */
-  .cat-tower__paws--poked {
-    animation: cat-tower-rake 1400ms steps(14, end);
+  /* At the post: the frames play in turn (left paw high, level, right paw high, level), so the front
+     paws rake up and down the rope while the cat stays planted. */
+  .cat-tower__cat--scratch.cat-tower__cat--poked .cat-tower__rake--0 {
+    animation: cat-tower-rake-0 1400ms step-end;
   }
 
-  .cat-tower__cat--scratch.cat-tower__cat--poked .cat-tower__body {
-    animation: cat-tower-shimmy 1400ms steps(14, end);
+  .cat-tower__cat--scratch.cat-tower__cat--poked .cat-tower__rake--1 {
+    animation: cat-tower-rake-1 1400ms step-end;
+  }
+
+  .cat-tower__cat--scratch.cat-tower__cat--poked .cat-tower__rake--2 {
+    animation: cat-tower-rake-2 1400ms step-end;
   }
 
   /* Hanging: the body sways slowly, and kicks about when poked while the paws scrabble for grip. */
@@ -189,7 +223,7 @@
   }
   20%,
   60% {
-    transform: translateY(-9px);
+    transform: translateY(-15px);
   }
 }
 
@@ -199,13 +233,16 @@
     transform: translateY(0);
   }
   20% {
-    transform: translateY(6px);
+    transform: translateY(12px);
   }
   45% {
-    transform: translateY(-3px);
+    transform: translateY(-6px);
   }
   70% {
-    transform: translateY(3px);
+    transform: translateY(6px);
+  }
+  85% {
+    transform: translateY(-3px);
   }
 }
 
@@ -219,35 +256,54 @@
   }
 }
 
+/* Down onto the board with a thump, a wobble while it tears, then it flings her back up past where
+   it started before settling. */
 @keyframes cat-tower-sag {
   0%,
   100% {
     transform: translateY(0);
   }
-  15%,
-  55% {
-    transform: translateY(9px);
+  10%,
+  30%,
+  50% {
+    transform: translateY(18px);
   }
-  30% {
+  20%,
+  40% {
+    transform: translateY(15px);
+  }
+  65% {
+    transform: translateY(-12px);
+  }
+  80% {
     transform: translateY(6px);
   }
-  40% {
-    transform: translateY(12px);
-  }
-  75% {
+  90% {
     transform: translateY(-3px);
+  }
+}
+
+@keyframes cat-tower-sink {
+  0%,
+  65%,
+  100% {
+    transform: translateY(0);
+  }
+  10%,
+  50% {
+    transform: translateY(9px);
   }
 }
 
 @keyframes cat-tower-rip {
   0%,
-  10%,
-  90%,
+  8%,
+  66%,
   100% {
     opacity: 0;
   }
-  15%,
-  80% {
+  10%,
+  60% {
     opacity: 1;
   }
 }
@@ -287,51 +343,57 @@
 @keyframes cat-tower-grip {
   0%,
   100% {
-    transform: translateY(0);
+    transform: translate(0, 0);
   }
-  15%,
-  45% {
-    transform: translateY(3px);
+  10%,
+  40%,
+  70% {
+    transform: translate(3px, -3px);
   }
-  30%,
-  60% {
-    transform: translateY(-3px);
-  }
-}
-
-@keyframes cat-tower-rake {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  12%,
-  36%,
-  60%,
-  84% {
-    transform: translateY(-12px);
-  }
-  24%,
-  48%,
-  72% {
-    transform: translateY(6px);
+  25%,
+  55% {
+    transform: translate(-3px, 3px);
   }
 }
 
-@keyframes cat-tower-shimmy {
+@keyframes cat-tower-rake-0 {
   0%,
+  50%,
   100% {
-    transform: translateY(0);
+    opacity: 1;
   }
-  12%,
-  36%,
-  60%,
-  84% {
-    transform: translateY(-3px);
+  12.5%,
+  62.5% {
+    opacity: 0;
   }
-  24%,
-  48%,
-  72% {
-    transform: translateY(0);
+}
+
+@keyframes cat-tower-rake-1 {
+  0%,
+  25%,
+  50%,
+  75%,
+  100% {
+    opacity: 0;
+  }
+  12.5%,
+  37.5%,
+  62.5%,
+  87.5% {
+    opacity: 1;
+  }
+}
+
+@keyframes cat-tower-rake-2 {
+  0%,
+  37.5%,
+  87.5%,
+  100% {
+    opacity: 0;
+  }
+  25%,
+  75% {
+    opacity: 1;
   }
 }
 
@@ -350,15 +412,16 @@
     transform: rotate(0);
   }
   10%,
-  40% {
-    transform: rotate(-14deg);
+  40%,
+  70% {
+    transform: rotate(-24deg);
   }
   25%,
   55% {
-    transform: rotate(14deg);
+    transform: rotate(24deg);
   }
-  75% {
-    transform: rotate(-5deg);
+  85% {
+    transform: rotate(8deg);
   }
 }
 

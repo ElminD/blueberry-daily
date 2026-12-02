@@ -22,7 +22,6 @@ import {
 import {
   BAY_W,
   BAY_X,
-  BED_SINK,
   BOARD_Y,
   BOX_HEAD_Y,
   CAT_X,
@@ -30,13 +29,17 @@ import {
   FLOOR_HEIGHT,
   HANG_BODY_Y,
   HANG_HEAD_Y,
-  POST_PAWS_Y,
+  POST_W,
   POST_X,
+  SCRATCH_FRAMES,
+  SCRATCH_HEIGHT,
+  SCRATCH_SPINE,
+  SCRATCH_WIDTH,
   TOWER_WIDTH,
   WINDOW_HEAD_Y,
   WINDOW_HOLE,
   composeHangingBody,
-  composePostPaws,
+  composeScratching,
   composeTowerHead,
   hammockHeadY,
   spriteBottom,
@@ -261,7 +264,7 @@ function Box({ floor, cat, scale }: SpotProps) {
   );
 }
 
-/** Curled up in the cushioned bed, sunk a little into it. Cats with no curled-up pose loaf instead. */
+/** Curled up in the cushioned bed, behind its plump front. Cats with no curled-up pose loaf instead. */
 function Bed({ floor, cat, scale, worn }: SpotProps) {
   const { active, count, poke } = usePoke(POKE_MS.perch);
   const pose: PerchPose = cat === 'blueberry' || cat === 'lemon' ? 'sleep-curled' : 'loaf';
@@ -270,7 +273,7 @@ function Bed({ floor, cat, scale, worn }: SpotProps) {
       <CatButton
         spot="bed"
         label={`${NAMES[cat]}, ${POSE_WORDS[pose]} in the pink bed. Tap for a heart`}
-        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose) - BED_SINK, scale }}
+        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose), scale }}
         active={active}
         onPoke={poke}
       >
@@ -306,28 +309,29 @@ function Hammock({ floor, cat, scale }: SpotProps) {
   );
 }
 
-function Scratch({ floor, cat, scale, worn }: SpotProps) {
+function Scratch({ floor, cat, scale }: SpotProps) {
   const { active, poke } = usePoke(POKE_MS.scratch);
-  const post = floor.sisal ?? floor.bay;
-  // The paws sit on the side of the post nearest the cat.
-  const pawX = POST_X[post] + (post === floor.bay ? 1 : 0);
+  const post = floor.sisal ?? 1;
+  // Stood square in front of the post, seen from behind. The sprite's tail is on its right, so for a
+  // cat whose bay is on the left it is flipped: the tail always curls into the cat's own bay.
+  const flipped = POST_X[post] > BAY_X[floor.bay];
+  const spine = flipped ? SCRATCH_WIDTH - 1 - SCRATCH_SPINE : SCRATCH_SPINE;
   return (
-    <>
-      <CatButton
-        spot="scratch"
-        label={`${NAMES[cat]}, with ${their(cat)} paws on the scratching post. Tap for a good scratch`}
-        place={{ x: CAT_X[floor.bay], y: standingY(cat, 'sit'), scale }}
-        active={active}
-        onPoke={poke}
-      >
-        <span className="cat-tower__body">
-          <PosedCat cat={cat} pose="sit" scale={scale} worn={worn} />
-        </span>
-      </CatButton>
-      <div className={`cat-tower__paws${active ? ' cat-tower__paws--poked' : ''}`} style={at({ x: pawX, y: POST_PAWS_Y, scale })}>
-        <PixelImage sprite={composePostPaws(cat)} scale={scale} decorative />
-      </div>
-    </>
+    <CatButton
+      spot="scratch"
+      label={`${NAMES[cat]}, stretched up the scratching post with ${their(cat)} back to us. Tap for a good scratch`}
+      place={{ x: POST_X[post] + POST_W / 2 - spine - 0.5, y: BOARD_Y - SCRATCH_HEIGHT, scale }}
+      active={active}
+      onPoke={poke}
+    >
+      <span className={flipped ? 'cat-tower__body cat-tower__flip' : 'cat-tower__body'}>
+        {SCRATCH_FRAMES.map((frame) => (
+          <span key={frame} className={`cat-tower__rake cat-tower__rake--${frame}`}>
+            <PixelImage sprite={composeScratching(cat, frame)} scale={scale} decorative />
+          </span>
+        ))}
+      </span>
+    </CatButton>
   );
 }
 
