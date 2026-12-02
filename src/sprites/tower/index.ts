@@ -420,8 +420,8 @@ export function towerPompom(): ComposedSprite {
   );
 }
 
-export const SCRATCH_WIDTH = 30;
-export const SCRATCH_HEIGHT = 44;
+export const SCRATCH_WIDTH = 32;
+export const SCRATCH_HEIGHT = 38;
 /** The column of the sprite that goes on the middle of the post. */
 export const SCRATCH_SPINE = 13;
 
@@ -445,11 +445,15 @@ function part(c: Canvas, paint: (set: (x: number, y: number, ch: string) => void
 export const SCRATCH_FRAMES = [0, 1, 2] as const;
 export type ScratchFrame = (typeof SCRATCH_FRAMES)[number];
 
+/** The mitts a scratching cat shows: a shade lighter than the coat, so they stand out on the rope. */
+const MITT: Readonly<Record<TowerCat, string>> = { blueberry: 'L', lemon: 'g', coconut: 'L', fig: '3' };
+
 /**
- * A cat having a proper scratch, seen from behind: stood tall on straight back legs in front of the
- * post, a long narrow back, and both front legs going up past the head to paws on the rope. Only
- * the front legs change between frames (left paw high, both level, right paw high), so playing them
- * in turn rakes the rope while the cat stays planted. Coconut is wider all the way down.
+ * A cat having a proper scratch, seen from behind: stood up against the post on short back legs, a
+ * long back with a hint of haunch, a small round head with both ears up, and a front leg going
+ * straight up either side of the head to a mitt on the rope. The legs are apart, so the rope shows
+ * between them. Only the front legs change between frames (left paw high, both level, right paw
+ * high), so playing them in turn rakes the rope while the cat stays planted. Coconut is a pear.
  */
 export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedSprite {
   return cached(`scratch:${cat}:${frame}`, () => {
@@ -458,67 +462,60 @@ export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedS
     const { F, D, T } = cat === 'lemon' ? { F: 'M', D: 'm', T: 'g' } : COATS[cat];
     const c = new Canvas(SCRATCH_WIDTH, SCRATCH_HEIGHT);
     const mid = SCRATCH_SPINE;
-    const fat = cat === 'coconut' ? 2 : 0;
+    const fat = cat === 'coconut';
     const shoulders = 19;
-    const hips = 34;
+    const hips = 31;
     const feet = SCRATCH_HEIGHT - 1;
+    const widest = fat ? 10 : 7;
     const halfAt = (y: number) => {
       const t = (y - shoulders) / (hips - shoulders);
-      return 4.5 + fat + 1.5 * t * t + (t < 0.15 ? 0.5 : 0);
+      // Shoulders, a slightly narrower waist, then out to the hips.
+      const waist = (fat ? 6 : 4.5) + 1 * Math.abs(1 - t * 3.3) * (t < 0.3 ? 1 : 0);
+      return t < 0.3 ? waist : (fat ? 6 : 4.5) + (widest - (fat ? 6 : 4.5)) * ((t - 0.3) / 0.7) ** 1.5;
     };
 
-    // The tail: thin, out from one hip, up, and curled over at the tip.
+    // The tail: one open curve off the hip, out and up, with the tip free.
     part(c, (set) => {
-      for (let i = 0; i <= 24; i++) {
-        const t = i / 24;
-        const x = mid + 5 + fat + 6 * Math.sin(t * Math.PI * 0.8);
-        const y = hips - 1 - 15 * t;
+      for (let i = 0; i <= 26; i++) {
+        const t = i / 26;
+        const x = mid + widest - 1 + 6 * t + 1.5 * Math.sin(t * Math.PI * 2);
+        const y = hips - 1 - 13 * t;
         set(x, y, i % 6 < 2 ? D : F);
-        set(x + 1, y, i % 6 < 2 ? D : F);
+        set(x, y + 1, i % 6 < 2 ? D : F);
       }
     });
 
-    // Back legs, straight, with the feet turned out a little.
+    // Short back legs tapering to small feet.
     for (const side of [-1, 1]) {
       part(c, (set) => {
-        const inner = mid + side * 1 - 0.5;
-        const outer = mid + side * (4.5 + fat) - 0.5;
-        for (let y = hips - 2; y <= feet - 1; y++) {
-          for (let x = Math.min(inner, outer); x <= Math.max(inner, outer); x++) set(x, y, F);
-        }
-        for (let x = Math.min(inner, outer + side); x <= Math.max(inner, outer + side); x++) set(x, feet - 1, F);
+        const x = mid + side * (widest - 3.5) - 0.5;
+        for (let y = hips - 1; y <= feet - 2; y++) for (let dx = -1; dx <= 1; dx++) set(x + dx, y, F);
+        for (let dx = -2; dx <= 2; dx++) for (let dy = 0; dy < 2; dy++) set(x + dx + side * 0.5, feet - 1 + dy - 1, F);
       });
     }
 
-    // Front legs: from the shoulder, out round the head, and in to a paw on the rope.
+    // Front legs: straight up either side of the head, each ending in a mitt on the rope.
     const reach = (i: number) => (frame === 1 ? 3 : i === frame / 2 ? 0 : 6);
     ([-1, 1] as const).forEach((side, i) => {
       const top = reach(i);
+      const x = mid + side * 6 - 0.5;
       part(c, (set) => {
-        const line = (x0: number, y0: number, x1: number, y1: number) => {
-          const steps = Math.ceil(Math.abs(y1 - y0)) * 2;
-          for (let s = 0; s <= steps; s++) {
-            const t = s / steps;
-            const x = x0 + (x1 - x0) * t;
-            const y = y0 + (y1 - y0) * t;
-            set(x, y, F);
-            set(x + side, y, Math.round(y) % 4 === 0 ? D : F);
-          }
-        };
-        line(mid + side * 3 - 0.5, top + 2, mid + side * 7 - 0.5, 14);
-        line(mid + side * 7 - 0.5, 14, mid + side * 5 - 0.5, shoulders + 2);
-        // The paw, wider than the leg, pressed on the rope.
-        for (let dx = -1; dx <= 2; dx++) for (let dy = 0; dy < 3; dy++) set(mid + side * 3 - 0.5 + (side > 0 ? dx - 1 : dx), top + dy, F);
+        for (let y = top + 3; y <= shoulders + 2; y++) for (let dx = -1; dx <= 1; dx++) set(x + dx, y, dx === 0 && y % 4 === 0 ? D : F);
       });
-      // Toes.
-      const px = Math.round(mid + side * 3 - 0.5);
-      c.set(px, top, 'K');
+      part(c, (set) => {
+        for (let dx = -2; dx <= 2; dx++) for (let dy = 0; dy < 4; dy++) set(x + dx, top + dy, MITT[cat]);
+      });
+      // Two toe notches.
+      for (const dx of [-1, 1]) {
+        c.set(Math.round(x + dx), top, 'K');
+        c.set(Math.round(x + dx), top + 1, 'K');
+      }
     });
 
-    // The long back.
+    // The long back, with the second color in uneven patches (Blueberry is plain tabby).
     part(c, (set) => {
-      for (let y = shoulders; y <= hips; y++) {
-        const half = halfAt(y);
+      for (let y = shoulders; y <= hips + 1; y++) {
+        const half = y > hips ? halfAt(hips) - 1 : halfAt(y);
         for (let x = Math.ceil(mid - half); x <= Math.floor(mid + half - 1); x++) {
           const fromSpine = Math.abs(x - mid + 0.5);
           const stripe = (y - shoulders) % 3 === 1 && fromSpine > 1 && fromSpine < half - 1;
@@ -526,28 +523,36 @@ export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedS
         }
       }
       if (cat !== 'blueberry') {
-        // Patches of the cat's second color, uneven like real ones: one shoulder and the other hip.
         const blob = (x: number, y: number) => {
           for (const [dx, dy] of [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2], [2, 2], [1, -1]] as const) set(x + dx, y + dy, T);
         };
-        blob(mid - 4 - fat, shoulders + 3);
-        blob(mid + 1, hips - 7);
+        blob(mid - 4, shoulders + 2);
+        blob(mid + 1, hips - 6);
       }
     });
+    // A hint of each haunch.
+    for (const side of [-1, 1]) {
+      for (let i = 0; i < 4; i++) c.set(Math.round(mid + side * (widest - 3 - i * 0.6) - 0.5), hips - 5 + i, 'K');
+    }
 
-    // The back of the head, with both ears up between the front legs.
+    // The back of the head, small and round, with both ears up and pink inside them.
     part(c, (set) => {
-      for (let y = 10; y <= 20; y++) {
-        for (let x = mid - 7; x <= mid + 6; x++) {
-          const dx = (x - mid + 0.5) / 5.6;
-          const dy = (y - 15) / 5;
-          if (dx * dx + dy * dy <= 1) set(x, y, y < 13 && Math.abs(x - mid + 0.5) < 4 && Math.floor(Math.abs(x - mid + 0.5)) % 2 === 1 ? D : F);
+      for (let y = 10; y <= 19; y++) {
+        for (let x = mid - 5; x <= mid + 4; x++) {
+          const dx = (x - mid + 0.5) / 4.2;
+          const dy = (y - 14.5) / 4.6;
+          if (dx * dx + dy * dy <= 1) set(x, y, y < 13 && Math.floor(Math.abs(x - mid + 0.5)) === 1 ? D : F);
         }
       }
       for (const side of [-1, 1]) {
-        for (let row = 0; row < 4; row++) for (let w = 0; w <= row; w++) set(mid + side * (4.5 - w * 0.5 + (row - w) * 0.5) - 0.5, 7 + row, F);
+        const tip = mid + side * 3 - 0.5;
+        set(tip, 7, F);
+        for (let dx = -1; dx <= 0; dx++) set(tip + dx * side, 8, F);
+        for (let dx = -2; dx <= 1; dx++) set(tip + dx * side * 0.5 - side * 0.5, 9, F);
+        for (let dx = -1; dx <= 1; dx++) set(tip + dx - side * 0.5, 10, F);
       }
     });
+    for (const side of [-1, 1]) c.set(Math.round(mid + side * 3 - 0.5 - side * 0.5), 9, 'p');
     return c.done();
   });
 }
