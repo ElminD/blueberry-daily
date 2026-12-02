@@ -1,0 +1,144 @@
+{
+  "day": 18,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Will You Accept",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bachelor Peter Weber got which nickname from his day job?",
+          "choices": [
+            "Doctor Pete",
+            "Farmer Pete",
+            "Pilot Pete",
+            "Fireman Pete"
+          ],
+          "answer": "Pilot Pete",
+          "note": "He flies planes for a living. I only fly off the counter."
+        },
+        {
+          "value": 200,
+          "text": "Which jeweler is famous for designing the engagement rings on The Bachelor and The Bachelorette?",
+          "choices": [
+            "Harry Winston",
+            "David Yurman",
+            "Jacob the Jeweler",
+            "Neil Lane"
+          ],
+          "answer": "Neil Lane",
+          "note": "So much sparkle. I would knock every single one off the tray."
+        },
+        {
+          "value": 300,
+          "text": "Who was the very first Bachelorette, in 2003?",
+          "choices": [
+            "Trista Rehn",
+            "Meredith Phillips",
+            "Jen Schefft",
+            "DeAnna Pappas"
+          ],
+          "answer": "Trista Rehn",
+          "note": "She was the runner-up on the very first season of The Bachelor."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Dog Park",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Queen Elizabeth II was famously devoted to which dog breed?",
+          "choices": [
+            "Beagle",
+            "Corgi",
+            "Poodle",
+            "Greyhound"
+          ],
+          "answer": "Corgi",
+          "note": "Pembroke Welsh Corgis, to be exact. Short legs, royal attitude."
+        },
+        {
+          "value": 200,
+          "text": "The name 'dachshund' means what in German?",
+          "choices": [
+            "Sausage dog",
+            "Long dog",
+            "Badger dog",
+            "Tunnel dog"
+          ],
+          "answer": "Badger dog",
+          "note": "They were bred to follow badgers right into their burrows."
+        },
+        {
+          "value": 300,
+          "text": "The average length of a dog's pregnancy is about...",
+          "choices": [
+            "30 days",
+            "114 days",
+            "150 days",
+            "63 days"
+          ],
+          "answer": "63 days",
+          "note": "About nine weeks. Cats take about the same."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Red Carpet Rewind",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 2001 Oscars, Björk wore a famous dress shaped like a...",
+          "choices": [
+            "Swan",
+            "Peacock",
+            "Flamingo",
+            "Dove"
+          ],
+          "answer": "Swan",
+          "note": "A bird you can wear. I have never wanted a dress more."
+        },
+        {
+          "value": 200,
+          "text": "At the 2001 American Music Awards, Britney Spears and Justin Timberlake matched in head-to-toe...",
+          "choices": [
+            "Leather",
+            "Denim",
+            "Sequins",
+            "Camouflage"
+          ],
+          "answer": "Denim",
+          "note": "Denim gown, denim suit, denim hat. Iconic."
+        },
+        {
+          "value": 300,
+          "text": "In 2022, Bella Hadid had a white dress sprayed onto her live on the runway of which label?",
+          "choices": [
+            "Balenciaga",
+            "Schiaparelli",
+            "Coperni",
+            "Mugler"
+          ],
+          "answer": "Coperni",
+          "note": "A dress from a spray can. Do not point that thing at me."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Extra Toes",
+    "text": "Cats born with extra toes are nicknamed after which author, who kept them at his Key West home?",
+    "choices": [
+      "Mark Twain",
+      "Edgar Allan Poe",
+      "T.S. Eliot",
+      "Ernest Hemingway"
+    ],
+    "answer": "Ernest Hemingway",
+    "note": "The proper word is polydactyl. More toes, more beans."
+  }
+}

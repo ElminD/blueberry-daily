@@ -1,0 +1,144 @@
+{
+  "day": 25,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Tabloid Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Paris Hilton's signature catchphrase from her Simple Life days is 'That's...'",
+          "choices": [
+            "Rich",
+            "Hot",
+            "Cute",
+            "Fetch"
+          ],
+          "answer": "Hot",
+          "note": "A sunbeam on the carpet? That is hot."
+        },
+        {
+          "value": 200,
+          "text": "Paris Hilton's tiny Chihuahua, a 2000s tabloid regular, was named...",
+          "choices": [
+            "Peanut",
+            "Cupcake",
+            "Tinkerbell",
+            "Gidget"
+          ],
+          "answer": "Tinkerbell",
+          "note": "A dog who rode around in handbags. I prefer boxes."
+        },
+        {
+          "value": 300,
+          "text": "Laguna Beach, the MTV series that introduced Lauren Conrad, is set in which California county?",
+          "choices": [
+            "Los Angeles County",
+            "San Diego County",
+            "Santa Barbara County",
+            "Orange County"
+          ],
+          "answer": "Orange County",
+          "note": "Its full title was Laguna Beach: The Real Orange County."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "All Creatures",
+      "clues": [
+        {
+          "value": 100,
+          "text": "An adult male chicken is called a...",
+          "choices": [
+            "Rooster",
+            "Gander",
+            "Drake",
+            "Tom"
+          ],
+          "answer": "Rooster",
+          "note": "A gander is a goose, a drake is a duck, and a tom is a turkey. Or me."
+        },
+        {
+          "value": 200,
+          "text": "A mule is the offspring of a female horse and a male...",
+          "choices": [
+            "Zebra",
+            "Donkey",
+            "Pony",
+            "Llama"
+          ],
+          "answer": "Donkey",
+          "note": "Swap the parents and you get a hinny."
+        },
+        {
+          "value": 300,
+          "text": "In the eastern United States, Lyme disease is spread mainly by which tick?",
+          "choices": [
+            "Lone star tick",
+            "American dog tick",
+            "Black-legged tick",
+            "Brown dog tick"
+          ],
+          "answer": "Black-legged tick",
+          "note": "Also called the deer tick. Ixodes scapularis, if you are being formal."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Snack Science",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cheez-Its, Blueberry's favorite loot, each have what in the middle?",
+          "choices": [
+            "A letter C",
+            "A star",
+            "A dab of cheese",
+            "A small hole"
+          ],
+          "answer": "A small hole",
+          "note": "One little hole per cracker. I have studied them closely."
+        },
+        {
+          "value": 200,
+          "text": "Which nutrient, vital for a cat's heart and eyes, is added to commercial cat food?",
+          "choices": [
+            "Taurine",
+            "Caffeine",
+            "Collagen",
+            "Gluten"
+          ],
+          "answer": "Taurine",
+          "note": "Cats cannot make enough taurine on their own. It has to come from food."
+        },
+        {
+          "value": 300,
+          "text": "Carrots are wasted on Blueberry: cats can't turn beta-carotene into which vitamin?",
+          "choices": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin K",
+            "Vitamin B12"
+          ],
+          "answer": "Vitamin A",
+          "note": "Cats need their vitamin A ready-made, from animal sources."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Crikey!",
+    "text": "In 2015, wildlife conservationist Bindi Irwin won Dancing with the Stars with which pro partner?",
+    "choices": [
+      "Mark Ballas",
+      "Val Chmerkovskiy",
+      "Derek Hough",
+      "Sasha Farber"
+    ],
+    "answer": "Derek Hough",
+    "note": "Her brother, Robert, won the Mirrorball too, ten years later."
+  }
+}

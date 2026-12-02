@@ -1,0 +1,144 @@
+{
+  "day": 22,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Fur Real",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A female fox is called a...",
+          "choices": [
+            "Doe",
+            "Sow",
+            "Vixen",
+            "Jenny"
+          ],
+          "answer": "Vixen",
+          "note": "A sow can be a pig or a bear, and a jenny is a donkey."
+        },
+        {
+          "value": 200,
+          "text": "Under all that white-looking fur, a polar bear's skin is...",
+          "choices": [
+            "Pink",
+            "White",
+            "Gray",
+            "Black"
+          ],
+          "answer": "Black",
+          "note": "And each hair is actually clear, not white."
+        },
+        {
+          "value": 300,
+          "text": "The parasite Toxoplasma gondii can reproduce sexually only inside which animals?",
+          "choices": [
+            "Cats",
+            "Dogs",
+            "Rodents",
+            "Birds"
+          ],
+          "answer": "Cats",
+          "note": "Cats are its definitive host. Scoop the box daily and wash your paws."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Host With the Most",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted Jeopardy! from 1984 until 2020?",
+          "choices": [
+            "Pat Sajak",
+            "Alex Trebek",
+            "Bob Barker",
+            "Regis Philbin"
+          ],
+          "answer": "Alex Trebek",
+          "note": "More than 8,000 episodes. A true professional."
+        },
+        {
+          "value": 200,
+          "text": "Who took over from Pat Sajak as host of Wheel of Fortune in 2024?",
+          "choices": [
+            "Drew Carey",
+            "Steve Harvey",
+            "Ryan Seacrest",
+            "Ken Jennings"
+          ],
+          "answer": "Ryan Seacrest",
+          "note": "Pat Sajak hosted the show for more than 40 years."
+        },
+        {
+          "value": 300,
+          "text": "Which comedian hosted Are You Smarter Than a 5th Grader? when it premiered in 2007?",
+          "choices": [
+            "Wayne Brady",
+            "Howie Mandel",
+            "Bob Saget",
+            "Jeff Foxworthy"
+          ],
+          "answer": "Jeff Foxworthy",
+          "note": "Am I smarter than a fifth grader? I can open the snack cabinet."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Ballroom Blitz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The winners of Dancing with the Stars take home which trophy?",
+          "choices": [
+            "The Mirrorball Trophy",
+            "The Golden Slipper",
+            "The Crystal Shoe",
+            "The Disco Cup"
+          ],
+          "answer": "The Mirrorball Trophy",
+          "note": "Shiny, round and dangly. I would like one for my toy basket."
+        },
+        {
+          "value": 200,
+          "text": "Which TikTok star won season 31 of Dancing with the Stars?",
+          "choices": [
+            "Addison Rae",
+            "Charli D'Amelio",
+            "Dixie D'Amelio",
+            "Alix Earle"
+          ],
+          "answer": "Charli D'Amelio",
+          "note": "She won with pro Mark Ballas. Her mom, Heidi, competed that season too."
+        },
+        {
+          "value": 300,
+          "text": "Who won the very first season of Dancing with the Stars, in 2005?",
+          "choices": [
+            "John O'Hurley",
+            "Drew Lachey",
+            "Kelly Monaco",
+            "Emmitt Smith"
+          ],
+          "answer": "Kelly Monaco",
+          "note": "John O'Hurley was the runner-up. Lachey and Smith won the next two seasons."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Wedding Belle",
+    "text": "Kate Middleton's 2011 wedding dress was designed by Sarah Burton for which fashion house?",
+    "choices": [
+      "Givenchy",
+      "Stella McCartney",
+      "Vivienne Westwood",
+      "Alexander McQueen"
+    ],
+    "answer": "Alexander McQueen",
+    "note": "Lace sleeves and a nearly nine-foot train. So much fabric to nap on."
+  }
+}

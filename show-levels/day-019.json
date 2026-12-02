@@ -1,0 +1,144 @@
+{
+  "day": 19,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "XOXO",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Twilight saga, fans split into Team Edward and Team...",
+          "choices": [
+            "Jasper",
+            "Emmett",
+            "James",
+            "Jacob"
+          ],
+          "answer": "Jacob",
+          "note": "Vampire or werewolf? I am Team Whoever Has Snacks."
+        },
+        {
+          "value": 200,
+          "text": "On Pretty Little Liars, the girls are tormented by messages signed with which single letter?",
+          "choices": [
+            "A",
+            "X",
+            "Z",
+            "Q"
+          ],
+          "answer": "A",
+          "note": "Mysterious messages? I only leave mysterious paw prints."
+        },
+        {
+          "value": 300,
+          "text": "On Veronica Mars, the teen detective lives in which fictional California town?",
+          "choices": [
+            "Sunnydale",
+            "Neptune",
+            "Capeside",
+            "Rosewood"
+          ],
+          "answer": "Neptune",
+          "note": "Sunnydale is Buffy's, Capeside is Dawson's Creek, Rosewood is Pretty Little Liars."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Famous Felines",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Garfield, the comic strip cat, is obsessed with which food?",
+          "choices": [
+            "Pizza",
+            "Meatloaf",
+            "Lasagna",
+            "Tuna casserole"
+          ],
+          "answer": "Lasagna",
+          "note": "A tabby who lives for human food. I feel very seen."
+        },
+        {
+          "value": 200,
+          "text": "In Sabrina the Teenage Witch, the family's talking black cat is named...",
+          "choices": [
+            "Binx",
+            "Jinx",
+            "Shadow",
+            "Salem"
+          ],
+          "answer": "Salem",
+          "note": "A cat with all the best lines. As it should be."
+        },
+        {
+          "value": 300,
+          "text": "In Breakfast at Tiffany's, Holly Golightly's orange tabby goes by which simple name?",
+          "choices": [
+            "Cat",
+            "Kitty",
+            "Tom",
+            "Red"
+          ],
+          "answer": "Cat",
+          "note": "He was played by a famous tabby actor named Orangey."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Survey Says",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Family Feud, a wrong answer earns a team a...",
+          "choices": [
+            "Whammy",
+            "Strike",
+            "Foul",
+            "Buzz"
+          ],
+          "answer": "Strike",
+          "note": "Three strikes and the other team can steal. I respect a good steal."
+        },
+        {
+          "value": 200,
+          "text": "On Let's Make a Deal, a joke prize that nobody wants is called a...",
+          "choices": [
+            "Whammy",
+            "Dud",
+            "Zonk",
+            "Clunker"
+          ],
+          "answer": "Zonk",
+          "note": "One human's Zonk is one cat's cardboard box."
+        },
+        {
+          "value": 300,
+          "text": "Before she was famous, Meghan Markle was a briefcase model on which game show?",
+          "choices": [
+            "The Price Is Right",
+            "Let's Make a Deal",
+            "Wheel of Fortune",
+            "Deal or No Deal"
+          ],
+          "answer": "Deal or No Deal",
+          "note": "She held case number 24 before Suits came along."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Table for Two",
+    "text": "The 'woman yelling at a cat' meme pairs Smudge the cat with a scene from which show?",
+    "choices": [
+      "The Real Housewives of Beverly Hills",
+      "The Real Housewives of New Jersey",
+      "The Real Housewives of Orange County",
+      "The Real Housewives of New York City"
+    ],
+    "answer": "The Real Housewives of Beverly Hills",
+    "note": "Smudge sits at a dinner table, unimpressed by salad. Relatable."
+  }
+}

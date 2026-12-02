@@ -1,0 +1,144 @@
+{
+  "day": 16,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Logo Mania",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Lacoste logo is which animal?",
+          "choices": [
+            "Crocodile",
+            "Turtle",
+            "Seahorse",
+            "Frog"
+          ],
+          "answer": "Crocodile",
+          "note": "Founder René Lacoste, a tennis champion, was nicknamed 'the Crocodile.'"
+        },
+        {
+          "value": 200,
+          "text": "The 2000s mall favorite Hollister uses which bird as its logo?",
+          "choices": [
+            "Eagle",
+            "Seagull",
+            "Pelican",
+            "Swallow"
+          ],
+          "answer": "Seagull",
+          "note": "A bird on every shirt at the mall. What a time to be a cat."
+        },
+        {
+          "value": 300,
+          "text": "Kimora Lee Simmons's label Baby Phat is known for a logo shaped like a...",
+          "choices": [
+            "Butterfly",
+            "Swan",
+            "Cat",
+            "Heart"
+          ],
+          "answer": "Cat",
+          "note": "A sleek, curvy cat. The best logo in fashion. No notes."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat Dictionary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat sitting with all four paws tucked under, like fresh bread, is said to be in a...",
+          "choices": [
+            "Bagel",
+            "Muffin",
+            "Pretzel",
+            "Loaf"
+          ],
+          "answer": "Loaf",
+          "note": "No paws, no tail, all bread. A classic pose."
+        },
+        {
+          "value": 200,
+          "text": "Cats are crepuscular. That means they are naturally most active...",
+          "choices": [
+            "At dawn and dusk",
+            "In the middle of the night",
+            "At midday",
+            "Only after meals"
+          ],
+          "answer": "At dawn and dusk",
+          "note": "Which explains the sunrise zoomies. You are welcome."
+        },
+        {
+          "value": 300,
+          "text": "The loose flap of skin that sways along a cat's belly is called the...",
+          "choices": [
+            "Dewlap",
+            "Primordial pouch",
+            "Wattle",
+            "Crop"
+          ],
+          "answer": "Primordial pouch",
+          "note": "It's not extra cookie cake. It's anatomy. Lions and tigers have one too."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Housewives Said What",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Real Housewives of New Jersey, Teresa Giudice's most famous season 1 moment was flipping a...",
+          "choices": [
+            "Golf cart",
+            "Chair",
+            "Table",
+            "Pizza"
+          ],
+          "answer": "Table",
+          "note": "Knocking things off tables is my department, Teresa."
+        },
+        {
+          "value": 200,
+          "text": "Which Atlanta Housewife asked the immortal question, 'Who gon' check me, boo?'",
+          "choices": [
+            "NeNe Leakes",
+            "Kandi Burruss",
+            "Kenya Moore",
+            "Shereé Whitfield"
+          ],
+          "answer": "Shereé Whitfield",
+          "note": "Nobody checks me either. I walk on the counters as I please."
+        },
+        {
+          "value": 300,
+          "text": "On The Real Housewives of Salt Lake City, who shouted 'Receipts! Proof! Timeline! Screenshots!'?",
+          "choices": [
+            "Heather Gay",
+            "Lisa Barlow",
+            "Meredith Marks",
+            "Whitney Rose"
+          ],
+          "answer": "Heather Gay",
+          "note": "It happened in the season 4 finale, in Bermuda."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Big Bucks",
+    "text": "On Press Your Luck, contestants famously chant for big bucks and no...",
+    "choices": [
+      "Zonks",
+      "Whammies",
+      "Strikes",
+      "Busts"
+    ],
+    "answer": "Whammies",
+    "note": "A Whammy takes all your winnings. Like me with an unguarded plate."
+  }
+}

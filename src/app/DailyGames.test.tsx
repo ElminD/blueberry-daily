@@ -127,7 +127,7 @@ describe('the home screen with five Games', () => {
   });
 
   it('naps The Blueberry Show after its last Level and keeps the other cards', () => {
-    open(21);
+    open(35);
     expect(within(cardOf('The Blueberry Show')).getByText('Blueberry is napping. A new one is coming soon.')).toBeTruthy();
     expect(cardBadge("Blueberry's Word")).toBe('Not started');
   });

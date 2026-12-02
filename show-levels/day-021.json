@@ -1,0 +1,144 @@
+{
+  "day": 21,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Bag Check",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which fashion house is known for its interlocking double-C logo?",
+          "choices": [
+            "Gucci",
+            "Chanel",
+            "Fendi",
+            "Givenchy"
+          ],
+          "answer": "Chanel",
+          "note": "Gucci is the double G. I am the double B: Blueberry, baby."
+        },
+        {
+          "value": 200,
+          "text": "On Sex and the City, when a mugger demands Carrie's bag, she corrects him: it's a...",
+          "choices": [
+            "Birkin",
+            "Clutch",
+            "Baguette",
+            "Croissant"
+          ],
+          "answer": "Baguette",
+          "note": "The Fendi Baguette. A bag named after bread. Fashion finally gets me."
+        },
+        {
+          "value": 300,
+          "text": "Hermès began in Paris in 1837 as a maker of...",
+          "choices": [
+            "Steamer trunks",
+            "Silk scarves",
+            "Pocket watches",
+            "Horse harnesses"
+          ],
+          "answer": "Horse harnesses",
+          "note": "That is why its logo shows a horse and carriage."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Rom-Com Rules",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Devil Wears Prada, Miranda Priestly runs which fashion magazine?",
+          "choices": [
+            "Runway",
+            "Mode",
+            "Poise",
+            "Composure"
+          ],
+          "answer": "Runway",
+          "note": "Mode is Ugly Betty, Poise is 13 Going on 30, Composure is How to Lose a Guy."
+        },
+        {
+          "value": 200,
+          "text": "In 13 Going on 30, Jenna Rink wishes to be 'thirty and flirty and...'",
+          "choices": [
+            "Thrilling",
+            "Thriving",
+            "Thankful",
+            "Thoughtful"
+          ],
+          "answer": "Thriving",
+          "note": "I am striped, snacky and thriving."
+        },
+        {
+          "value": 300,
+          "text": "The 2006 comedy She's the Man is based on which Shakespeare play?",
+          "choices": [
+            "As You Like It",
+            "Much Ado About Nothing",
+            "Twelfth Night",
+            "The Taming of the Shrew"
+          ],
+          "answer": "Twelfth Night",
+          "note": "The Taming of the Shrew became 10 Things I Hate About You."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Charm and Yachts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bravo's original Southern Charm is set in which city?",
+          "choices": [
+            "Atlanta",
+            "Nashville",
+            "Richmond",
+            "Charleston"
+          ],
+          "answer": "Charleston",
+          "note": "Charleston, South Carolina. Lots of porches. Great for sunbathing."
+        },
+        {
+          "value": 200,
+          "text": "On Below Deck, Captain Lee Rosbach is known by which nickname?",
+          "choices": [
+            "The Stud of the Sea",
+            "The Sea Wolf",
+            "The Old Salt",
+            "The Admiral"
+          ],
+          "answer": "The Stud of the Sea",
+          "note": "I am the Stud of the Sofa."
+        },
+        {
+          "value": 300,
+          "text": "Southern Charm's Craig Conover turned his sewing hobby into which pillow company?",
+          "choices": [
+            "Southern Stitch",
+            "Sewing Down South",
+            "Charleston Cushion Co.",
+            "Pillow Talk Carolina"
+          ],
+          "answer": "Sewing Down South",
+          "note": "A man who makes pillows. Finally, someone who understands my needs."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Bunny Business",
+    "text": "A rabbit is not a rodent. Rabbits and hares belong to which order?",
+    "choices": [
+      "Rodentia",
+      "Carnivora",
+      "Lagomorpha",
+      "Artiodactyla"
+    ],
+    "answer": "Lagomorpha",
+    "note": "The giveaway: a second, tiny pair of upper incisors called peg teeth."
+  }
+}
