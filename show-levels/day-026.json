@@ -130,15 +130,15 @@
   ],
   "final": {
     "category": "blueberry",
-    "title": "Space Cat",
-    "text": "In 1963, Félicette became the first cat in space. Which country launched her?",
+    "title": "Kitten Pile",
+    "text": "What is a group of kittens called?",
     "choices": [
-      "The Soviet Union",
-      "The United States",
-      "China",
-      "France"
+      "A gaggle",
+      "A kindle",
+      "A pod",
+      "A murder"
     ],
-    "answer": "France",
-    "note": "She landed safely, and a statue now honors her. A true pioneer."
+    "answer": "A kindle",
+    "note": "A group of grown cats is a clowder. Either way, I call it a nap."
   }
 }
