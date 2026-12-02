@@ -34,7 +34,6 @@ import {
   SCRATCH_FRAMES,
   SCRATCH_HEIGHT,
   SCRATCH_SPINE,
-  SCRATCH_WIDTH,
   TOWER_WIDTH,
   WINDOW_HEAD_Y,
   WINDOW_HOLE,
@@ -273,7 +272,7 @@ function Bed({ floor, cat, scale, worn }: SpotProps) {
       <CatButton
         spot="bed"
         label={`${NAMES[cat]}, ${POSE_WORDS[pose]} in the pink bed. Tap for a heart`}
-        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose), scale }}
+        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose) - 2, scale }}
         active={active}
         onPoke={poke}
       >
@@ -312,19 +311,16 @@ function Hammock({ floor, cat, scale }: SpotProps) {
 function Scratch({ floor, cat, scale }: SpotProps) {
   const { active, poke } = usePoke(POKE_MS.scratch);
   const post = floor.sisal ?? 1;
-  // Stood square in front of the post, seen from behind. The sprite's tail is on its right, so for a
-  // cat whose bay is on the left it is flipped: the tail always curls into the cat's own bay.
-  const flipped = POST_X[post] > BAY_X[floor.bay];
-  const spine = flipped ? SCRATCH_WIDTH - 1 - SCRATCH_SPINE : SCRATCH_SPINE;
+  // Stood square in front of the post, seen from behind.
   return (
     <CatButton
       spot="scratch"
       label={`${NAMES[cat]}, stretched up the scratching post with ${their(cat)} back to us. Tap for a good scratch`}
-      place={{ x: POST_X[post] + POST_W / 2 - spine - 0.5, y: BOARD_Y - SCRATCH_HEIGHT, scale }}
+      place={{ x: POST_X[post] + POST_W / 2 - SCRATCH_SPINE - 0.5, y: BOARD_Y - SCRATCH_HEIGHT, scale }}
       active={active}
       onPoke={poke}
     >
-      <span className={flipped ? 'cat-tower__body cat-tower__flip' : 'cat-tower__body'}>
+      <span className="cat-tower__body">
         {SCRATCH_FRAMES.map((frame) => (
           <span key={frame} className={`cat-tower__rake cat-tower__rake--${frame}`}>
             <PixelImage sprite={composeScratching(cat, frame)} scale={scale} decorative />

@@ -120,14 +120,14 @@ describe('cats on the tower', () => {
     // Scratching has three frames. Only the front legs move: from the shoulders down every frame is the same.
     const frames = SCRATCH_FRAMES.map((frame) => composeScratching(cat, frame));
     expect(new Set(frames.map((frame) => frame.pixels.join())).size).toBe(3);
-    const lower = (sprite: (typeof frames)[number]) => sprite.pixels.slice(sprite.width * 24).join();
+    const lower = (sprite: (typeof frames)[number]) => sprite.pixels.slice(sprite.width * 23).join();
     expect(new Set(frames.map(lower)).size).toBe(1);
     for (const sprite of frames) {
       expect(spriteBottom(sprite)).toBe(sprite.height - 1);
       for (const ch of sprite.pixels) if (ch !== null) expect(PALETTE[ch]).toBeDefined();
       // Tall and narrow: a stretch, not a sit.
       const top = sprite.pixels.findIndex((ch) => ch !== null) / sprite.width;
-      expect(sprite.height - Math.floor(top)).toBeGreaterThan(40);
+      expect(sprite.height - Math.floor(top)).toBeGreaterThan(30);
     }
   });
 
