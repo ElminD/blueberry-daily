@@ -1,0 +1,744 @@
+/*
+ * Lemon's Salon. Lemon's side of the app is pink, so this screen paints its own pink page over the
+ * app's sky blue and uses the shared pixel frame (.bb-frame) for its boxes and buttons.
+ * Sized for a 375px phone first: the mirror (232px) and Lemon (96px) fit side by side with room to spare.
+ */
+
+.salon {
+  --salon-wall: #fde4ea;
+  --salon-stripe: #fbd3de;
+  --salon-gold: #ffd65c;
+  min-height: 100dvh;
+  padding: calc(env(safe-area-inset-top) + var(--space-3)) calc(env(safe-area-inset-right) + var(--space-4))
+    calc(env(safe-area-inset-bottom) + var(--space-6)) calc(env(safe-area-inset-left) + var(--space-4));
+  /* Candy-striped wallpaper. */
+  background: repeating-linear-gradient(90deg, var(--salon-wall) 0 24px, var(--salon-stripe) 24px 48px);
+  color: var(--bb-navy);
+  overflow-x: hidden;
+  /* Holding and rubbing are how this game is played: no text selection, no long-press menu. */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.salon__column {
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.salon__column--lobby {
+  align-items: center;
+  gap: var(--space-4);
+  padding-top: var(--space-6);
+  text-align: center;
+}
+
+.salon-title {
+  font-size: var(--text-2xl);
+  line-height: 1.1;
+  color: var(--bb-rose);
+  text-shadow:
+    0 var(--px) 0 #ffffff,
+    var(--px) var(--px) 0 #ffffff;
+}
+
+.salon-tagline {
+  font-size: var(--text-md);
+}
+
+.salon-lobby__lemon {
+  padding: var(--space-2);
+}
+
+.salon-card {
+  --frame-fill: var(--bb-cream);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  font-size: var(--text-sm);
+  line-height: 1.25;
+}
+
+.salon-stats,
+.salon-scores {
+  display: flex;
+  justify-content: space-around;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.salon-stats dt,
+.salon-scores dt {
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+.salon-stats dd,
+.salon-scores dd {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: 1.1;
+  color: var(--bb-rose);
+}
+
+.salon-card__next {
+  color: var(--bb-slate);
+}
+
+/* Header: leave, where she is in the visit, hearts and tips. */
+.salon-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.salon-back {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  min-width: 56px;
+  min-height: var(--bb-touch);
+  margin-bottom: var(--px);
+  padding: 0 var(--space-3);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.salon-header__mid {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.salon-header__client {
+  font-size: var(--text-sm);
+  color: var(--bb-rose);
+}
+
+.salon-steps {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+.salon-steps__step--now {
+  color: var(--bb-navy);
+  box-shadow: 0 var(--px) 0 var(--bb-rose);
+}
+
+.salon-header__score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.salon-hearts,
+.salon-stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.salon-header__tips {
+  font-size: var(--text-md);
+  line-height: 1;
+}
+
+/* The request: a photo of the look and the same in words. */
+.salon-request {
+  --frame-fill: var(--bb-cream);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+}
+
+.salon-request__photo {
+  flex: none;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--bb-pink);
+}
+
+.salon-request__words {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.15;
+}
+
+.salon-request__who {
+  font-size: var(--text-sm);
+  color: var(--bb-rose);
+}
+
+.salon-request__what {
+  font-size: var(--text-md);
+}
+
+.salon-request--compact .salon-request__what {
+  font-size: var(--text-sm);
+}
+
+/* The stage: mirror on the left, Lemon on the right, her line underneath. */
+.salon-stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.salon-stage__row {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.salon-garland {
+  height: 10px;
+  border-top: 2px solid var(--bb-rose);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--salon-gold) 0 8px,
+    transparent 8px 20px,
+    var(--bb-rose) 20px 28px,
+    transparent 28px 40px,
+    var(--bb-blue-light) 40px 48px,
+    transparent 48px 60px
+  );
+}
+
+.salon-mirror {
+  position: relative;
+  flex: none;
+  padding: 12px;
+  background: var(--bb-pink);
+  border: 4px solid var(--bb-navy);
+}
+
+.salon-mirror__bulb {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background: #fff5c2;
+  box-shadow: 0 0 0 2px #e5b948;
+}
+
+.salon-mirror__glass {
+  position: relative;
+  box-sizing: content-box;
+  width: 192px;
+  height: 192px;
+  border: 4px solid var(--bb-rose);
+  /* A streak of light across the glass. */
+  background: linear-gradient(135deg, #f3faff 0 38%, #dceefb 38% 46%, #f3faff 46% 52%, #dceefb 52% 56%, #f3faff 56%);
+  overflow: hidden;
+}
+
+.salon-sparkle {
+  position: absolute;
+  pointer-events: none;
+}
+
+.salon-sparkle--a {
+  top: 10px;
+  left: 12px;
+}
+
+.salon-sparkle--b {
+  top: 44px;
+  right: 14px;
+}
+
+.salon-sparkle--c {
+  bottom: 30px;
+  right: 30px;
+}
+
+.salon-stylist {
+  flex: none;
+  width: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.salon-stylist__shelf {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  width: 100%;
+  min-height: 48px;
+}
+
+.salon-stylist__lemon {
+  position: relative;
+}
+
+/* The styler, held up beside her. */
+.salon-styler {
+  position: absolute;
+  left: -6px;
+  bottom: 80px;
+  transform: rotate(-20deg);
+  transform-origin: bottom center;
+}
+
+.salon-say {
+  --frame-fill: #ffffff;
+  min-height: 3.1em;
+  padding: var(--space-1) var(--space-3);
+  background: #ffffff;
+  box-shadow:
+    0 0 0 2px var(--bb-navy),
+    4px 4px 0 var(--bb-pink);
+  font-size: var(--text-sm);
+  line-height: 1.2;
+}
+
+.salon-say__who {
+  color: var(--bb-rose);
+}
+
+.salon-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.salon-hint {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-slate);
+}
+
+/* Wash: three spots to rub over the client, and water while rinsing. */
+.salon-scrub {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* Rubbing must not scroll the page. */
+  touch-action: none;
+}
+
+.salon-scrub__spot {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.salon-scrub__spot + .salon-scrub__spot {
+  border-left: 2px dashed rgb(194 71 107 / 0.35);
+}
+
+.salon-water {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  /* Dashes of water, cut into thin streams by the mask. */
+  background: repeating-linear-gradient(180deg, rgb(58 111 190 / 0.6) 0 8px, transparent 8px 20px);
+  background-size: 100% 20px;
+  mask-image: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px 20px);
+  -webkit-mask-image: repeating-linear-gradient(90deg, #000 0 4px, transparent 4px 20px);
+}
+
+.salon-lather {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.salon-lather__name {
+  font-size: var(--text-sm);
+  line-height: 1.1;
+}
+
+/* Meters. */
+.salon-meter__bar {
+  position: relative;
+  height: 24px;
+  background: #ffffff;
+  box-shadow: inset 0 0 0 4px var(--bb-navy);
+  overflow: hidden;
+}
+
+.salon-meter__zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--salon-gold);
+  box-shadow:
+    inset 2px 0 0 var(--bb-rare-strong),
+    inset -2px 0 0 var(--bb-rare-strong);
+}
+
+.salon-meter__fill {
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 0;
+  background: var(--bb-rose);
+}
+
+.salon-meter--water .salon-meter__fill {
+  background: var(--bb-blue);
+}
+
+.salon-meter--foam .salon-meter__bar {
+  height: 16px;
+}
+
+.salon-meter--foam .salon-meter__fill {
+  top: 4px;
+  bottom: 4px;
+  background: var(--bb-blue-light);
+}
+
+.salon-meter__ends {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  line-height: 1.1;
+  color: var(--bb-slate);
+}
+
+/* Press-and-hold buttons. */
+.salon-hold {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  min-width: var(--bb-touch);
+  min-height: var(--bb-touch);
+  margin-bottom: var(--px);
+  padding: var(--space-1);
+  cursor: pointer;
+  /* A held finger must not scroll or zoom. */
+  touch-action: none;
+}
+
+.salon-hold:active:not(:disabled) {
+  --frame-depth: 0px;
+  transform: translateY(var(--px));
+}
+
+.salon-hold--wide {
+  --frame-fill: var(--bb-rose);
+  --frame-hi: #e58aa5;
+  --frame-lo: rgb(31 47 79 / 0.3);
+  width: 100%;
+  min-height: 56px;
+  color: #ffffff;
+  font-size: var(--text-md);
+}
+
+.salon-hold--wide:active {
+  --frame-fill: #a63a5b;
+}
+
+/* The locks of hair, left of the face and right of it. */
+.salon-locks {
+  display: flex;
+  gap: 3px;
+}
+
+.salon-locks__face {
+  flex: none;
+  width: var(--space-3);
+}
+
+.salon-lock {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  /* Seven of these share a 343px row, so the words are a touch smaller than elsewhere. */
+  padding: var(--space-2) 0;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.salon-lock--bangs {
+  --frame-fill: #ffffff;
+}
+
+/* "Bangs" is the longest name and its button is the narrowest. */
+.salon-lock--bangs .salon-lock__name {
+  font-size: 1rem;
+}
+
+.salon-lock__state,
+.salon-lock__want {
+  color: var(--bb-slate);
+  white-space: nowrap;
+}
+
+.salon-lock__want--ask {
+  color: var(--bb-rose);
+}
+
+.salon-lock--right {
+  --frame-fill: var(--bb-success);
+}
+
+.salon-lock--right .salon-lock__state,
+.salon-lock--right .salon-lock__want {
+  color: var(--bb-success-strong);
+}
+
+.salon-lock--short {
+  --frame-fill: var(--bb-miss);
+}
+
+.salon-lock--short .salon-lock__state,
+.salon-lock--short .salon-lock__want {
+  color: var(--bb-miss-strong);
+}
+
+/* Trim: the line to cut to, drawn over the client. */
+.salon-guide {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.salon-guide__band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: rgb(159 216 154 / 0.45);
+}
+
+.salon-guide__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin-top: -1px;
+  border-top: 2px dashed var(--bb-rose);
+}
+
+.salon-guide__line--bangs {
+  left: 56px;
+  right: 56px;
+}
+
+/* Style: the attachments, the ponytail toggle. */
+.salon-tools {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.salon-tool {
+  --frame-fill: var(--bb-cream);
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  padding: var(--space-1) 0 var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.salon-tool--on {
+  --frame-fill: var(--salon-gold);
+  --frame-outline: var(--bb-rose);
+}
+
+.salon-tool:disabled {
+  --frame-fill: #e9dfe3;
+  color: #8a7f86;
+  cursor: not-allowed;
+}
+
+.salon-tool:disabled svg {
+  opacity: 0.4;
+}
+
+.salon-finish {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.salon-finish > * {
+  flex: 1 1 0;
+}
+
+.salon-toggle {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  min-height: calc(var(--bb-touch) + var(--px));
+  margin-bottom: var(--px);
+  padding: var(--space-2);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.salon-toggle--on {
+  --frame-fill: var(--bb-pink);
+}
+
+/* The wig shelf. */
+.salon-shelf {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.salon-wig {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: var(--px);
+  min-height: 76px;
+  margin-bottom: var(--px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1);
+  font-size: var(--text-sm);
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.salon-wig:active {
+  --frame-fill: var(--bb-pink);
+}
+
+/* The result. */
+.salon-result {
+  align-items: center;
+  text-align: center;
+}
+
+.salon-result__review {
+  font-size: var(--text-md);
+}
+
+.salon-result__stars {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.salon-result__tip {
+  font-size: var(--text-lg);
+  color: var(--bb-success-strong);
+}
+
+.salon-result__photos {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.salon-result__photos figure {
+  margin: 0;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--bb-pink);
+}
+
+.salon-result__photos figcaption {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-slate);
+}
+
+.salon-scores {
+  width: 100%;
+}
+
+.salon-result__note {
+  color: var(--bb-miss-strong);
+}
+
+.salon-result__good {
+  color: var(--bb-success-strong);
+  font-size: var(--text-md);
+}
+
+/* Movement is all decoration, so it only runs when the phone allows it. */
+@media (prefers-reduced-motion: no-preference) {
+  .salon-mirror__bulb:nth-child(odd) {
+    animation: salon-twinkle 1.6s steps(1) infinite;
+  }
+
+  .salon-mirror__bulb:nth-child(even) {
+    animation: salon-twinkle 1.6s steps(1) -0.8s infinite;
+  }
+
+  .salon-sparkle {
+    animation: salon-twinkle 1s steps(1) infinite;
+  }
+
+  .salon-sparkle--b {
+    animation-delay: -0.5s;
+  }
+
+  .salon-styler--busy {
+    animation: salon-buzz 0.16s steps(2) infinite;
+  }
+
+  .salon-water {
+    animation: salon-pour 0.3s steps(5) infinite;
+  }
+
+  .salon-disco {
+    animation: salon-twinkle 0.8s steps(1) infinite;
+  }
+}
+
+@keyframes salon-twinkle {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes salon-buzz {
+  0% {
+    transform: rotate(-20deg) translateX(0);
+  }
+
+  50% {
+    transform: rotate(-20deg) translateX(2px);
+  }
+}
+
+@keyframes salon-pour {
+  from {
+    background-position-y: 0;
+  }
+
+  to {
+    background-position-y: 20px;
+  }
+}
