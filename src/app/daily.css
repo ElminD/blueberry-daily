@@ -228,14 +228,3 @@
   padding-inline: var(--space-2);
   font-size: var(--text-sm);
 }
-
-/* Lemon, Coconut and Fig in one row under the game cards, all standing on the same line. */
-.daily-cats {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  gap: var(--space-2);
-  padding-top: var(--space-4);
-  /* A chase can run off the side without making the page scroll sideways. */
-  overflow-x: clip;
-}

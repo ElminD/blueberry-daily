@@ -1,0 +1,335 @@
+/* The endless cat tower under the game cards. Sizes come from the component; this only stacks the
+   layers of a floor and runs the tap animations. */
+.cat-tower {
+  position: relative;
+  align-self: center;
+  flex: none;
+  margin-top: var(--space-4);
+}
+
+.cat-tower__floor {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+
+/* Hammock cloth, the cubby's front and rope posts go over the cats, and never take a tap. */
+.cat-tower__front,
+.cat-tower__paws {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cat-tower__paws {
+  z-index: 3;
+}
+
+.cat-tower__cat,
+.cat-tower__pompom {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cat-tower__cat:focus-visible,
+.cat-tower__pompom:focus-visible {
+  outline: 3px solid var(--bb-navy);
+  outline-offset: 2px;
+}
+
+.cat-tower__body {
+  display: block;
+}
+
+/* Only the round hole shows what is inside the cubby. */
+.cat-tower__hole {
+  position: absolute;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.cat-tower__sling {
+  position: absolute;
+  inset: 0;
+}
+
+.cat-tower__rip {
+  opacity: 0;
+}
+
+.cat-tower__pompom,
+.cat-tower__cat--hang .cat-tower__body {
+  transform-origin: 50% 0;
+}
+
+.cat-tower__heart {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  background: var(--bb-pink, #f08cb6);
+  /* A chunky pixel heart. */
+  clip-path: polygon(17% 0, 33% 0, 50% 17%, 67% 0, 83% 0, 100% 17%, 100% 50%, 50% 100%, 0 50%, 0 17%);
+  opacity: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cat-tower__heart {
+    animation: cat-tower-heart 900ms steps(6, end) forwards;
+  }
+
+  /* On a board: a happy hop. */
+  .cat-tower__cat--perch.cat-tower__cat--poked .cat-tower__body {
+    animation: cat-tower-hop 900ms steps(9, end);
+  }
+
+  /* In a hammock: it bobs. */
+  .cat-tower__sling--poked {
+    animation: cat-tower-bob 1200ms steps(12, end);
+  }
+
+  /* Coconut's hammock creaks all the time, and when poked it drops onto the board, tears, and
+     only just springs back. */
+  .cat-tower__sling--heavy {
+    animation: cat-tower-creak 2600ms steps(2, end) infinite;
+  }
+
+  .cat-tower__sling--heavy.cat-tower__sling--poked {
+    animation: cat-tower-sag 1800ms steps(18, end);
+  }
+
+  .cat-tower__sling--poked .cat-tower__rip {
+    animation: cat-tower-rip 1800ms steps(18, end);
+  }
+
+  /* In the cubby: down out of sight, then back up for a look. */
+  .cat-tower__cat--cubby.cat-tower__cat--poked {
+    animation: cat-tower-peekaboo 1600ms steps(16, end);
+  }
+
+  /* At the post: the paws rake up and down while the cat shimmies. */
+  .cat-tower__paws--poked {
+    animation: cat-tower-rake 1400ms steps(14, end);
+  }
+
+  .cat-tower__cat--scratch.cat-tower__cat--poked .cat-tower__body {
+    animation: cat-tower-shimmy 1400ms steps(14, end);
+  }
+
+  /* Hanging: a slow sway, and a scrabble when poked. */
+  .cat-tower__cat--hang .cat-tower__body {
+    animation: cat-tower-sway 3200ms steps(8, end) infinite alternate;
+  }
+
+  .cat-tower__cat--hang.cat-tower__cat--poked .cat-tower__body {
+    animation: cat-tower-scrabble 1200ms steps(12, end);
+  }
+
+  .cat-tower__pompom--poked {
+    animation: cat-tower-bat 1500ms steps(15, end);
+  }
+}
+
+@keyframes cat-tower-heart {
+  0% {
+    transform: translateY(8px) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-26px) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes cat-tower-hop {
+  0%,
+  40%,
+  100% {
+    transform: translateY(0);
+  }
+  20%,
+  60% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes cat-tower-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(6px);
+  }
+  45% {
+    transform: translateY(-3px);
+  }
+  70% {
+    transform: translateY(3px);
+  }
+}
+
+@keyframes cat-tower-creak {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+@keyframes cat-tower-sag {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  15%,
+  55% {
+    transform: translateY(9px);
+  }
+  30% {
+    transform: translateY(6px);
+  }
+  40% {
+    transform: translateY(12px);
+  }
+  75% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes cat-tower-rip {
+  0%,
+  10%,
+  90%,
+  100% {
+    opacity: 0;
+  }
+  15%,
+  80% {
+    opacity: 1;
+  }
+}
+
+@keyframes cat-tower-peekaboo {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  15%,
+  55% {
+    transform: translateY(110%);
+  }
+  70% {
+    transform: translateY(45%);
+  }
+  85% {
+    transform: translateY(45%);
+  }
+}
+
+@keyframes cat-tower-rake {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  12%,
+  36%,
+  60%,
+  84% {
+    transform: translateY(-12px);
+  }
+  24%,
+  48%,
+  72% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes cat-tower-shimmy {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  12%,
+  36%,
+  60%,
+  84% {
+    transform: translateY(-3px);
+  }
+  24%,
+  48%,
+  72% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes cat-tower-sway {
+  0% {
+    transform: rotate(-3deg);
+  }
+  100% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes cat-tower-scrabble {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  10% {
+    transform: translateY(12px) rotate(-6deg);
+  }
+  25% {
+    transform: translateY(9px) rotate(7deg);
+  }
+  40% {
+    transform: translateY(12px) rotate(-7deg);
+  }
+  55% {
+    transform: translateY(6px) rotate(5deg);
+  }
+  75% {
+    transform: translateY(-3px) rotate(-2deg);
+  }
+}
+
+@keyframes cat-tower-bat {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  12% {
+    transform: rotate(28deg);
+  }
+  30% {
+    transform: rotate(-22deg);
+  }
+  48% {
+    transform: rotate(15deg);
+  }
+  66% {
+    transform: rotate(-9deg);
+  }
+  84% {
+    transform: rotate(4deg);
+  }
+}
