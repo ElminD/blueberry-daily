@@ -1,5 +1,6 @@
 // The screens of the daily flow that are not play or results. Each one only
 // draws; DailyApp decides which one shows and what the buttons do.
+import { ArcadeDoor } from '../arcade/ArcadeDoor';
 import type { Countdown } from '../daily/calendar';
 import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
@@ -82,6 +83,8 @@ interface HomeScreenProps {
   games: GameEntry[];
   /** Omitted when there are no earlier Daily Levels. */
   onEarlierDays?: () => void;
+  /** Opens Lemon's Arcade. Omitted where there is no arcade to go to. */
+  onArcade?: () => void;
 }
 
 const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WORDS.seeResults } as const;
@@ -90,7 +93,7 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  * Today: the day, the streak, and one card per Game with where it stands. Nothing
  * starts until she taps, so no clock runs the moment the app opens.
  */
-export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProps) {
+export function HomeScreen({ day, streak, games, onEarlierDays, onArcade }: HomeScreenProps) {
   const open = games.filter((game) => game.status !== 'napping').length;
   const done = games.filter((game) => game.status === 'done').length;
   return (
@@ -107,6 +110,8 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
             {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
           </div>
         </Panel>
+        {/* Lemon's side of the app: games that are not daily. */}
+        {onArcade && <ArcadeDoor onOpen={onArcade} />}
         <ul className="daily-games" aria-label="Today's Games">
           {games.map((game) => (
             <li key={game.name}>
