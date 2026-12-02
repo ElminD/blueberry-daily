@@ -2,7 +2,7 @@
 // she scrolls. It is built from floor tiles (see src/sprites/tower): three posts and two bays a
 // floor, each bay with its own thing in it. The cats are scattered over it doing cat things: out on
 // a board, loafing in the doorway of a house, looking out of a round window, asleep in a hammock,
-// sat in a cardboard box, raking a rope post, or hanging off a shelf with the rest of them dangling.
+// sat in a cardboard box, curled up in a pink bed, raking a rope post, or hanging off a shelf with the rest of them dangling.
 // No cat is ever on screen twice (see towerPlan). Every cat can be tapped. Coconut's hammock is
 // barely holding. Nothing here is saved or scored.
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
@@ -22,6 +22,7 @@ import {
 import {
   BAY_W,
   BAY_X,
+  BED_SINK,
   BOARD_Y,
   BOX_HEAD_Y,
   CAT_X,
@@ -260,6 +261,27 @@ function Box({ floor, cat, scale }: SpotProps) {
   );
 }
 
+/** Curled up in the cushioned bed, sunk a little into it. Cats with no curled-up pose loaf instead. */
+function Bed({ floor, cat, scale, worn }: SpotProps) {
+  const { active, count, poke } = usePoke(POKE_MS.perch);
+  const pose: PerchPose = cat === 'blueberry' || cat === 'lemon' ? 'sleep-curled' : 'loaf';
+  return (
+    <>
+      <CatButton
+        spot="bed"
+        label={`${NAMES[cat]}, ${POSE_WORDS[pose]} in the pink bed. Tap for a heart`}
+        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose) - BED_SINK, scale }}
+        active={active}
+        onPoke={poke}
+      >
+        <PosedCat cat={cat} pose={pose} scale={scale} worn={worn} />
+        <Heart count={count} />
+      </CatButton>
+      <BayFront kind="bed" bay={floor.bay} scale={scale} />
+    </>
+  );
+}
+
 function Hammock({ floor, cat, scale }: SpotProps) {
   const kind = floor.bays[floor.bay];
   const heavy = kind === 'heavy-hammock';
@@ -346,7 +368,7 @@ function Pompom({ bay, scale }: { bay: BayIndex; scale: number }) {
   );
 }
 
-const SPOTS = { perch: Perch, door: Door, window: Window, box: Box, hammock: Hammock, scratch: Scratch, hang: Hang } as const;
+const SPOTS = { perch: Perch, door: Door, window: Window, box: Box, bed: Bed, hammock: Hammock, scratch: Scratch, hang: Hang } as const;
 
 const Floor = memo(function Floor({ floor, scale, worn }: { floor: TowerFloor; scale: number; worn: Worn }) {
   const Spot = floor.cat && floor.spot ? SPOTS[floor.spot] : undefined;
