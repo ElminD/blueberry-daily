@@ -13,7 +13,7 @@ The other three cats: Lemon (Blueberry's sister), and the sisters Coconut and Fi
 _Avoid_: mascots, co-stars
 
 **Lemon**:
-The household's second cat, a tortoiseshell. She appears as a cameo beside Blueberry and in photos, but the app is not themed around her.
+The household's second cat, a tortoiseshell, and Blueberry's sister. She appears as a cameo beside Blueberry and in photos. The app is not themed around her, but one corner of it is hers: Lemon's Arcade.
 _Avoid_: the other cat, second cat
 
 **Recipient**:
@@ -41,6 +41,32 @@ _Avoid_: daily puzzle, today's game
 **Napping Screen**:
 What the Recipient sees when no Game has a new Daily Level ready: Blueberry asleep, with a note that a new one is coming. A single Game without one naps on its own while the others stay playable.
 _Avoid_: error screen, empty state
+
+## Lemon's Arcade
+
+**Lemon's Arcade**:
+Lemon's side of the app, opened from a pink strip under the day on the home screen. Pink where the rest is blue, with an RGB light strip and a corner of her dressing room (a mirror with bulbs, a clothes rail, a handbag). Lemon hosts it in her pink hoodie or her pink cowboy hat. It never takes the place of the daily Games, and Blueberry's show stays Blueberry's.
+_Avoid_: Lemon mode, bonus games, mini-games
+
+**Arcade game**:
+A game in Lemon's Arcade. Unlike a Game it is not daily: no day number, no Level, no streak, and it can be played at any time, as often as she likes. Each keeps its own save on the phone. There is one, Lemon's Lemonade Stand; Lemon's Salon is next.
+_Avoid_: Game (that word means a daily one), Level, mini-game
+
+**Customer**:
+One of the many cats who come to an arcade game, drawn from Blueberry's sitting shape in another coat: tabby, tuxedo, calico, Siamese points and so on, sometimes long-haired, with folded ears or a bow. Each has a name and is made from a single number, so the same number is always the same cat.
+_Avoid_: guest, NPC, client
+
+**Lemon's Lemonade Stand**:
+The first arcade game. Cats line up; Lemon takes an order, squeezes the lemons up to the right fill line (hold to squeeze, let go at the line), mixes in sugar, ice and sometimes pink sparkle, and serves. A right drink served fast earns a bigger tip. A day at the stand gets harder as it goes on and ends when too many cats have left unhappy, or when she closes up.
+_Avoid_: level, round, shift
+
+**Station**:
+One of the four places Lemon works at the stand: order, squeeze, mix and serve.
+_Avoid_: screen, step, tab
+
+**Tip jar**:
+The money earned at the stand, kept between days. It buys upgrades (a faster squeezer, a parasol, fairy lights and more) and hires the family: Blueberry takes orders, Coconut squeezes slowly but never spills, and Fig mixes fast until a butterfly goes by. Serving stays with Lemon.
+_Avoid_: coins, score, wallet
 
 ## Rare Answers (the first Game)
 

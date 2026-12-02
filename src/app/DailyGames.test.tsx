@@ -273,3 +273,30 @@ describe('earlier days with five Games', () => {
     expect(loadProgress(storage).word.results['1']!.guessesUsed).toBe(1);
   }, 45_000);
 });
+
+describe("Lemon's Arcade", () => {
+  it('opens from the home screen, keeps the page calm, and comes back', async () => {
+    open(7);
+    fireEvent.click(screen.getByRole('button', { name: "Open Lemon's Arcade" }));
+    // The arcade is its own chunk, so it arrives a moment later.
+    expect(await screen.findByRole('heading', { level: 1, name: "Lemon's Arcade" }, LOAD)).toBeTruthy();
+    expect(document.body.classList.contains('bb-page--calm')).toBe(true);
+    // Nothing daily about it: no day number on Lemon's side.
+    expect(screen.queryByText(/^Day \d/)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Back to Blueberry Daily' }));
+    expect(screen.getByRole('heading', { level: 1, name: 'Day 2' })).toBeTruthy();
+    expect(document.body.classList.contains('bb-page--calm')).toBe(false);
+  });
+
+  it('keeps arcade saves apart from daily progress', async () => {
+    open(7);
+    fireEvent.click(screen.getByRole('button', { name: "Open Lemon's Arcade" }));
+    fireEvent.click(await screen.findByRole('button', { name: "Play: Lemon's Lemonade Stand" }, LOAD));
+    fireEvent.click(await screen.findByRole('button', { name: 'Open the stand' }, LOAD));
+    fireEvent.click(screen.getByRole('button', { name: 'Close up' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Sure?' }));
+    expect(screen.getByRole('heading', { name: 'Closed for the day' })).toBeTruthy();
+    expect(JSON.parse(storage.data.get('blueberry-daily:arcade:lemonade')!)).toMatchObject({ runs: 1 });
+    expect(loadProgress(storage)).toEqual(markGreetingSeen(emptyProgress()));
+  });
+});
