@@ -463,8 +463,8 @@ export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedS
     const c = new Canvas(SCRATCH_WIDTH, SCRATCH_HEIGHT);
     const mid = SCRATCH_SPINE;
     const fat = cat === 'coconut';
-    const shoulders = 19;
-    const hips = 31;
+    const shoulders = 22;
+    const hips = 32;
     const feet = SCRATCH_HEIGHT - 1;
     const widest = fat ? 10 : 7;
     const halfAt = (y: number) => {
@@ -494,28 +494,39 @@ export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedS
       });
     }
 
-    // Front legs: straight up either side of the head, each ending in a mitt on the rope.
-    const reach = (i: number) => (frame === 1 ? 3 : i === frame / 2 ? 0 : 6);
+    // Front legs: thin, up either side of the head with a gap so the rope shows, then leaning in to a
+    // mitt on the rope above it.
+    const reach = (i: number) => (frame === 1 ? 2 : i === frame / 2 ? 0 : 5);
     ([-1, 1] as const).forEach((side, i) => {
       const top = reach(i);
-      const x = mid + side * 6 - 0.5;
+      const mitt = mid + side * 4 - 0.5;
       part(c, (set) => {
-        for (let y = top + 3; y <= shoulders + 2; y++) for (let dx = -1; dx <= 1; dx++) set(x + dx, y, dx === 0 && y % 4 === 0 ? D : F);
+        const line = (x0: number, y0: number, x1: number, y1: number) => {
+          const steps = Math.ceil(Math.abs(y1 - y0)) * 2;
+          for (let n = 0; n <= steps; n++) {
+            const t = n / steps;
+            const y = y0 + (y1 - y0) * t;
+            set(x0 + (x1 - x0) * t, y, F);
+            set(x0 + (x1 - x0) * t + side, y, Math.round(y) % 4 === 0 ? D : F);
+          }
+        };
+        line(mitt + side, top + 3, mid + side * 7 - 0.5, 13);
+        line(mid + side * 7 - 0.5, 13, mid + side * 5.5 - 0.5, shoulders + 2);
       });
       part(c, (set) => {
-        for (let dx = -2; dx <= 2; dx++) for (let dy = 0; dy < 4; dy++) set(x + dx, top + dy, MITT[cat]);
+        for (let dx = -2; dx <= 2; dx++) for (let dy = 0; dy < 4; dy++) set(mitt + dx, top + dy, MITT[cat]);
       });
       // Two toe notches.
       for (const dx of [-1, 1]) {
-        c.set(Math.round(x + dx), top, 'K');
-        c.set(Math.round(x + dx), top + 1, 'K');
+        c.set(Math.round(mitt + dx), top, 'K');
+        c.set(Math.round(mitt + dx), top + 1, 'K');
       }
     });
 
     // The long back, with the second color in uneven patches (Blueberry is plain tabby).
     part(c, (set) => {
-      for (let y = shoulders; y <= hips + 1; y++) {
-        const half = y > hips ? halfAt(hips) - 1 : halfAt(y);
+      for (let y = shoulders; y <= hips + 2; y++) {
+        const half = y > hips - 2 ? halfAt(hips - 2) - (y - hips + 2) * 1.5 : halfAt(y);
         for (let x = Math.ceil(mid - half); x <= Math.floor(mid + half - 1); x++) {
           const fromSpine = Math.abs(x - mid + 0.5);
           const stripe = (y - shoulders) % 3 === 1 && fromSpine > 1 && fromSpine < half - 1;
@@ -535,24 +546,23 @@ export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedS
       for (let i = 0; i < 4; i++) c.set(Math.round(mid + side * (widest - 3 - i * 0.6) - 0.5), hips - 5 + i, 'K');
     }
 
-    // The back of the head, small and round, with both ears up and pink inside them.
+    // The back of the head: round, narrower than the gap between the front legs so it has its own
+    // outline all the way round, with two pointed ears standing clear above it against the rope.
+    for (const side of [-1, 1]) {
+      part(c, (set) => {
+        const tip = mid + side * 3 - 0.5;
+        for (let row = 0; row < 4; row++) for (let w = 0; w <= row; w++) set(tip - side * w * 0.5 + side * (row - w) * 0.5 - side * 0.5, 9 + row, F);
+      });
+    }
     part(c, (set) => {
-      for (let y = 10; y <= 19; y++) {
+      for (let y = 12; y <= 22; y++) {
         for (let x = mid - 5; x <= mid + 4; x++) {
-          const dx = (x - mid + 0.5) / 4.2;
-          const dy = (y - 14.5) / 4.6;
-          if (dx * dx + dy * dy <= 1) set(x, y, y < 13 && Math.floor(Math.abs(x - mid + 0.5)) === 1 ? D : F);
+          const dx = (x - mid + 0.5) / 4.4;
+          const dy = (y - 17) / 5;
+          if (dx * dx + dy * dy <= 1) set(x, y, y < 15 && Math.floor(Math.abs(x - mid + 0.5)) === 1 ? D : F);
         }
       }
-      for (const side of [-1, 1]) {
-        const tip = mid + side * 3 - 0.5;
-        set(tip, 7, F);
-        for (let dx = -1; dx <= 0; dx++) set(tip + dx * side, 8, F);
-        for (let dx = -2; dx <= 1; dx++) set(tip + dx * side * 0.5 - side * 0.5, 9, F);
-        for (let dx = -1; dx <= 1; dx++) set(tip + dx - side * 0.5, 10, F);
-      }
     });
-    for (const side of [-1, 1]) c.set(Math.round(mid + side * 3 - 0.5 - side * 0.5), 9, 'p');
     return c.done();
   });
 }
@@ -624,7 +634,7 @@ export function composeHangingBody(cat: TowerCat): ComposedSprite {
       for (let row = 0; row < rows; row++) {
         const half = halfAt(row);
         for (let x = 16 - half + 1; x < 16 + half - 1; x++) {
-          const tummy = Math.abs(x - 15.5) < half - 4 && row > 3 && row < rows - 3;
+          const tummy = Math.abs(x - 15.5) < Math.min(3.5, half - 4) && row > 3 && row < rows - 3;
           const stripe = row % 3 === 0 && !tummy;
           set(x, row, tummy ? BELLY[cat] : stripe ? D : F);
         }

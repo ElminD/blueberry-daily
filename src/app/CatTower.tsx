@@ -272,7 +272,7 @@ function Bed({ floor, cat, scale, worn }: SpotProps) {
       <CatButton
         spot="bed"
         label={`${NAMES[cat]}, ${POSE_WORDS[pose]} in the pink bed. Tap for a heart`}
-        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose), scale }}
+        place={{ x: CAT_X[floor.bay], y: standingY(cat, pose) - 2, scale }}
         active={active}
         onPoke={poke}
       >
