@@ -1,0 +1,144 @@
+{
+  "day": 20,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Side Hustles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bethenny Frankel turned her Real Housewives of New York City fame into which cocktail brand?",
+          "choices": [
+            "Skinnygirl",
+            "Whispering Angel",
+            "Casamigos",
+            "Loverboy"
+          ],
+          "answer": "Skinnygirl",
+          "note": "It started with a margarita."
+        },
+        {
+          "value": 200,
+          "text": "Kim Zolciak's dance single from her Real Housewives of Atlanta days is 'Tardy for the...'",
+          "choices": [
+            "Wedding",
+            "Party",
+            "Reunion",
+            "Limo"
+          ],
+          "answer": "Party",
+          "note": "I am never tardy for the party. Especially if there are snacks."
+        },
+        {
+          "value": 300,
+          "text": "The Real Housewives of Atlanta's Kandi Burruss co-wrote which TLC smash hit?",
+          "choices": [
+            "Waterfalls",
+            "Creep",
+            "No Scrubs",
+            "Unpretty"
+          ],
+          "answer": "No Scrubs",
+          "note": "It won her a Grammy. She started out in the group Xscape."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Pets of the Internet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Moo Deng, who took over the internet in 2024, is a baby...",
+          "choices": [
+            "Red panda",
+            "Capybara",
+            "Sea otter",
+            "Pygmy hippo"
+          ],
+          "answer": "Pygmy hippo",
+          "note": "Her name means 'bouncy pork.' She bites her keeper. I get it."
+        },
+        {
+          "value": 200,
+          "text": "Boo, the fluffy internet star billed as the 'world's cutest dog,' was a...",
+          "choices": [
+            "Pomeranian",
+            "Maltese",
+            "Bichon Frise",
+            "Toy Poodle"
+          ],
+          "answer": "Pomeranian",
+          "note": "Cutest dog, fine. Nobody said cutest pet."
+        },
+        {
+          "value": 300,
+          "text": "Pesto, the enormous fluffy chick who went viral in 2024, is which kind of penguin?",
+          "choices": [
+            "Emperor penguin",
+            "King penguin",
+            "Gentoo penguin",
+            "Adélie penguin"
+          ],
+          "answer": "King penguin",
+          "note": "He hatched at an aquarium in Melbourne and outweighed both parents combined."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Odd Bodies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which is the only mammal capable of true powered flight?",
+          "choices": [
+            "Flying squirrel",
+            "Sugar glider",
+            "Bat",
+            "Colugo"
+          ],
+          "answer": "Bat",
+          "note": "The other three only glide. Still very tempting to chase."
+        },
+        {
+          "value": 200,
+          "text": "Flamingos get their pink color from...",
+          "choices": [
+            "Iron in the water",
+            "Sun exposure",
+            "Blood vessels near the skin",
+            "Pigments in their food"
+          ],
+          "answer": "Pigments in their food",
+          "note": "Carotenoids from algae and tiny shrimp. You are what you eat."
+        },
+        {
+          "value": 300,
+          "text": "A bird's voice box, found where the windpipe splits toward the lungs, is called the...",
+          "choices": [
+            "Syrinx",
+            "Larynx",
+            "Crop",
+            "Gizzard"
+          ],
+          "answer": "Syrinx",
+          "note": "Birds have a larynx too, but the syrinx does the singing."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Chicken or Fish?",
+    "text": "On the MTV series Newlyweds, Jessica Simpson was famously confused by which brand of canned tuna?",
+    "choices": [
+      "StarKist",
+      "Chicken of the Sea",
+      "Bumble Bee",
+      "Wild Planet"
+    ],
+    "answer": "Chicken of the Sea",
+    "note": "It's tuna. I could have told her from three rooms away."
+  }
+}

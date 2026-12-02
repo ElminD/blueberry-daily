@@ -1,0 +1,144 @@
+{
+  "day": 26,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Bravo Deep Cuts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bravo's Summer House follows friends sharing a weekend house in which New York getaway?",
+          "choices": [
+            "Fire Island",
+            "The Catskills",
+            "The Hamptons",
+            "Lake Placid"
+          ],
+          "answer": "The Hamptons",
+          "note": "A house full of people and snacks every weekend? Send me."
+        },
+        {
+          "value": 200,
+          "text": "Before The Real Housewives of Beverly Hills, Kyle Richards was a child actor in which 1978 horror classic?",
+          "choices": [
+            "Carrie",
+            "The Shining",
+            "The Amityville Horror",
+            "Halloween"
+          ],
+          "answer": "Halloween",
+          "note": "She played Lindsey, the little girl who ends up in Laurie's care."
+        },
+        {
+          "value": 300,
+          "text": "On The Real Housewives of Beverly Hills, 'Puppygate' centered on a dog adopted from Vanderpump Dogs named...",
+          "choices": [
+            "Lucy Lucy Apple Juice",
+            "Rumpy Pumpy",
+            "Teddy Teddy Root Beer",
+            "Daisy Daisy Lemonade"
+          ],
+          "answer": "Lucy Lucy Apple Juice",
+          "note": "A whole season about one small dog. Now do one about me."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Sparkle Motion",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which is NOT one of the 'four Cs' used to grade diamonds?",
+          "choices": [
+            "Cut",
+            "Cost",
+            "Clarity",
+            "Carat"
+          ],
+          "answer": "Cost",
+          "note": "The fourth C is color."
+        },
+        {
+          "value": 200,
+          "text": "Van Cleef & Arpels' Alhambra jewelry is known for a motif shaped like a...",
+          "choices": [
+            "Butterfly",
+            "Seashell",
+            "Four-leaf clover",
+            "Horseshoe"
+          ],
+          "answer": "Four-leaf clover",
+          "note": "A lucky charm, first made in 1968."
+        },
+        {
+          "value": 300,
+          "text": "Which animal has been Cartier's signature emblem since the 1910s?",
+          "choices": [
+            "Serpent",
+            "Swan",
+            "Horse",
+            "Panther"
+          ],
+          "answer": "Panther",
+          "note": "Bulgari has the serpent, Swarovski the swan. Cartier wisely chose a cat."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Trivia Night",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which is the largest planet in our solar system?",
+          "choices": [
+            "Jupiter",
+            "Saturn",
+            "Neptune",
+            "Earth"
+          ],
+          "answer": "Jupiter",
+          "note": "More than a thousand Earths could fit inside it."
+        },
+        {
+          "value": 200,
+          "text": "Which is the only US state whose name is just one syllable?",
+          "choices": [
+            "Utah",
+            "Maine",
+            "Ohio",
+            "Iowa"
+          ],
+          "answer": "Maine",
+          "note": "Maine. Also the home state of a very large, very fluffy cat breed."
+        },
+        {
+          "value": 300,
+          "text": "In what year did the Berlin Wall fall?",
+          "choices": [
+            "1985",
+            "1991",
+            "1989",
+            "1979"
+          ],
+          "answer": "1989",
+          "note": "November 9, 1989."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Space Cat",
+    "text": "In 1963, Félicette became the first cat in space. Which country launched her?",
+    "choices": [
+      "The Soviet Union",
+      "The United States",
+      "China",
+      "France"
+    ],
+    "answer": "France",
+    "note": "She landed safely, and a statue now honors her. A true pioneer."
+  }
+}

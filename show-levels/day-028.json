@@ -1,0 +1,144 @@
+{
+  "day": 28,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Reunion Special",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Valley, the 2024 Vanderpump Rules spin-off, is named for which California valley?",
+          "choices": [
+            "San Fernando Valley",
+            "Napa Valley",
+            "Silicon Valley",
+            "Coachella Valley"
+          ],
+          "answer": "San Fernando Valley",
+          "note": "From West Hollywood nights to Valley playdates."
+        },
+        {
+          "value": 200,
+          "text": "Which Utah soda-shop chain, a MomTok favorite, is famous for its 'dirty sodas'?",
+          "choices": [
+            "Dutch Bros",
+            "Swig",
+            "Sonic",
+            "Crumbl"
+          ],
+          "answer": "Swig",
+          "note": "Soda with cream and flavored syrup. I volunteer to test the cream."
+        },
+        {
+          "value": 300,
+          "text": "Before The Real Housewives of Atlanta, Kenya Moore won which pageant crown in 1993?",
+          "choices": [
+            "Miss America",
+            "Miss Universe",
+            "Miss USA",
+            "Miss Teen USA"
+          ],
+          "answer": "Miss USA",
+          "note": "Gone with the Wind fabulous, with the crown to prove it."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat Scan",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In bright light, a house cat's pupils narrow into which shape?",
+          "choices": [
+            "Horizontal bars",
+            "Tiny squares",
+            "Crescents",
+            "Vertical slits"
+          ],
+          "answer": "Vertical slits",
+          "note": "Goats get the horizontal bars. Mine go huge when the treat bag crinkles."
+        },
+        {
+          "value": 200,
+          "text": "When a cat bonks and rubs his head on you to leave his scent, it is called...",
+          "choices": [
+            "Bunting",
+            "Chuffing",
+            "Trilling",
+            "Loafing"
+          ],
+          "answer": "Bunting",
+          "note": "Scent glands on the cheeks and forehead say you have been claimed."
+        },
+        {
+          "value": 300,
+          "text": "The domestic cat's wild ancestor is the...",
+          "choices": [
+            "European wildcat",
+            "African wildcat",
+            "Jungle cat",
+            "Sand cat"
+          ],
+          "answer": "African wildcat",
+          "note": "Felis lybica. We moved in thousands of years ago and never left."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "In Vogue",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A short, slender heel, usually under two inches, is known as which kind of heel?",
+          "choices": [
+            "Puppy heel",
+            "Bunny heel",
+            "Kitten heel",
+            "Cub heel"
+          ],
+          "answer": "Kitten heel",
+          "note": "The best shoe name there is."
+        },
+        {
+          "value": 200,
+          "text": "Who became editor-in-chief of American Vogue in 1988?",
+          "choices": [
+            "Diana Vreeland",
+            "Grace Coddington",
+            "Tina Brown",
+            "Anna Wintour"
+          ],
+          "answer": "Anna Wintour",
+          "note": "The bob, the sunglasses, the front row. A legend."
+        },
+        {
+          "value": 300,
+          "text": "Which designer won season 4 of Project Runway and made 'fierce' his catchphrase?",
+          "choices": [
+            "Christian Siriano",
+            "Jay McCarroll",
+            "Jeffrey Sebelia",
+            "Santino Rice"
+          ],
+          "answer": "Christian Siriano",
+          "note": "He was the youngest winner the show had seen. Fierce."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "So Fetch",
+    "text": "In Mean Girls (2004), which Plastic keeps trying to make 'fetch' happen?",
+    "choices": [
+      "Regina George",
+      "Gretchen Wieners",
+      "Karen Smith",
+      "Cady Heron"
+    ],
+    "answer": "Gretchen Wieners",
+    "note": "Fetch is never going to happen. I am a cat."
+  }
+}

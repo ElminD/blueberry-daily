@@ -1,0 +1,144 @@
+{
+  "day": 17,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Come On Down",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jeopardy!, contestants must phrase each response in the form of a...",
+          "choices": [
+            "Riddle",
+            "Question",
+            "Rhyme",
+            "Wager"
+          ],
+          "answer": "Question",
+          "note": "What is... a snack? Correct!"
+        },
+        {
+          "value": 200,
+          "text": "Which Price Is Right game sends a chip bouncing down a board full of pegs?",
+          "choices": [
+            "Cliff Hangers",
+            "Punch a Bunch",
+            "Plinko",
+            "Hole in One"
+          ],
+          "answer": "Plinko",
+          "note": "A small object knocked off a high place. I invented this game."
+        },
+        {
+          "value": 300,
+          "text": "Who created Jeopardy! and also composed its famous 'Think!' music?",
+          "choices": [
+            "Mark Goodson",
+            "Chuck Barris",
+            "Dick Clark",
+            "Merv Griffin"
+          ],
+          "answer": "Merv Griffin",
+          "note": "He created Wheel of Fortune too. Busy man."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Throwback Feed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Myspace, who was automatically everyone's first friend?",
+          "choices": [
+            "Tom",
+            "Mark",
+            "Kevin",
+            "Jack"
+          ],
+          "answer": "Tom",
+          "note": "Tom Anderson, cofounder. Another famous Tom. Very tomcat."
+        },
+        {
+          "value": 200,
+          "text": "In a 2016 viral video, 'Damn, Daniel!' was shouted in praise of Daniel's white...",
+          "choices": [
+            "Crocs",
+            "Vans",
+            "Converse",
+            "Uggs"
+          ],
+          "answer": "Vans",
+          "note": "Back at it again with the white Vans."
+        },
+        {
+          "value": 300,
+          "text": "Reddit's little alien mascot is named...",
+          "choices": [
+            "Reddy",
+            "Orbit",
+            "Snoo",
+            "Blinky"
+          ],
+          "answer": "Snoo",
+          "note": "The name is a play on 'What's new?' I would bat at that antenna."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Disney Channel Days",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Hannah Montana, the pop star's everyday secret identity is...",
+          "choices": [
+            "Lilly Truscott",
+            "Alex Russo",
+            "Lizzie McGuire",
+            "Miley Stewart"
+          ],
+          "answer": "Miley Stewart",
+          "note": "Pop star by night, regular girl by day. I am a star at all hours."
+        },
+        {
+          "value": 200,
+          "text": "In Kim Possible, Ron Stoppable's pocket-sized pet Rufus is a...",
+          "choices": [
+            "Naked mole-rat",
+            "Hamster",
+            "Chinchilla",
+            "Ferret"
+          ],
+          "answer": "Naked mole-rat",
+          "note": "Real naked mole-rats live in underground colonies ruled by a queen."
+        },
+        {
+          "value": 300,
+          "text": "On Wizards of Waverly Place, the Russo family's sandwich shop is called...",
+          "choices": [
+            "Russo's Deli",
+            "Waverly Sub Station",
+            "The Wizard Wrap",
+            "Waverly Hoagie House"
+          ],
+          "answer": "Waverly Sub Station",
+          "note": "Wizards who own a sandwich shop. They truly have it all."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Tribal Council",
+    "text": "On Survivor, host Jeff Probst sends voted-out players home with which line?",
+    "choices": [
+      "You are the weakest link",
+      "Please pack your knives and go",
+      "The tribe has spoken",
+      "You have been chopped"
+    ],
+    "answer": "The tribe has spoken",
+    "note": "Then he snuffs their torch. I would outwit, outplay and outnap them all."
+  }
+}
