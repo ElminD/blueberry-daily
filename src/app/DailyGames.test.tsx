@@ -288,6 +288,20 @@ describe("Lemon's Arcade", () => {
     expect(document.body.classList.contains('bb-page--calm')).toBe(false);
   });
 
+  it('opens each arcade game and comes back to the list from it', async () => {
+    open(7);
+    fireEvent.click(screen.getByRole('button', { name: "Open Lemon's Arcade" }));
+    fireEvent.click(await screen.findByRole('button', { name: "Play: Lemon's Lemonade Stand" }, LOAD));
+    expect(await screen.findByRole('heading', { level: 1, name: "Lemon's Lemonade Stand" }, LOAD)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Back to the arcade' }));
+    fireEvent.click(screen.getByRole('button', { name: "Play: Lemon's Salon" }));
+    expect(await screen.findByRole('heading', { level: 1, name: "Lemon's Salon" }, LOAD)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Open the salon' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Leave the salon' }));
+    expect(screen.getByRole('heading', { level: 1, name: "Lemon's Arcade" })).toBeTruthy();
+    expect(screen.queryByText('Coming soon')).toBeNull();
+  });
+
   it('keeps arcade saves apart from daily progress', async () => {
     open(7);
     fireEvent.click(screen.getByRole('button', { name: "Open Lemon's Arcade" }));

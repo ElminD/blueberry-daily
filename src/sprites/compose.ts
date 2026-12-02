@@ -10,7 +10,13 @@ export interface Layer {
   readonly y?: number;
 }
 
-/** A sprite flattened to one palette character (or null for transparent) per pixel. */
+/**
+ * A sprite flattened to one palette character (or null for transparent) per pixel.
+ *
+ * A pixel may also hold a plain '#rrggbb' color in place of a palette character. Grids never do, but
+ * the arcade's customer cats (src/arcade/customers) come in more colors than the palette has
+ * characters, and this lets them be drawn, and sat under a salon wig, like any other sprite.
+ */
 export interface ComposedSprite {
   readonly width: number;
   readonly height: number;
@@ -24,6 +30,9 @@ export interface RgbaImage {
   /** Row-major RGBA bytes, length width * height * 4. */
   readonly data: Uint8ClampedArray;
 }
+
+/** The color of one pixel: the palette's color for a palette character, or the pixel itself when it is already a color. */
+export const pixelColor = (ch: string): string => PALETTE[ch] ?? ch;
 
 /** Stacks layers bottom to top onto an empty canvas. '.' keeps what is below, '_' clears it. */
 export function composeLayers(width: number, height: number, layers: readonly Layer[]): ComposedSprite {
@@ -56,7 +65,7 @@ export function toRgba(sprite: ComposedSprite): RgbaImage {
   const data = new Uint8ClampedArray(sprite.width * sprite.height * 4);
   sprite.pixels.forEach((ch, i) => {
     if (ch === null) return;
-    const [r, g, b] = hexToRgb(PALETTE[ch]);
+    const [r, g, b] = hexToRgb(pixelColor(ch));
     data[i * 4] = r;
     data[i * 4 + 1] = g;
     data[i * 4 + 2] = b;
@@ -85,7 +94,7 @@ export function toRuns(sprite: ComposedSprite): PixelRun[] {
       }
       let end = x + 1;
       while (end < sprite.width && sprite.pixels[y * sprite.width + end] === ch) end++;
-      runs.push({ x, y, length: end - x, color: PALETTE[ch] });
+      runs.push({ x, y, length: end - x, color: pixelColor(ch) });
       x = end;
     }
   }

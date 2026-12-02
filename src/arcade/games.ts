@@ -31,6 +31,7 @@ export const ARCADE_GAMES: readonly ArcadeGame[] = [
   {
     id: 'salon',
     name: "Lemon's Salon",
-    blurb: 'Makeovers for the fanciest cats in town.',
+    blurb: 'Wigs, cuts and color for the fanciest cats in town.',
+    component: lazy(() => import('./SalonEntry')),
   },
 ];

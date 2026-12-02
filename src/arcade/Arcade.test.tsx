@@ -67,9 +67,9 @@ describe("Lemon's Arcade", () => {
     expect(within(later).queryByRole('button')).toBeNull();
   });
 
-  it('lists the Lemonade Stand, and the Salon as coming soon', () => {
+  it('lists the Lemonade Stand and the Salon, both ready to play', () => {
     expect(ARCADE_GAMES.map((game) => game.name)).toEqual(["Lemon's Lemonade Stand", "Lemon's Salon"]);
-    expect(ARCADE_GAMES[0]!.component).toBeDefined();
+    for (const game of ARCADE_GAMES) expect(game.component, game.name).toBeDefined();
     expect(new Set(ARCADE_GAMES.map((game) => game.id)).size).toBe(ARCADE_GAMES.length);
   });
 

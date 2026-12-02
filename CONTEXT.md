@@ -49,11 +49,11 @@ Lemon's side of the app, opened from a pink strip under the day on the home scre
 _Avoid_: Lemon mode, bonus games, mini-games
 
 **Arcade game**:
-A game in Lemon's Arcade. Unlike a Game it is not daily: no day number, no Level, no streak, and it can be played at any time, as often as she likes. Each keeps its own save on the phone. There is one, Lemon's Lemonade Stand; Lemon's Salon is next.
+A game in Lemon's Arcade. Unlike a Game it is not daily: no day number, no Level, no streak, and it can be played at any time, as often as she likes. Each keeps its own save on the phone. There are two: Lemon's Lemonade Stand and Lemon's Salon.
 _Avoid_: Game (that word means a daily one), Level, mini-game
 
 **Customer**:
-One of the many cats who come to an arcade game, drawn from Blueberry's sitting shape in another coat: tabby, tuxedo, calico, Siamese points and so on, sometimes long-haired, with folded ears or a bow. Each has a name and is made from a single number, so the same number is always the same cat.
+One of the many cats who come to an arcade game (the line at the stand, the walk-ins at the salon after the family), drawn from Blueberry's sitting shape in another coat: tabby, tuxedo, calico, Siamese points and so on, sometimes long-haired, with folded ears or a bow. Each has a name and is made from a single number, so the same number is always the same cat.
 _Avoid_: guest, NPC, client
 
 **Lemon's Lemonade Stand**:
