@@ -60,7 +60,7 @@ describe('the cat tower plan', () => {
     for (const floor of floorsOf(2, 500)) {
       const mine = floor.bays[floor.bay];
       if (floor.spot === 'hammock') expect(mine).toBe(floor.cat === 'coconut' ? 'heavy-hammock' : 'hammock');
-      if (floor.spot === 'door' || floor.spot === 'window' || floor.spot === 'box') expect(mine).toBe(floor.spot);
+      if (floor.spot === 'door' || floor.spot === 'window' || floor.spot === 'box' || floor.spot === 'bed') expect(mine).toBe(floor.spot);
       if (floor.spot === 'hang') expect(mine).toBe('shelf');
       if (floor.spot === 'perch') {
         expect(mine).toBe('open');

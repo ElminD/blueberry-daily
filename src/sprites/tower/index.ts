@@ -1,7 +1,7 @@
 // The cat tower: a blue-grey carpeted cat tree, built from floor tiles that stack without a seam, so
 // it can go on for as long as she scrolls. Every floor is the same size: three posts, a board across
 // the bottom, and two bays between the posts. Each bay holds one thing: nothing, a little house with
-// a door, a house with a round window, a hammock, a cardboard box, or a shelf to hang off. The pieces
+// a door, a house with a round window, a hammock, a cardboard box, a pink cushioned bed, or a shelf to hang off. The pieces
 // are drawn in code, not typed out as grids, because they are big and mostly carpet.
 //
 // The cats get parts that only exist here: just a head (for the window, the hammock and the box),
@@ -36,7 +36,7 @@ export const CAT_X = [14, 58] as const;
 export type BayIndex = 0 | 1;
 export type PostIndex = 0 | 1 | 2;
 
-export const BAY_KINDS = ['open', 'door', 'window', 'hammock', 'heavy-hammock', 'box', 'shelf'] as const;
+export const BAY_KINDS = ['open', 'door', 'window', 'hammock', 'heavy-hammock', 'box', 'bed', 'shelf'] as const;
 export type BayKind = (typeof BAY_KINDS)[number];
 
 /** What a floor is made of. */
@@ -64,6 +64,9 @@ const SHELF_H = 5;
 const BOX = { x: 2, y: 33, w: 30, h: BOARD_Y - 33 };
 /** Where a head goes to look out over the top of the box. */
 export const BOX_HEAD_Y = 15;
+/** The cushioned bed: a pink bolster round a soft middle. A cat lies this many rows down into it. */
+const BED = { x: 0, y: 35, w: 34, h: BOARD_Y - 35 };
+export const BED_SINK = 2;
 
 /** A small drawing surface that ends up as a sprite. */
 class Canvas {
@@ -225,6 +228,11 @@ function bayBack(c: Canvas, kind: BayKind, bx: number): void {
     for (let y = HOUSE_Y; y < BOARD_Y; y++) {
       for (let x = 0; x < BAY_W; x++) if (inOpening(kind, x, y) === 'open') c.set(bx + x, y, '%');
     }
+    // A pink cushion on the floor of the house with a door.
+    if (kind === 'door') {
+      c.rect(bx + DOOR.x, BOARD_Y - 3, DOOR.w, 3, 'h');
+      c.rect(bx + DOOR.x, BOARD_Y - 3, DOOR.w, 1, 'j');
+    }
   } else if (kind === 'hammock' || kind === 'heavy-hammock') {
     const hang = hangOf(kind);
     for (let x = 0; x < BAY_W; x++) {
@@ -238,6 +246,14 @@ function bayBack(c: Canvas, kind: BayKind, bx: number): void {
     // The back flap, standing up behind whoever is inside.
     c.rect(bx + BOX.x, BOX.y - 5, BOX.w, 6, 'b');
     c.rect(bx + BOX.x + 1, BOX.y - 4, BOX.w - 2, 5, '=');
+  } else if (kind === 'bed') {
+    // The far side of the bolster and the soft middle the cat lies on.
+    const x = bx + BED.x;
+    c.rect(x + 2, BED.y, BED.w - 4, 1, 'i');
+    c.rect(x + 1, BED.y + 1, BED.w - 2, 4, 'i');
+    c.rect(x + 2, BED.y + 1, BED.w - 4, 3, 'h');
+    c.rect(x + 3, BED.y + 1, BED.w - 6, 1, 'j');
+    c.rect(x + 1, BED.y + 5, BED.w - 2, BED.h - 5, 'j');
   } else if (kind === 'shelf') {
     slab(c, bx, SHELF_Y, BAY_W, SHELF_H);
   }
@@ -254,6 +270,8 @@ function bayFront(c: Canvas, kind: BayKind, bx: number, cat?: TowerCat): boolean
         c.set(bx + x, y, rim || part === 'edge' ? '$' : y === HOUSE_Y + 1 ? '0' : tuft(bx + x, y));
       }
     }
+    // A little heart cut out above the door.
+    if (kind === 'door') c.stamp(['$$.$$', '%%$%%', '%%%%%', '$%%%$', '$$%$$'], bx + 15, HOUSE_Y + 4);
     return true;
   }
   if (kind === 'hammock' || kind === 'heavy-hammock') {
@@ -282,6 +300,17 @@ function bayFront(c: Canvas, kind: BayKind, bx: number, cat?: TowerCat): boolean
       c.rect(flap + 1, BOX.y + 1, 1, 3, '=');
     }
     if (cat) for (const px of [5, BAY_W - 10]) c.stamp(PAW, bx + px, BOX.y - 2, { F: COATS[cat].F });
+    return true;
+  }
+  if (kind === 'bed') {
+    // The near side of the bolster, plump and rounded, over the edge of whoever is curled up in it.
+    const x = bx + BED.x;
+    const top = BOARD_Y - 6;
+    c.rect(x + 1, top, BED.w - 2, 6, 'i');
+    c.rect(x, top + 1, BED.w, 4, 'i');
+    c.rect(x + 1, top + 1, BED.w - 2, 4, 'h');
+    c.rect(x + 3, top + 1, BED.w - 6, 1, 'j');
+    for (let sx = x + 5; sx < x + BED.w - 3; sx += 6) c.set(sx, top + 3, 'i');
     return true;
   }
   if (kind === 'shelf' && cat) {
