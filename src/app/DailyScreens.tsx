@@ -5,7 +5,7 @@ import { Fruit } from '../sprites';
 import { Badge, Button, Heading, Panel, Screen, Text } from '../ui';
 import type { GreetingContent } from './greeting';
 import { WORDS, dayDateLabel, streakLabel } from './labels';
-import { CatScene } from './CatScene';
+import { CatTower } from './CatTower';
 import { FallingFruit } from './FallingFruit';
 import { Wardrobe } from './Wardrobe';
 import { SpriteSlot, homeKindFor } from './SpriteSlot';
@@ -120,7 +120,7 @@ export function HomeScreen({ day, streak, games, onEarlierDays }: HomeScreenProp
           </Button>
         )}
         {/* The cats, under the games: a different scene each day. */}
-        <CatScene day={day} />
+        <CatTower day={day} />
       </Screen>
     </>
   );

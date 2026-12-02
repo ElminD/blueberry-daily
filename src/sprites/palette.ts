@@ -95,6 +95,15 @@ export const PALETTE: Readonly<Record<string, string>> = {
   i: '#c9658f', // pink shadow
   j: '#ffc3dc', // pink highlight
   l: '#d4d8e2', // silver star and hatband
+
+  // The cat tower (src/sprites/tower): blue-grey carpet with sisal rope posts.
+  '8': '#7f9bb8', // carpet
+  '9': '#5f7a99', // carpet shadow
+  '0': '#a9c0d6', // carpet highlight, hammock cloth
+  $: '#33435a', // carpet outline
+  '+': '#dcc091', // sisal rope
+  '=': '#b5925f', // sisal rope shadow
+  '%': '#1c2433', // the dark inside the cubby
 };
 
 export type PaletteChar = keyof typeof PALETTE;

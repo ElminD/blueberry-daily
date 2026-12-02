@@ -9,7 +9,7 @@ The cat the whole app is themed around: a male tabby. Every theme, character and
 _Avoid_: the cat, mascot
 
 **Side characters**:
-The other three cats: Lemon (Blueberry's sister), and the sisters Coconut and Fig. They are Easter eggs for now, hanging out in a row on the home screen and the countdown, running around, causing mayhem and looking cute. They may host Games of their own as more are added. They never take Blueberry's place. The row under the games on the home screen is a **Cat Scene**: a different one each day (the hangout, a cuddle puddle of all four, Blueberry asleep belly up, Blueberry and Lemon curled up together, just the sisters, a line of loaves).
+The other three cats: Lemon (Blueberry's sister), and the sisters Coconut and Fig. They are Easter eggs for now, hanging out in a row on the home screen and the countdown, running around, causing mayhem and looking cute. They may host Games of their own as more are added. They never take Blueberry's place. Under the games on the home screen is the **Cat Tower**: a blue-grey carpeted tower that goes on for as long as she scrolls, built from floor tiles, with the four cats scattered over it (on a board, in a hammock, peeking from a cubby, hugging a rope post, hanging off a ledge). No cat is ever on screen twice. Each can be tapped, and Coconut's hammock is barely holding.
 _Avoid_: mascots, co-stars
 
 **Lemon**:
