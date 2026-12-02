@@ -2,7 +2,7 @@ import { act, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 import { FLOOR_HEIGHT } from '../sprites/tower';
 import { CatTower, POKE_MS } from './CatTower';
-import { createTowerPlan } from './towerPlan';
+import { TOWER_SPOTS, createTowerPlan } from './towerPlan';
 
 afterEach(() => {
   vi.useRealTimers();
@@ -19,8 +19,9 @@ function scrollTo(tower: HTMLElement, index: number) {
   });
 }
 
-/** The gap the tower uses on the test screen: more floors than fit on it. */
-const testGap = () => Math.max(8, Math.ceil(window.innerHeight / (FLOOR_HEIGHT * 3)) + 2);
+/** How many floors fit on the test screen, and the gap the tower uses there: more floors than fit. */
+const onScreen = () => Math.ceil(window.innerHeight / (FLOOR_HEIGHT * 3));
+const testGap = () => Math.max(8, onScreen() + 2);
 
 describe('CatTower', () => {
   test('draws the top of the tower, with a cat on the first floor', () => {
@@ -32,11 +33,10 @@ describe('CatTower', () => {
   });
 
   test('no cat is on screen twice (a couple of floors are also drawn off screen, ready to scroll in)', () => {
-    const onScreen = Math.ceil(window.innerHeight / (FLOOR_HEIGHT * 3));
     for (const day of [1, 2, 3, 4, 5]) {
       const { container, unmount } = render(<CatTower day={day} />);
       const cats = floorsShown(container)
-        .filter((floor) => Number(floor.dataset.floor) < onScreen)
+        .filter((floor) => Number(floor.dataset.floor) < onScreen())
         .map((floor) => floor.dataset.cat)
         .filter(Boolean);
       expect(new Set(cats).size).toBe(cats.length);
@@ -55,13 +55,13 @@ describe('CatTower', () => {
     expect(Number.parseInt(tower.style.height, 10)).toBeGreaterThan(before);
   });
 
-  test('every kind of floor draws and its cat can be tapped', () => {
+  test('every kind of spot draws and its cat can be tapped', () => {
     vi.useFakeTimers();
     const plan = createTowerPlan(1, testGap());
     const seen = new Set<string>();
     const { container } = render(<CatTower day={1} />);
     const tower = container.querySelector<HTMLElement>('.cat-tower')!;
-    for (let index = 0; index < 300 && seen.size < 5; index++) {
+    for (let index = 0; index < 500 && seen.size < TOWER_SPOTS.length; index++) {
       const { spot } = plan.floor(index);
       if (!spot || seen.has(spot)) continue;
       scrollTo(tower, index);
@@ -77,14 +77,26 @@ describe('CatTower', () => {
       expect(cat.dataset.poked).toBeUndefined();
       seen.add(spot);
     }
-    expect(seen.size).toBe(5);
+    expect([...seen].sort()).toEqual([...TOWER_SPOTS].sort());
+  });
+
+  test('a floor shows what is in both of its bays', () => {
+    const plan = createTowerPlan(1, testGap());
+    let index = 1;
+    while (!(plan.floor(index).bays.includes('door') && plan.floor(index).bays.includes('window'))) index++;
+    const { container } = render(<CatTower day={1} />);
+    scrollTo(container.querySelector<HTMLElement>('.cat-tower')!, index);
+    const floor = container.querySelector<HTMLElement>(`[data-floor="${index}"]`)!;
+    expect(floor.dataset.bays!.split(' ').sort()).toEqual(['door', 'window']);
+    // Each house has its own front drawn over whoever is inside.
+    expect(floor.querySelectorAll('.cat-tower__front').length).toBeGreaterThanOrEqual(2);
   });
 
   test("Coconut's hammock tears when it is poked, then holds", () => {
     vi.useFakeTimers();
     const plan = createTowerPlan(1, testGap());
     let index = 0;
-    while (plan.floor(index).structure !== 'heavy-hammock') index++;
+    while (!plan.floor(index).bays.includes('heavy-hammock')) index++;
     const { container } = render(<CatTower day={1} />);
     scrollTo(container.querySelector<HTMLElement>('.cat-tower')!, index);
     const floor = container.querySelector<HTMLElement>(`[data-floor="${index}"]`)!;

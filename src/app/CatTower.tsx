@@ -1,8 +1,10 @@
-// The cat tower under the game cards: a blue-grey carpeted tower that keeps going for as long as she
-// scrolls. It is built from floor tiles (see src/sprites/tower), and the cats are scattered over it
-// doing cat things: sitting on a board, asleep in a hammock, peeking out of a cubby, hugging a rope
-// post, or hanging off a ledge by their front paws. No cat is ever on screen twice (see towerPlan).
-// Every cat can be tapped. Coconut's hammock is barely holding. Nothing here is saved or scored.
+// The cat tower under the game cards: a blue-grey carpeted cat tree that keeps going for as long as
+// she scrolls. It is built from floor tiles (see src/sprites/tower): three posts and two bays a
+// floor, each bay with its own thing in it. The cats are scattered over it doing cat things: out on
+// a board, loafing in the doorway of a house, looking out of a round window, asleep in a hammock,
+// sat in a cardboard box, raking a rope post, or hanging off a shelf with the rest of them dangling.
+// No cat is ever on screen twice (see towerPlan). Every cat can be tapped. Coconut's hammock is
+// barely holding. Nothing here is saved or scored.
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import {
   LemonSprite,
@@ -18,16 +20,21 @@ import {
   type OutfitName,
 } from '../sprites';
 import {
+  BAY_W,
+  BAY_X,
   BOARD_Y,
-  CUBBY_HOLE,
+  BOX_HEAD_Y,
+  CAT_X,
+  DOOR,
   FLOOR_HEIGHT,
-  HANGING_GRIP,
-  POST_LEFT,
+  HANG_BODY_Y,
+  HANG_HEAD_Y,
   POST_PAWS_Y,
-  POST_RIGHT,
-  POST_W,
+  POST_X,
   TOWER_WIDTH,
-  composeHanging,
+  WINDOW_HEAD_Y,
+  WINDOW_HOLE,
+  composeHangingBody,
   composePostPaws,
   composeTowerHead,
   hammockHeadY,
@@ -36,14 +43,17 @@ import {
   towerFront,
   towerPompom,
   towerRip,
+  type BayIndex,
+  type BayKind,
   type TowerCat,
 } from '../sprites/tower';
 import { coconutLookOptions } from './CoconutCorner';
-import { MIN_GAP, createTowerPlan, type PerchPose, type TowerFloor, type TowerSide } from './towerPlan';
+import { MIN_GAP, createTowerPlan, type PerchPose, type TowerFloor } from './towerPlan';
 import { loadWorn, outfitOf, type Worn } from './wardrobeStore';
 import './CatTower.css';
 
 const NAMES: Readonly<Record<TowerCat, string>> = { blueberry: 'Blueberry', lemon: 'Lemon', coconut: 'Coconut', fig: 'Fig' };
+const their = (cat: TowerCat) => (cat === 'blueberry' ? 'his' : 'her');
 
 const POSE_WORDS: Readonly<Record<PerchPose, string>> = {
   sit: 'sitting',
@@ -52,12 +62,8 @@ const POSE_WORDS: Readonly<Record<PerchPose, string>> = {
   'sleep-belly-up': 'asleep belly up',
 };
 
-/** Where a 32-wide cat goes along the board, in sprite pixels. */
-const SIDE_X: Readonly<Record<TowerSide, number>> = { left: 6, center: 36, right: 66 };
-const POMPOM_X: Readonly<Record<TowerSide, number>> = { left: 8, center: 49, right: 90 };
-
 /** How long each tap animation runs; these match CatTower.css. */
-export const POKE_MS = { perch: 900, hammock: 1200, sag: 1800, cubby: 1600, scratch: 1400, hang: 1200, pompom: 1500 } as const;
+export const POKE_MS = { perch: 900, hammock: 1200, sag: 1800, hide: 1600, scratch: 1400, hang: 1200, pompom: 1500 } as const;
 
 /** A tap that starts an animation and counts. Taps while it runs are ignored. */
 function usePoke(ms: number): { active: boolean; count: number; poke: () => void } {
@@ -83,7 +89,7 @@ function Heart({ count }: { count: number }) {
   return count > 0 ? <span key={count} className="cat-tower__heart" aria-hidden /> : null;
 }
 
-/** One cat as a button, standing on its floor. */
+/** One cat as a button, somewhere on its floor. */
 function CatButton({
   spot,
   label,
@@ -113,13 +119,16 @@ function CatButton({
   );
 }
 
-/** The sprite a cat on a board is measured by, so their feet land on the board whatever the pose. */
-function perchSprite(cat: TowerCat, pose: PerchPose): ComposedSprite {
+/** The sprite a cat is measured by, so their feet land on the board whatever the pose. */
+function posedSprite(cat: TowerCat, pose: PerchPose): ComposedSprite {
   if (cat === 'blueberry') return composeBlueberry({ pose });
   if (cat === 'lemon') return composeLemon({ pose: pose as 'sit' });
   if (cat === 'coconut') return composeCoconut({ pose: pose as 'sit' });
   return composeFig({ pose: pose as 'sit' });
 }
+
+/** How far down a floor a cat in a pose goes, to stand on the board. */
+const standingY = (cat: TowerCat, pose: PerchPose) => BOARD_Y - 1 - spriteBottom(posedSprite(cat, pose));
 
 /** A cat drawn in one of their usual poses. Sitting, they wear what they have on in the wardrobe. */
 function PosedCat({ cat, pose, scale, worn }: { cat: TowerCat; pose: PerchPose; scale: number; worn: Worn }) {
@@ -138,6 +147,17 @@ function PosedCat({ cat, pose, scale, worn }: { cat: TowerCat; pose: PerchPose; 
   return <PixelImage sprite={sprite!} scale={scale} decorative />;
 }
 
+/** The front of one bay on its own (the other bay left out), so it can move with the cat in it. */
+function BayFront({ kind, bay, cat, scale, className = '' }: { kind: BayKind; bay: BayIndex; cat?: TowerCat; scale: number; className?: string }) {
+  const sprite = towerFront({ bays: bay === 0 ? [kind, 'open'] : ['open', kind] }, cat && { bay, cat });
+  if (!sprite) return null;
+  return (
+    <div className={`cat-tower__front ${className}`}>
+      <PixelImage sprite={sprite} scale={scale} decorative />
+    </div>
+  );
+}
+
 interface SpotProps {
   floor: TowerFloor;
   cat: TowerCat;
@@ -148,13 +168,12 @@ interface SpotProps {
 function Perch({ floor, cat, scale, worn }: SpotProps) {
   const pose = floor.pose ?? 'sit';
   const { active, count, poke } = usePoke(POKE_MS.perch);
-  const y = BOARD_Y - 1 - spriteBottom(perchSprite(cat, pose));
   const asleep = pose.startsWith('sleep');
   return (
     <CatButton
       spot="perch"
       label={`${NAMES[cat]}, ${POSE_WORDS[pose]} on the cat tower. Tap for a ${pose === 'sleep-belly-up' ? 'belly rub' : 'heart'}`}
-      place={{ x: SIDE_X[floor.side], y, scale }}
+      place={{ x: CAT_X[floor.bay], y: standingY(cat, pose), scale }}
       active={active && !asleep}
       onPoke={poke}
     >
@@ -166,8 +185,84 @@ function Perch({ floor, cat, scale, worn }: SpotProps) {
   );
 }
 
+/** A window onto part of a floor: whatever is inside is cut off at its edges. */
+function Clip({ x, y, w, h, scale, children }: { x: number; y: number; w: number; h: number; scale: number; children: ReactNode }) {
+  return (
+    <div className="cat-tower__clip" style={{ ...at({ x, y, scale }), width: w * scale, height: h * scale }}>
+      {children}
+    </div>
+  );
+}
+
+function Door({ floor, cat, scale, worn }: SpotProps) {
+  const { active, poke } = usePoke(POKE_MS.hide);
+  const bx = BAY_X[floor.bay];
+  return (
+    <>
+      <Clip x={bx + DOOR.x} y={DOOR.y} w={DOOR.w} h={DOOR.h} scale={scale}>
+        <CatButton
+          spot="door"
+          label={`${NAMES[cat]}, loafing in the doorway of ${their(cat)} little house. Tap to play peekaboo`}
+          place={{ x: CAT_X[floor.bay] - bx - DOOR.x, y: standingY(cat, 'loaf') - DOOR.y, scale }}
+          active={active}
+          onPoke={poke}
+        >
+          <PosedCat cat={cat} pose="loaf" scale={scale} worn={worn} />
+        </CatButton>
+      </Clip>
+      <BayFront kind="door" bay={floor.bay} scale={scale} />
+    </>
+  );
+}
+
+function Window({ floor, cat, scale }: SpotProps) {
+  const { active, poke } = usePoke(POKE_MS.hide);
+  const bx = BAY_X[floor.bay];
+  return (
+    <>
+      <Clip x={bx + WINDOW_HOLE.x} y={WINDOW_HOLE.y} w={WINDOW_HOLE.w} h={WINDOW_HOLE.h} scale={scale}>
+        <CatButton
+          spot="window"
+          label={`${NAMES[cat]}, looking out of the round window. Tap to play peekaboo`}
+          place={{ x: CAT_X[floor.bay] - bx - WINDOW_HOLE.x, y: WINDOW_HEAD_Y - WINDOW_HOLE.y, scale }}
+          active={active}
+          onPoke={poke}
+        >
+          <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+        </CatButton>
+      </Clip>
+      <BayFront kind="window" bay={floor.bay} scale={scale} />
+    </>
+  );
+}
+
+function Box({ floor, cat, scale }: SpotProps) {
+  const { active, count, poke } = usePoke(POKE_MS.hide);
+  const bx = BAY_X[floor.bay];
+  return (
+    <>
+      <Clip x={bx} y={0} w={BAY_W} h={BOARD_Y} scale={scale}>
+        <CatButton
+          spot="box"
+          label={`${NAMES[cat]}, sat in a cardboard box. If it fits, ${cat === 'blueberry' ? 'he' : 'she'} sits. Tap and ${cat === 'blueberry' ? 'he' : 'she'} ducks`}
+          place={{ x: CAT_X[floor.bay] - bx, y: BOX_HEAD_Y, scale }}
+          active={active}
+          onPoke={poke}
+        >
+          <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+        </CatButton>
+      </Clip>
+      <BayFront kind="box" bay={floor.bay} cat={cat} scale={scale} />
+      <span className="cat-tower__mark" style={at({ x: CAT_X[floor.bay] + 16, y: BOX_HEAD_Y, scale })}>
+        <Heart count={count} />
+      </span>
+    </>
+  );
+}
+
 function Hammock({ floor, cat, scale }: SpotProps) {
-  const heavy = floor.structure === 'heavy-hammock';
+  const kind = floor.bays[floor.bay];
+  const heavy = kind === 'heavy-hammock';
   const { active, count, poke } = usePoke(heavy ? POKE_MS.sag : POKE_MS.hammock);
   const head = composeTowerHead(cat, { reaction: heavy && active ? 'wide-eyed' : 'blissful' });
   const label = heavy
@@ -175,15 +270,13 @@ function Hammock({ floor, cat, scale }: SpotProps) {
     : `${NAMES[cat]}, ${cat === 'lemon' ? 'lounging' : 'asleep'} in a hammock. Tap for a heart`;
   return (
     <div className={`cat-tower__sling${heavy ? ' cat-tower__sling--heavy' : ''}${active ? ' cat-tower__sling--poked' : ''}`}>
-      <CatButton spot="hammock" label={label} place={{ x: SIDE_X.center, y: hammockHeadY(heavy), scale }} active={active} onPoke={poke}>
+      <CatButton spot="hammock" label={label} place={{ x: CAT_X[floor.bay], y: hammockHeadY(heavy), scale }} active={active} onPoke={poke}>
         <PixelImage sprite={head} scale={scale} decorative />
         {!heavy && <Heart count={count} />}
       </CatButton>
-      <div className="cat-tower__front">
-        <PixelImage sprite={towerFront(floor.structure, cat)!} scale={scale} decorative />
-      </div>
+      <BayFront kind={kind} bay={floor.bay} cat={cat} scale={scale} />
       {heavy && (
-        <div className="cat-tower__front cat-tower__rip">
+        <div className="cat-tower__front cat-tower__rip" style={at({ x: BAY_X[floor.bay], y: 0, scale })}>
           <PixelImage sprite={towerRip()} scale={scale} decorative />
         </div>
       )}
@@ -191,41 +284,17 @@ function Hammock({ floor, cat, scale }: SpotProps) {
   );
 }
 
-function Cubby({ floor, cat, scale }: SpotProps) {
-  const { active, poke } = usePoke(POKE_MS.cubby);
-  return (
-    <>
-      <div
-        className="cat-tower__hole"
-        style={{ ...at({ x: CUBBY_HOLE.x, y: CUBBY_HOLE.y, scale }), width: CUBBY_HOLE.w * scale, height: CUBBY_HOLE.h * scale }}
-      >
-        <CatButton
-          spot="cubby"
-          label={`${NAMES[cat]}, peeking out of the cubby. Tap to play peekaboo`}
-          place={{ x: SIDE_X.center - CUBBY_HOLE.x, y: 11 - CUBBY_HOLE.y, scale }}
-          active={active}
-          onPoke={poke}
-        >
-          <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
-        </CatButton>
-      </div>
-      <div className="cat-tower__front">
-        <PixelImage sprite={towerFront(floor.structure)!} scale={scale} decorative />
-      </div>
-    </>
-  );
-}
-
 function Scratch({ floor, cat, scale, worn }: SpotProps) {
   const { active, poke } = usePoke(POKE_MS.scratch);
-  const left = floor.structure === 'sisal-left';
-  const y = BOARD_Y - 1 - spriteBottom(perchSprite(cat, 'sit'));
+  const post = floor.sisal ?? floor.bay;
+  // The paws sit on the side of the post nearest the cat.
+  const pawX = POST_X[post] + (post === floor.bay ? 1 : 0);
   return (
     <>
       <CatButton
         spot="scratch"
-        label={`${NAMES[cat]}, hugging the scratching post. Tap for a good scratch`}
-        place={{ x: left ? POST_LEFT + 4 : POST_RIGHT + POST_W - 4 - 32, y, scale }}
+        label={`${NAMES[cat]}, with ${their(cat)} paws on the scratching post. Tap for a good scratch`}
+        place={{ x: CAT_X[floor.bay], y: standingY(cat, 'sit'), scale }}
         active={active}
         onPoke={poke}
       >
@@ -233,13 +302,7 @@ function Scratch({ floor, cat, scale, worn }: SpotProps) {
           <PosedCat cat={cat} pose="sit" scale={scale} worn={worn} />
         </span>
       </CatButton>
-      <div className="cat-tower__front">
-        <PixelImage sprite={towerFront(floor.structure)!} scale={scale} decorative />
-      </div>
-      <div
-        className={`cat-tower__paws${active ? ' cat-tower__paws--poked' : ''}`}
-        style={at({ x: left ? POST_LEFT + 1 : POST_RIGHT, y: POST_PAWS_Y, scale })}
-      >
+      <div className={`cat-tower__paws${active ? ' cat-tower__paws--poked' : ''}`} style={at({ x: pawX, y: POST_PAWS_Y, scale })}>
         <PixelImage sprite={composePostPaws(cat)} scale={scale} decorative />
       </div>
     </>
@@ -249,27 +312,31 @@ function Scratch({ floor, cat, scale, worn }: SpotProps) {
 function Hang({ floor, cat, scale }: SpotProps) {
   const { active, poke } = usePoke(POKE_MS.hang);
   return (
-    <CatButton
-      spot="hang"
-      label={`${NAMES[cat]}, hanging off the ledge by ${cat === 'blueberry' ? 'his' : 'her'} front paws. Tap for a scrabble`}
-      place={{ x: SIDE_X[floor.side], y: -HANGING_GRIP, scale }}
-      active={active}
-      onPoke={poke}
-    >
-      <span className="cat-tower__body">
-        <PixelImage sprite={composeHanging(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
-      </span>
-    </CatButton>
+    <>
+      <CatButton
+        spot="hang"
+        label={`${NAMES[cat]}, hanging off a shelf by ${their(cat)} front paws, the rest of ${cat === 'blueberry' ? 'him' : 'her'} dangling. Tap for a scrabble`}
+        place={{ x: CAT_X[floor.bay], y: HANG_HEAD_Y, scale }}
+        active={active}
+        onPoke={poke}
+      >
+        <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+        <span className="cat-tower__dangle" style={{ top: (HANG_BODY_Y - HANG_HEAD_Y) * scale }}>
+          <PixelImage sprite={composeHangingBody(cat)} scale={scale} decorative />
+        </span>
+      </CatButton>
+      <BayFront kind="shelf" bay={floor.bay} cat={cat} scale={scale} className={active ? 'cat-tower__grip cat-tower__grip--poked' : 'cat-tower__grip'} />
+    </>
   );
 }
 
-function Pompom({ side, scale }: { side: TowerSide; scale: number }) {
+function Pompom({ bay, scale }: { bay: BayIndex; scale: number }) {
   const { active, poke } = usePoke(POKE_MS.pompom);
   return (
     <button
       type="button"
       className={`cat-tower__pompom${active ? ' cat-tower__pompom--poked' : ''}`}
-      style={at({ x: POMPOM_X[side], y: 0, scale })}
+      style={at({ x: BAY_X[bay] + (bay === 0 ? 5 : BAY_W - 12), y: 0, scale })}
       aria-label="A pompom on a string. Tap to bat it"
       data-poked={active || undefined}
       onClick={poke}
@@ -279,27 +346,23 @@ function Pompom({ side, scale }: { side: TowerSide; scale: number }) {
   );
 }
 
-const SPOTS = { perch: Perch, hammock: Hammock, cubby: Cubby, scratch: Scratch, hang: Hang } as const;
+const SPOTS = { perch: Perch, door: Door, window: Window, box: Box, hammock: Hammock, scratch: Scratch, hang: Hang } as const;
 
 const Floor = memo(function Floor({ floor, scale, worn }: { floor: TowerFloor; scale: number; worn: Worn }) {
-  const Spot = floor.spot && SPOTS[floor.spot];
-  const front = floor.cat ? undefined : towerFront(floor.structure);
+  const Spot = floor.cat && floor.spot ? SPOTS[floor.spot] : undefined;
   return (
     <div
       className="cat-tower__floor"
       data-floor={floor.index}
       data-cat={floor.cat}
       data-spot={floor.spot}
+      data-bays={floor.bays.join(' ')}
       style={{ top: floor.index * FLOOR_HEIGHT * scale, height: FLOOR_HEIGHT * scale }}
     >
-      <PixelImage sprite={towerBack(floor.structure, floor.index === 0)} scale={scale} decorative />
-      {front && (
-        <div className="cat-tower__front">
-          <PixelImage sprite={front} scale={scale} decorative />
-        </div>
-      )}
+      <PixelImage sprite={towerBack({ bays: floor.bays, sisal: floor.sisal, top: floor.index === 0 })} scale={scale} decorative />
+      {([0, 1] as const).map((bay) => (Spot && floor.bay === bay ? null : <BayFront key={bay} kind={floor.bays[bay]} bay={bay} scale={scale} />))}
       {Spot && floor.cat && <Spot floor={floor} cat={floor.cat} scale={scale} worn={worn} />}
-      {floor.pompom && <Pompom side={floor.side} scale={scale} />}
+      {floor.pompom !== undefined && <Pompom bay={floor.pompom} scale={scale} />}
     </div>
   );
 });

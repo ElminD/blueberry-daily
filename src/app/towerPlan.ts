@@ -1,14 +1,14 @@
 // Who is where on the cat tower. The tower is endless, so floors are worked out one after another as
 // she scrolls, from the day's number: the same day always builds the same tower.
 //
-// The one rule: a cat is never on screen twice. Each cat stays off the tower for `gap` floors after
-// a floor they are on, and `gap` is more floors than fit on the screen.
-import { TOWER_CATS, type TowerCat, type TowerStructure } from '../sprites/tower';
+// Every floor has two bays, each with its own thing in it (a house with a door, a house with a
+// window, a hammock, a box, a shelf, or nothing), and at most one cat. The one rule: a cat is never
+// on screen twice. Each cat stays off the tower for `gap` floors after a floor they are on, and
+// `gap` is more floors than fit on the screen.
+import { TOWER_CATS, type BayIndex, type BayKind, type PostIndex, type TowerCat } from '../sprites/tower';
 
-export const TOWER_SPOTS = ['perch', 'hammock', 'cubby', 'scratch', 'hang'] as const;
+export const TOWER_SPOTS = ['perch', 'door', 'window', 'hammock', 'box', 'scratch', 'hang'] as const;
 export type TowerSpot = (typeof TOWER_SPOTS)[number];
-
-export type TowerSide = 'left' | 'center' | 'right';
 
 /** What a cat on a board can be doing. Not every cat has every pose drawn. */
 export type PerchPose = 'sit' | 'loaf' | 'sleep-curled' | 'sleep-belly-up';
@@ -22,14 +22,16 @@ const PERCH_POSES: Readonly<Record<TowerCat, readonly PerchPose[]>> = {
 
 export interface TowerFloor {
   readonly index: number;
-  readonly structure: TowerStructure;
+  readonly bays: readonly [BayKind, BayKind];
+  /** The post wound in rope, if any. */
+  readonly sisal?: PostIndex;
   readonly cat?: TowerCat;
   readonly spot?: TowerSpot;
-  /** Where along the board the cat is (perch and hang). */
-  readonly side: TowerSide;
+  /** The bay the cat is in. */
+  readonly bay: BayIndex;
   readonly pose?: PerchPose;
-  /** A pompom hangs here, on a floor with no cat. */
-  readonly pompom: boolean;
+  /** An empty bay with a pompom hanging in it. */
+  readonly pompom?: BayIndex;
 }
 
 /** The fewest floors a cat stays away for. */
@@ -61,7 +63,16 @@ function weighted<T extends string>(next: () => number, weights: Readonly<Partia
   return entries[entries.length - 1]![0];
 }
 
-const SIDES: readonly TowerSide[] = ['left', 'center', 'right'];
+/** What a bay holds when no cat has picked it. */
+const FURNITURE: Readonly<Partial<Record<BayKind, number>>> = { open: 3, door: 2, window: 2, box: 2, hammock: 1.5, shelf: 1 };
+
+/** The bay a cat needs for what they are doing. */
+function bayFor(spot: TowerSpot, cat: TowerCat): BayKind {
+  if (spot === 'hammock') return cat === 'coconut' ? 'heavy-hammock' : 'hammock';
+  if (spot === 'hang') return 'shelf';
+  if (spot === 'door' || spot === 'window' || spot === 'box') return spot;
+  return 'open';
+}
 
 export interface TowerPlan {
   /** The floor at an index, counting down from 0 at the top. */
@@ -74,38 +85,57 @@ export function createTowerPlan(day: number, gap = MIN_GAP): TowerPlan {
   const floors: TowerFloor[] = [];
   const lastSeen = new Map<TowerCat, number>();
   let lastSpot: TowerSpot | undefined;
+  let lastCat = 0;
+  // Four cats share every `gap` floors, so they are spread out a couple of floors apart, not bunched
+  // together with a long bare stretch after them.
+  const spacing = Math.max(1, Math.floor(gap / TOWER_CATS.length));
 
   const build = (index: number): TowerFloor => {
     const free = TOWER_CATS.filter((cat) => index - (lastSeen.get(cat) ?? -Infinity) >= gap);
-    const previousEmpty = index > 0 && floors[index - 1]!.cat === undefined;
+    const since = index - lastCat;
     const roll = next();
-    if (free.length > 0 && (index === 0 || previousEmpty || roll < 0.7)) {
+    const bay: BayIndex = next() < 0.5 ? 0 : 1;
+    const other = (1 - bay) as BayIndex;
+    const decor: PostIndex | undefined = next() < 0.25 ? pick<PostIndex>(next, [0, 1, 2]) : undefined;
+    const furniture = () => weighted<BayKind>(next, FURNITURE);
+    const pair = (mine: BayKind, theirs: BayKind): [BayKind, BayKind] => (bay === 0 ? [mine, theirs] : [theirs, mine]);
+
+    // The top floor is bare boards with a cat out in the open.
+    if (index === 0) {
       const cat = pick(next, free);
       lastSeen.set(cat, index);
+      lastSpot = 'perch';
+      return { index, bays: ['open', 'open'], cat, spot: 'perch', bay, pose: pick(next, PERCH_POSES[cat]) };
+    }
+
+    if (free.length > 0 && since >= spacing && (since > spacing || roll < 0.6)) {
+      const cat = pick(next, free);
+      lastSeen.set(cat, index);
+      lastCat = index;
       const weights: Partial<Record<TowerSpot, number>> = {
         perch: 3,
+        door: 2,
+        window: 1.5,
         // It is her hammock that nearly breaks, so she is in one more often.
         hammock: cat === 'coconut' ? 4 : 2,
-        cubby: 1.5,
+        box: 2,
         scratch: 1.5,
-        hang: 1.5,
+        hang: 2,
       };
       if (lastSpot) delete weights[lastSpot];
-      // The top floor has no board above it to hang from, and it starts with a cat out in the open.
-      const spot = index === 0 ? 'perch' : weighted(next, weights);
+      const spot = weighted(next, weights);
       lastSpot = spot;
-      const side = pick(next, SIDES);
-      if (spot === 'hammock') return { index, cat, spot, side: 'center', structure: cat === 'coconut' ? 'heavy-hammock' : 'hammock', pompom: false };
-      if (spot === 'cubby') return { index, cat, spot, side: 'center', structure: 'cubby', pompom: false };
-      if (spot === 'scratch') {
-        const post = next() < 0.5 ? 'left' : 'right';
-        return { index, cat, spot, side: post, structure: `sisal-${post}`, pompom: false };
-      }
-      if (spot === 'hang') return { index, cat, spot, side, structure: 'plain', pompom: false };
-      return { index, cat, spot, side, structure: 'plain', pose: pick(next, PERCH_POSES[cat]), pompom: false };
+      const theirs = furniture();
+      const bays = pair(bayFor(spot, cat), theirs);
+      const pompom = theirs === 'open' && next() < 0.5 ? other : undefined;
+      // A cat raking a post needs the rope on a post beside their bay.
+      const sisal = spot === 'scratch' ? ((bay + (next() < 0.5 ? 0 : 1)) as PostIndex) : decor;
+      return { index, bays, sisal, cat, spot, bay, pose: spot === 'perch' ? pick(next, PERCH_POSES[cat]) : undefined, pompom };
     }
-    const structure = weighted<TowerStructure>(next, { plain: 5, hammock: 2, cubby: 1.5, 'sisal-left': 1, 'sisal-right': 1 });
-    return { index, structure, side: pick(next, SIDES), pompom: structure === 'plain' && next() < 0.6 };
+
+    const bays = pair(furniture(), furniture());
+    const open = ([0, 1] as const).filter((b) => bays[b] === 'open');
+    return { index, bays, sisal: decor, bay, pompom: open.length > 0 && next() < 0.6 ? pick(next, open) : undefined };
   };
 
   return {
