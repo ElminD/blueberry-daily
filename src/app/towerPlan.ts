@@ -129,8 +129,8 @@ export function createTowerPlan(day: number, gap = MIN_GAP): TowerPlan {
       const theirs = furniture();
       const bays = pair(bayFor(spot, cat), theirs);
       const pompom = theirs === 'open' && next() < 0.5 ? other : undefined;
-      // A cat raking a post needs the rope on a post beside their bay.
-      const sisal = spot === 'scratch' ? ((bay + (next() < 0.5 ? 0 : 1)) as PostIndex) : decor;
+      // A cat having a scratch does it at the middle post, which is beside both bays and has room either side.
+      const sisal = spot === 'scratch' ? 1 : decor;
       return { index, bays, sisal, cat, spot, bay, pose: spot === 'perch' ? pick(next, PERCH_POSES[cat]) : undefined, pompom };
     }
 

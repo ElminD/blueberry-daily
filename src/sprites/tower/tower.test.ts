@@ -14,7 +14,8 @@ import {
   TOWER_CATS,
   TOWER_WIDTH,
   composeHangingBody,
-  composePostPaws,
+  SCRATCH_FRAMES,
+  composeScratching,
   composeTowerHead,
   spriteBottom,
   towerBack,
@@ -110,13 +111,24 @@ describe('cat tower tiles', () => {
 });
 
 describe('cats on the tower', () => {
-  test.each(TOWER_CATS)('%s has a head, a dangling body and post paws', (cat) => {
+  test.each(TOWER_CATS)('%s has a head, a dangling body and a scratching pose', (cat) => {
     expect(composeTowerHead(cat).height).toBe(21);
     const body = composeHangingBody(cat);
     expect(body.height).toBe(HANG_BODY_HEIGHT);
     // Hung from the shelf, the back feet stay clear of the board.
     expect(HANG_BODY_Y + spriteBottom(body)).toBeLessThan(BOARD_Y);
-    expect(composePostPaws(cat).pixels.some((ch) => ch !== null)).toBe(true);
+    // Scratching has three frames. Only the front legs move: from the shoulders down every frame is the same.
+    const frames = SCRATCH_FRAMES.map((frame) => composeScratching(cat, frame));
+    expect(new Set(frames.map((frame) => frame.pixels.join())).size).toBe(3);
+    const lower = (sprite: (typeof frames)[number]) => sprite.pixels.slice(sprite.width * 24).join();
+    expect(new Set(frames.map(lower)).size).toBe(1);
+    for (const sprite of frames) {
+      expect(spriteBottom(sprite)).toBe(sprite.height - 1);
+      for (const ch of sprite.pixels) if (ch !== null) expect(PALETTE[ch]).toBeDefined();
+      // Tall and narrow: a stretch, not a sit.
+      const top = sprite.pixels.findIndex((ch) => ch !== null) / sprite.width;
+      expect(sprite.height - Math.floor(top)).toBeGreaterThan(40);
+    }
   });
 
   test('faces change, and the cats do not all look alike', () => {

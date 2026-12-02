@@ -5,8 +5,8 @@
 // are drawn in code, not typed out as grids, because they are big and mostly carpet.
 //
 // The cats get parts that only exist here: just a head (for the window, the hammock and the box),
-// a long dangling body (for hanging off a shelf, head and paws above it, the rest below), and paws
-// to hook over an edge or rake a rope post with. They reuse each cat's own head, so the faces match
+// a long dangling body (for hanging off a shelf, head and paws above it, the rest below), a back
+// view for scratching a rope post, and paws to hook over an edge. They reuse each cat's own head, so the faces match
 // the rest of the app.
 import { blueberryLayers } from '../blueberry';
 import type { ReactionName } from '../blueberry';
@@ -58,15 +58,14 @@ export const WINDOW_HOLE = { x: 4, y: 12, w: 26, h: 27 };
 /** Where a head goes to look out of the window. */
 export const WINDOW_HEAD_Y = 15;
 /** The shelf a cat can hang off: a short ledge across the bay. */
-export const SHELF_Y = 21;
+export const SHELF_Y = 19;
 const SHELF_H = 5;
 /** The cardboard box that sits on the board. */
 const BOX = { x: 2, y: 33, w: 30, h: BOARD_Y - 33 };
 /** Where a head goes to look out over the top of the box. */
 export const BOX_HEAD_Y = 15;
 /** The cushioned bed: a pink bolster round a soft middle. A cat lies this many rows down into it. */
-const BED = { x: 0, y: 35, w: 34, h: BOARD_Y - 35 };
-export const BED_SINK = 2;
+const BED = { x: 0, y: 32, w: 34, h: BOARD_Y - 32 };
 
 /** A small drawing surface that ends up as a sprite. */
 class Canvas {
@@ -170,7 +169,7 @@ interface Hang {
   readonly power: number;
 }
 const HAMMOCK_Y = 22;
-const LIGHT_HANG: Hang = { rim: 4, sag: 14, power: 2 };
+const LIGHT_HANG: Hang = { rim: 4, sag: 15, power: 3 };
 /** Coconut's: the lip is dragged right down and the belly stops one pixel above the board. */
 const HEAVY_HANG: Hang = { rim: 10, sag: BOARD_Y - 1 - HAMMOCK_Y, power: 4 };
 const hangOf = (kind: BayKind): Hang => (kind === 'heavy-hammock' ? HEAVY_HANG : LIGHT_HANG);
@@ -191,7 +190,8 @@ export function hammockHeadY(heavy: boolean): number {
 }
 
 const PAW = ['.KKK.', 'KFFFK', 'KFKFK'];
-const WIDE_PAW = ['.KKKKKKK.', 'KFFFFFFFK', 'KFFKFKFFK', '.KKKKKKK.'];
+/** Paws hooked over an edge. Lemon's are ginger, or they vanish against her dark face. */
+const PAW_COLOR: Readonly<Record<TowerCat, string>> = { blueberry: 'G', lemon: 'g', coconut: 'G', fig: '3' };
 
 /** What each cat's coat is made of: the main color, its stripes or brindle, and a patch on the belly. */
 const COATS: Readonly<Record<TowerCat, { readonly F: string; readonly D: string; readonly T: string }>> = {
@@ -285,7 +285,7 @@ function bayFront(c: Canvas, kind: BayKind, bx: number, cat?: TowerCat): boolean
         c.set(bx + x, y, y === rim || y === bottom ? '$' : crease && y > rim + 1 && y < bottom - 2 ? '9' : shade);
       }
     }
-    if (cat) for (const x of [5, BAY_W - 10]) c.stamp(PAW, bx + x, hammockCurve(hang, x + 2).rim - 2, { F: COATS[cat].F });
+    if (cat) for (const x of [5, BAY_W - 10]) c.stamp(PAW, bx + x, hammockCurve(hang, x + 2).rim - 2, { F: PAW_COLOR[cat] });
     return true;
   }
   if (kind === 'box') {
@@ -299,23 +299,26 @@ function bayFront(c: Canvas, kind: BayKind, bx: number, cat?: TowerCat): boolean
       c.rect(flap, BOX.y, 3, 5, 'b');
       c.rect(flap + 1, BOX.y + 1, 1, 3, '=');
     }
-    if (cat) for (const px of [5, BAY_W - 10]) c.stamp(PAW, bx + px, BOX.y - 2, { F: COATS[cat].F });
+    if (cat) for (const px of [5, BAY_W - 10]) c.stamp(PAW, bx + px, BOX.y - 2, { F: PAW_COLOR[cat] });
     return true;
   }
   if (kind === 'bed') {
     // The near side of the bolster, plump and rounded, over the edge of whoever is curled up in it.
     const x = bx + BED.x;
-    const top = BOARD_Y - 6;
-    c.rect(x + 1, top, BED.w - 2, 6, 'i');
-    c.rect(x, top + 1, BED.w, 4, 'i');
-    c.rect(x + 1, top + 1, BED.w - 2, 4, 'h');
-    c.rect(x + 3, top + 1, BED.w - 6, 1, 'j');
-    for (let sx = x + 5; sx < x + BED.w - 3; sx += 6) c.set(sx, top + 3, 'i');
+    const top = BOARD_Y - 9;
+    c.rect(x + 2, top, BED.w - 4, 9, '7');
+    c.rect(x + 1, top + 1, BED.w - 2, 7, '7');
+    c.rect(x, top + 2, BED.w, 5, '7');
+    c.rect(x + 2, top + 1, BED.w - 4, 7, 'h');
+    c.rect(x + 1, top + 2, BED.w - 2, 5, 'h');
+    c.rect(x + 3, top + 2, BED.w - 6, 2, 'j');
+    c.rect(x + 2, top + 6, BED.w - 4, 2, 'i');
+    for (let sx = x + 6; sx < x + BED.w - 4; sx += 7) c.rect(sx, top + 4, 1, 3, 'i');
     return true;
   }
   if (kind === 'shelf' && cat) {
     // Front paws hooked over the shelf, either side of the chin.
-    for (const px of [3, BAY_W - 8]) c.stamp(PAW, bx + px, SHELF_Y - 1, { F: COATS[cat].F });
+    for (const px of [6, BAY_W - 11]) c.stamp(PAW, bx + px, SHELF_Y - 1, { F: PAW_COLOR[cat] });
     return true;
   }
   return false;
@@ -359,15 +362,28 @@ export function towerFront(shape: FloorShape, paws?: { readonly bay: BayIndex; r
   });
 }
 
-/** The rip that opens in Coconut's hammock when it is poked: a jagged line near one ring, one bay wide. */
+/**
+ * The rip that opens in Coconut's hammock when it is poked: a V-shaped tear down from the lip near
+ * one ring, with pale sky showing through and loose threads either side. One bay wide.
+ */
 export function towerRip(): ComposedSprite {
   return cached('rip', () => {
     const c = new Canvas(BAY_W, FLOOR_HEIGHT);
-    const x = 5;
+    const x = 7;
     const { rim, bottom } = hammockCurve(HEAVY_HANG, x);
-    for (let y = rim; y <= bottom; y++) c.set(x + (y % 2), y, '%');
-    c.set(x - 1, rim - 1, '0');
-    c.set(x + 2, rim - 2, '0');
+    const depth = Math.min(12, bottom - rim - 3);
+    for (let i = 0; i <= depth; i++) {
+      const half = Math.round((1 - i / depth) * 3);
+      const lean = Math.round(i / 3) % 2;
+      for (let dx = -half; dx <= half; dx++) c.set(x + dx + lean, rim + i, 'H');
+      c.set(x - half - 1 + lean, rim + i, '%');
+      c.set(x + half + 1 + lean, rim + i, '%');
+    }
+    // Threads that have pulled loose.
+    c.set(x - 5, rim - 2, '0');
+    c.set(x - 4, rim - 3, '0');
+    c.set(x + 5, rim - 2, '0');
+    c.set(x + 6, rim - 4, '0');
     return c.done();
   });
 }
@@ -404,14 +420,134 @@ export function towerPompom(): ComposedSprite {
   );
 }
 
-/** Where the paws of a cat raking a post go, from the top of the floor. */
-export const POST_PAWS_Y = 26;
+export const SCRATCH_WIDTH = 30;
+export const SCRATCH_HEIGHT = 44;
+/** The column of the sprite that goes on the middle of the post. */
+export const SCRATCH_SPINE = 13;
 
-/** Two front paws, one above the other, for a cat beside a rope post to rake it with. */
-export function composePostPaws(cat: TowerCat): ComposedSprite {
-  return cached(`paws:${cat}`, () => {
-    const c = new Canvas(9, 10);
-    for (const y of [0, 6]) c.stamp(WIDE_PAW, 0, y, { F: COATS[cat].F });
+/** Paints one body part, then draws its outline round it and lays it over what is already there. */
+function part(c: Canvas, paint: (set: (x: number, y: number, ch: string) => void) => void): void {
+  const cells = new Map<string, string>();
+  paint((x, y, ch) => cells.set(`${Math.round(x)},${Math.round(y)}`, ch));
+  for (const key of [...cells.keys()]) {
+    const [x, y] = key.split(',').map(Number) as [number, number];
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
+      if (!cells.has(`${x + dx},${y + dy}`)) c.set(x + dx, y + dy, 'K');
+    }
+  }
+  for (const [key, ch] of cells) {
+    const [x, y] = key.split(',').map(Number) as [number, number];
+    c.set(x, y, ch);
+  }
+}
+
+/** How many frames the scratch has: left paw high, both level, right paw high. */
+export const SCRATCH_FRAMES = [0, 1, 2] as const;
+export type ScratchFrame = (typeof SCRATCH_FRAMES)[number];
+
+/**
+ * A cat having a proper scratch, seen from behind: stood tall on straight back legs in front of the
+ * post, a long narrow back, and both front legs going up past the head to paws on the rope. Only
+ * the front legs change between frames (left paw high, both level, right paw high), so playing them
+ * in turn rakes the rope while the cat stays planted. Coconut is wider all the way down.
+ */
+export function composeScratching(cat: TowerCat, frame: ScratchFrame): ComposedSprite {
+  return cached(`scratch:${cat}:${frame}`, () => {
+    // Lemon is nearly black, which would make her one dark shape from behind, so her back is drawn in
+    // her lighter brindle with the black as the stripes.
+    const { F, D, T } = cat === 'lemon' ? { F: 'M', D: 'm', T: 'g' } : COATS[cat];
+    const c = new Canvas(SCRATCH_WIDTH, SCRATCH_HEIGHT);
+    const mid = SCRATCH_SPINE;
+    const fat = cat === 'coconut' ? 2 : 0;
+    const shoulders = 19;
+    const hips = 34;
+    const feet = SCRATCH_HEIGHT - 1;
+    const halfAt = (y: number) => {
+      const t = (y - shoulders) / (hips - shoulders);
+      return 4.5 + fat + 1.5 * t * t + (t < 0.15 ? 0.5 : 0);
+    };
+
+    // The tail: thin, out from one hip, up, and curled over at the tip.
+    part(c, (set) => {
+      for (let i = 0; i <= 24; i++) {
+        const t = i / 24;
+        const x = mid + 5 + fat + 6 * Math.sin(t * Math.PI * 0.8);
+        const y = hips - 1 - 15 * t;
+        set(x, y, i % 6 < 2 ? D : F);
+        set(x + 1, y, i % 6 < 2 ? D : F);
+      }
+    });
+
+    // Back legs, straight, with the feet turned out a little.
+    for (const side of [-1, 1]) {
+      part(c, (set) => {
+        const inner = mid + side * 1 - 0.5;
+        const outer = mid + side * (4.5 + fat) - 0.5;
+        for (let y = hips - 2; y <= feet - 1; y++) {
+          for (let x = Math.min(inner, outer); x <= Math.max(inner, outer); x++) set(x, y, F);
+        }
+        for (let x = Math.min(inner, outer + side); x <= Math.max(inner, outer + side); x++) set(x, feet - 1, F);
+      });
+    }
+
+    // Front legs: from the shoulder, out round the head, and in to a paw on the rope.
+    const reach = (i: number) => (frame === 1 ? 3 : i === frame / 2 ? 0 : 6);
+    ([-1, 1] as const).forEach((side, i) => {
+      const top = reach(i);
+      part(c, (set) => {
+        const line = (x0: number, y0: number, x1: number, y1: number) => {
+          const steps = Math.ceil(Math.abs(y1 - y0)) * 2;
+          for (let s = 0; s <= steps; s++) {
+            const t = s / steps;
+            const x = x0 + (x1 - x0) * t;
+            const y = y0 + (y1 - y0) * t;
+            set(x, y, F);
+            set(x + side, y, Math.round(y) % 4 === 0 ? D : F);
+          }
+        };
+        line(mid + side * 3 - 0.5, top + 2, mid + side * 7 - 0.5, 14);
+        line(mid + side * 7 - 0.5, 14, mid + side * 5 - 0.5, shoulders + 2);
+        // The paw, wider than the leg, pressed on the rope.
+        for (let dx = -1; dx <= 2; dx++) for (let dy = 0; dy < 3; dy++) set(mid + side * 3 - 0.5 + (side > 0 ? dx - 1 : dx), top + dy, F);
+      });
+      // Toes.
+      const px = Math.round(mid + side * 3 - 0.5);
+      c.set(px, top, 'K');
+    });
+
+    // The long back.
+    part(c, (set) => {
+      for (let y = shoulders; y <= hips; y++) {
+        const half = halfAt(y);
+        for (let x = Math.ceil(mid - half); x <= Math.floor(mid + half - 1); x++) {
+          const fromSpine = Math.abs(x - mid + 0.5);
+          const stripe = (y - shoulders) % 3 === 1 && fromSpine > 1 && fromSpine < half - 1;
+          set(x, y, stripe ? D : F);
+        }
+      }
+      if (cat !== 'blueberry') {
+        // Patches of the cat's second color, uneven like real ones: one shoulder and the other hip.
+        const blob = (x: number, y: number) => {
+          for (const [dx, dy] of [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2], [2, 2], [1, -1]] as const) set(x + dx, y + dy, T);
+        };
+        blob(mid - 4 - fat, shoulders + 3);
+        blob(mid + 1, hips - 7);
+      }
+    });
+
+    // The back of the head, with both ears up between the front legs.
+    part(c, (set) => {
+      for (let y = 10; y <= 20; y++) {
+        for (let x = mid - 7; x <= mid + 6; x++) {
+          const dx = (x - mid + 0.5) / 5.6;
+          const dy = (y - 15) / 5;
+          if (dx * dx + dy * dy <= 1) set(x, y, y < 13 && Math.abs(x - mid + 0.5) < 4 && Math.floor(Math.abs(x - mid + 0.5)) % 2 === 1 ? D : F);
+        }
+      }
+      for (const side of [-1, 1]) {
+        for (let row = 0; row < 4; row++) for (let w = 0; w <= row; w++) set(mid + side * (4.5 - w * 0.5 + (row - w) * 0.5) - 0.5, 7 + row, F);
+      }
+    });
     return c.done();
   });
 }
@@ -444,13 +580,17 @@ export const HANG_HEAD_Y = SHELF_Y + 2 - HEAD_HEIGHT;
 export const HANG_BODY_Y = SHELF_Y + SHELF_H - 1;
 export const HANG_BODY_HEIGHT = BOARD_Y - 2 - HANG_BODY_Y;
 
+/** The belly a hanging cat shows: a lighter oval, in the color that cat really has there. */
+const BELLY: Readonly<Record<TowerCat, string>> = { blueberry: 'L', lemon: 'g', coconut: 'o', fig: '4' };
+
 /**
- * The rest of a cat hanging off a shelf: a long, stretched body coming down from under it, back
- * feet together and the tail trailing off one hip. Coconut's is a good deal rounder.
+ * The rest of a cat hanging off a shelf: a long, stretched body coming down from under it in the
+ * cat's own striped coat, a small pale belly, back feet together, and a thin tail trailing off one
+ * hip. Coconut's is a good deal rounder.
  */
 export function composeHangingBody(cat: TowerCat): ComposedSprite {
   return cached(`hangbody:${cat}`, () => {
-    const { F, D, T } = COATS[cat];
+    const { F, D } = COATS[cat];
     const height = HANG_BODY_HEIGHT;
     const c = new Canvas(32, height);
     const rows = height - 4;
@@ -461,26 +601,30 @@ export function composeHangingBody(cat: TowerCat): ComposedSprite {
       const belly = Math.sin(Math.PI * Math.min(1, 0.15 + t * 0.9));
       return Math.max(4, Math.round(4 + (widest - 4) * belly));
     };
-    for (let row = 0; row < rows; row++) {
-      const half = halfAt(row);
-      for (let x = 16 - half; x < 16 + half; x++) {
-        const side = x === 16 - half || x === 16 + half - 1;
-        const tummy = Math.abs(x - 15.5) < half - 2.5 && row > 1 && row < rows - 2;
-        const stripe = row % 3 === 0 && !tummy;
-        c.set(x, row, side || row === rows - 1 ? 'K' : tummy ? T : stripe ? D : F);
+    // The tail first: thin, off one hip, down and curling away.
+    part(c, (set) => {
+      const hip = 16 + halfAt(rows - 5) - 1;
+      for (let i = 0; i <= 16; i++) {
+        const t = i / 16;
+        set(hip + 4 * Math.sin(t * Math.PI * 0.6) + 2 * t, rows - 6 + 9 * t, i % 5 < 2 ? D : F);
       }
-    }
+    });
     // Back feet, side by side, toes pointing down.
     for (const x of [16 - 5, 16 + 1]) {
-      c.rect(x, rows - 1, 4, 5, 'K');
-      c.rect(x + 1, rows - 1, 2, 4, F);
+      part(c, (set) => {
+        for (let dx = 0; dx < 3; dx++) for (let dy = 0; dy < 4; dy++) set(x + 1 + dx - (x < 16 ? 0 : 1), rows - 1 + dy, F);
+      });
     }
-    // The tail, hanging off one hip with a curl at the end.
-    const hip = 16 + halfAt(rows - 3);
-    for (let i = 0; i < 6; i++) {
-      c.rect(hip - 1 + Math.min(i, 2), rows - 4 + i, 3, 1, 'K');
-      c.set(hip + Math.min(i, 2), rows - 4 + i, D);
-    }
+    part(c, (set) => {
+      for (let row = 0; row < rows; row++) {
+        const half = halfAt(row);
+        for (let x = 16 - half + 1; x < 16 + half - 1; x++) {
+          const tummy = Math.abs(x - 15.5) < half - 4 && row > 3 && row < rows - 3;
+          const stripe = row % 3 === 0 && !tummy;
+          set(x, row, tummy ? BELLY[cat] : stripe ? D : F);
+        }
+      }
+    });
     return c.done();
   });
 }
