@@ -36,12 +36,6 @@
   display: block;
 }
 
-/* Mirrored, for a cat by the post on the other side of its bay. The flip is on the frames, not the
-   wrapper that bobs. */
-.cat-tower__flip .cat-tower__rake {
-  transform: scaleX(-1);
-}
-
 .cat-tower__rake--1,
 .cat-tower__rake--2 {
   position: absolute;
