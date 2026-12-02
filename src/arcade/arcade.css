@@ -1,0 +1,292 @@
+/*
+ * Lemon's Arcade: the pink side of the app. Everything inside .arcade uses the same kit as the
+ * rest (frames, buttons, panels), recolored through the kit's own variables.
+ */
+
+.arcade,
+.arcade-door {
+  --arcade-ink: #5c1f43;
+  --arcade-hot: #d6337f;
+  --arcade-hot-dark: #a8235f;
+  --arcade-pink: #f08cb6;
+  --arcade-blush: #fff0f5;
+}
+
+/* The page itself, while the arcade is open (set by Arcade.tsx). */
+body.bb-page--arcade {
+  background-color: #f9c6d8;
+  background-image: none;
+}
+
+html:has(body.bb-page--arcade) {
+  background: #f9c6d8;
+}
+
+.arcade {
+  --bb-outline: var(--arcade-ink);
+  --bb-surface: var(--arcade-blush);
+  --bb-surface-text: #3d1230;
+  --bb-surface-text-muted: #7a4763;
+  --bb-page-text: #3d1230;
+  --bb-page-text-muted: #7a4763;
+  color: var(--bb-page-text);
+}
+
+.arcade .bb-button--primary {
+  --frame-outline: var(--arcade-ink);
+  --frame-fill: var(--arcade-hot);
+  --frame-hi: var(--arcade-pink);
+  --frame-lo: rgb(92 31 67 / 0.4);
+}
+
+.arcade .bb-button--secondary {
+  --frame-outline: var(--arcade-ink);
+  --frame-fill: #ffffff;
+  --frame-hi: #ffffff;
+  --frame-lo: var(--bb-pink);
+  color: #3d1230;
+}
+
+@media (hover: hover) {
+  .arcade .bb-button--primary:hover:not(:disabled) {
+    --frame-fill: #c12a70;
+  }
+
+  .arcade .bb-button--secondary:hover:not(:disabled) {
+    --frame-fill: var(--arcade-blush);
+  }
+}
+
+.arcade .bb-button:disabled {
+  --frame-outline: #b98aa2;
+  --frame-fill: #ecd0dc;
+  color: #8d6079;
+}
+
+/* The kit's "blue" panel is the deep one; on Lemon's side it is hot pink. */
+.arcade .bb-panel--blue {
+  --frame-outline: var(--arcade-ink);
+  --frame-fill: var(--arcade-hot);
+  --frame-hi: var(--arcade-pink);
+  --frame-lo: var(--arcade-hot-dark);
+  color: #ffffff;
+}
+
+.arcade .bb-badge--category {
+  --frame-outline: var(--arcade-ink);
+  --frame-fill: var(--bb-pink);
+  color: #3d1230;
+}
+
+/* --- The RGB light strip --- */
+
+.arcade-lights {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 var(--space-1);
+}
+
+.arcade-lights__bulb {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  background: #ff5d8f;
+  box-shadow:
+    0 0 0 2px rgb(61 18 48 / 0.55),
+    0 0 6px 2px rgb(255 255 255 / 0.35);
+}
+
+/* Still lights, each on its own color: what shows under reduced motion. */
+.arcade-lights__bulb:nth-child(6n + 2) {
+  background: #ffb84d;
+}
+.arcade-lights__bulb:nth-child(6n + 3) {
+  background: #fff14d;
+}
+.arcade-lights__bulb:nth-child(6n + 4) {
+  background: #4dff9a;
+}
+.arcade-lights__bulb:nth-child(6n + 5) {
+  background: #4dc3ff;
+}
+.arcade-lights__bulb:nth-child(6n) {
+  background: #c07dff;
+}
+
+@keyframes arcade-rgb {
+  0% {
+    background: #ff5d8f;
+  }
+  17% {
+    background: #ffb84d;
+  }
+  33% {
+    background: #fff14d;
+  }
+  50% {
+    background: #4dff9a;
+  }
+  67% {
+    background: #4dc3ff;
+  }
+  83% {
+    background: #c07dff;
+  }
+  100% {
+    background: #ff5d8f;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Stepped, so each light snaps from color to color like a pixel, with its delay set inline. */
+  .arcade-lights__bulb {
+    animation: arcade-rgb 2.2s steps(1, end) infinite;
+  }
+}
+
+/* --- The door on the home screen --- */
+
+.arcade-door {
+  --frame-outline: var(--arcade-ink);
+  --frame-fill: var(--arcade-hot);
+  --frame-hi: var(--arcade-pink);
+  --frame-lo: var(--arcade-hot-dark);
+  --frame-depth: var(--px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+  margin-bottom: var(--px);
+  padding: var(--space-3) var(--space-3) var(--space-2);
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.arcade-door:active {
+  --frame-depth: 0px;
+  transform: translateY(var(--px));
+}
+
+.arcade-door__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Only her head and shoulders show: the strip stays slim. */
+.arcade-door__lemon {
+  flex: none;
+  margin-bottom: -22px;
+  clip-path: inset(0 0 22px 0);
+}
+
+.arcade-door__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.arcade-door__name {
+  font-size: var(--text-lg);
+  line-height: 1.1;
+}
+
+.arcade-door__line {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+}
+
+.arcade-door__go {
+  flex: none;
+  padding: var(--space-1) var(--space-3);
+  background: #ffffff;
+  color: var(--arcade-ink);
+  box-shadow: 0 var(--px) 0 var(--arcade-ink);
+}
+
+/* --- The arcade's own screen --- */
+
+.arcade-lobby .bb-screen__column {
+  gap: var(--space-4);
+}
+
+.arcade-marquee.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-3);
+}
+
+.arcade-marquee__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+.arcade-marquee__text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.arcade-room {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-2);
+  border-bottom: var(--px) solid var(--arcade-ink);
+}
+
+.arcade-sparkle {
+  align-self: flex-start;
+}
+
+.arcade-sparkle--b {
+  margin-top: var(--space-6);
+}
+
+@keyframes arcade-twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.15;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .arcade-sparkle {
+    animation: arcade-twinkle 1.6s steps(2, jump-none) infinite;
+  }
+  .arcade-sparkle--b {
+    animation-delay: -0.5s;
+  }
+  .arcade-sparkle--c {
+    animation-delay: -1.1s;
+  }
+}
+
+.arcade-games {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.arcade-game.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.arcade-game__action,
+.arcade-game__soon {
+  align-self: flex-start;
+}

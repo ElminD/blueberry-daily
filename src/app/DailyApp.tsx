@@ -1,6 +1,6 @@
 // The real app: works out what today is, shows the right screen, and saves
 // progress on every change.
-import { Fragment, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Fragment, Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { dateForDay } from '../daily/calendar';
 import { loadLevels } from '../daily/levels';
 import {
@@ -48,6 +48,9 @@ import { ShareButton } from './ShareButton';
 import { browserStorage } from './storage';
 import './daily.css';
 
+// Lemon's Arcade is its own chunk: it loads the first time she opens it.
+const Arcade = lazy(() => import('../arcade'));
+
 interface DailyAppProps {
   /** Rare Answers Levels by day. Defaults to the bundled ones. */
   levels?: ReadonlyMap<number, Level>;
@@ -85,7 +88,9 @@ type View =
   /** Blueberry's Word, Where's Blueberry? or The Blueberry Show being played (any day); `counts` is false for a replay. */
   | { kind: 'saved-play'; game: SavedGameId; day: number; counts: boolean }
   /** The saved result of such a Game, or with `replay` a replay's own result while the saved one stays. */
-  | { kind: 'saved-result'; game: SavedGameId; day: number; justSolved: boolean; replay: SavedResult | null };
+  | { kind: 'saved-result'; game: SavedGameId; day: number; justSolved: boolean; replay: SavedResult | null }
+  /** Lemon's Arcade: games that are not daily, opened from the home screen. */
+  | { kind: 'arcade' };
 
 const HOME: View = { kind: 'home' };
 
@@ -149,7 +154,13 @@ export function DailyApp({
 
   // While she plays a Level the page drops its fruit scatter, so the screen stays calm.
   // The service worker also reads this class: it never reloads the page mid-Level.
-  const playing = view.kind === 'play-today' || view.kind === 'play-earlier' || view.kind === 'sudoku-play' || view.kind === 'saved-play';
+  // The arcade counts too: a stand in full swing should not be reloaded either.
+  const playing =
+    view.kind === 'play-today' ||
+    view.kind === 'play-earlier' ||
+    view.kind === 'sudoku-play' ||
+    view.kind === 'saved-play' ||
+    view.kind === 'arcade';
   useEffect(() => {
     document.body.classList.toggle('bb-page--calm', playing);
     return () => document.body.classList.remove('bb-page--calm');
@@ -286,6 +297,14 @@ export function DailyApp({
             },
           })}
         </Fragment>
+      </Suspense>
+    );
+  }
+
+  if (view.kind === 'arcade') {
+    return (
+      <Suspense fallback={null}>
+        <Arcade storage={storage} onBack={goHome} />
       </Suspense>
     );
   }
@@ -525,6 +544,7 @@ export function DailyApp({
       streak={currentStreak(progress, today.day)}
       games={games.map((game) => game.card)}
       onEarlierDays={earlierDays}
+      onArcade={() => setView({ kind: 'arcade' })}
     />
   );
 }

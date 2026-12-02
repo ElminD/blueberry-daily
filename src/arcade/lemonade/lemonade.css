@@ -1,0 +1,574 @@
+/* Lemon's Lemonade Stand. Colors come from the arcade's pink theme (src/arcade/arcade.css). */
+
+/* --- The front of the stand: sign, results, tip jar, shop --- */
+
+.stand-front .bb-screen__column {
+  gap: var(--space-4);
+}
+
+.stand-sign.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.stand-sign__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+.stand-sign__text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.stand-result.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.stand-result__best {
+  align-self: center;
+}
+
+.stand-jar {
+  --frame-fill: #fff7c9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--text-lg);
+}
+
+.stand-jar strong {
+  font-weight: 400;
+}
+
+.stand-how.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.stand-how__list {
+  margin: 0;
+  padding-left: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.stand-shop,
+.stand-shop__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stand-item.bb-panel {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+.stand-item__cat {
+  flex: none;
+}
+
+.stand-item__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stand-item__name {
+  line-height: 1.15;
+}
+
+.stand-item__buy.bb-button {
+  flex: none;
+  padding: var(--space-2) var(--space-3);
+  min-width: 68px;
+}
+
+.stand-pips {
+  display: flex;
+  gap: 6px;
+  padding-left: 2px;
+  margin-top: var(--space-1);
+}
+
+.stand-pip {
+  width: 12px;
+  height: 8px;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--arcade-ink);
+}
+
+.stand-pip--on {
+  background: var(--arcade-hot);
+}
+
+/* --- A day at the stand --- */
+
+.stand-screen.bb-screen {
+  padding-top: calc(env(safe-area-inset-top) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-3));
+  /* A held thumb must not select text or scroll the page mid-squeeze. */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.stand-screen .bb-screen__column {
+  /* Fills the phone, so the stations sit at the bottom where her thumb is. */
+  flex: 1 1 auto;
+  gap: var(--space-2);
+}
+
+.stand-hud {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.stand-hud__stat {
+  --frame-fill: #ffffff;
+  padding: var(--space-2) var(--space-3);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.stand-hud__strikes {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-1);
+}
+
+/* One square per unhappy cat the stand can take; it turns dark when used up. */
+.stand-strike {
+  width: 12px;
+  height: 12px;
+  background: #ff7fb0;
+  box-shadow: 0 0 0 2px var(--arcade-ink);
+}
+
+.stand-strike--used {
+  background: #4a2a3c;
+}
+
+.stand-hud__close.bb-button {
+  flex: none;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+}
+
+/* The line of cats under the stand's striped awning. */
+.stand-line-wrap {
+  position: relative;
+  background: #ffe9f1;
+  box-shadow: 0 0 0 var(--px) var(--arcade-ink);
+  margin: var(--px);
+}
+
+.stand-awning {
+  /* Tall enough for the pop-up to sit on it without covering the cats' signs. */
+  height: 24px;
+  background: repeating-linear-gradient(90deg, var(--arcade-hot) 0 20px, #ffffff 20px 40px);
+  border-bottom: var(--px) solid var(--arcade-ink);
+}
+
+.stand-line {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  margin: 0;
+  padding: var(--space-1) 2px;
+  list-style: none;
+  border-bottom: 8px solid #c98a5a;
+}
+
+.stand-spot {
+  min-height: 108px;
+  display: flex;
+}
+
+.stand-cat {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  min-width: 0;
+  padding: 2px 0 4px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.stand-cat--active {
+  background: #ffffff;
+  box-shadow: inset 0 0 0 var(--px) var(--arcade-hot);
+}
+
+.stand-cat__status {
+  padding: 0 6px;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: #ffffff;
+  background: var(--arcade-ink);
+  white-space: nowrap;
+}
+
+.stand-cat__status--order {
+  background: #ffffff;
+  color: var(--arcade-ink);
+  box-shadow: 0 0 0 2px var(--arcade-ink);
+}
+
+.stand-cat__status--serve {
+  background: var(--bb-success-strong);
+}
+
+.stand-patience {
+  width: 60px;
+  height: 8px;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--arcade-ink);
+}
+
+.stand-patience__fill {
+  display: block;
+  height: 100%;
+  background: #4fbf6a;
+}
+
+.stand-patience__fill--grumpy {
+  background: var(--bb-orange);
+}
+
+.stand-patience__fill--sad {
+  background: var(--bb-miss-strong);
+}
+
+/* What just happened, floating up over the line. */
+.stand-feedback {
+  position: absolute;
+  left: 50%;
+  /* Over the awning, clear of the cats and their signs. */
+  top: -8px;
+  z-index: 1;
+  line-height: 1.25;
+  transform: translateX(-50%);
+  max-width: 96%;
+  padding: 2px var(--space-3);
+  background: #ffffff;
+  color: var(--bb-success-strong);
+  box-shadow: 0 0 0 var(--px) var(--arcade-ink);
+  font-size: var(--text-md);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  animation: stand-feedback 2.2s steps(11, end) both;
+}
+
+.stand-feedback--walkout,
+.stand-feedback--refused {
+  color: var(--bb-miss-strong);
+}
+
+@keyframes stand-feedback {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 8px);
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  85% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -8px);
+  }
+}
+
+/* The station Lemon is working at. */
+.stand-work.bb-panel {
+  gap: var(--space-2);
+  padding: var(--space-3);
+  flex: 1 1 auto;
+  min-height: 330px;
+}
+
+.stand-work__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 64px;
+}
+
+.stand-work__lemon,
+.stand-staff {
+  flex: none;
+}
+
+.stand-work__title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.stand-work__title .bb-text {
+  line-height: 1.15;
+}
+
+.stand-staff--away {
+  position: relative;
+  padding: 0;
+  background: #fff7c9;
+  border: 0;
+  box-shadow: 0 0 0 var(--px) var(--arcade-hot);
+  cursor: pointer;
+}
+
+.stand-butterfly {
+  position: absolute;
+  top: -6px;
+  right: -4px;
+}
+
+@keyframes stand-flutter {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-8px, 6px);
+  }
+}
+
+.stand-work__body {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: auto 0;
+}
+
+.stand-glass {
+  flex: none;
+  image-rendering: pixelated;
+}
+
+.stand-ticket {
+  flex: 1 1 auto;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--arcade-ink);
+}
+
+.stand-ticket__name {
+  border-bottom: 2px dashed var(--arcade-pink);
+}
+
+.stand-ticket__lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stand-ticket__line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1.2;
+}
+
+.stand-ticket__what {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.stand-ticket__state {
+  flex: none;
+  padding: 0 6px;
+  color: #ffffff;
+  background: var(--bb-success-strong);
+}
+
+.stand-ticket__line--over .stand-ticket__state {
+  background: var(--bb-miss-strong);
+}
+
+.stand-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+
+.stand-squeeze.bb-button {
+  flex: 1 1 auto;
+  min-height: 72px;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  touch-action: none;
+}
+
+/* Held down: the button stays sunk and the lemon is squashed flat. */
+.stand-squeeze--on.bb-button {
+  --frame-depth: 0px;
+  --frame-fill: var(--arcade-hot-dark);
+  transform: translateY(var(--px));
+}
+
+.stand-squeeze--on .stand-squeeze__lemon {
+  transform: scale(1.25, 0.7);
+}
+
+.stand-dump.bb-button {
+  flex: none;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.stand-mix.bb-button {
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 64px;
+  padding: var(--space-2) var(--space-1);
+}
+
+.stand-serve.bb-button {
+  min-height: 72px;
+  font-size: var(--text-lg);
+}
+
+/* The four stations along the bottom. */
+.stand-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-1);
+}
+
+.stand-tab.bb-button {
+  flex-direction: column;
+  gap: 0;
+  min-height: 56px;
+  padding: var(--space-1) 2px;
+  font-size: var(--text-sm);
+}
+
+.stand-tab__staff {
+  font-size: 1rem;
+  line-height: 1.1;
+  opacity: 0.85;
+}
+
+/* A little yellow flag, readable on the pink tab and on the white ones. */
+.stand-tab__staff--away {
+  opacity: 1;
+  padding: 0 4px;
+  background: #fff7c9;
+  color: var(--arcade-ink);
+}
+
+/* The station the drink needs next gets a hot pink edge. */
+.stand-tab--next.bb-button {
+  --frame-outline: var(--arcade-hot);
+  --frame-fill: #fff7c9;
+}
+
+/* --- Pink lemonade: sparkles that twinkle in the glass, and a burst when the pink goes in --- */
+
+.stand-glass__burst {
+  opacity: 0;
+}
+
+@keyframes stand-twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  70% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes stand-burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy));
+  }
+}
+
+@keyframes stand-wobble {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stand-glass__sparkle {
+    animation: stand-twinkle 1.4s steps(3, jump-none) infinite;
+  }
+
+  .stand-glass__burst {
+    animation: stand-burst 0.7s steps(7, end) both;
+  }
+
+  .stand-butterfly {
+    animation: stand-flutter 0.8s steps(4, jump-none) infinite;
+  }
+
+  /* A cat that has not been asked yet bobs a little to catch her eye. */
+  .stand-cat--waiting .stand-cat__status {
+    animation: stand-wobble 0.9s steps(2, jump-none) infinite;
+  }
+}
+
+/* Without motion the pop-up simply shows, and the sparkles sit still in the glass. */
+@media (prefers-reduced-motion: reduce) {
+  .stand-feedback {
+    animation: none;
+    opacity: 1;
+  }
+}
