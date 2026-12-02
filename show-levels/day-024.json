@@ -1,0 +1,144 @@
+{
+  "day": 24,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Pods and Villas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The US version of Love Is Blind premiered in 2020 with which married couple as hosts?",
+          "choices": [
+            "Nick and Vanessa Lachey",
+            "Chip and Joanna Gaines",
+            "Kristen Bell and Dax Shepard",
+            "Tarek and Heather El Moussa"
+          ],
+          "answer": "Nick and Vanessa Lachey",
+          "note": "Obviously, they are the hosts. I am too."
+        },
+        {
+          "value": 200,
+          "text": "On Love Island, the surprise second villa that tests every couple is called...",
+          "choices": [
+            "Casa Bonita",
+            "Casa Amor",
+            "Villa Paradiso",
+            "Hotel Tentación"
+          ],
+          "answer": "Casa Amor",
+          "note": "A whole second house full of new friends? I got a text!"
+        },
+        {
+          "value": 300,
+          "text": "In season 1 of Love Is Blind, Jessica Batten went viral for letting her dog sip...",
+          "choices": [
+            "Coffee",
+            "Beer",
+            "Wine",
+            "Lemonade"
+          ],
+          "answer": "Wine",
+          "note": "Right from her glass. Every vet watching gasped. Wine is not for pets."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "For You",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On TikTok, the main feed of recommended videos is called the...",
+          "choices": [
+            "Explore page",
+            "Home timeline",
+            "Discover feed",
+            "For You page"
+          ],
+          "answer": "For You page",
+          "note": "My For You page would be all birds and can openers."
+        },
+        {
+          "value": 200,
+          "text": "Jools Lebron's 2024 TikTok catchphrase described things as 'very mindful, very...'",
+          "choices": [
+            "Demure",
+            "Dainty",
+            "Discreet",
+            "Delicate"
+          ],
+          "answer": "Demure",
+          "note": "See how I sit on the counter? Very demure. Very mindful."
+        },
+        {
+          "value": 300,
+          "text": "Internet star Trisha Paytas named her first child, born in 2022, after which doll?",
+          "choices": [
+            "Polly Pocket",
+            "Malibu Barbie",
+            "Raggedy Ann",
+            "Strawberry Shortcake"
+          ],
+          "answer": "Malibu Barbie",
+          "note": "I am named after a fruit, so I fully support this."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Quiz Bowl",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the chemical symbol for gold?",
+          "choices": [
+            "Ag",
+            "Go",
+            "Au",
+            "Gd"
+          ],
+          "answer": "Au",
+          "note": "From the Latin word 'aurum.' Ag is silver."
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of Switzerland?",
+          "choices": [
+            "Zurich",
+            "Geneva",
+            "Basel",
+            "Bern"
+          ],
+          "answer": "Bern",
+          "note": "Zurich is the biggest city, but the government sits in Bern."
+        },
+        {
+          "value": 300,
+          "text": "How many minutes are in one full day?",
+          "choices": [
+            "1,440",
+            "1,240",
+            "1,640",
+            "2,400"
+          ],
+          "answer": "1,440",
+          "note": "24 hours times 60 minutes. I nap through most of them."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Popular",
+    "text": "In the 2024 film Wicked, who plays Glinda?",
+    "choices": [
+      "Cynthia Erivo",
+      "Ariana Grande",
+      "Dove Cameron",
+      "Sabrina Carpenter"
+    ],
+    "answer": "Ariana Grande",
+    "note": "Cynthia Erivo plays Elphaba. I look best in pink and green."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 27,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Extremely Online",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Duolingo's famously pushy mascot, Duo, is a green...",
+          "choices": [
+            "Frog",
+            "Parrot",
+            "Turtle",
+            "Owl"
+          ],
+          "answer": "Owl",
+          "note": "A bird who nags you every day. I would like a word with him."
+        },
+        {
+          "value": 200,
+          "text": "Charli XCX's 2024 album Brat turned which color into the look of the summer?",
+          "choices": [
+            "Lime green",
+            "Hot pink",
+            "Baby blue",
+            "Lavender"
+          ],
+          "answer": "Lime green",
+          "note": "Brat summer. I have been a brat every season."
+        },
+        {
+          "value": 300,
+          "text": "Emma Chamberlain is known for hosting which podcast?",
+          "choices": [
+            "Call Her Daddy",
+            "Anything Goes",
+            "Hot Mess",
+            "Giggly Squad"
+          ],
+          "answer": "Anything Goes",
+          "note": "Those belong to Alex Cooper, Alix Earle, and Paige DeSorbo and Hannah Berner."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Prime Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Grey's Anatomy, Dr. Derek Shepherd is better known by which nickname?",
+          "choices": [
+            "McSteamy",
+            "McVet",
+            "McDreamy",
+            "McArmy"
+          ],
+          "answer": "McDreamy",
+          "note": "McSteamy was Mark Sloan, and McVet was Finn, the veterinarian."
+        },
+        {
+          "value": 200,
+          "text": "On Desperate Housewives, the neighbors all live on which street?",
+          "choices": [
+            "Evergreen Terrace",
+            "Mockingbird Lane",
+            "Magnolia Court",
+            "Wisteria Lane"
+          ],
+          "answer": "Wisteria Lane",
+          "note": "Evergreen Terrace is the Simpsons, and Mockingbird Lane is the Munsters."
+        },
+        {
+          "value": 300,
+          "text": "In The Summer I Turned Pretty, the Fishers' summer house is in which fictional beach town?",
+          "choices": [
+            "Cousins Beach",
+            "Capeside",
+            "Tree Hill",
+            "Amity Island"
+          ],
+          "answer": "Cousins Beach",
+          "note": "A beach house every summer. So much sand. One giant litter box."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Vet Rounds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which animal's black and white stripes are unique to each individual, like a fingerprint?",
+          "choices": [
+            "Skunk",
+            "Zebra",
+            "Badger",
+            "Giant panda"
+          ],
+          "answer": "Zebra",
+          "note": "My stripes are one of a kind too."
+        },
+        {
+          "value": 200,
+          "text": "The 'third eyelid' of cats and dogs is properly called the...",
+          "choices": [
+            "Tapetum lucidum",
+            "Sclera",
+            "Nictitating membrane",
+            "Conjunctiva"
+          ],
+          "answer": "Nictitating membrane",
+          "note": "It sweeps across the eye from the inner corner."
+        },
+        {
+          "value": 300,
+          "text": "The flea most often found on pet dogs in North America is, oddly enough, the...",
+          "choices": [
+            "Dog flea",
+            "Human flea",
+            "Rat flea",
+            "Cat flea"
+          ],
+          "answer": "Cat flea",
+          "note": "Ctenocephalides felis. We cats take no responsibility."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Final Answer",
+    "text": "Who was the original host of the US version of Who Wants to Be a Millionaire?",
+    "choices": [
+      "Regis Philbin",
+      "Howie Mandel",
+      "Dick Clark",
+      "Tom Bergeron"
+    ],
+    "answer": "Regis Philbin",
+    "note": "It premiered in 1999. Is that your final answer?"
+  }
+}

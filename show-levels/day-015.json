@@ -1,0 +1,144 @@
+{
+  "day": 15,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "SUR-ving Looks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Vanderpump Rules, Tom Sandoval and Tom Schwartz teamed up with Lisa Vanderpump on a West Hollywood bar called...",
+          "choices": [
+            "Two Toms",
+            "The Tom Collins",
+            "Tom's Garden",
+            "TomTom"
+          ],
+          "answer": "TomTom",
+          "note": "A whole bar named after Toms. As a tomcat, I feel honored."
+        },
+        {
+          "value": 200,
+          "text": "Which Vanderpump Rules star released the pop single 'Good as Gold'?",
+          "choices": [
+            "Scheana Shay",
+            "Lala Kent",
+            "Ariana Madix",
+            "Stassi Schroeder"
+          ],
+          "answer": "Scheana Shay",
+          "note": "It came out in 2013, right in the SUR glory days."
+        },
+        {
+          "value": 300,
+          "text": "Katie Maloney and Ariana Madix opened a West Hollywood sandwich shop called...",
+          "choices": [
+            "Two Girls One Deli",
+            "Something About Her",
+            "The Sandwich Club",
+            "Hers and Hers"
+          ],
+          "answer": "Something About Her",
+          "note": "A whole shop of sandwiches. I'd be banned within the hour."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Wild Guesses",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A baby kangaroo is called a...",
+          "choices": [
+            "Kit",
+            "Pup",
+            "Joey",
+            "Cub"
+          ],
+          "answer": "Joey",
+          "note": "Carried around in a warm pouch all day. Living the dream."
+        },
+        {
+          "value": 200,
+          "text": "The capybara is the world's largest living...",
+          "choices": [
+            "Marsupial",
+            "Mustelid",
+            "Primate",
+            "Rodent"
+          ],
+          "answer": "Rodent",
+          "note": "A guinea pig relative the size of a big dog. Very calm. I approve."
+        },
+        {
+          "value": 300,
+          "text": "Which of these animals has no gallbladder?",
+          "choices": [
+            "Horse",
+            "Dog",
+            "Cat",
+            "Cow"
+          ],
+          "answer": "Horse",
+          "note": "Horses are built to graze all day, so bile flows straight into the gut."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Teen Drama Rewind",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On One Tree Hill, the high school basketball team is the Tree Hill...",
+          "choices": [
+            "Hawks",
+            "Ravens",
+            "Bulldogs",
+            "Knights"
+          ],
+          "answer": "Ravens",
+          "note": "A team named after a bird. I would attend every game."
+        },
+        {
+          "value": 200,
+          "text": "On The O.C., Seth Cohen invented which blended holiday?",
+          "choices": [
+            "Festivus",
+            "Friendsgiving",
+            "Chrismukkah",
+            "Galentine's Day"
+          ],
+          "answer": "Chrismukkah",
+          "note": "Festivus is from Seinfeld, and Galentine's Day is from Parks and Recreation."
+        },
+        {
+          "value": 300,
+          "text": "In the 2000 film Bring It On, the Rancho Carne Toros' big rivals are the East Compton...",
+          "choices": [
+            "Cougars",
+            "Comets",
+            "Cyclones",
+            "Clovers"
+          ],
+          "answer": "Clovers",
+          "note": "Gabrielle Union played Isis, the captain of the Clovers."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Karl's Muse",
+    "text": "Designer Karl Lagerfeld's famously pampered cat, Choupette, is which breed?",
+    "choices": [
+      "Birman",
+      "Ragdoll",
+      "Persian",
+      "Siamese"
+    ],
+    "answer": "Birman",
+    "note": "A cat with a fashion career. I have a tie. Same thing."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 23,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Coat Check",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A tortoiseshell cat who also has big patches of white is usually called a...",
+          "choices": [
+            "Tuxedo",
+            "Tabby",
+            "Colorpoint",
+            "Calico"
+          ],
+          "answer": "Calico",
+          "note": "Three colors on one cat. Show-offs. Lovely show-offs."
+        },
+        {
+          "value": 200,
+          "text": "A tortoiseshell cat with tabby stripes running through her patches is called a...",
+          "choices": [
+            "Torbie",
+            "Tuxie",
+            "Lynx point",
+            "Smoke"
+          ],
+          "answer": "Torbie",
+          "note": "Tortie plus tabby. Coconut wears it well."
+        },
+        {
+          "value": 300,
+          "text": "In cat coat genetics, 'blue' fur is the dilute form of which color?",
+          "choices": [
+            "Orange",
+            "Black",
+            "Chocolate",
+            "White"
+          ],
+          "answer": "Black",
+          "note": "And cream is dilute orange. A dilute tortie like Fig wears both."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Pop Princess Era",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lady Gaga calls her devoted fans her Little...",
+          "choices": [
+            "Stars",
+            "Rebels",
+            "Monsters",
+            "Kittens"
+          ],
+          "answer": "Monsters",
+          "note": "Kittens would have been my vote."
+        },
+        {
+          "value": 200,
+          "text": "One Direction was put together in 2010 on which TV talent show?",
+          "choices": [
+            "Britain's Got Talent",
+            "American Idol",
+            "The Voice",
+            "The X Factor"
+          ],
+          "answer": "The X Factor",
+          "note": "They finished third and did just fine anyway."
+        },
+        {
+          "value": 300,
+          "text": "Avril Lavigne's 2002 debut album is titled...",
+          "choices": [
+            "Let Go",
+            "Under My Skin",
+            "The Best Damn Thing",
+            "Goodbye Lullaby"
+          ],
+          "answer": "Let Go",
+          "note": "It gave us 'Complicated' and 'Sk8er Boi.' The other three came later."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Y2K Closet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which brand made velour tracksuits a 2000s celebrity uniform?",
+          "choices": [
+            "Von Dutch",
+            "Juicy Couture",
+            "Ed Hardy",
+            "True Religion"
+          ],
+          "answer": "Juicy Couture",
+          "note": "Soft, fuzzy and perfect for kneading."
+        },
+        {
+          "value": 200,
+          "text": "Jennifer Lopez's plunging green jungle-print dress at the 2000 Grammys was made by...",
+          "choices": [
+            "Gucci",
+            "Valentino",
+            "Versace",
+            "Roberto Cavalli"
+          ],
+          "answer": "Versace",
+          "note": "So many people searched for photos of it that Google built Google Images."
+        },
+        {
+          "value": 300,
+          "text": "Mary-Kate and Ashley Olsen's luxury fashion label, founded in 2006, is called...",
+          "choices": [
+            "House of Harlow 1960",
+            "L.A.M.B.",
+            "William Rast",
+            "The Row"
+          ],
+          "answer": "The Row",
+          "note": "Those are Nicole Richie's, Gwen Stefani's and Justin Timberlake's labels."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Speak of the Devil",
+    "text": "Which Vanderpump Rules original declared, 'I am the devil, and don't you forget it'?",
+    "choices": [
+      "Stassi Schroeder",
+      "Kristen Doute",
+      "Katie Maloney",
+      "Scheana Shay"
+    ],
+    "answer": "Stassi Schroeder",
+    "note": "She said it over brunch in the very first episode. I say it at 5 a.m."
+  }
+}

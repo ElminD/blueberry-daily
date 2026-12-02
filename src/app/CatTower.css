@@ -50,11 +50,26 @@
   display: block;
 }
 
-/* Only the round hole shows what is inside the cubby. */
-.cat-tower__hole {
+/* A doorway, a window or the inside of a box: only what is within it shows. */
+.cat-tower__clip {
   position: absolute;
   overflow: hidden;
   z-index: 1;
+}
+
+/* The body of a cat hanging off a shelf, swinging from where it disappears under the shelf. */
+.cat-tower__dangle {
+  position: absolute;
+  left: 0;
+  display: block;
+  transform-origin: 50% 0;
+}
+
+/* Somewhere for a heart to float up from when the cat itself is clipped. */
+.cat-tower__mark {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
 }
 
 .cat-tower__sling {
@@ -66,8 +81,7 @@
   opacity: 0;
 }
 
-.cat-tower__pompom,
-.cat-tower__cat--hang .cat-tower__body {
+.cat-tower__pompom {
   transform-origin: 50% 0;
 }
 
@@ -115,9 +129,15 @@
     animation: cat-tower-rip 1800ms steps(18, end);
   }
 
-  /* In the cubby: down out of sight, then back up for a look. */
-  .cat-tower__cat--cubby.cat-tower__cat--poked {
+  /* At a window or in a box: down out of sight, then back up for a look. */
+  .cat-tower__cat--window.cat-tower__cat--poked,
+  .cat-tower__cat--box.cat-tower__cat--poked {
     animation: cat-tower-peekaboo 1600ms steps(16, end);
+  }
+
+  /* In a doorway: off to one side of the house, then back. */
+  .cat-tower__cat--door.cat-tower__cat--poked {
+    animation: cat-tower-sidle 1600ms steps(16, end);
   }
 
   /* At the post: the paws rake up and down while the cat shimmies. */
@@ -129,13 +149,17 @@
     animation: cat-tower-shimmy 1400ms steps(14, end);
   }
 
-  /* Hanging: a slow sway, and a scrabble when poked. */
-  .cat-tower__cat--hang .cat-tower__body {
+  /* Hanging: the body sways slowly, and kicks about when poked while the paws scrabble for grip. */
+  .cat-tower__dangle {
     animation: cat-tower-sway 3200ms steps(8, end) infinite alternate;
   }
 
-  .cat-tower__cat--hang.cat-tower__cat--poked .cat-tower__body {
+  .cat-tower__cat--poked .cat-tower__dangle {
     animation: cat-tower-scrabble 1200ms steps(12, end);
+  }
+
+  .cat-tower__grip--poked {
+    animation: cat-tower-grip 1200ms steps(12, end);
   }
 
   .cat-tower__pompom--poked {
@@ -245,6 +269,36 @@
   }
 }
 
+@keyframes cat-tower-sidle {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  55% {
+    transform: translateX(105%);
+  }
+  75%,
+  88% {
+    transform: translateX(55%);
+  }
+}
+
+@keyframes cat-tower-grip {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  15%,
+  45% {
+    transform: translateY(3px);
+  }
+  30%,
+  60% {
+    transform: translateY(-3px);
+  }
+}
+
 @keyframes cat-tower-rake {
   0%,
   100% {
@@ -283,32 +337,28 @@
 
 @keyframes cat-tower-sway {
   0% {
-    transform: rotate(-3deg);
+    transform: rotate(-4deg);
   }
   100% {
-    transform: rotate(3deg);
+    transform: rotate(4deg);
   }
 }
 
 @keyframes cat-tower-scrabble {
   0%,
   100% {
-    transform: translateY(0) rotate(0);
+    transform: rotate(0);
   }
-  10% {
-    transform: translateY(12px) rotate(-6deg);
-  }
-  25% {
-    transform: translateY(9px) rotate(7deg);
-  }
+  10%,
   40% {
-    transform: translateY(12px) rotate(-7deg);
+    transform: rotate(-14deg);
   }
+  25%,
   55% {
-    transform: translateY(6px) rotate(5deg);
+    transform: rotate(14deg);
   }
   75% {
-    transform: translateY(-3px) rotate(-2deg);
+    transform: rotate(-5deg);
   }
 }
 
