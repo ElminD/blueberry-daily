@@ -307,7 +307,7 @@
       "answerBank": [
         {"answer":"Kelsey Anderson","aliases":["Kelsey"],"rarity":1},
         {"answer":"Kaity Biggar","aliases":["Kaity","Kaity Shallcross"],"rarity":1},
-        {"answer":"Lauren Burnham","aliases":["Lauren Luyendyk","Lauren B","Lauren Burnham Luyendyk"],"rarity":1},
+        {"answer":"Lauren Burnham","aliases":["Lauren Luyendyk","Lauren B","Lauren Burnham Luyendyk","Lauren"],"rarity":1},
         {"answer":"Becca Kufrin","aliases":["Becca","Becca K","Rebecca Kufrin"],"rarity":1},
         {"answer":"Catherine Giudici","aliases":["Catherine","Catherine Lowe"],"rarity":1},
         {"answer":"Jordan Rodgers","aliases":["Jordan"],"rarity":1},
@@ -358,7 +358,7 @@
         {"answer":"Mary Delgado","aliases":["Mary"],"rarity":4},
         {"answer":"Sarah Brice","rarity":4},
         {"answer":"Sarah Stone","rarity":4},
-        {"answer":"Jennifer Wilson","rarity":4},
+        {"answer":"Jennifer Wilson","aliases":["Jennifer"],"rarity":4},
         {"answer":"Ian McKee","aliases":["Ian"],"rarity":4},
         {"answer":"Jerry Ferris","aliases":["Jerry"],"rarity":4}
       ]
@@ -525,7 +525,7 @@
         {"answer":"Sonia Ramirez","aliases":["Sonia"],"rarity":3},
         {"answer":"Darlene","rarity":3},
         {"answer":"Walt Kleezak","aliases":["Walt"],"rarity":3},
-        {"answer":"Ronnie LaFontaine","rarity":3},
+        {"answer":"Ronnie LaFontaine","aliases":["Ronnie"],"rarity":3},
         {"answer":"Amber LaFontaine","aliases":["Amber"],"rarity":3},
         {"answer":"Beth","rarity":3},
         {"answer":"Sanjay Patel","aliases":["Sanjay"],"rarity":3},
