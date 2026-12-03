@@ -1,0 +1,144 @@
+{
+  "day": 43,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Pig Latin Lesson",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A baby pig is called a...",
+          "choices": [
+            "Cub",
+            "Piglet",
+            "Kid",
+            "Calf"
+          ],
+          "answer": "Piglet",
+          "note": "Also the name of a very small friend of Winnie the Pooh."
+        },
+        {
+          "value": 200,
+          "text": "On a pig farm, a sow giving birth is said to be...",
+          "choices": [
+            "Foaling",
+            "Kidding",
+            "Whelping",
+            "Farrowing"
+          ],
+          "answer": "Farrowing",
+          "note": "Mares foal, goats kid, dogs whelp. Cats queen, which is the best one."
+        },
+        {
+          "value": 300,
+          "text": "A young female pig that has not yet had a litter is called a...",
+          "choices": [
+            "Barrow",
+            "Heifer",
+            "Gilt",
+            "Filly"
+          ],
+          "answer": "Gilt",
+          "note": "A barrow is a castrated male pig."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Pedigree Papers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The hobby of breeding and showing pedigreed cats is known as 'the cat...'",
+          "choices": [
+            "Fancy",
+            "Parade",
+            "Circuit",
+            "Derby"
+          ],
+          "answer": "Fancy",
+          "note": "Fancy indeed. I wear a tie."
+        },
+        {
+          "value": 200,
+          "text": "The cat registry TICA stands for...",
+          "choices": [
+            "The International Cat Association",
+            "The Independent Cat Alliance",
+            "Traditional International Cat Academy",
+            "The Intercontinental Cat Authority"
+          ],
+          "answer": "The International Cat Association",
+          "note": "I would like to register a complaint about dinner being late."
+        },
+        {
+          "value": 300,
+          "text": "The Cat Fanciers' Association (CFA) was founded in which year?",
+          "choices": [
+            "1871",
+            "1929",
+            "1906",
+            "1950"
+          ],
+          "answer": "1906",
+          "note": "Founded in the United States, and still registering cats today."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Open the Case",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted Deal or No Deal when it premiered on NBC in 2005?",
+          "choices": [
+            "Steve Harvey",
+            "Jeff Probst",
+            "Drew Carey",
+            "Howie Mandel"
+          ],
+          "answer": "Howie Mandel",
+          "note": "Famous for fist bumps instead of handshakes."
+        },
+        {
+          "value": 200,
+          "text": "On NBC's Deal or No Deal, how many briefcases were on stage at the start of a game?",
+          "choices": [
+            "20",
+            "26",
+            "24",
+            "30"
+          ],
+          "answer": "26",
+          "note": "Twenty-six cases. I would sit in every one."
+        },
+        {
+          "value": 300,
+          "text": "On NBC's Deal or No Deal, what was the smallest amount in the standard set of briefcases?",
+          "choices": [
+            "One nickel",
+            "One dime",
+            "One penny",
+            "One dollar"
+          ],
+          "answer": "One penny",
+          "note": "From one cent all the way up to one million dollars."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Ski House Stowaways",
+    "text": "Winter House season 3 added housemates Malia White, Katie Flood and Rhylee Gerber, all from which Bravo franchise?",
+    "choices": [
+      "Southern Charm",
+      "Below Deck",
+      "Vanderpump Rules",
+      "Family Karma"
+    ],
+    "answer": "Below Deck",
+    "note": "From yachts to snow. A big change of wardrobe."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 35,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Loverboy Hours",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Summer House's Kyle Cooke founded which sparkling hard tea brand?",
+          "choices": [
+            "Happy Dad",
+            "Loverboy",
+            "Spritz Society",
+            "High Noon"
+          ],
+          "answer": "Loverboy",
+          "note": "Summer should be fun. So should snack time."
+        },
+        {
+          "value": 200,
+          "text": "Summer House's Paige DeSorbo started which comedy podcast with former housemate Hannah Berner?",
+          "choices": [
+            "Call Her Daddy",
+            "The Toast",
+            "Scheananigans",
+            "Giggly Squad"
+          ],
+          "answer": "Giggly Squad",
+          "note": "It grew out of their giggly Instagram Lives in 2020."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Summer House star Lindsay Hubbard's public relations firm?",
+          "choices": [
+            "Hamptons House PR",
+            "Hubbard & Co.",
+            "Hubb House PR",
+            "Activated PR"
+          ],
+          "answer": "Hubb House PR",
+          "note": "Hubbs is her nickname, so the name fits."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "The Maine Event",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 'Coon' in Maine Coon nods to which wild animal with a bushy, ringed tail?",
+          "choices": [
+            "Raccoon",
+            "Red fox",
+            "Skunk",
+            "Lynx"
+          ],
+          "answer": "Raccoon",
+          "note": "The old tale of a cat and raccoon romance is pure legend. The tail just looks the part."
+        },
+        {
+          "value": 200,
+          "text": "Thanks to its big size and sweet temper, the Maine Coon is nicknamed the...",
+          "choices": [
+            "Gentle giant",
+            "Friendly lion",
+            "Lap leopard",
+            "Tender tiger"
+          ],
+          "answer": "Gentle giant",
+          "note": "Big, fluffy and polite. I am two of those three."
+        },
+        {
+          "value": 300,
+          "text": "Best Cat at the big 1895 cat show at New York's Madison Square Garden was a brown tabby Maine Coon named...",
+          "choices": [
+            "Daisy",
+            "Pansy",
+            "Cosey",
+            "Molly"
+          ],
+          "answer": "Cosey",
+          "note": "A tabby took the top prize. As it should be."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Yodel-Ay-Hee-Whoa",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which Price Is Right pricing game does a yodeling mountain climber march up a slope?",
+          "choices": [
+            "Plinko",
+            "Hole in One",
+            "Punch a Bunch",
+            "Cliff Hangers"
+          ],
+          "answer": "Cliff Hangers",
+          "note": "I would knock that little climber off the mountain myself. Gently."
+        },
+        {
+          "value": 200,
+          "text": "In Cliff Hangers on The Price Is Right, how many small prizes must the contestant price?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "3",
+          "note": "The climber takes one step for every dollar a guess is off."
+        },
+        {
+          "value": 300,
+          "text": "On the Cliff Hangers mountain, how many steps are there before the climber goes over the edge?",
+          "choices": [
+            "20",
+            "30",
+            "25",
+            "50"
+          ],
+          "answer": "25",
+          "note": "Be more than $25 off in total and over he goes."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Before the Vowels",
+    "text": "When it began in 2006, Twitter went by which five-letter, vowel-free name?",
+    "choices": [
+      "twitr",
+      "twttr",
+      "tweet",
+      "twtrr"
+    ],
+    "answer": "twttr",
+    "note": "Co-founder Jack Dorsey's first post: 'just setting up my twttr.'"
+  }
+}

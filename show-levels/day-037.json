@@ -1,0 +1,144 @@
+{
+  "day": 37,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Blueberry's Second Nose",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the scientific word for the sense of smell?",
+          "choices": [
+            "Gustation",
+            "Audition",
+            "Proprioception",
+            "Olfaction"
+          ],
+          "answer": "Olfaction",
+          "note": "It is how I find the SunChips before the bag is even open."
+        },
+        {
+          "value": 200,
+          "text": "A cat's 'second nose,' the vomeronasal organ, sits where?",
+          "choices": [
+            "At the tip of the tongue",
+            "Just above the roof of the mouth",
+            "Behind the eyes",
+            "Deep inside the ears"
+          ],
+          "answer": "Just above the roof of the mouth",
+          "note": "Also called Jacobson's organ. It reads pheromones."
+        },
+        {
+          "value": 300,
+          "text": "The ducts leading to a cat's vomeronasal organ open at which small bump just behind the upper incisors?",
+          "choices": [
+            "Incisive papilla",
+            "Philtrum",
+            "Lingual frenulum",
+            "Palatine tonsil"
+          ],
+          "answer": "Incisive papilla",
+          "note": "Look behind my top front teeth. Ask nicely first."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Limo Night One",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On night one of The Bachelor, contestants traditionally step out of which vehicle to meet the lead?",
+          "choices": [
+            "Helicopter",
+            "Party bus",
+            "Limousine",
+            "Horse-drawn carriage"
+          ],
+          "answer": "Limousine",
+          "note": "My limo is a carrier, and I do not step out of it gracefully."
+        },
+        {
+          "value": 200,
+          "text": "On The Bachelor, which special rose is handed out on night one, before the first rose ceremony?",
+          "choices": [
+            "Golden rose",
+            "Final rose",
+            "First impression rose",
+            "Group date rose"
+          ],
+          "answer": "First impression rose",
+          "note": "It keeps the lucky recipient safe at that first ceremony."
+        },
+        {
+          "value": 300,
+          "text": "On The Bachelor season 20, JoJo Fletcher stepped out of the limo wearing the mask of which mythical animal?",
+          "choices": [
+            "Unicorn",
+            "Dragon",
+            "Griffin",
+            "Phoenix"
+          ],
+          "answer": "Unicorn",
+          "note": "That was Ben Higgins's season, and she made it to the final two."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Check, Please",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Burberry is most famous for which style of coat?",
+          "choices": [
+            "Pea coat",
+            "Trench coat",
+            "Puffer coat",
+            "Duffle coat"
+          ],
+          "answer": "Trench coat",
+          "note": "Lined with that famous check."
+        },
+        {
+          "value": 200,
+          "text": "In 1879, founder Thomas Burberry invented which weatherproof fabric?",
+          "choices": [
+            "Tweed",
+            "Seersucker",
+            "Oilcloth",
+            "Gabardine"
+          ],
+          "answer": "Gabardine",
+          "note": "Tightly woven and breathable, made for rainy English weather."
+        },
+        {
+          "value": 300,
+          "text": "On Burberry's Equestrian Knight logo, the knight's banner carries which Latin word meaning 'forward'?",
+          "choices": [
+            "Prorsum",
+            "Veritas",
+            "Excelsior",
+            "Invictus"
+          ],
+          "answer": "Prorsum",
+          "note": "Forward: also my policy when the treat bag crinkles."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "East High Address",
+    "text": "In High School Musical (2006), East High School is located in which New Mexico city?",
+    "choices": [
+      "Santa Fe",
+      "Roswell",
+      "Las Cruces",
+      "Albuquerque"
+    ],
+    "answer": "Albuquerque",
+    "note": "The movie was actually filmed at a real East High in Salt Lake City, Utah."
+  }
+}

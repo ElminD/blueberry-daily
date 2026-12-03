@@ -1,0 +1,144 @@
+{
+  "day": 39,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Odd Ones Out",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Instead of ordinary fur, a pangolin's body is covered in...",
+          "choices": [
+            "Quills",
+            "Scales",
+            "Feathers",
+            "Wool"
+          ],
+          "answer": "Scales",
+          "note": "Keratin scales, the same stuff as my claws."
+        },
+        {
+          "value": 200,
+          "text": "In the wild, capybaras live on which continent?",
+          "choices": [
+            "Africa",
+            "Asia",
+            "Australia",
+            "South America"
+          ],
+          "answer": "South America",
+          "note": "Calm, sociable and always near water."
+        },
+        {
+          "value": 300,
+          "text": "Red pandas are the only living members of which taxonomic family?",
+          "choices": [
+            "Ursidae",
+            "Procyonidae",
+            "Ailuridae",
+            "Mustelidae"
+          ],
+          "answer": "Ailuridae",
+          "note": "Not a bear, not a raccoon. A family all their own."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Best Foot Forward",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A classic loafer slips right on because it has no...",
+          "choices": [
+            "Laces",
+            "Sole",
+            "Heel",
+            "Toe"
+          ],
+          "answer": "Laces",
+          "note": "No laces is a shame. Laces are the best part of a shoe."
+        },
+        {
+          "value": 200,
+          "text": "A brogue is a shoe decorated with a pattern of...",
+          "choices": [
+            "Perforations",
+            "Tassels",
+            "Rhinestones",
+            "Embroidery"
+          ],
+          "answer": "Perforations",
+          "note": "The little punched holes are called broguing."
+        },
+        {
+          "value": 300,
+          "text": "An Oxford shoe differs from a Derby by having which feature?",
+          "choices": [
+            "A wingtip toe",
+            "A rubber sole",
+            "Closed lacing",
+            "A stacked heel"
+          ],
+          "answer": "Closed lacing",
+          "note": "On an Oxford the eyelet tabs are sewn under the vamp. A Derby's sit on top."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Peach Paychecks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Before and during The Real Housewives of Atlanta, Cynthia Bailey worked as a...",
+          "choices": [
+            "Pastry chef",
+            "News anchor",
+            "Dentist",
+            "Model"
+          ],
+          "answer": "Model",
+          "note": "She even opened her own modeling school on the show."
+        },
+        {
+          "value": 200,
+          "text": "The Real Housewives of Atlanta's Porsha Williams co-hosted which syndicated entertainment news show?",
+          "choices": [
+            "Extra",
+            "Dish Nation",
+            "Access Hollywood",
+            "Inside Edition"
+          ],
+          "answer": "Dish Nation",
+          "note": "Any show with 'dish' in the name has my attention."
+        },
+        {
+          "value": 300,
+          "text": "After years as a 'friend of' the show, Marlo Hampton became a full Real Housewife of Atlanta in which season?",
+          "choices": [
+            "Season 10",
+            "Season 12",
+            "Season 14",
+            "Season 16"
+          ],
+          "answer": "Season 14",
+          "note": "She finally got her peach."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Raggedy Founder",
+    "text": "Which California breeder created the Ragdoll cat in the 1960s?",
+    "choices": [
+      "Jean Mill",
+      "Ann Baker",
+      "Judy Sugden",
+      "Nikki Horner"
+    ],
+    "answer": "Ann Baker",
+    "note": "Named for the way they go floppy when picked up. I go stiff, on principle."
+  }
+}

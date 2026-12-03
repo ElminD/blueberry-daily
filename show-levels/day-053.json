@@ -1,0 +1,144 @@
+{
+  "day": 53,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "River City Ramble",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which river flows through London?",
+          "choices": [
+            "Severn",
+            "Mersey",
+            "Avon",
+            "Thames"
+          ],
+          "answer": "Thames",
+          "note": "Under Tower Bridge and past Big Ben."
+        },
+        {
+          "value": 200,
+          "text": "Which river flows through Paris?",
+          "choices": [
+            "Loire",
+            "Seine",
+            "Rhône",
+            "Garonne"
+          ],
+          "answer": "Seine",
+          "note": "It splits the city into the Left Bank and the Right Bank."
+        },
+        {
+          "value": 300,
+          "text": "Which river flows through Rome?",
+          "choices": [
+            "Tiber",
+            "Arno",
+            "Po",
+            "Adige"
+          ],
+          "answer": "Tiber",
+          "note": "The Arno is the one in Florence."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Pouch Potatoes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Mammals like kangaroos and koalas that carry their young in a pouch are called...",
+          "choices": [
+            "Monotremes",
+            "Rodents",
+            "Marsupials",
+            "Primates"
+          ],
+          "answer": "Marsupials",
+          "note": "A built-in pocket. I would keep snacks in mine."
+        },
+        {
+          "value": 200,
+          "text": "Wombats are famous for droppings of which unusual shape?",
+          "choices": [
+            "Pyramids",
+            "Rings",
+            "Cubes",
+            "Spirals"
+          ],
+          "answer": "Cubes",
+          "note": "The only animal known to make cubes. They do not roll away."
+        },
+        {
+          "value": 300,
+          "text": "A koala joey gains its gut microbes by eating special soft maternal droppings called...",
+          "choices": [
+            "Pap",
+            "Cud",
+            "Guano",
+            "Meconium"
+          ],
+          "answer": "Pap",
+          "note": "It gives the joey the microbes needed to digest eucalyptus."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Lab-Grown Threads",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Nylon became famous in 1940 when which hosiery item went on sale across the US?",
+          "choices": [
+            "Leg warmers",
+            "Stockings",
+            "Toe socks",
+            "Garters"
+          ],
+          "answer": "Stockings",
+          "note": "Shoppers lined up for them. I would have snagged every pair."
+        },
+        {
+          "value": 200,
+          "text": "The name 'spandex' is an anagram of which ordinary English word?",
+          "choices": [
+            "Stretch",
+            "Elastic",
+            "Extends",
+            "Expands"
+          ],
+          "answer": "Expands",
+          "note": "Same seven letters, shuffled."
+        },
+        {
+          "value": 300,
+          "text": "Which American chemical company invented both nylon and Lycra?",
+          "choices": [
+            "DuPont",
+            "Dow",
+            "3M",
+            "Monsanto"
+          ],
+          "answer": "DuPont",
+          "note": "Lycra is DuPont's brand name for spandex."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Back Paw Beans",
+    "text": "On a cat's hind paw, the large central pad is called the...",
+    "choices": [
+      "Metacarpal pad",
+      "Carpal pad",
+      "Digital pad",
+      "Metatarsal pad"
+    ],
+    "answer": "Metatarsal pad",
+    "note": "Metacarpal is the front paw version. They are all toe beans to me."
+  }
+}

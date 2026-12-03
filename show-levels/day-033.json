@@ -1,0 +1,144 @@
+{
+  "day": 33,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Broadband Babies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2009 viral video David After Dentist, the woozy 7-year-old famously asks, 'Is this...'",
+          "choices": [
+            "A dream?",
+            "A movie?",
+            "Outer space?",
+            "Real life?"
+          ],
+          "answer": "Real life?",
+          "note": "I ask the same thing whenever the cookie cake comes out."
+        },
+        {
+          "value": 200,
+          "text": "Brothers Harry and Charlie, of the 2007 viral video Charlie Bit My Finger, are from which country?",
+          "choices": [
+            "Australia",
+            "England",
+            "Canada",
+            "New Zealand"
+          ],
+          "answer": "England",
+          "note": "Charlie was the baby. Harry owned the finger."
+        },
+        {
+          "value": 300,
+          "text": "The 2006 viral video Evolution of Dance stars which comedian dancing through decades of famous moves?",
+          "choices": [
+            "Judson Laipply",
+            "Matt Harding",
+            "Gary Brolsma",
+            "Tay Zonday"
+          ],
+          "answer": "Judson Laipply",
+          "note": "Six minutes of moves, from Elvis to *NSYNC."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SUR Staff Meeting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When Vanderpump Rules began, what was Jax Taylor's job at SUR?",
+          "choices": [
+            "Busser",
+            "Valet",
+            "Bartender",
+            "Chef"
+          ],
+          "answer": "Bartender",
+          "note": "Behind the bar, shaking drinks and stirring the pot."
+        },
+        {
+          "value": 200,
+          "text": "When Lala Kent joined Vanderpump Rules in season 4, what was her job at SUR?",
+          "choices": [
+            "Bartender",
+            "Pastry chef",
+            "Hostess",
+            "DJ"
+          ],
+          "answer": "Hostess",
+          "note": "First face at the door. I also greet guests, by sniffing their bags."
+        },
+        {
+          "value": 300,
+          "text": "Before bartending at SUR, Ariana Madix tended bar at which other Lisa Vanderpump restaurant?",
+          "choices": [
+            "Villa Blanca",
+            "Pump",
+            "TomTom",
+            "Vanderpump à Paris"
+          ],
+          "answer": "Villa Blanca",
+          "note": "Villa Blanca was Lisa's Beverly Hills restaurant."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Periodic Table Manners",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which element has the chemical symbol O?",
+          "choices": [
+            "Osmium",
+            "Oxygen",
+            "Gold",
+            "Oganesson"
+          ],
+          "answer": "Oxygen",
+          "note": "Osmium is Os, gold is Au, and oganesson is Og."
+        },
+        {
+          "value": 200,
+          "text": "Which element has the chemical symbol Fe?",
+          "choices": [
+            "Fluorine",
+            "Fermium",
+            "Lead",
+            "Iron"
+          ],
+          "answer": "Iron",
+          "note": "From the Latin ferrum."
+        },
+        {
+          "value": 300,
+          "text": "Which element has the chemical symbol W?",
+          "choices": [
+            "Tungsten",
+            "Tin",
+            "Tellurium",
+            "Titanium"
+          ],
+          "answer": "Tungsten",
+          "note": "W stands for wolfram, its other name."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "The Eel Deal",
+    "text": "American and European eels both travel to which region of the Atlantic Ocean to spawn?",
+    "choices": [
+      "Bay of Biscay",
+      "Labrador Sea",
+      "Gulf of Guinea",
+      "Sargasso Sea"
+    ],
+    "answer": "Sargasso Sea",
+    "note": "A sea with no shores at all, bounded only by ocean currents."
+  }
+}

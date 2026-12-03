@@ -1,0 +1,144 @@
+{
+  "day": 30,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Collarbone Optional",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Blueberry's clavicle is a tiny sliver of bone. What is the everyday name for the clavicle?",
+          "choices": [
+            "Collarbone",
+            "Kneecap",
+            "Shoulder blade",
+            "Breastbone"
+          ],
+          "answer": "Collarbone",
+          "note": "Mine is a sliver. Yours is practically a coat hanger."
+        },
+        {
+          "value": 200,
+          "text": "A cat's clavicle does not join any other bone. Instead, the little bone sits embedded in...",
+          "choices": [
+            "Cartilage",
+            "Fat",
+            "Muscle",
+            "Skin"
+          ],
+          "answer": "Muscle",
+          "note": "No bony connection to the shoulder, which is why I am so slinky."
+        },
+        {
+          "value": 300,
+          "text": "A cat's front limb attaches to the trunk by muscle alone, with no bony joint. This kind of union is called a...",
+          "choices": [
+            "Synostosis",
+            "Synsarcosis",
+            "Symphysis",
+            "Syndesmosis"
+          ],
+          "answer": "Synsarcosis",
+          "note": "Muscles only, no bone-to-bone joint. Dogs and horses have one too."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Capital Curveballs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the capital of Turkey?",
+          "choices": [
+            "Istanbul",
+            "Izmir",
+            "Antalya",
+            "Ankara"
+          ],
+          "answer": "Ankara",
+          "note": "Istanbul is the biggest city, but Ankara has been the capital since 1923."
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of New Zealand?",
+          "choices": [
+            "Auckland",
+            "Christchurch",
+            "Queenstown",
+            "Wellington"
+          ],
+          "answer": "Wellington",
+          "note": "Auckland is the biggest city. Wellington gets the parliament."
+        },
+        {
+          "value": 300,
+          "text": "What is the capital of Morocco?",
+          "choices": [
+            "Casablanca",
+            "Rabat",
+            "Marrakesh",
+            "Fez"
+          ],
+          "answer": "Rabat",
+          "note": "Casablanca got the movie. Rabat got the government."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Coco Loco",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Gabrielle Chanel, founder of the house of Chanel, was known by which nickname?",
+          "choices": [
+            "Gigi",
+            "Mimi",
+            "Coco",
+            "Lulu"
+          ],
+          "answer": "Coco",
+          "note": "A short, chic nickname. I answer to Blueberry, or to a shaken treat bag."
+        },
+        {
+          "value": 200,
+          "text": "The Chanel 2.55 quilted flap bag is named for the date it was introduced: February of which year?",
+          "choices": [
+            "1955",
+            "1925",
+            "1945",
+            "1965"
+          ],
+          "answer": "1955",
+          "note": "2.55 means February 1955. Even the name is tidy."
+        },
+        {
+          "value": 300,
+          "text": "Since 1918, the house of Chanel has stood at number 31 on which Paris street?",
+          "choices": [
+            "Avenue Montaigne",
+            "Rue Cambon",
+            "Rue de la Paix",
+            "Rue de Rivoli"
+          ],
+          "answer": "Rue Cambon",
+          "note": "31 rue Cambon, with the famous mirrored staircase inside."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Outfit of the Day",
+    "text": "Vanderpump Rules star Stassi Schroeder had which date declared National OOTD Day?",
+    "choices": [
+      "June 30",
+      "April 1",
+      "September 15",
+      "January 30"
+    ],
+    "answer": "June 30",
+    "note": "OOTD means outfit of the day. Mine is always stripes."
+  }
+}

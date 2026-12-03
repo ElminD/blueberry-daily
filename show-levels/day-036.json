@@ -1,0 +1,144 @@
+{
+  "day": 36,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Oops, She Did It",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Britney Spears's second album, released in 2000, is titled...",
+          "choices": [
+            "...Baby One More Time",
+            "Britney",
+            "Oops!... I Did It Again",
+            "In the Zone"
+          ],
+          "answer": "Oops!... I Did It Again",
+          "note": "The red catsuit video. A very good name for a suit."
+        },
+        {
+          "value": 200,
+          "text": "At the 2001 MTV VMAs, Britney Spears performed with which animal draped over her shoulders?",
+          "choices": [
+            "A python",
+            "An iguana",
+            "A parrot",
+            "A monkey"
+          ],
+          "answer": "A python",
+          "note": "A big yellow python. I would have watched from under the sofa."
+        },
+        {
+          "value": 300,
+          "text": "Britney Spears grew up in which small Louisiana town?",
+          "choices": [
+            "Thibodaux",
+            "Natchitoches",
+            "Opelousas",
+            "Kentwood"
+          ],
+          "answer": "Kentwood",
+          "note": "She was born across the state line in McComb, Mississippi."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Dogs With Day Jobs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which spotted breed is famous as the firehouse mascot?",
+          "choices": [
+            "Beagle",
+            "Dalmatian",
+            "Boxer",
+            "Bulldog"
+          ],
+          "answer": "Dalmatian",
+          "note": "They once ran alongside horse-drawn fire wagons."
+        },
+        {
+          "value": 200,
+          "text": "Buddy, the pioneering first dog of The Seeing Eye guide dog school, was which breed?",
+          "choices": [
+            "Labrador Retriever",
+            "German Shepherd",
+            "Golden Retriever",
+            "Standard Poodle"
+          ],
+          "answer": "German Shepherd",
+          "note": "Buddy was a female shepherd who guided Morris Frank."
+        },
+        {
+          "value": 300,
+          "text": "Which short-coated variety of Belgian shepherd is widely used by police and military?",
+          "choices": [
+            "Tervuren",
+            "Groenendael",
+            "Laekenois",
+            "Malinois"
+          ],
+          "answer": "Malinois",
+          "note": "All four are Belgian shepherds. Only the Malinois has the short coat."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Beast Mode Snacks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2022, YouTuber MrBeast launched which snack brand, starting with chocolate bars?",
+          "choices": [
+            "Feastables",
+            "Prime",
+            "Joyride",
+            "Chamberlain Coffee"
+          ],
+          "answer": "Feastables",
+          "note": "I have reviewed many snacks myself, mostly without permission."
+        },
+        {
+          "value": 200,
+          "text": "What is YouTuber MrBeast's real name?",
+          "choices": [
+            "Felix Kjellberg",
+            "Mark Fischbach",
+            "Jimmy Donaldson",
+            "Sean McLoughlin"
+          ],
+          "answer": "Jimmy Donaldson",
+          "note": "The others are PewDiePie, Markiplier and Jacksepticeye."
+        },
+        {
+          "value": 300,
+          "text": "MrBeast built his channel in Greenville, in which US state?",
+          "choices": [
+            "South Carolina",
+            "Mississippi",
+            "Texas",
+            "North Carolina"
+          ],
+          "answer": "North Carolina",
+          "note": "There is a bigger Greenville in South Carolina, which is the trap."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Legacy Luggage",
+    "text": "The Real Housewives Ultimate Girls Trip: RHONY Legacy reunited New York alumni on which Caribbean island?",
+    "choices": [
+      "Turks and Caicos",
+      "Anguilla",
+      "St. Barts",
+      "St. Lucia"
+    ],
+    "answer": "St. Barts",
+    "note": "Back to the island of a famous RHONY cast trip."
+  }
+}

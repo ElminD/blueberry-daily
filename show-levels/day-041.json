@@ -1,0 +1,144 @@
+{
+  "day": 41,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Castle Rules",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Traitors, the Traitors meet in secret each night and usually choose one player to...",
+          "choices": [
+            "Banish",
+            "Unmask",
+            "Imprison",
+            "Murder"
+          ],
+          "answer": "Murder",
+          "note": "Only in the game. The player simply misses breakfast."
+        },
+        {
+          "value": 200,
+          "text": "On The Traitors, players debate and vote to banish someone at a meeting called the...",
+          "choices": [
+            "Tribal Council",
+            "Round Table",
+            "Castle Court",
+            "Fire Pit"
+          ],
+          "answer": "Round Table",
+          "note": "I would vote for whoever is holding the treats."
+        },
+        {
+          "value": 300,
+          "text": "The Traitors is based on which original Dutch series?",
+          "choices": [
+            "De Verraders",
+            "De Mol",
+            "Het Kasteel",
+            "Expeditie Robinson"
+          ],
+          "answer": "De Verraders",
+          "note": "It means The Traitors in Dutch."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Stuck and On the Run",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In March 2021, the giant container ship Ever Given got stuck and blocked which canal?",
+          "choices": [
+            "Panama Canal",
+            "Erie Canal",
+            "Suez Canal",
+            "Kiel Canal"
+          ],
+          "answer": "Suez Canal",
+          "note": "Stuck for six days. I once got stuck in a tissue box for less."
+        },
+        {
+          "value": 200,
+          "text": "In February 2015, how many runaway llamas led the chase broadcast live from Sun City, Arizona?",
+          "choices": [
+            "1",
+            "4",
+            "2",
+            "6"
+          ],
+          "answer": "2",
+          "note": "One black, one white, both very fast."
+        },
+        {
+          "value": 300,
+          "text": "Which shipping company's name was painted in huge letters along the Ever Given's hull?",
+          "choices": [
+            "Evergreen",
+            "Maersk",
+            "Hapag-Lloyd",
+            "Cosco"
+          ],
+          "answer": "Evergreen",
+          "note": "Evergreen operates the ship, and all its ship names start with Ever."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Fossil Fish Files",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A species like the coelacanth, which looks much like its ancient fossil relatives, is nicknamed a...",
+          "choices": [
+            "Walking fish",
+            "Living fossil",
+            "Sea dinosaur",
+            "Stone fish"
+          ],
+          "answer": "Living fossil",
+          "note": "Once known only from fossils, then found swimming."
+        },
+        {
+          "value": 200,
+          "text": "A living coelacanth was first identified off South Africa in which year?",
+          "choices": [
+            "1898",
+            "1958",
+            "1978",
+            "1938"
+          ],
+          "answer": "1938",
+          "note": "A museum curator spotted it in a fishing trawler's catch."
+        },
+        {
+          "value": 300,
+          "text": "The living coelacanth genus honors museum curator Marjorie Courtenay-Latimer. What is it called?",
+          "choices": [
+            "Latimeria",
+            "Marjoria",
+            "Courtenaya",
+            "Coelacanthus"
+          ],
+          "answer": "Latimeria",
+          "note": "Latimeria chalumnae, named for her and for the Chalumna River."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Corner to Corner",
+    "text": "At the Four Corners, Arizona, Colorado and New Mexico meet which fourth state at a single point?",
+    "choices": [
+      "Nevada",
+      "Wyoming",
+      "Texas",
+      "Utah"
+    ],
+    "answer": "Utah",
+    "note": "The only spot in the US where four states touch."
+  }
+}
