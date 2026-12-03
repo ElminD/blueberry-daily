@@ -1,0 +1,144 @@
+{
+  "day": 231,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Twists and Fibs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Fox's 'Joe Millionaire' (2003), what was the real job of 'millionaire' Evan Marriott?",
+          "choices": [
+            "Banker",
+            "Lawyer",
+            "Chef",
+            "Construction worker"
+          ],
+          "answer": "Construction worker",
+          "note": "The fake fortune fooled everyone."
+        },
+        {
+          "value": 200,
+          "text": "Which comedian hosted HBO Max's 'FBoy Island' in 2021?",
+          "choices": [
+            "Nikki Glaser",
+            "Amy Schumer",
+            "Whitney Cummings",
+            "Chelsea Handler"
+          ],
+          "answer": "Nikki Glaser",
+          "note": "Dating show, with jokes."
+        },
+        {
+          "value": 300,
+          "text": "Which host led both the 2001 Fox original and the 2019 USA Network revival of 'Temptation Island'?",
+          "choices": [
+            "Ryan Seacrest",
+            "Mark L. Walberg",
+            "Chris Harrison",
+            "Jeff Probst"
+          ],
+          "answer": "Mark L. Walberg",
+          "note": "Lots of temptations. I'd resist a treat just as well."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Bikini Bottom Line",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At which restaurant does SpongeBob SquarePants work as a fry cook?",
+          "choices": [
+            "The Chum Bucket",
+            "Mermaid Cafe",
+            "The Krusty Krab",
+            "Goo Lagoon Grill"
+          ],
+          "answer": "The Krusty Krab",
+          "note": "Home of the Krabby Patty."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of SpongeBob's pet snail?",
+          "choices": [
+            "Larry",
+            "Patrick",
+            "Squidward",
+            "Gary"
+          ],
+          "answer": "Gary",
+          "note": "Meow. He really does say meow."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Plankton's computer wife?",
+          "choices": [
+            "Karen",
+            "Pearl",
+            "Sandy",
+            "Mindy"
+          ],
+          "answer": "Karen",
+          "note": "The brains of the Chum Bucket."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Met Gala Homework",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2023 Met Gala honored which late designer with 'A Line of Beauty'?",
+          "choices": [
+            "Alexander McQueen",
+            "Karl Lagerfeld",
+            "Gianni Versace",
+            "Yves Saint Laurent"
+          ],
+          "answer": "Karl Lagerfeld",
+          "note": "A big night for a big designer."
+        },
+        {
+          "value": 200,
+          "text": "The 2019 Met Gala theme was '___: Notes on Fashion.' Which word fills the blank?",
+          "choices": [
+            "Punk",
+            "Glam",
+            "Camp",
+            "Retro"
+          ],
+          "answer": "Camp",
+          "note": "A very camp evening."
+        },
+        {
+          "value": 300,
+          "text": "The 2016 Met Gala theme, subtitled 'Fashion in an Age of Technology,' had which title?",
+          "choices": [
+            "Ars x Futura",
+            "Cyber x Couture",
+            "Homo x Digitalis",
+            "Manus x Machina"
+          ],
+          "answer": "Manus x Machina",
+          "note": "Hand meets machine."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Prove It to Me",
+    "text": "Which US state is known as the Show-Me State?",
+    "choices": [
+      "Missouri",
+      "Nevada",
+      "Kansas",
+      "Arkansas"
+    ],
+    "answer": "Missouri",
+    "note": "Show me the treats."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 198,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Seventh Avenue",
+      "clues": [
+        {
+          "value": 100,
+          "text": "DKNY stands for designer Donna Karan and which city?",
+          "choices": [
+            "Newport",
+            "Nashville",
+            "New York",
+            "Nice"
+          ],
+          "answer": "New York",
+          "note": "The Big Apple, in a fashionable coat."
+        },
+        {
+          "value": 200,
+          "text": "Michael Kors designed womenswear from 1997 to 2004 for which French house?",
+          "choices": [
+            "Chanel",
+            "Celine",
+            "Dior",
+            "Hermes"
+          ],
+          "answer": "Celine",
+          "note": "Paris, then back to New York."
+        },
+        {
+          "value": 300,
+          "text": "Calvin Klein founded his company in 1968 with which childhood friend?",
+          "choices": [
+            "Barry Schwartz",
+            "Ralph Lauren",
+            "Perry Ellis",
+            "Halston"
+          ],
+          "answer": "Barry Schwartz",
+          "note": "Best friends make great business partners."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Grin Without a Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Alice in Wonderland, what part of the Cheshire Cat lingers after the rest of him vanishes?",
+          "choices": [
+            "His grin",
+            "His tail",
+            "His whiskers",
+            "His eyes"
+          ],
+          "answer": "His grin",
+          "note": "Style, then disappearing. Very me."
+        },
+        {
+          "value": 200,
+          "text": "Which author dreamed up the Cheshire Cat in Alice's Adventures in Wonderland (1865)?",
+          "choices": [
+            "Roald Dahl",
+            "A. A. Milne",
+            "J. M. Barrie",
+            "Lewis Carroll"
+          ],
+          "answer": "Lewis Carroll",
+          "note": "Wonderland would be nothing without cats."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Alice's own pet cat back home?",
+          "choices": [
+            "Tabitha",
+            "Duchess",
+            "Dinah",
+            "Lilac"
+          ],
+          "answer": "Dinah",
+          "note": "Alice talks about Dinah quite a lot."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Soggy Bottoms",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Great British Bake Off, what title goes to the best baker of each week?",
+          "choices": [
+            "Top Whisk",
+            "Golden Spoon",
+            "Star Baker",
+            "Head Baker"
+          ],
+          "answer": "Star Baker",
+          "note": "A star for a pie. Fair."
+        },
+        {
+          "value": 200,
+          "text": "Which rare gesture from judge Paul Hollywood signals an outstanding bake?",
+          "choices": [
+            "A wink",
+            "A handshake",
+            "A high five",
+            "A bow"
+          ],
+          "answer": "A handshake",
+          "note": "No handshake, no glory."
+        },
+        {
+          "value": 300,
+          "text": "Who won series 1 of The Great British Bake Off in 2010?",
+          "choices": [
+            "Edd Kimber",
+            "Nadiya Hussain",
+            "John Whaite",
+            "Nancy Birtwhistle"
+          ],
+          "answer": "Edd Kimber",
+          "note": "The first one to earn the cake stand."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Going for Gold",
+    "text": "Goldfish were first bred from wild carp more than a thousand years ago in which country?",
+    "choices": [
+      "China",
+      "Japan",
+      "Egypt",
+      "India"
+    ],
+    "answer": "China",
+    "note": "Even a fishbowl can be fancy."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 294,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Flutter By",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the larval stage of a butterfly called?",
+          "choices": [
+            "Maggot",
+            "Grub",
+            "Caterpillar",
+            "Nymph"
+          ],
+          "answer": "Caterpillar",
+          "note": "A hungry little noodle."
+        },
+        {
+          "value": 200,
+          "text": "The hard pupal case of a butterfly, which is not a silk cocoon, is called what?",
+          "choices": [
+            "Chrysalis",
+            "Cocoon",
+            "Larva",
+            "Tunnel"
+          ],
+          "answer": "Chrysalis",
+          "note": "It hangs like a little jewel."
+        },
+        {
+          "value": 300,
+          "text": "Butterflies and moths belong to which order, a name meaning 'scale wings'?",
+          "choices": [
+            "Hymenoptera",
+            "Coleoptera",
+            "Lepidoptera",
+            "Diptera"
+          ],
+          "answer": "Lepidoptera",
+          "note": "Those scales make the colors."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Royal Aisle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which year did Princess Diana marry at St Paul's Cathedral?",
+          "choices": [
+            "1977",
+            "1981",
+            "1985",
+            "1992"
+          ],
+          "answer": "1981",
+          "note": "A very famous dress and a very long aisle."
+        },
+        {
+          "value": 200,
+          "text": "Princess Diana's wedding dress was designed by David and Elizabeth with which surname?",
+          "choices": [
+            "Oldfield",
+            "Hartnell",
+            "Worth",
+            "Emanuel"
+          ],
+          "answer": "Emanuel",
+          "note": "A very big, very ruffled day."
+        },
+        {
+          "value": 300,
+          "text": "How long was the train of Princess Diana's wedding dress, in feet?",
+          "choices": [
+            "10 feet",
+            "25 feet",
+            "15 feet",
+            "40 feet"
+          ],
+          "answer": "25 feet",
+          "note": "Longer than a cat tower."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "You've Got Meow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which three-word greeting did AOL use when you had a new email?",
+          "choices": [
+            "You've Got Mail",
+            "Check Your Inbox",
+            "New Letters Here",
+            "You Are Connected"
+          ],
+          "answer": "You've Got Mail",
+          "note": "Cue the dial-up sound."
+        },
+        {
+          "value": 200,
+          "text": "On AIM (AOL Instant Messenger), what was the window listing your contacts called?",
+          "choices": [
+            "Friend Tree",
+            "Chat Room",
+            "Buddy List",
+            "Contact Book"
+          ],
+          "answer": "Buddy List",
+          "note": "Everyone had an away message."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the yellow mascot of AIM?",
+          "choices": [
+            "Running Man",
+            "Smiley",
+            "Yellow Bird",
+            "Chatterbox"
+          ],
+          "answer": "Running Man",
+          "note": "He has been running for a very long time."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Liberty's Big Day",
+    "text": "In which year was the Statue of Liberty dedicated in New York Harbor?",
+    "choices": [
+      "1776",
+      "1886",
+      "1900",
+      "1865"
+    ],
+    "answer": "1886",
+    "note": "A gift from France."
+  }
+}

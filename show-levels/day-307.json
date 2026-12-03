@@ -1,0 +1,144 @@
+{
+  "day": 307,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Whisk Takers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Rosanna Pansino's geeky baking show on YouTube is called what?",
+          "choices": [
+            "Geek Eats",
+            "Bakers' Bytes",
+            "Sweet Science",
+            "Nerdy Nummies"
+          ],
+          "answer": "Nerdy Nummies",
+          "note": "Edible nerd culture."
+        },
+        {
+          "value": 200,
+          "text": "In Claire Saffitz's Bon Appetit series, she recreated famous snack foods. What was it called?",
+          "choices": [
+            "Snack Wars",
+            "Gourmet Makes",
+            "Test Kitchen",
+            "Dessert Duel"
+          ],
+          "answer": "Gourmet Makes",
+          "note": "Fancy Doritos, anyone?"
+        },
+        {
+          "value": 300,
+          "text": "Binging with Babish takes its name from a character on which TV drama?",
+          "choices": [
+            "House of Cards",
+            "Succession",
+            "Grey's Anatomy",
+            "The West Wing"
+          ],
+          "answer": "The West Wing",
+          "note": "Oliver Babish was a lawyer in the show."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Gilmore Gab",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Gilmore Girls, what is the fictional Connecticut town where Lorelai and Rory live?",
+          "choices": [
+            "Willow Creek",
+            "Maple Grove",
+            "Stars Hollow",
+            "Pine Glen"
+          ],
+          "answer": "Stars Hollow",
+          "note": "Coffee, please."
+        },
+        {
+          "value": 200,
+          "text": "On Gilmore Girls, which private prep school does Rory attend before college?",
+          "choices": [
+            "Chilton",
+            "Hartford",
+            "Stars Prep",
+            "Yale Prep"
+          ],
+          "answer": "Chilton",
+          "note": "Chilton, the best."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Lane Kim's rock band on Gilmore Girls?",
+          "choices": [
+            "Pretty Pink",
+            "Stars Hollow Band",
+            "Hep Alien",
+            "The Wildcats"
+          ],
+          "answer": "Hep Alien",
+          "note": "A very cool band name."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Before the Peach",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On which 1980s sitcom did RHOA's Kim Fields play Tootie?",
+          "choices": [
+            "Family Matters",
+            "The Facts of Life",
+            "Punky Brewster",
+            "Webster"
+          ],
+          "answer": "The Facts of Life",
+          "note": "A very famous school."
+        },
+        {
+          "value": 200,
+          "text": "Which modeling competition did RHOA's Eva Marcille win before becoming a Housewife?",
+          "choices": [
+            "Project Runway",
+            "The Face",
+            "Making the Cut",
+            "America's Next Top Model"
+          ],
+          "answer": "America's Next Top Model",
+          "note": "A Tyra Banks favorite."
+        },
+        {
+          "value": 300,
+          "text": "In the 2013 VH1 film CrazySexyCool, Drew Sidora, later a Housewife, played which member of TLC?",
+          "choices": [
+            "Left Eye",
+            "T-Boz",
+            "Chilli",
+            "Missy"
+          ],
+          "answer": "T-Boz",
+          "note": "A TLC tale."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Name It in Notes",
+    "text": "On Name That Tune, which round has players bid on how few notes they need to identify a song?",
+    "choices": [
+      "Tune Dash",
+      "Note Duel",
+      "Bid-a-Note",
+      "Song Race"
+    ],
+    "answer": "Bid-a-Note",
+    "note": "The fewer the notes, the bigger the bragging rights."
+  }
+}

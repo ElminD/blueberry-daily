@@ -1,0 +1,144 @@
+{
+  "day": 197,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "I'm Disengaging",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOSLC, which Housewife is famous for ending arguments with the line 'I'm disengaging'?",
+          "choices": [
+            "Lisa Barlow",
+            "Meredith Marks",
+            "Heather Gay",
+            "Whitney Rose"
+          ],
+          "answer": "Meredith Marks",
+          "note": "Said with total calm. A true cat move."
+        },
+        {
+          "value": 200,
+          "text": "RHOSLC: Meredith Marks's son Brooks launched his own fashion line with which garment?",
+          "choices": [
+            "Tracksuit",
+            "Tuxedo",
+            "Puffer vest",
+            "Denim jacket"
+          ],
+          "answer": "Tracksuit",
+          "note": "Comfy and stylish, like a good nap."
+        },
+        {
+          "value": 300,
+          "text": "RHOSLC: Meredith Marks owns a jewelry boutique in which Utah ski town?",
+          "choices": [
+            "Provo",
+            "Ogden",
+            "St. George",
+            "Park City"
+          ],
+          "answer": "Park City",
+          "note": "Sparkly things. I approve."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Hogwarts Pet Shop",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Harry Potter films, what is the name of Hermione's ginger cat?",
+          "choices": [
+            "Mr. Whiskers",
+            "Mrs. Norris",
+            "Scabbers",
+            "Crookshanks"
+          ],
+          "answer": "Crookshanks",
+          "note": "A cat with great taste in friends."
+        },
+        {
+          "value": 200,
+          "text": "In the Harry Potter films, what is the name of caretaker Argus Filch's cat?",
+          "choices": [
+            "Crookshanks",
+            "Hedwig",
+            "Mrs. Norris",
+            "Trevor"
+          ],
+          "answer": "Mrs. Norris",
+          "note": "Hogwarts has a lot of cats on staff."
+        },
+        {
+          "value": 300,
+          "text": "In the Harry Potter films, which dog breed played Hagrid's dog, Fang?",
+          "choices": [
+            "Saint Bernard",
+            "Neapolitan Mastiff",
+            "Rottweiler",
+            "Newfoundland"
+          ],
+          "answer": "Neapolitan Mastiff",
+          "note": "All that drool is for show."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Run for the Roses",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The winner of the Kentucky Derby is draped in a garland of which flower?",
+          "choices": [
+            "Carnations",
+            "Roses",
+            "Lilies",
+            "Orchids"
+          ],
+          "answer": "Roses",
+          "note": "The horses get the flowers. I would settle for tuna."
+        },
+        {
+          "value": 200,
+          "text": "Since 1896, the Kentucky Derby has been run over how far?",
+          "choices": [
+            "1 1/4 miles",
+            "1 mile",
+            "1 1/2 miles",
+            "2 miles"
+          ],
+          "answer": "1 1/4 miles",
+          "note": "Two minutes of thunder."
+        },
+        {
+          "value": 300,
+          "text": "The winner of the Preakness Stakes is draped in a blanket named for which flower?",
+          "choices": [
+            "Daisy",
+            "Tulip",
+            "Lavender",
+            "Black-eyed Susan"
+          ],
+          "answer": "Black-eyed Susan",
+          "note": "Maryland's state flower."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Island Cobbler",
+    "text": "Shoe designer Manolo Blahnik was born on which Spanish island group?",
+    "choices": [
+      "Balearic Islands",
+      "Azores",
+      "Madeira",
+      "Canary Islands"
+    ],
+    "answer": "Canary Islands",
+    "note": "Fancy footwork starts at home."
+  }
+}

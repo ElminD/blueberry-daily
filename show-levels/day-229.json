@@ -1,0 +1,144 @@
+{
+  "day": 229,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Island Mysteries",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'Lost', which fictional airline operates Flight 815?",
+          "choices": [
+            "Pacific Air",
+            "Oceanic Airlines",
+            "Island Air",
+            "Atlas Airways"
+          ],
+          "answer": "Oceanic Airlines",
+          "note": "Not a great flight, but great TV."
+        },
+        {
+          "value": 200,
+          "text": "On 'Lost', the sequence 4, 8, 15, 16, 23 ends with which number?",
+          "choices": [
+            "34",
+            "44",
+            "42",
+            "108"
+          ],
+          "answer": "42",
+          "note": "A sequence of six numbers that haunted the island."
+        },
+        {
+          "value": 300,
+          "text": "On 'Lost', what is Hurley's real first name?",
+          "choices": [
+            "Henry",
+            "Hector",
+            "Harold",
+            "Hugo"
+          ],
+          "answer": "Hugo",
+          "note": "Hugo Reyes, snack lover. We'd get along."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Ghost of the Mountain",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Snow leopards live in which kind of landscape in Central and South Asia?",
+          "choices": [
+            "High mountains",
+            "Dense rainforest",
+            "Open desert",
+            "Flat grassland"
+          ],
+          "answer": "High mountains",
+          "note": "The fanciest big cat, with a very cozy coat."
+        },
+        {
+          "value": 200,
+          "text": "Which long, thick body part does a snow leopard wrap around itself like a scarf?",
+          "choices": [
+            "Ears",
+            "Tail",
+            "Mane",
+            "Whiskers"
+          ],
+          "answer": "Tail",
+          "note": "The built-in blanket."
+        },
+        {
+          "value": 300,
+          "text": "What is the snow leopard's two-word scientific name?",
+          "choices": [
+            "Panthera pardus",
+            "Felis catus",
+            "Panthera uncia",
+            "Neofelis nebulosa"
+          ],
+          "answer": "Panthera uncia",
+          "note": "Related to lions and tigers, and to me, a little."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Pasta La Vista",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which long, thin pasta's Italian name means 'little strings'?",
+          "choices": [
+            "Fettuccine",
+            "Linguine",
+            "Penne",
+            "Spaghetti"
+          ],
+          "answer": "Spaghetti",
+          "note": "I'd steal a whole plate."
+        },
+        {
+          "value": 200,
+          "text": "The Italian name of bow-tie pasta, 'farfalle', means what?",
+          "choices": [
+            "Butterflies",
+            "Bow ties",
+            "Ribbons",
+            "Little wings"
+          ],
+          "answer": "Butterflies",
+          "note": "Butterflies on a plate."
+        },
+        {
+          "value": 300,
+          "text": "The Italian name of the pasta 'linguine' means what?",
+          "choices": [
+            "Little strings",
+            "Little tongues",
+            "Little ribbons",
+            "Little shells"
+          ],
+          "answer": "Little tongues",
+          "note": "Flat noodles with a funny name."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Crash at My Place",
+    "text": "What was the original name of Airbnb?",
+    "choices": [
+      "CouchSurf Co.",
+      "RoomBnB",
+      "AirBed & Breakfast",
+      "HomeStay Hub"
+    ],
+    "answer": "AirBed & Breakfast",
+    "note": "It started with air mattresses on the floor."
+  }
+}

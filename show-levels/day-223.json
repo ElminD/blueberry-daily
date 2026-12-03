@@ -1,0 +1,144 @@
+{
+  "day": 223,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Cookie Cake Caper",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cookie cake is usually a giant version of which classic cookie flavor?",
+          "choices": [
+            "Oatmeal raisin",
+            "Sugar",
+            "Snickerdoodle",
+            "Chocolate chip"
+          ],
+          "answer": "Chocolate chip",
+          "note": "A true cat caper."
+        },
+        {
+          "value": 200,
+          "text": "Founded in Atlanta in 1977, which cookie chain is known for its Cookie Cake?",
+          "choices": [
+            "Insomnia Cookies",
+            "Crumbl",
+            "Great American Cookies",
+            "Tiff's Treats"
+          ],
+          "answer": "Great American Cookies",
+          "note": "Cookie cakes on every birthday."
+        },
+        {
+          "value": 300,
+          "text": "The chocolate chip cookie was created at the Toll House Inn in which US state?",
+          "choices": [
+            "Vermont",
+            "Massachusetts",
+            "Ohio",
+            "Maine"
+          ],
+          "answer": "Massachusetts",
+          "note": "A sweet invention in Whitman."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "So Very Raven",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On That's So Raven, what special ability does Raven Baxter secretly have?",
+          "choices": [
+            "Invisibility",
+            "Psychic visions",
+            "Super strength",
+            "Mind reading"
+          ],
+          "answer": "Psychic visions",
+          "note": "I see tuna in my future."
+        },
+        {
+          "value": 200,
+          "text": "On That's So Raven, the Baxter family lives in which California city?",
+          "choices": [
+            "San Francisco",
+            "Los Angeles",
+            "San Diego",
+            "Sacramento"
+          ],
+          "answer": "San Francisco",
+          "note": "Fashion and fog."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the restaurant Raven's dad Victor opens on That's So Raven?",
+          "choices": [
+            "The Hot Spot",
+            "Victor's Place",
+            "The Grill House",
+            "The Chill Grill"
+          ],
+          "answer": "The Chill Grill",
+          "note": "Dad's cooking!"
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Quotable Internet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2011 viral nature video narrated by 'Randall' stars which fearless animal that 'don't care'?",
+          "choices": [
+            "Wolverine",
+            "Skunk",
+            "Porcupine",
+            "Honey badger"
+          ],
+          "answer": "Honey badger",
+          "note": "Fearless, just like a cat on the counter."
+        },
+        {
+          "value": 200,
+          "text": "Jasmine Masters, behind the 'And I oop' meme, had appeared on which reality competition show?",
+          "choices": [
+            "Project Runway",
+            "America's Next Top Model",
+            "RuPaul's Drag Race",
+            "The Voice"
+          ],
+          "answer": "RuPaul's Drag Race",
+          "note": "A meme with sparkle."
+        },
+        {
+          "value": 300,
+          "text": "In the 2012 'Ermahgerd' meme, the girl holds books from which children's horror series?",
+          "choices": [
+            "Fear Street",
+            "Goosebumps",
+            "Scary Stories",
+            "Animorphs"
+          ],
+          "answer": "Goosebumps",
+          "note": "Spooky and silly."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Mount Midoriyama",
+    "text": "American Ninja Warrior is based on which Japanese obstacle course show?",
+    "choices": [
+      "Takeshi's Castle",
+      "Sasuke",
+      "Ninja Run",
+      "Iron Chef"
+    ],
+    "answer": "Sasuke",
+    "note": "Fear is not an option. Obstacles are."
+  }
+}

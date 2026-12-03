@@ -1,0 +1,144 @@
+{
+  "day": 224,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Clubhouse Rules",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Bravo executive launched Watch What Happens Live in 2009 as its host?",
+          "choices": [
+            "Andy Cohen",
+            "Ryan Seacrest",
+            "Jimmy Fallon",
+            "Bobby Flay"
+          ],
+          "answer": "Andy Cohen",
+          "note": "Bravo's biggest fan."
+        },
+        {
+          "value": 200,
+          "text": "The cozy set of Watch What Happens Live has been called what?",
+          "choices": [
+            "The Treehouse",
+            "The Playhouse",
+            "The Lounge",
+            "The Clubhouse"
+          ],
+          "answer": "The Clubhouse",
+          "note": "Where the guests spill."
+        },
+        {
+          "value": 300,
+          "text": "On Watch What Happens Live, in which game may a guest dodge only one of three nosy questions?",
+          "choices": [
+            "Take the Fall",
+            "Call a Friend",
+            "Plead the Fifth",
+            "Pass the Buck"
+          ],
+          "answer": "Plead the Fifth",
+          "note": "Time to pick your question."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Cab Fare and Stein Fare",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Cash Cab, which kind of vehicle does the whole quiz take place inside?",
+          "choices": [
+            "A limousine",
+            "A bus",
+            "A taxi",
+            "A subway car"
+          ],
+          "answer": "A taxi",
+          "note": "Meow, I mean, meter's running."
+        },
+        {
+          "value": 200,
+          "text": "Which comedian and licensed cab driver hosts the US Cash Cab?",
+          "choices": [
+            "Ben Stein",
+            "Ben Bailey",
+            "Nick Cannon",
+            "Drew Carey"
+          ],
+          "answer": "Ben Bailey",
+          "note": "A driver with a great sense of humor."
+        },
+        {
+          "value": 300,
+          "text": "Who was the original co-host of Win Ben Stein's Money when it debuted on Comedy Central in 1997?",
+          "choices": [
+            "Jimmy Kimmel",
+            "Jimmy Fallon",
+            "Jon Stewart",
+            "Conan O'Brien"
+          ],
+          "answer": "Jimmy Kimmel",
+          "note": "A late-night star got his start."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Ant-ics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name for the wingless female ants that do the colony's labor?",
+          "choices": [
+            "Workers",
+            "Soldiers",
+            "Drones",
+            "Queens"
+          ],
+          "answer": "Workers",
+          "note": "Busy bees, I mean ants."
+        },
+        {
+          "value": 200,
+          "text": "Leafcutter ants grow what on the leaves they carry home?",
+          "choices": [
+            "Grass",
+            "Moss",
+            "Berries",
+            "Fungus"
+          ],
+          "answer": "Fungus",
+          "note": "A farm in the nest."
+        },
+        {
+          "value": 300,
+          "text": "Which acid is named after the Latin word for ant?",
+          "choices": [
+            "Citric acid",
+            "Lactic acid",
+            "Formic acid",
+            "Acetic acid"
+          ],
+          "answer": "Formic acid",
+          "note": "Ants really do use it as a defense."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Piano Keys",
+    "text": "What is the title of Alicia Keys's 2001 debut album?",
+    "choices": [
+      "Songs in C Major",
+      "The Diary of Alicia Keys",
+      "Songs in A Minor",
+      "As I Am"
+    ],
+    "answer": "Songs in A Minor",
+    "note": "Played on the piano, of course."
+  }
+}

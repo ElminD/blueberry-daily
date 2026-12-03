@@ -1,0 +1,144 @@
+{
+  "day": 227,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Hail to the Chief",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the first president of the United States?",
+          "choices": [
+            "John Adams",
+            "Thomas Jefferson",
+            "Benjamin Franklin",
+            "George Washington"
+          ],
+          "answer": "George Washington",
+          "note": "A warm-up question for the whole family."
+        },
+        {
+          "value": 200,
+          "text": "Which 16th president appears on the five-dollar bill?",
+          "choices": [
+            "Abraham Lincoln",
+            "Andrew Jackson",
+            "Ulysses S. Grant",
+            "Alexander Hamilton"
+          ],
+          "answer": "Abraham Lincoln",
+          "note": "The five spot, and a stovepipe hat."
+        },
+        {
+          "value": 300,
+          "text": "Who is the only president elected to more than two terms?",
+          "choices": [
+            "Theodore Roosevelt",
+            "Franklin D. Roosevelt",
+            "Grover Cleveland",
+            "Dwight Eisenhower"
+          ],
+          "answer": "Franklin D. Roosevelt",
+          "note": "He won four elections."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "TikTok Dance Class",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which singer performs the song behind the viral 'Say So' TikTok dance?",
+          "choices": [
+            "Lizzo",
+            "Dua Lipa",
+            "Doja Cat",
+            "Cardi B"
+          ],
+          "answer": "Doja Cat",
+          "note": "Fitting for a cat host."
+        },
+        {
+          "value": 200,
+          "text": "Which TikTok creator choreographed the 'Say So' dance, then appeared in the music video?",
+          "choices": [
+            "Charli D'Amelio",
+            "Addison Rae",
+            "Dixie D'Amelio",
+            "Haley Sharpe"
+          ],
+          "answer": "Haley Sharpe",
+          "note": "She danced it, and then danced it again on screen."
+        },
+        {
+          "value": 300,
+          "text": "Which creator choreographed the 2020 'Savage' TikTok dance?",
+          "choices": [
+            "Keara Wilson",
+            "Haley Sharpe",
+            "Jalaiah Harmon",
+            "Charli D'Amelio"
+          ],
+          "answer": "Keara Wilson",
+          "note": "Millions of people copied her moves."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Savvy?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 'Pirates of the Caribbean: The Curse of the Black Pearl' (2003), which ship does Jack Sparrow try to win back?",
+          "choices": [
+            "Dauntless",
+            "Black Pearl",
+            "Interceptor",
+            "Flying Dutchman"
+          ],
+          "answer": "Black Pearl",
+          "note": "Pirates and cats agree: steal first, explain later."
+        },
+        {
+          "value": 200,
+          "text": "Which actor plays Will Turner in the 2003 'Curse of the Black Pearl'?",
+          "choices": [
+            "Johnny Depp",
+            "Hugh Jackman",
+            "Orlando Bloom",
+            "Jude Law"
+          ],
+          "answer": "Orlando Bloom",
+          "note": "A blacksmith with a sword."
+        },
+        {
+          "value": 300,
+          "text": "In 'The Curse of the Black Pearl', what is the name of Barbossa's pet monkey?",
+          "choices": [
+            "Gibbs",
+            "Cotton",
+            "Barnaby",
+            "Jack"
+          ],
+          "answer": "Jack",
+          "note": "Yes, same name as the captain. Confusing for everyone."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Dust Up",
+    "text": "The color name khaki comes from an Urdu and Persian word meaning what?",
+    "choices": [
+      "Dust",
+      "Sand",
+      "Grass",
+      "Smoke"
+    ],
+    "answer": "Dust",
+    "note": "Khaki: the color of a cat's favorite dust bath."
+  }
+}

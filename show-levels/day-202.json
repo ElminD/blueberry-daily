@@ -1,0 +1,144 @@
+{
+  "day": 202,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Coral Chorus",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Corals are what kind of living thing?",
+          "choices": [
+            "Plants",
+            "Minerals",
+            "Animals",
+            "Fungi"
+          ],
+          "answer": "Animals",
+          "note": "They look like rocks and flowers, but they are animals."
+        },
+        {
+          "value": 200,
+          "text": "What is one individual coral animal called?",
+          "choices": [
+            "A larva",
+            "A polyp",
+            "A medusa",
+            "A sponge"
+          ],
+          "answer": "A polyp",
+          "note": "Thousands of polyps build a reef."
+        },
+        {
+          "value": 300,
+          "text": "Reef-building corals house which symbiotic algae in their tissues?",
+          "choices": [
+            "Zooxanthellae",
+            "Diatoms",
+            "Kelp",
+            "Spirulina"
+          ],
+          "answer": "Zooxanthellae",
+          "note": "The algae give corals much of their color."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Hamburger Phone",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2007 film Juno, Juno's bedroom phone is shaped like what food?",
+          "choices": [
+            "A hamburger",
+            "A banana",
+            "A slice of pizza",
+            "A hot dog"
+          ],
+          "answer": "A hamburger",
+          "note": "Honest to blog."
+        },
+        {
+          "value": 200,
+          "text": "In Juno, Juno fills Paulie Bleeker's mailbox with which orange candy?",
+          "choices": [
+            "Skittles",
+            "Starburst",
+            "Candy corn",
+            "Tic Tacs"
+          ],
+          "answer": "Tic Tacs",
+          "note": "Orange you glad it was not catnip?"
+        },
+        {
+          "value": 300,
+          "text": "Which screenwriter won the Best Original Screenplay Oscar for Juno?",
+          "choices": [
+            "Greta Gerwig",
+            "Nora Ephron",
+            "Diablo Cody",
+            "Sofia Coppola"
+          ],
+          "answer": "Diablo Cody",
+          "note": "Her first screenplay."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Parsifal People",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Below Deck Sailing Yacht, chief stew Daisy Kelliher comes from which country?",
+          "choices": [
+            "Australia",
+            "Scotland",
+            "Ireland",
+            "South Africa"
+          ],
+          "answer": "Ireland",
+          "note": "Luck of the Irish."
+        },
+        {
+          "value": 200,
+          "text": "On Below Deck Sailing Yacht, what is Gary King's rank?",
+          "choices": [
+            "Bosun",
+            "First mate",
+            "Chef",
+            "Captain"
+          ],
+          "answer": "First mate",
+          "note": "Right-hand man to the captain."
+        },
+        {
+          "value": 300,
+          "text": "On Below Deck Sailing Yacht, what job did Colin MacRae do aboard?",
+          "choices": [
+            "Chief engineer",
+            "Bosun",
+            "Chef",
+            "Deckhand"
+          ],
+          "answer": "Chief engineer",
+          "note": "Keeping the engine room humming."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Vitamin B Kitty",
+    "text": "Cats cannot make enough of which B vitamin from tryptophan, so it must come from their food?",
+    "choices": [
+      "Niacin",
+      "Riboflavin",
+      "Biotin",
+      "Folate"
+    ],
+    "answer": "Niacin",
+    "note": "Another reason cats are true carnivores."
+  }
+}

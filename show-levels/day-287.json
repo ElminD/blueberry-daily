@@ -1,0 +1,144 @@
+{
+  "day": 287,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Seahorse Dads",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which parent carries the eggs and gives birth in seahorses?",
+          "choices": [
+            "The female",
+            "Both",
+            "Neither",
+            "The male"
+          ],
+          "answer": "The male",
+          "note": "Dad does the pregnancy. Respect."
+        },
+        {
+          "value": 200,
+          "text": "Male seahorses develop their eggs in which body structure?",
+          "choices": [
+            "A shell",
+            "A brood pouch",
+            "A mouth sac",
+            "A fin pocket"
+          ],
+          "answer": "A brood pouch",
+          "note": "Nature's baby carrier."
+        },
+        {
+          "value": 300,
+          "text": "Seahorses belong to the genus Hippocampus, which shares its name with a part of what?",
+          "choices": [
+            "The heart",
+            "The eye",
+            "The ear",
+            "The brain"
+          ],
+          "answer": "The brain",
+          "note": "The brain's hippocampus looks a bit like a seahorse."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Upper East Side Chic",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On the 2007 series Gossip Girl, which hair accessory is Blair Waldorf's signature?",
+          "choices": [
+            "A scrunchie",
+            "A bow clip",
+            "A headband",
+            "A beret"
+          ],
+          "answer": "A headband",
+          "note": "XOXO, Blair and her headbands."
+        },
+        {
+          "value": 200,
+          "text": "On Gossip Girl, what is the first name of Blair's fashion-designer mother?",
+          "choices": [
+            "Eleanor",
+            "Lily",
+            "Georgina",
+            "Cecily"
+          ],
+          "answer": "Eleanor",
+          "note": "Mother Waldorf runs a fashion line."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer of Gossip Girl?",
+          "choices": [
+            "Patricia Field",
+            "Rachel Zoe",
+            "Eric Daman",
+            "Mary Quant"
+          ],
+          "answer": "Eric Daman",
+          "note": "Preppy chic meets uptown glam."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Avengers Assemble",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 2008 film launched the Marvel Cinematic Universe?",
+          "choices": [
+            "Thor",
+            "Iron Man",
+            "The Incredible Hulk",
+            "Captain America"
+          ],
+          "answer": "Iron Man",
+          "note": "The start of a very long franchise."
+        },
+        {
+          "value": 200,
+          "text": "Captain America's shield is made of which fictional metal?",
+          "choices": [
+            "Adamantium",
+            "Uru",
+            "Titanium",
+            "Vibranium"
+          ],
+          "answer": "Vibranium",
+          "note": "It comes from Wakanda."
+        },
+        {
+          "value": 300,
+          "text": "In Avengers: Infinity War, on which planet does Thanos obtain the Soul Stone?",
+          "choices": [
+            "Titan",
+            "Vormir",
+            "Xandar",
+            "Knowhere"
+          ],
+          "answer": "Vormir",
+          "note": "A tough trade."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Touch and Go",
+    "text": "In 1997, Wheel of Fortune (US) went to an electronic puzzle board. How does the hostess now reveal a letter?",
+    "choices": [
+      "By turning it",
+      "By dropping it",
+      "By touching it",
+      "By pulling a string"
+    ],
+    "answer": "By touching it",
+    "note": "Vanna tapped; the letters lit up."
+  }
+}
