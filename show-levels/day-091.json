@@ -1,0 +1,144 @@
+{
+  "day": 91,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Capital Idea",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the capital of Egypt?",
+          "choices": [
+            "Alexandria",
+            "Giza",
+            "Cairo",
+            "Luxor"
+          ],
+          "answer": "Cairo",
+          "note": "The ancient Egyptians adored cats. Sensible people."
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of Vietnam?",
+          "choices": [
+            "Hanoi",
+            "Ho Chi Minh City",
+            "Da Nang",
+            "Hue"
+          ],
+          "answer": "Hanoi",
+          "note": "Ho Chi Minh City is bigger, but Hanoi has the job."
+        },
+        {
+          "value": 300,
+          "text": "Which purpose-built city, inaugurated in 1960, is the capital of Brazil?",
+          "choices": [
+            "Rio de Janeiro",
+            "São Paulo",
+            "Salvador",
+            "Brasília"
+          ],
+          "answer": "Brasília",
+          "note": "Rio had the job before that."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Sashay Away",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RuPaul's Drag Race, RuPaul tells the eliminated queen to...",
+          "choices": [
+            "Strut it out",
+            "Sashay away",
+            "Exit stage left",
+            "Pack it up"
+          ],
+          "answer": "Sashay away",
+          "note": "I sashay away from every bath. Nobody eliminates me."
+        },
+        {
+          "value": 200,
+          "text": "Which Drag Race challenge has the queens impersonate celebrities on a mock game show panel?",
+          "choices": [
+            "The Rusical",
+            "The Roast",
+            "The Ball",
+            "Snatch Game"
+          ],
+          "answer": "Snatch Game",
+          "note": "A game show inside a competition show. As a host, I respect it."
+        },
+        {
+          "value": 300,
+          "text": "Drag Race's celebrity-impersonation challenge was first played in which season of the US show?",
+          "choices": [
+            "Season 1",
+            "Season 4",
+            "Season 2",
+            "Season 3"
+          ],
+          "answer": "Season 2",
+          "note": "It has come back every regular season since."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Backbone of the Show",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's tail bones are a continuation of which structure?",
+          "choices": [
+            "The spine",
+            "The pelvis",
+            "The thigh bone",
+            "The breastbone"
+          ],
+          "answer": "The spine",
+          "note": "They are called caudal vertebrae. Mine are mostly for swishing."
+        },
+        {
+          "value": 200,
+          "text": "How many cervical (neck) vertebrae does a cat have, the same number as a human?",
+          "choices": [
+            "5",
+            "6",
+            "8",
+            "7"
+          ],
+          "answer": "7",
+          "note": "Nearly every mammal has seven, giraffes included."
+        },
+        {
+          "value": 300,
+          "text": "How many thoracic (chest) vertebrae does a cat have?",
+          "choices": [
+            "12",
+            "13",
+            "14",
+            "18"
+          ],
+          "answer": "13",
+          "note": "With 13 pairs of ribs to match. Humans make do with 12."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Do It for the Loop",
+    "text": "The six-second video app Vine launched to the public in which year?",
+    "choices": [
+      "2010",
+      "2011",
+      "2013",
+      "2015"
+    ],
+    "answer": "2013",
+    "note": "Six seconds. About as long as I stay off the counter when asked."
+  }
+}

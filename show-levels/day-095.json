@@ -1,0 +1,144 @@
+{
+  "day": 95,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "No Words Needed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Zach King's cleverly edited short videos are made to look like...",
+          "choices": [
+            "Magic tricks",
+            "Old silent films",
+            "Nature documentaries",
+            "Puppet shows"
+          ],
+          "answer": "Magic tricks",
+          "note": "I can also make things vanish. Mostly snacks."
+        },
+        {
+          "value": 200,
+          "text": "Wordless TikTok star Khaby Lame grew up in which European country?",
+          "choices": [
+            "France",
+            "Spain",
+            "Belgium",
+            "Italy"
+          ],
+          "answer": "Italy",
+          "note": "He says it all with a shrug. So do I."
+        },
+        {
+          "value": 300,
+          "text": "In which West African country was Khaby Lame born?",
+          "choices": [
+            "Ghana",
+            "Senegal",
+            "Nigeria",
+            "Ivory Coast"
+          ],
+          "answer": "Senegal",
+          "note": "He moved to Italy when he was a baby."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Strut Your Stuff",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A male peafowl is called a...",
+          "choices": [
+            "Cob",
+            "Drake",
+            "Peacock",
+            "Gander"
+          ],
+          "answer": "Peacock",
+          "note": "A cob is a swan, a drake is a duck, and a gander is a goose."
+        },
+        {
+          "value": 200,
+          "text": "A female peafowl is called a...",
+          "choices": [
+            "Pen",
+            "Jenny",
+            "Peachick",
+            "Peahen"
+          ],
+          "answer": "Peahen",
+          "note": "A peachick is the baby. Yes, that is the real word."
+        },
+        {
+          "value": 300,
+          "text": "The showy train of a male peafowl is made not of true tail feathers but of elongated...",
+          "choices": [
+            "Upper tail coverts",
+            "Primary flight feathers",
+            "Secondary flight feathers",
+            "Crest feathers"
+          ],
+          "answer": "Upper tail coverts",
+          "note": "The real tail feathers are short and stiff, and prop the train up from behind."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Hue Knew",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Since 2000, Pantone has given one shade each year which title?",
+          "choices": [
+            "Shade of the Season",
+            "Color of the Year",
+            "Hue of the Moment",
+            "The Pantone Prize"
+          ],
+          "answer": "Color of the Year",
+          "note": "My pick every year: blueberry."
+        },
+        {
+          "value": 200,
+          "text": "Ecru, the name of a pale beige, comes from a French word meaning...",
+          "choices": [
+            "Shell",
+            "Sand",
+            "Raw or unbleached",
+            "Cream"
+          ],
+          "answer": "Raw or unbleached",
+          "note": "The color of undyed linen, and of most things I shed on."
+        },
+        {
+          "value": 300,
+          "text": "The brown color sepia is named after the ink of which sea animal?",
+          "choices": [
+            "Octopus",
+            "Squid",
+            "Sea hare",
+            "Cuttlefish"
+          ],
+          "answer": "Cuttlefish",
+          "note": "Sepia is the cuttlefish's Latin name, too."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Dr. Steve's Day Job",
+    "text": "In The Wedding Planner (2001), Matthew McConaughey's Dr. Steve Edison is what kind of doctor?",
+    "choices": [
+      "Cardiologist",
+      "Pediatrician",
+      "Plastic surgeon",
+      "Veterinarian"
+    ],
+    "answer": "Pediatrician",
+    "note": "Not a veterinarian. A missed opportunity, Hollywood."
+  }
+}

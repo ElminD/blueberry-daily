@@ -1,0 +1,144 @@
+{
+  "day": 96,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Roll the Soundtrack",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who sang 'Can't Stop the Feeling!' for the 2016 film Trolls?",
+          "choices": [
+            "Bruno Mars",
+            "Pharrell Williams",
+            "Justin Timberlake",
+            "Ed Sheeran"
+          ],
+          "answer": "Justin Timberlake",
+          "note": "He also voices Branch, the grumpiest troll in the film."
+        },
+        {
+          "value": 200,
+          "text": "Who sang the disco track 'Dance the Night' for the 2023 film Barbie?",
+          "choices": [
+            "Dua Lipa",
+            "Lizzo",
+            "Billie Eilish",
+            "Nicki Minaj"
+          ],
+          "answer": "Dua Lipa",
+          "note": "She also pops up in the film as a mermaid Barbie."
+        },
+        {
+          "value": 300,
+          "text": "Which band recorded 'Decode' for the soundtrack of Twilight (2008)?",
+          "choices": [
+            "Muse",
+            "Linkin Park",
+            "Evanescence",
+            "Paramore"
+          ],
+          "answer": "Paramore",
+          "note": "Vampires who sparkle in sunlight. I simply nap in it."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Rex Appeal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cornish Rex, Devon Rex and Selkirk Rex cats are all known for what kind of coat?",
+          "choices": [
+            "Completely hairless",
+            "Curly or wavy",
+            "Leopard-spotted",
+            "Always pure white"
+          ],
+          "answer": "Curly or wavy",
+          "note": "A cat with a perm. I went with the classic stripes."
+        },
+        {
+          "value": 200,
+          "text": "The curly-coated LaPerm breed first appeared on a farm in which US state in 1982?",
+          "choices": [
+            "Montana",
+            "Wyoming",
+            "Vermont",
+            "Oregon"
+          ],
+          "answer": "Oregon",
+          "note": "The first one was a barn kitten named Curly."
+        },
+        {
+          "value": 300,
+          "text": "The Cornish Rex breed traces back to which curly kitten born in Cornwall in 1950?",
+          "choices": [
+            "Kallibunker",
+            "Kirlee",
+            "Miss DePesto",
+            "Lammchen"
+          ],
+          "answer": "Kallibunker",
+          "note": "Kirlee founded the Devon Rex, and Miss DePesto the Selkirk Rex."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Idol Worship",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who won the first season of American Idol in 2002?",
+          "choices": [
+            "Justin Guarini",
+            "Clay Aiken",
+            "Kelly Clarkson",
+            "Tamyra Gray"
+          ],
+          "answer": "Kelly Clarkson",
+          "note": "The original Idol, and later a talk show host. Hosting is the dream."
+        },
+        {
+          "value": 200,
+          "text": "Which country singer from Oklahoma won American Idol's fourth season in 2005?",
+          "choices": [
+            "Kellie Pickler",
+            "Carrie Underwood",
+            "Lauren Alaina",
+            "Miranda Lambert"
+          ],
+          "answer": "Carrie Underwood",
+          "note": "She is from Checotah, Oklahoma."
+        },
+        {
+          "value": 300,
+          "text": "Who won the third season of American Idol in 2004?",
+          "choices": [
+            "Jennifer Hudson",
+            "Diana DeGarmo",
+            "LaToya London",
+            "Fantasia Barrino"
+          ],
+          "answer": "Fantasia Barrino",
+          "note": "Jennifer Hudson finished seventh that season, then won an Oscar."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Jeopardy James",
+    "text": "James Holzhauer's biggest single-game Jeopardy! total, a record when he won it in April 2019, was...",
+    "choices": [
+      "$131,127",
+      "$77,000",
+      "$99,999",
+      "$175,400"
+    ],
+    "answer": "$131,127",
+    "note": "He bet big and bet often. I use the same strategy at the treat jar."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 125,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Letter Perfect",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many letters are in the modern English alphabet?",
+          "choices": [
+            "24",
+            "25",
+            "26",
+            "28"
+          ],
+          "answer": "26",
+          "note": "The best ones are C, A and T."
+        },
+        {
+          "value": 200,
+          "text": "Which letter is used most often in written English?",
+          "choices": [
+            "A",
+            "T",
+            "S",
+            "E"
+          ],
+          "answer": "E",
+          "note": "Blueberry has two of them. Coincidence? No."
+        },
+        {
+          "value": 300,
+          "text": "A sentence that uses every letter of the alphabet at least once is called a...",
+          "choices": [
+            "Palindrome",
+            "Lipogram",
+            "Pangram",
+            "Anagram"
+          ],
+          "answer": "Pangram",
+          "note": "The famous one has a quick brown fox and a lazy dog. Accurate about the dog."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Pigeon? Fine.",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 'This Is Fine' meme, which animal sits calmly in a burning room?",
+          "choices": [
+            "Cat",
+            "Frog",
+            "Dog",
+            "Bear"
+          ],
+          "answer": "Dog",
+          "note": "A cat would have left through the window already."
+        },
+        {
+          "value": 200,
+          "text": "In the 'Is This a Pigeon?' meme, the anime character is actually pointing at a...",
+          "choices": [
+            "Moth",
+            "Butterfly",
+            "Sparrow",
+            "Bee"
+          ],
+          "answer": "Butterfly",
+          "note": "An easy mistake. Both are fun to chase."
+        },
+        {
+          "value": 300,
+          "text": "Which cartoonist drew the 2013 Gunshow strip that became 'This Is Fine'?",
+          "choices": [
+            "KC Green",
+            "Matt Furie",
+            "Allie Brosh",
+            "Randall Munroe"
+          ],
+          "answer": "KC Green",
+          "note": "The strip's real title is On Fire."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Tusk Tusk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Arctic marine mammal has two long tusks and a bristly mustache?",
+          "choices": [
+            "Narwhal",
+            "Elephant seal",
+            "Beluga",
+            "Walrus"
+          ],
+          "answer": "Walrus",
+          "note": "Those whiskers are for finding shellfish. Mine found Cheez-Its."
+        },
+        {
+          "value": 200,
+          "text": "A walrus's tusks are which type of tooth?",
+          "choices": [
+            "Incisors",
+            "Premolars",
+            "Molars",
+            "Canines"
+          ],
+          "answer": "Canines",
+          "note": "An elephant's tusks, on the other hand, are incisors."
+        },
+        {
+          "value": 300,
+          "text": "The walrus genus name, Odobenus, means...",
+          "choices": [
+            "Sea elephant",
+            "Ice dweller",
+            "Tooth-walker",
+            "Whiskered one"
+          ],
+          "answer": "Tooth-walker",
+          "note": "They use their tusks to haul themselves out onto the ice."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Captain Lee Says",
+    "text": "On Below Deck, what does Captain Lee famously threaten to give crew members who step out of line?",
+    "choices": [
+      "A bus pass home",
+      "A plane ticket home",
+      "A ferry ride home",
+      "A long swim home"
+    ],
+    "answer": "A plane ticket home",
+    "note": "The Stud of the Sea does not do second warnings."
+  }
+}

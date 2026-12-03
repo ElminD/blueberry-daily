@@ -1,0 +1,144 @@
+{
+  "day": 108,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Dreams on a Longboard",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Nathan Apodaca's 2020 viral skateboarding TikTok, he lip-syncs to 'Dreams' by which band?",
+          "choices": [
+            "Eagles",
+            "Fleetwood Mac",
+            "Journey",
+            "Heart"
+          ],
+          "answer": "Fleetwood Mac",
+          "note": "The song climbed back onto the charts 43 years after its release."
+        },
+        {
+          "value": 200,
+          "text": "Skateboarding TikTok star Nathan Apodaca swigged which juice brand straight from the bottle in his 2020 viral video?",
+          "choices": [
+            "Tropicana",
+            "Welch's",
+            "Minute Maid",
+            "Ocean Spray"
+          ],
+          "answer": "Ocean Spray",
+          "note": "Cran-Raspberry, to be exact."
+        },
+        {
+          "value": 300,
+          "text": "In which US state did Nathan Apodaca film his 2020 viral skateboarding video?",
+          "choices": [
+            "Idaho",
+            "Montana",
+            "Utah",
+            "Wyoming"
+          ],
+          "answer": "Idaho",
+          "note": "His car had broken down, so he skated to work."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Midnight Coats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Africa and Asia, a 'black panther' is really a dark-coated...",
+          "choices": [
+            "Jaguar",
+            "Cougar",
+            "Leopard",
+            "Cheetah"
+          ],
+          "answer": "Leopard",
+          "note": "Look closely in good light and you can still see the spots."
+        },
+        {
+          "value": 200,
+          "text": "A surplus of dark pigment that turns an animal's coat black is called...",
+          "choices": [
+            "Albinism",
+            "Leucism",
+            "Vitiligo",
+            "Melanism"
+          ],
+          "answer": "Melanism",
+          "note": "House cats do it too. Very chic, goes with everything."
+        },
+        {
+          "value": 300,
+          "text": "In jaguars, the gene variant that causes a black coat is...",
+          "choices": [
+            "Recessive",
+            "Dominant",
+            "X-linked",
+            "Mitochondrial"
+          ],
+          "answer": "Dominant",
+          "note": "In leopards it is the other way around: recessive."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Whoop It Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vicki Gunvalson was part of the original cast when The Real Housewives of Orange County premiered in which year?",
+          "choices": [
+            "2004",
+            "2006",
+            "2008",
+            "2010"
+          ],
+          "answer": "2006",
+          "note": "She has been whooping it up since the first season. So have I, with a toy mouse."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Vicki Gunvalson's insurance company?",
+          "choices": [
+            "Laguna Life",
+            "Newport Mutual",
+            "Coto Insurance",
+            "Balboa Benefits"
+          ],
+          "answer": "Coto Insurance",
+          "note": "She works. She will tell you so."
+        },
+        {
+          "value": 300,
+          "text": "In a famous early RHOC scene, Vicki Gunvalson ordered a limo for the airport but got which vehicle instead?",
+          "choices": [
+            "Pickup truck",
+            "Taxi",
+            "Family van",
+            "Golf cart"
+          ],
+          "answer": "Family van",
+          "note": "I feel the same way when the wrong food shows up."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Love. Angel. ___. Baby.",
+    "text": "In the name of Gwen Stefani's fashion label L.A.M.B., what does the M stand for?",
+    "choices": [
+      "Magic",
+      "Music",
+      "Money",
+      "Mine"
+    ],
+    "answer": "Music",
+    "note": "Love. Angel. Music. Baby. Also the name of her first solo album."
+  }
+}

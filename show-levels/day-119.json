@@ -1,0 +1,144 @@
+{
+  "day": 119,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Roaring Wardrobe",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 1920s, fashionable young women in fringed dresses and bobbed hair were nicknamed...",
+          "choices": [
+            "Bobby-soxers",
+            "Gibson Girls",
+            "Mods",
+            "Flappers"
+          ],
+          "answer": "Flappers",
+          "note": "All that fringe. I would not have been able to help myself."
+        },
+        {
+          "value": 200,
+          "text": "For The Great Gatsby (2013), which Italian designer collaborated on the party dresses, including Daisy's?",
+          "choices": [
+            "Donatella Versace",
+            "Giorgio Armani",
+            "Miuccia Prada",
+            "Valentino Garavani"
+          ],
+          "answer": "Miuccia Prada",
+          "note": "She worked with costume designer Catherine Martin, who won the Oscar."
+        },
+        {
+          "value": 300,
+          "text": "Which American menswear brand supplied the men's suits for The Great Gatsby (2013)?",
+          "choices": [
+            "J.Press",
+            "Brooks Brothers",
+            "Tommy Hilfiger",
+            "Calvin Klein"
+          ],
+          "answer": "Brooks Brothers",
+          "note": "Proper suits. My navy striped tie would have fit right in."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Zoom Meeting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's sudden burst of racing around the house is nicknamed the...",
+          "choices": [
+            "Biscuits",
+            "Zoomies",
+            "Loafing",
+            "Chirps"
+          ],
+          "answer": "Zoomies",
+          "note": "Usually scheduled for 3 a.m. No reason given."
+        },
+        {
+          "value": 200,
+          "text": "Many cats famously get the zoomies right after using which household spot?",
+          "choices": [
+            "Litter box",
+            "Scratching post",
+            "Food bowl",
+            "Window perch"
+          ],
+          "answer": "Litter box",
+          "note": "It is a victory lap. Do not question it."
+        },
+        {
+          "value": 300,
+          "text": "Zoomies are formally known as FRAPs. What does FRAP stand for?",
+          "choices": [
+            "Fast Repeated Acceleration Pattern",
+            "Feline Rapid Arousal Phase",
+            "Frequent Running And Pouncing",
+            "Frenetic Random Activity Period"
+          ],
+          "answer": "Frenetic Random Activity Period",
+          "note": "Frenetic and random. A fair review."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Door Number Three",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the original host and co-creator of Let's Make a Deal, starting in 1963?",
+          "choices": [
+            "Bob Barker",
+            "Wink Martindale",
+            "Monty Hall",
+            "Gene Rayburn"
+          ],
+          "answer": "Monty Hall",
+          "note": "Contestants came in costume. Some dressed as cats, I hope."
+        },
+        {
+          "value": 200,
+          "text": "Who became the host of Let's Make a Deal when CBS revived it in 2009?",
+          "choices": [
+            "Drew Carey",
+            "Steve Harvey",
+            "Wayne Brady",
+            "Cedric the Entertainer"
+          ],
+          "answer": "Wayne Brady",
+          "note": "He sings, he improvises, he hands out cash."
+        },
+        {
+          "value": 300,
+          "text": "In the classic three-door puzzle, the host reveals a goat behind another door. If you switch, your chance of winning the car is...",
+          "choices": [
+            "1 in 2",
+            "2 in 3",
+            "1 in 3",
+            "3 in 4"
+          ],
+          "answer": "2 in 3",
+          "note": "Always switch. Or keep the goat. Goats are lovely."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Hard G or Soft G",
+    "text": "What does GIF stand for?",
+    "choices": [
+      "Graphics Interchange Format",
+      "Graphic Image File",
+      "General Image Format",
+      "Graphical Internet Frame"
+    ],
+    "answer": "Graphics Interchange Format",
+    "note": "Its creator pronounced it 'jif'. The internet still argues."
+  }
+}

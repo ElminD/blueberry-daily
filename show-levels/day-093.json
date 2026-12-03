@@ -1,0 +1,144 @@
+{
+  "day": 93,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "American Dreamers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Designer Vera Wang is best known for which special-occasion garment?",
+          "choices": [
+            "Tuxedos",
+            "Graduation robes",
+            "Christening gowns",
+            "Wedding gowns"
+          ],
+          "answer": "Wedding gowns",
+          "note": "She was a competitive figure skater and a Vogue editor first."
+        },
+        {
+          "value": 200,
+          "text": "Tom Ford was creative director of which Italian house from 1994 to 2004?",
+          "choices": [
+            "Gucci",
+            "Prada",
+            "Versace",
+            "Fendi"
+          ],
+          "answer": "Gucci",
+          "note": "Ten years of velvet suits and very sleek everything."
+        },
+        {
+          "value": 300,
+          "text": "Marc Jacobs showed his famous 1992 grunge collection for which American label?",
+          "choices": [
+            "Calvin Klein",
+            "Anne Klein",
+            "Perry Ellis",
+            "Bill Blass"
+          ],
+          "answer": "Perry Ellis",
+          "note": "Flannel and combat boots on a runway. Now it is fashion history."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Sufferin' Succotash",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Looney Tunes, which little yellow canary is Sylvester the cat always trying to catch?",
+          "choices": [
+            "Woodstock",
+            "Tweety",
+            "Road Runner",
+            "Foghorn Leghorn"
+          ],
+          "answer": "Tweety",
+          "note": "I am on Sylvester's side. Always have been."
+        },
+        {
+          "value": 200,
+          "text": "Which voice actor originated Sylvester's lisping voice?",
+          "choices": [
+            "Daws Butler",
+            "Don Messick",
+            "Mel Blanc",
+            "June Foray"
+          ],
+          "answer": "Mel Blanc",
+          "note": "He voiced Tweety too, so he spent years chasing himself."
+        },
+        {
+          "value": 300,
+          "text": "Which 1947 Oscar-winning short first paired Sylvester with Tweety?",
+          "choices": [
+            "Birds Anonymous",
+            "A Tale of Two Kitties",
+            "Kitty Kornered",
+            "Tweetie Pie"
+          ],
+          "answer": "Tweetie Pie",
+          "note": "A cat finally got an Oscar. The bird took most of the credit."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "About Face",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On a horse, a white spot on the forehead is called a...",
+          "choices": [
+            "Star",
+            "Sock",
+            "Dapple",
+            "Crest"
+          ],
+          "answer": "Star",
+          "note": "Every horse is a star. Some have the paperwork on their face."
+        },
+        {
+          "value": 200,
+          "text": "A broad white band running down the middle of a horse's face is called a...",
+          "choices": [
+            "Stocking",
+            "Dorsal stripe",
+            "Ermine",
+            "Blaze"
+          ],
+          "answer": "Blaze",
+          "note": "A stocking is on the leg, and a dorsal stripe runs along the back."
+        },
+        {
+          "value": 300,
+          "text": "A small white patch between a horse's nostrils is called a...",
+          "choices": [
+            "Coronet",
+            "Snip",
+            "Ergot",
+            "Frog"
+          ],
+          "answer": "Snip",
+          "note": "A frog is part of the hoof. Horses are confusing."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Clubhouse Canine",
+    "text": "Andy Cohen named his rescue dog Wacha after pitcher Michael Wacha, who then played for which MLB team?",
+    "choices": [
+      "Chicago Cubs",
+      "Los Angeles Dodgers",
+      "St. Louis Cardinals",
+      "New York Yankees"
+    ],
+    "answer": "St. Louis Cardinals",
+    "note": "Andy grew up in St. Louis and is a lifelong Cardinals fan."
+  }
+}

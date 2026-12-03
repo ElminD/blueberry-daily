@@ -1,0 +1,144 @@
+{
+  "day": 105,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Hear Her Roar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At Katy Perry's 2015 Super Bowl halftime show, a backup dancer in which costume went viral for being out of step?",
+          "choices": [
+            "Dolphin",
+            "Shark",
+            "Palm tree",
+            "Beach ball"
+          ],
+          "answer": "Shark",
+          "note": "Left Shark. Dancing to his own beat, like any cat would."
+        },
+        {
+          "value": 200,
+          "text": "Katy Perry's fans go by which feline nickname?",
+          "choices": [
+            "Kitty Purrys",
+            "Perry Paws",
+            "KatyCats",
+            "Roar Squad"
+          ],
+          "answer": "KatyCats",
+          "note": "Finally, a fan club I can join."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Katy Perry's 2008 album, her first released under that name?",
+          "choices": [
+            "Teenage Dream",
+            "Prism",
+            "Witness",
+            "One of the Boys"
+          ],
+          "answer": "One of the Boys",
+          "note": "It includes 'Hot n Cold' and 'Waking Up in Vegas'."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Paddles Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Dancing with the Stars (US), what is the highest score one judge can hold up on a paddle?",
+          "choices": [
+            "10",
+            "7",
+            "12",
+            "30"
+          ],
+          "answer": "10",
+          "note": "I give myself a 10 every time I land on the counter."
+        },
+        {
+          "value": 200,
+          "text": "Which exuberant Italian-born judge joined the Dancing with the Stars (US) panel in season 1?",
+          "choices": [
+            "Len Goodman",
+            "Craig Revel Horwood",
+            "Derek Hough",
+            "Bruno Tonioli"
+          ],
+          "answer": "Bruno Tonioli",
+          "note": "He judges with his whole body, and sometimes falls off his chair."
+        },
+        {
+          "value": 300,
+          "text": "Which two-time champion pro joined the Dancing with the Stars panel as a fourth judge in season 19?",
+          "choices": [
+            "Cheryl Burke",
+            "Julianne Hough",
+            "Kym Johnson",
+            "Karina Smirnoff"
+          ],
+          "answer": "Julianne Hough",
+          "note": "She won back to back, in seasons 4 and 5."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Aisle Five Fashion",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lauren Conrad's line LC Lauren Conrad launched in 2009 at which department store chain?",
+          "choices": [
+            "Target",
+            "JCPenney",
+            "Kohl's",
+            "Macy's"
+          ],
+          "answer": "Kohl's",
+          "note": "From The Hills to the mall."
+        },
+        {
+          "value": 200,
+          "text": "In the mid-2000s, Mary-Kate and Ashley's tween clothing line was sold at which big-box retailer?",
+          "choices": [
+            "Walmart",
+            "Target",
+            "Kmart",
+            "Sears"
+          ],
+          "answer": "Walmart",
+          "note": "Before The Row, there were glittery tees in aisle five."
+        },
+        {
+          "value": 300,
+          "text": "Sarah Jessica Parker's budget line Bitten, launched in 2007, was sold at which retail chain?",
+          "choices": [
+            "Mervyn's",
+            "Old Navy",
+            "Limited Too",
+            "Steve & Barry's"
+          ],
+          "answer": "Steve & Barry's",
+          "note": "Everything in the line cost under 20 dollars."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Small Cousin",
+    "text": "Which small, furry, rodent-like African mammal is among the elephant's closest living relatives?",
+    "choices": [
+      "Cane rat",
+      "Rock hyrax",
+      "Meerkat",
+      "Springhare"
+    ],
+    "answer": "Rock hyrax",
+    "note": "Hyraxes even have tiny tusk-like incisors. Family resemblance."
+  }
+}

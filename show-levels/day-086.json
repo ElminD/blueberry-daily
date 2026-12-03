@@ -1,0 +1,144 @@
+{
+  "day": 86,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Maison Matters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which city did shoe designer Christian Louboutin open his first boutique in 1991?",
+          "choices": [
+            "Milan",
+            "London",
+            "New York",
+            "Paris"
+          ],
+          "answer": "Paris",
+          "note": "Red soles on a Paris street. I would have napped in every shoebox."
+        },
+        {
+          "value": 200,
+          "text": "The Lanvin logo shows founder Jeanne Lanvin hand in hand with whom?",
+          "choices": [
+            "Her sister",
+            "Her daughter",
+            "Her mother",
+            "Her husband"
+          ],
+          "answer": "Her daughter",
+          "note": "Her daughter Marguerite, her great inspiration. The drawing is by Paul Iribe."
+        },
+        {
+          "value": 300,
+          "text": "Which designer was named creative director of Balmain in 2011, at just 25 years old?",
+          "choices": [
+            "Olivier Rousteing",
+            "Alessandro Michele",
+            "Simon Porte Jacquemus",
+            "Hedi Slimane"
+          ],
+          "answer": "Olivier Rousteing",
+          "note": "Twenty-five and running a Paris house. I was running this house at one."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat Scratch Jukebox",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which rockabilly band, fronted by Brian Setzer, released 'Stray Cat Strut' in 1981?",
+          "choices": [
+            "The Blasters",
+            "The Cramps",
+            "Stray Cats",
+            "The Polecats"
+          ],
+          "answer": "Stray Cats",
+          "note": "A strut is the only acceptable way to enter a kitchen."
+        },
+        {
+          "value": 200,
+          "text": "Which British band released the jazzy single 'The Lovecats' in 1983?",
+          "choices": [
+            "The Smiths",
+            "Culture Club",
+            "Duran Duran",
+            "The Cure"
+          ],
+          "answer": "The Cure",
+          "note": "A whole band purring on purpose. I approve."
+        },
+        {
+          "value": 300,
+          "text": "Which Scottish-born singer-songwriter released 'Year of the Cat' in 1976?",
+          "choices": [
+            "Donovan",
+            "Al Stewart",
+            "Gerry Rafferty",
+            "Rod Stewart"
+          ],
+          "answer": "Al Stewart",
+          "note": "Every year is the year of the cat. Check your calendar."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "What the Dickens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In A Christmas Carol, which miser is visited by spirits on Christmas Eve?",
+          "choices": [
+            "Ebenezer Scrooge",
+            "Jacob Marley",
+            "Bob Cratchit",
+            "Mr. Fezziwig"
+          ],
+          "answer": "Ebenezer Scrooge",
+          "note": "Bah, humbug. Also how I feel about baths."
+        },
+        {
+          "value": 200,
+          "text": "Which Charles Dickens novel has an orphan hero who famously asks for more gruel?",
+          "choices": [
+            "David Copperfield",
+            "Nicholas Nickleby",
+            "Oliver Twist",
+            "Bleak House"
+          ],
+          "answer": "Oliver Twist",
+          "note": "Asking for seconds is not a crime. I do it daily."
+        },
+        {
+          "value": 300,
+          "text": "In Great Expectations, which jilted bride stopped all her clocks and still wears her wedding dress?",
+          "choices": [
+            "Estella",
+            "Miss Havisham",
+            "Mrs. Joe Gargery",
+            "Biddy"
+          ],
+          "answer": "Miss Havisham",
+          "note": "The clocks all stopped at twenty minutes to nine."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "My Precious",
+    "text": "Which actor performed Gollum in The Lord of the Rings film trilogy?",
+    "choices": [
+      "Doug Jones",
+      "Hugo Weaving",
+      "Ian Holm",
+      "Andy Serkis"
+    ],
+    "answer": "Andy Serkis",
+    "note": "He guards a ring. I guard an empty paper bag. Same energy."
+  }
+}

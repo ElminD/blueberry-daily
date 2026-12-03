@@ -1,0 +1,144 @@
+{
+  "day": 89,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Shannon's Lemon Bowl",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Real Housewives of Orange County, how many lemons did Shannon Beador keep in a bowl for good feng shui?",
+          "choices": [
+            "Three",
+            "Seven",
+            "Nine",
+            "Twelve"
+          ],
+          "answer": "Nine",
+          "note": "In this house, one Lemon is plenty."
+        },
+        {
+          "value": 200,
+          "text": "What did Shannon Beador of RHOC name her healthy food line?",
+          "choices": [
+            "Clean Plate Club",
+            "Real for Real",
+            "Simply Shannon",
+            "Nine Lemons Kitchen"
+          ],
+          "answer": "Real for Real",
+          "note": "Healthy food is fine. I will be over here with a Cheez-It."
+        },
+        {
+          "value": 300,
+          "text": "Shannon Beador joined The Real Housewives of Orange County as a Housewife in which season?",
+          "choices": [
+            "Season 7",
+            "Season 8",
+            "Season 10",
+            "Season 9"
+          ],
+          "answer": "Season 9",
+          "note": "Nine lemons, season nine. She is consistent."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Cleanup on Aisle Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Supermarket Sweep, what do teams race through the aisles with during the Big Sweep?",
+          "choices": [
+            "Shopping carts",
+            "Hand baskets",
+            "Pallet jacks",
+            "Tote bags"
+          ],
+          "answer": "Shopping carts",
+          "note": "A wheeled box you can ride in. Why do humans waste these on groceries?"
+        },
+        {
+          "value": 200,
+          "text": "Who hosted Supermarket Sweep when it returned on Lifetime in 1990?",
+          "choices": [
+            "Wink Martindale",
+            "Chuck Woolery",
+            "Ray Combs",
+            "David Ruprecht"
+          ],
+          "answer": "David Ruprecht",
+          "note": "Sweeping is a sport. So is knocking things off shelves."
+        },
+        {
+          "value": 300,
+          "text": "Which comedian hosted ABC's 2020 revival of Supermarket Sweep?",
+          "choices": [
+            "Wanda Sykes",
+            "Leslie Jones",
+            "Tiffany Haddish",
+            "Jane Lynch"
+          ],
+          "answer": "Leslie Jones",
+          "note": "She ran that store like she owned it."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Kinda Sus",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Among Us, the hidden player sabotaging the crew is called the...",
+          "choices": [
+            "Traitor",
+            "Saboteur",
+            "Impostor",
+            "Mole"
+          ],
+          "answer": "Impostor",
+          "note": "Extremely sus: whoever knocked that glass off the counter."
+        },
+        {
+          "value": 200,
+          "text": "In Fortnite Battle Royale, players jump from which flying vehicle at the start of a match?",
+          "choices": [
+            "Battle Bus",
+            "Drop Ship",
+            "Party Blimp",
+            "Cargo Plane"
+          ],
+          "answer": "Battle Bus",
+          "note": "A bus held up by a balloon. I would stay on the bus."
+        },
+        {
+          "value": 300,
+          "text": "Which studio developed Among Us?",
+          "choices": [
+            "Mediatonic",
+            "Epic Games",
+            "Mojang",
+            "Innersloth"
+          ],
+          "answer": "Innersloth",
+          "note": "Sloth in the name, speedy in the vents."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Yellow Fever",
+    "text": "Coldplay's 2000 debut album, which includes 'Yellow', is titled...",
+    "choices": [
+      "A Rush of Blood to the Head",
+      "Parachutes",
+      "X&Y",
+      "Viva la Vida"
+    ],
+    "answer": "Parachutes",
+    "note": "Yellow is a great color. Just ask Lemon."
+  }
+}

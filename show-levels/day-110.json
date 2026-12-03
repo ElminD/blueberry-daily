@@ -1,0 +1,144 @@
+{
+  "day": 110,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Gnaw-ledge Is Power",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do beavers build across a stream to create a pond?",
+          "choices": [
+            "A dam",
+            "A bridge",
+            "A raft",
+            "A burrow"
+          ],
+          "answer": "A dam",
+          "note": "A rodent that redecorates the whole river. Ambitious."
+        },
+        {
+          "value": 200,
+          "text": "The dome-shaped home where a beaver family lives is called a...",
+          "choices": [
+            "Holt",
+            "Sett",
+            "Lodge",
+            "Drey"
+          ],
+          "answer": "Lodge",
+          "note": "A holt is for otters, a sett for badgers and a drey for squirrels."
+        },
+        {
+          "value": 300,
+          "text": "Which mineral in the enamel makes a beaver's incisors orange?",
+          "choices": [
+            "Copper",
+            "Iron",
+            "Manganese",
+            "Zinc"
+          ],
+          "answer": "Iron",
+          "note": "It makes the enamel harder, too."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Well Heeled",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which heel type has the sole and heel formed as one solid, triangular piece?",
+          "choices": [
+            "Stiletto",
+            "Kitten",
+            "Block",
+            "Wedge"
+          ],
+          "answer": "Wedge",
+          "note": "The kitten heel is still my favorite, on principle."
+        },
+        {
+          "value": 200,
+          "text": "The Italian word 'stiletto' refers to which kind of weapon?",
+          "choices": [
+            "A fencing sword",
+            "A small dagger",
+            "A throwing spear",
+            "A crossbow bolt"
+          ],
+          "answer": "A small dagger",
+          "note": "Thin, pointy and dangerous. Like my claws."
+        },
+        {
+          "value": 300,
+          "text": "On a d'Orsay pump, which part of the shoe is cut away?",
+          "choices": [
+            "The sides",
+            "The toe",
+            "The back of the heel",
+            "The sole"
+          ],
+          "answer": "The sides",
+          "note": "It shows off the arch of the foot."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Netflix and Commit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Complete the title of the 2022 Netflix dating series: The Ultimatum: Marry or...",
+          "choices": [
+            "Break Up",
+            "Walk Away",
+            "Move On",
+            "Let Go"
+          ],
+          "answer": "Move On",
+          "note": "My ultimatum: feed me or I sing."
+        },
+        {
+          "value": 200,
+          "text": "Who was the solo host of season 1 of Netflix's Perfect Match in 2023?",
+          "choices": [
+            "Mario Lopez",
+            "Joel McHale",
+            "Terrence J",
+            "Nick Lachey"
+          ],
+          "answer": "Nick Lachey",
+          "note": "My perfect match is a warm lap."
+        },
+        {
+          "value": 300,
+          "text": "Which actress hosted The Ultimatum: Queer Love in 2023?",
+          "choices": [
+            "JoAnna Garcia Swisher",
+            "Vanessa Lachey",
+            "Sarah Hyland",
+            "Zooey Deschanel"
+          ],
+          "answer": "JoAnna Garcia Swisher",
+          "note": "You may know her from Sweet Magnolias."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Litmus Test",
+    "text": "What is the pH of pure water at 25 degrees Celsius?",
+    "choices": [
+      "1",
+      "7",
+      "10",
+      "14"
+    ],
+    "answer": "7",
+    "note": "Perfectly neutral. Unlike my opinion of baths."
+  }
+}

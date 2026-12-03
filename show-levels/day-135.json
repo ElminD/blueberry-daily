@@ -1,0 +1,144 @@
+{
+  "day": 135,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "SUR Staff Vacation",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In season 1 of Vanderpump Rules, the cast celebrated Stassi's birthday in which city?",
+          "choices": [
+            "Nashville",
+            "Chicago",
+            "Phoenix",
+            "Las Vegas"
+          ],
+          "answer": "Las Vegas",
+          "note": "What happens in Vegas ends up on Bravo."
+        },
+        {
+          "value": 200,
+          "text": "In Vanderpump Rules season 5, Katie and Schwartz's joint bachelor and bachelorette trip went to which city?",
+          "choices": [
+            "Nashville",
+            "Austin",
+            "New Orleans",
+            "Savannah"
+          ],
+          "answer": "New Orleans",
+          "note": "Beignets everywhere. All that powdered sugar to walk through."
+        },
+        {
+          "value": 300,
+          "text": "In season 11, the Vanderpump Rules cast traveled to which mountain lake?",
+          "choices": [
+            "Lake Arrowhead",
+            "Lake Tahoe",
+            "Lake Powell",
+            "Lake Havasu"
+          ],
+          "answer": "Lake Tahoe",
+          "note": "A cabin, a lake and a lot to talk about."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Donkey Business",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A donkey's loud hee-haw call is called a...",
+          "choices": [
+            "Bleat",
+            "Bray",
+            "Neigh",
+            "Bellow"
+          ],
+          "answer": "Bray",
+          "note": "It can carry for miles. A fellow loud breakfast announcer."
+        },
+        {
+          "value": 200,
+          "text": "A female donkey is a jenny. A male donkey is a...",
+          "choices": [
+            "Jack",
+            "Buck",
+            "Billy",
+            "Tom"
+          ],
+          "answer": "Jack",
+          "note": "Tom was taken. By us."
+        },
+        {
+          "value": 300,
+          "text": "The offspring of a male horse and a female donkey is a...",
+          "choices": [
+            "Mule",
+            "Jennet",
+            "Burro",
+            "Hinny"
+          ],
+          "answer": "Hinny",
+          "note": "A mule is the reverse: a male donkey and a female horse."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Ew, David!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Schitt's Creek, the Rose family ends up living in which motel?",
+          "choices": [
+            "Bluebird Motel",
+            "Sunset Motel",
+            "Rosebud Motel",
+            "Elm Glen Motel"
+          ],
+          "answer": "Rosebud Motel",
+          "note": "Two adjoining rooms. I have napped in smaller."
+        },
+        {
+          "value": 200,
+          "text": "On Schitt's Creek, what is the name of the store David opens?",
+          "choices": [
+            "Blouse Barn",
+            "Rose Mercantile",
+            "Rose Apothecary",
+            "Rose General"
+          ],
+          "answer": "Rose Apothecary",
+          "note": "The Blouse Barn is where he worked first."
+        },
+        {
+          "value": 300,
+          "text": "On Schitt's Creek, which business originally made the Rose family rich?",
+          "choices": [
+            "Rose Records",
+            "Rose Video",
+            "Rose Cinemas",
+            "Rose Realty"
+          ],
+          "answer": "Rose Video",
+          "note": "A video rental empire. Ask an older cat what a video store was."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Cat Daddy's Luggage",
+    "text": "On My Cat from Hell, Jackson Galaxy carries his cat toys in which kind of instrument case?",
+    "choices": [
+      "Guitar case",
+      "Violin case",
+      "Trumpet case",
+      "Saxophone case"
+    ],
+    "answer": "Guitar case",
+    "note": "A whole case of toys, just for the cat. That is a professional."
+  }
+}

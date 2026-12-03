@@ -1,0 +1,144 @@
+{
+  "day": 102,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Scales and Tails",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The ball python gets its name from which defensive behavior?",
+          "choices": [
+            "Playing dead on its back",
+            "Inflating its neck",
+            "Curling into a tight ball",
+            "Rattling its tail"
+          ],
+          "answer": "Curling into a tight ball",
+          "note": "Head tucked in the middle. I do the same thing, but for naps."
+        },
+        {
+          "value": 200,
+          "text": "Unlike most geckos, a leopard gecko can blink because it has...",
+          "choices": [
+            "Movable eyelids",
+            "A clear eye scale",
+            "Sticky toe pads",
+            "A forked tongue"
+          ],
+          "answer": "Movable eyelids",
+          "note": "Most geckos have to lick their eyes clean instead."
+        },
+        {
+          "value": 300,
+          "text": "Under UVB light, a bearded dragon's skin makes which vitamin?",
+          "choices": [
+            "Vitamin A",
+            "Vitamin K",
+            "Vitamin B12",
+            "Vitamin D3"
+          ],
+          "answer": "Vitamin D3",
+          "note": "D3 lets them absorb calcium. Every reptile vet's opening speech."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Lip Smacking Good",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lip Smacker, launched in 1973, is a brand of flavored...",
+          "choices": [
+            "Toothpaste",
+            "Lip balm",
+            "Nail polish",
+            "Bubble gum"
+          ],
+          "answer": "Lip balm",
+          "note": "Strawberry was one of the first flavors."
+        },
+        {
+          "value": 200,
+          "text": "In 1975, which soda became one of Lip Smacker's best-known flavors?",
+          "choices": [
+            "RC Cola",
+            "Tab",
+            "Moxie",
+            "Dr Pepper"
+          ],
+          "answer": "Dr Pepper",
+          "note": "It smells like 1998 and a locker mirror."
+        },
+        {
+          "value": 300,
+          "text": "Which Ohio cosmetics company created Lip Smacker?",
+          "choices": [
+            "Bonne Bell",
+            "Noxell",
+            "Jane Cosmetics",
+            "Wet n Wild"
+          ],
+          "answer": "Bonne Bell",
+          "note": "It was a family company based near Cleveland."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Grand Entrances",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Bachelorette season 11, Chris Strandburg arrived in a tiny car shaped like which dessert?",
+          "choices": [
+            "Donut",
+            "Ice cream cone",
+            "Cupcake",
+            "Slice of pie"
+          ],
+          "answer": "Cupcake",
+          "note": "A dentist driving a cupcake. Nobody questioned it."
+        },
+        {
+          "value": 200,
+          "text": "On night one of season 23 of The Bachelor, Alex D. arrived dressed as which slow-moving animal?",
+          "choices": [
+            "Tortoise",
+            "Sloth",
+            "Snail",
+            "Koala"
+          ],
+          "answer": "Sloth",
+          "note": "She even talked very, very slowly."
+        },
+        {
+          "value": 300,
+          "text": "On Peter Weber's season of The Bachelor, Jenna Serrano brought which farm animal as her 'emotional support' companion?",
+          "choices": [
+            "Cow",
+            "Goat",
+            "Pig",
+            "Alpaca"
+          ],
+          "answer": "Cow",
+          "note": "I am an emotional support animal too. The emotion is hunger."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "The Bird Has Landed",
+    "text": "What was the name of the Apollo 11 lunar module that landed on the Moon in 1969?",
+    "choices": [
+      "Falcon",
+      "Columbia",
+      "Intrepid",
+      "Eagle"
+    ],
+    "answer": "Eagle",
+    "note": "Columbia was the command module that stayed in orbit."
+  }
+}

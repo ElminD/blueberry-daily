@@ -1,0 +1,144 @@
+{
+  "day": 101,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Never Have I Ever...",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which comedy star co-created the Netflix series Never Have I Ever?",
+          "choices": [
+            "Tina Fey",
+            "Mindy Kaling",
+            "Amy Poehler",
+            "Ali Wong"
+          ],
+          "answer": "Mindy Kaling",
+          "note": "Never have I ever turned down a snack."
+        },
+        {
+          "value": 200,
+          "text": "Which tennis legend narrates Devi's story on Never Have I Ever?",
+          "choices": [
+            "Andre Agassi",
+            "Pete Sampras",
+            "Jimmy Connors",
+            "John McEnroe"
+          ],
+          "answer": "John McEnroe",
+          "note": "A famously loud narrator for a famously hot-tempered teen."
+        },
+        {
+          "value": 300,
+          "text": "Which comedian narrates the Never Have I Ever episodes told from Ben Gross's point of view?",
+          "choices": [
+            "Bill Hader",
+            "Adam Sandler",
+            "Andy Samberg",
+            "Seth Rogen"
+          ],
+          "answer": "Andy Samberg",
+          "note": "I narrate my own life. Mostly at 5 a.m., mostly about breakfast."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Paws of the Presidents",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Socks, the tuxedo cat who lived in the White House in the 1990s, belonged to which first family?",
+          "choices": [
+            "The Clintons",
+            "The Bushes",
+            "The Reagans",
+            "The Fords"
+          ],
+          "answer": "The Clintons",
+          "note": "He had his own fan mail. As he should."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the gray tabby the Biden family welcomed to the White House in January 2022?",
+          "choices": [
+            "Juniper",
+            "Champ",
+            "Willow",
+            "Major"
+          ],
+          "answer": "Willow",
+          "note": "Named after Willow Grove, Pennsylvania, Jill Biden's hometown. A tabby in charge, as it should be."
+        },
+        {
+          "value": 300,
+          "text": "Amy Carter's Siamese cat in the White House was named Misty...",
+          "choices": [
+            "Mulberry Sing Song",
+            "Marmalade Ping Pong",
+            "Moonbeam Tick Tock",
+            "Malarky Ying Yang"
+          ],
+          "answer": "Malarky Ying Yang",
+          "note": "Misty Malarky Ying Yang. Nobody has ever called me by my full name either."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Board Meeting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On a standard US Monopoly board, which is the most expensive property?",
+          "choices": [
+            "Park Place",
+            "Boardwalk",
+            "Pennsylvania Avenue",
+            "Marvin Gardens"
+          ],
+          "answer": "Boardwalk",
+          "note": "My favorite Monopoly move is sitting on the board mid-game."
+        },
+        {
+          "value": 200,
+          "text": "In English-language Scrabble, how many points is the Q tile worth?",
+          "choices": [
+            "10",
+            "5",
+            "8",
+            "12"
+          ],
+          "answer": "10",
+          "note": "Z is worth 10 as well."
+        },
+        {
+          "value": 300,
+          "text": "How many rooms are on the board in the classic US edition of Clue?",
+          "choices": [
+            "6",
+            "8",
+            "12",
+            "9"
+          ],
+          "answer": "9",
+          "note": "It was Blueberry, in the kitchen, with the cookie cake."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Shanty Town",
+    "text": "Nathan Evans, whose 'Wellerman' video set off TikTok's 2021 sea shanty craze, had which day job at the time?",
+    "choices": [
+      "Fisherman",
+      "Ferry deckhand",
+      "Postman",
+      "Schoolteacher"
+    ],
+    "answer": "Postman",
+    "note": "A Scottish postman. Soon he had a record deal instead of a mail route."
+  }
+}
