@@ -1,0 +1,144 @@
+{
+  "day": 66,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "The Upside Down",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Stranger Things is set in which fictional town?",
+          "choices": [
+            "Derry",
+            "Sunnydale",
+            "Castle Rock",
+            "Hawkins"
+          ],
+          "answer": "Hawkins",
+          "note": "Derry and Castle Rock are Stephen King's, and Sunnydale is Buffy's."
+        },
+        {
+          "value": 200,
+          "text": "The fictional town where Stranger Things is set is in which US state?",
+          "choices": [
+            "Indiana",
+            "Ohio",
+            "Illinois",
+            "Maine"
+          ],
+          "answer": "Indiana",
+          "note": "The series was mostly filmed in Georgia."
+        },
+        {
+          "value": 300,
+          "text": "Which shopping mall is at the center of Stranger Things season 3?",
+          "choices": [
+            "Twin Pines Mall",
+            "Ridgemont Mall",
+            "Starcourt Mall",
+            "Sherman Oaks Galleria"
+          ],
+          "answer": "Starcourt Mall",
+          "note": "Home of Scoops Ahoy. I would guard the ice cream."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Summer of 2023",
+      "clues": [
+        {
+          "value": 100,
+          "text": "'Barbenheimer' in 2023 paired Barbie with which film that opened the same day?",
+          "choices": [
+            "Asteroid City",
+            "Oppenheimer",
+            "Elemental",
+            "The Flash"
+          ],
+          "answer": "Oppenheimer",
+          "note": "Both opened on July 21, 2023."
+        },
+        {
+          "value": 200,
+          "text": "A 2023 TikTok trend had women asking men how often they think about which empire?",
+          "choices": [
+            "The Roman Empire",
+            "The Ottoman Empire",
+            "The Persian Empire",
+            "The Mongol Empire"
+          ],
+          "answer": "The Roman Empire",
+          "note": "My Roman Empire is the cookie cake on the counter."
+        },
+        {
+          "value": 300,
+          "text": "In June 2023, McDonald's said its viral purple Grimace Shake celebrated what occasion?",
+          "choices": [
+            "The Big Mac's anniversary",
+            "Ronald McDonald's birthday",
+            "National Milkshake Day",
+            "Grimace's birthday"
+          ],
+          "answer": "Grimace's birthday",
+          "note": "A purple berry shake. Blueberry-adjacent. I'll allow it."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Higher or Lower?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Card Sharks, contestants call 'higher' or 'lower' on oversized...",
+          "choices": [
+            "Dice",
+            "Price tags",
+            "Playing cards",
+            "Dominoes"
+          ],
+          "answer": "Playing cards",
+          "note": "Higher! That is also my answer about shelves."
+        },
+        {
+          "value": 200,
+          "text": "On The Joker's Wild, contestants pull a lever on a giant version of which machine to pick categories?",
+          "choices": [
+            "Pinball machine",
+            "Slot machine",
+            "Gumball machine",
+            "Jukebox"
+          ],
+          "answer": "Slot machine",
+          "note": "Three jokers in a row was the big spin."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted Tic-Tac-Dough from 1978 to 1985?",
+          "choices": [
+            "Wink Martindale",
+            "Bill Cullen",
+            "Chuck Woolery",
+            "Bert Convy"
+          ],
+          "answer": "Wink Martindale",
+          "note": "Wink. A name I respect. I do a slow blink myself."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Heart of the Lion",
+    "text": "What is the brightest star in the constellation Leo?",
+    "choices": [
+      "Denebola",
+      "Sirius",
+      "Aldebaran",
+      "Regulus"
+    ],
+    "answer": "Regulus",
+    "note": "The name is Latin for 'little king'. I accept the title."
+  }
+}

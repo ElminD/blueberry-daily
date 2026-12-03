@@ -1,0 +1,144 @@
+{
+  "day": 76,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Ray of Sunshine",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Rays and skates are most closely related to which well-known fish?",
+          "choices": [
+            "Eels",
+            "Flounders",
+            "Sharks",
+            "Seahorses"
+          ],
+          "answer": "Sharks",
+          "note": "Flat sharks, basically. Sea pancakes."
+        },
+        {
+          "value": 200,
+          "text": "The leathery egg cases of skates that wash up on beaches are nicknamed...",
+          "choices": [
+            "Sailor's wallets",
+            "Mermaid's purses",
+            "Sea biscuits",
+            "Neptune's cups"
+          ],
+          "answer": "Mermaid's purses",
+          "note": "Some sharks lay them too."
+        },
+        {
+          "value": 300,
+          "text": "Sharks, rays and skates share which subclass?",
+          "choices": [
+            "Holocephali",
+            "Actinopterygii",
+            "Teleostei",
+            "Elasmobranchii"
+          ],
+          "answer": "Elasmobranchii",
+          "note": "Holocephali is the sister group, the chimaeras."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Girls Trip Itinerary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Season 1 of The Real Housewives Ultimate Girls Trip took its all-star cast to which island territory?",
+          "choices": [
+            "Turks and Caicos",
+            "The Bahamas",
+            "The Cayman Islands",
+            "The Virgin Islands"
+          ],
+          "answer": "Turks and Caicos",
+          "note": "Sun, sand and several cities' worth of opinions."
+        },
+        {
+          "value": 200,
+          "text": "Season 2 of Ultimate Girls Trip, starring former Housewives, carried which subtitle?",
+          "choices": [
+            "All-Star Wives",
+            "Throwback Wives",
+            "Ex-Wives Club",
+            "Bluestone Bunch"
+          ],
+          "answer": "Ex-Wives Club",
+          "note": "It was filmed at Dorinda Medley's Blue Stone Manor."
+        },
+        {
+          "value": 300,
+          "text": "Season 3 of Ultimate Girls Trip sent its cast to which Asian country?",
+          "choices": [
+            "Japan",
+            "Vietnam",
+            "Indonesia",
+            "Thailand"
+          ],
+          "answer": "Thailand",
+          "note": "A girls trip with no cats invited. Their loss."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Island Hopping",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Not counting the continent of Australia, what is the largest island in the world?",
+          "choices": [
+            "New Guinea",
+            "Greenland",
+            "Borneo",
+            "Madagascar"
+          ],
+          "answer": "Greenland",
+          "note": "New Guinea is second and Borneo is third."
+        },
+        {
+          "value": 200,
+          "text": "What is the largest island in the Mediterranean Sea?",
+          "choices": [
+            "Sicily",
+            "Sardinia",
+            "Cyprus",
+            "Crete"
+          ],
+          "answer": "Sicily",
+          "note": "Sardinia is a close second."
+        },
+        {
+          "value": 300,
+          "text": "Tokyo is on which island, the largest of Japan's main islands?",
+          "choices": [
+            "Hokkaido",
+            "Kyushu",
+            "Honshu",
+            "Shikoku"
+          ],
+          "answer": "Honshu",
+          "note": "Japan also has islands famous for their cats. I should visit."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Where You Lead",
+    "text": "Which singer-songwriter performs Where You Lead, the Gilmore Girls theme song?",
+    "choices": [
+      "Joni Mitchell",
+      "Carly Simon",
+      "Stevie Nicks",
+      "Carole King"
+    ],
+    "answer": "Carole King",
+    "note": "She re-recorded it for the show with her daughter, Louise Goffin."
+  }
+}

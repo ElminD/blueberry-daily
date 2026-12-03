@@ -1,0 +1,144 @@
+{
+  "day": 61,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Brit Tube",
+      "clues": [
+        {
+          "value": 100,
+          "text": "British YouTuber DanTDM became famous for videos of which block-building game?",
+          "choices": [
+            "Terraria",
+            "Minecraft",
+            "Lego Worlds",
+            "Fortnite"
+          ],
+          "answer": "Minecraft",
+          "note": "TDM is short for The Diamond Minecart."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Zoe 'Zoella' Sugg's 2014 debut novel?",
+          "choices": [
+            "The Pointless Book",
+            "Username: Evie",
+            "Love, Tanya",
+            "Girl Online"
+          ],
+          "answer": "Girl Online",
+          "note": "The others are by Alfie Deyes, Joe Sugg and Tanya Burr."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Dan and Phil's 2015 book?",
+          "choices": [
+            "The Amazing Book Is Not on Fire",
+            "Hello Internet!",
+            "The Radio Show Is on Fire",
+            "Draw My Life: The Book"
+          ],
+          "answer": "The Amazing Book Is Not on Fire",
+          "note": "A mash-up of their channel names, AmazingPhil and danisnotonfire."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "City Slicker Nicknames",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which US city is known as the Big Apple?",
+          "choices": [
+            "Los Angeles",
+            "Chicago",
+            "New York City",
+            "Boston"
+          ],
+          "answer": "New York City",
+          "note": "I would prefer the Big Cheez-It."
+        },
+        {
+          "value": 200,
+          "text": "Which US city is known as the Mile High City?",
+          "choices": [
+            "Denver",
+            "Salt Lake City",
+            "Albuquerque",
+            "Santa Fe"
+          ],
+          "answer": "Denver",
+          "note": "Its official elevation is 5,280 feet. Exactly one mile."
+        },
+        {
+          "value": 300,
+          "text": "Which Pacific Northwest city is nicknamed the Emerald City?",
+          "choices": [
+            "Portland",
+            "Spokane",
+            "Tacoma",
+            "Seattle"
+          ],
+          "answer": "Seattle",
+          "note": "Named for all that evergreen. And all that rain."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Hold That Diamond",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the opening credits of RHOBH, each Housewife holds...",
+          "choices": [
+            "An apple",
+            "A diamond",
+            "A peach",
+            "An orange"
+          ],
+          "answer": "A diamond",
+          "note": "Apples are New York, peaches are Atlanta and oranges are Orange County."
+        },
+        {
+          "value": 200,
+          "text": "In which year did The Real Housewives of Beverly Hills premiere?",
+          "choices": [
+            "2008",
+            "2009",
+            "2011",
+            "2010"
+          ],
+          "answer": "2010",
+          "note": "October 14, 2010. Diamonds have been flashing ever since."
+        },
+        {
+          "value": 300,
+          "text": "Original RHOBH Housewife Adrienne Maloof's family owned which NBA team?",
+          "choices": [
+            "Sacramento Kings",
+            "Phoenix Suns",
+            "Los Angeles Clippers",
+            "Golden State Warriors"
+          ],
+          "answer": "Sacramento Kings",
+          "note": "Kings. I approve of anything royal."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Wallaby Way",
+    "text": "In Finding Nemo, the address on the diver's mask is 42 Wallaby Way in which city?",
+    "choices": [
+      "Melbourne",
+      "Brisbane",
+      "Sydney",
+      "Perth"
+    ],
+    "answer": "Sydney",
+    "note": "P. Sherman, 42 Wallaby Way. A movie full of fish, and nobody invited me."
+  }
+}

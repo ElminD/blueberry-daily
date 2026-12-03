@@ -1,0 +1,144 @@
+{
+  "day": 62,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Good Girl Gone Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Rihanna was born in which Caribbean island nation?",
+          "choices": [
+            "Jamaica",
+            "Trinidad and Tobago",
+            "The Bahamas",
+            "Barbados"
+          ],
+          "answer": "Barbados",
+          "note": "She grew up in Bridgetown, the capital."
+        },
+        {
+          "value": 200,
+          "text": "Rihanna's hit Umbrella appears on which 2007 album?",
+          "choices": [
+            "A Girl like Me",
+            "Good Girl Gone Bad",
+            "Rated R",
+            "Loud"
+          ],
+          "answer": "Good Girl Gone Bad",
+          "note": "I do not need an umbrella. I simply refuse to go outside."
+        },
+        {
+          "value": 300,
+          "text": "What was Rihanna's debut single, released in 2005?",
+          "choices": [
+            "Pon de Replay",
+            "SOS",
+            "Unfaithful",
+            "Disturbia"
+          ],
+          "answer": "Pon de Replay",
+          "note": "It reached number 2 on the Billboard Hot 100."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Claw and Order",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lobsters, crabs and shrimp all belong to which group of arthropods?",
+          "choices": [
+            "Arachnids",
+            "Insects",
+            "Crustaceans",
+            "Myriapods"
+          ],
+          "answer": "Crustaceans",
+          "note": "Also known as the good part of the seafood tower."
+        },
+        {
+          "value": 200,
+          "text": "Lobsters and crabs are decapods. How many legs does that name refer to?",
+          "choices": [
+            "Ten",
+            "Six",
+            "Eight",
+            "Twelve"
+          ],
+          "answer": "Ten",
+          "note": "The front pair are the claws."
+        },
+        {
+          "value": 300,
+          "text": "Charles Darwin spent eight years studying which rock-clinging crustaceans?",
+          "choices": [
+            "Isopods",
+            "Krill",
+            "Copepods",
+            "Barnacles"
+          ],
+          "answer": "Barnacles",
+          "note": "Eight years staring at barnacles. I respect that kind of focus."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Front Row Regulars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Anna Wintour has worn which haircut as her signature for decades?",
+          "choices": [
+            "A pixie cut",
+            "A bob",
+            "A chignon",
+            "A shag"
+          ],
+          "answer": "A bob",
+          "note": "With bangs and sunglasses. A queen knows her look. Mine is stripes."
+        },
+        {
+          "value": 200,
+          "text": "New York Times street-style photographer Bill Cunningham famously got around Manhattan by...",
+          "choices": [
+            "Vespa",
+            "Skateboard",
+            "Bicycle",
+            "Limousine"
+          ],
+          "answer": "Bicycle",
+          "note": "In his blue workman's jacket, camera around his neck."
+        },
+        {
+          "value": 300,
+          "text": "Which longtime Vogue editor-at-large wrote the 2020 memoir The Chiffon Trenches?",
+          "choices": [
+            "André Leon Talley",
+            "Grace Coddington",
+            "Hamish Bowles",
+            "Tonne Goodman"
+          ],
+          "answer": "André Leon Talley",
+          "note": "Famous for his capes and caftans. Drama. I love it."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "How Low Can You Go",
+    "text": "The lowest point in North America is in which California national park?",
+    "choices": [
+      "Joshua Tree",
+      "Yosemite",
+      "Sequoia",
+      "Death Valley"
+    ],
+    "answer": "Death Valley",
+    "note": "Badwater Basin, 282 feet below sea level."
+  }
+}

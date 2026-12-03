@@ -1,0 +1,144 @@
+{
+  "day": 73,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Putt It There",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Price Is Right game Hole in One, the contestant plays which sport to try to win a car?",
+          "choices": [
+            "Bowling",
+            "Golf",
+            "Croquet",
+            "Billiards"
+          ],
+          "answer": "Golf",
+          "note": "A small ball rolling across the floor. I could win this game."
+        },
+        {
+          "value": 200,
+          "text": "In Hole in One, how many grocery items does the contestant try to put in price order?",
+          "choices": [
+            "4",
+            "5",
+            "8",
+            "6"
+          ],
+          "answer": "6",
+          "note": "Each one in the right order moves the putt closer to the hole."
+        },
+        {
+          "value": 300,
+          "text": "Because contestants get a second putt, the sign for Hole in One changes to read 'Hole in One...'",
+          "choices": [
+            "or Two",
+            "and Done",
+            "Take Two",
+            "Plus One"
+          ],
+          "answer": "or Two",
+          "note": "Second chances. I get those every time I knock a glass over."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Dear Diary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Bridget in Bridget Jones's Diary (2001)?",
+          "choices": [
+            "Kate Winslet",
+            "Helena Bonham Carter",
+            "Renée Zellweger",
+            "Minnie Driver"
+          ],
+          "answer": "Renée Zellweger",
+          "note": "A Texan playing a Londoner, and she earned an Oscar nomination for it."
+        },
+        {
+          "value": 200,
+          "text": "In Bridget Jones's Diary, what is Mark Darcy's profession?",
+          "choices": [
+            "Barrister",
+            "Publisher",
+            "Surgeon",
+            "TV producer"
+          ],
+          "answer": "Barrister",
+          "note": "And proud owner of one reindeer sweater."
+        },
+        {
+          "value": 300,
+          "text": "At Bridget Jones's birthday dinner, a piece of string turns her soup which color?",
+          "choices": [
+            "Green",
+            "Purple",
+            "Orange",
+            "Blue"
+          ],
+          "answer": "Blue",
+          "note": "Blue soup. I support all blue foods."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Flop Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Ragdoll breed is named for what it tends to do when picked up. What is that?",
+          "choices": [
+            "Purr loudly",
+            "Go limp",
+            "Curl into a ball",
+            "Fall asleep"
+          ],
+          "answer": "Go limp",
+          "note": "I do this too, but only when it is time for the carrier."
+        },
+        {
+          "value": 200,
+          "text": "The Ragdoll was developed in the 1960s in which US state?",
+          "choices": [
+            "Maine",
+            "Texas",
+            "California",
+            "Florida"
+          ],
+          "answer": "California",
+          "note": "Breeder Ann Baker developed them in Riverside."
+        },
+        {
+          "value": 300,
+          "text": "The Ragdoll breed traces back to a white longhaired foundation cat named...",
+          "choices": [
+            "Josephine",
+            "Cleopatra",
+            "Duchess",
+            "Snowball"
+          ],
+          "answer": "Josephine",
+          "note": "One fluffy cat, and a whole breed of floppy descendants."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Fold Here",
+    "text": "Issey Miyake launched which pleated clothing line in 1993?",
+    "choices": [
+      "Homme Plissé",
+      "Bao Bao",
+      "Haat",
+      "Pleats Please"
+    ],
+    "answer": "Pleats Please",
+    "note": "The clothes are cut and sewn first, then pleated."
+  }
+}

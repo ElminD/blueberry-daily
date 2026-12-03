@@ -1,0 +1,144 @@
+{
+  "day": 38,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Fifty Nifty",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which is the largest US state by area?",
+          "choices": [
+            "Alaska",
+            "Texas",
+            "California",
+            "Montana"
+          ],
+          "answer": "Alaska",
+          "note": "More than twice the size of Texas."
+        },
+        {
+          "value": 200,
+          "text": "Which is the smallest US state by area?",
+          "choices": [
+            "Delaware",
+            "Connecticut",
+            "Rhode Island",
+            "New Jersey"
+          ],
+          "answer": "Rhode Island",
+          "note": "Small but mighty. I relate."
+        },
+        {
+          "value": 300,
+          "text": "Which state was the 50th and most recent admitted to the Union, in 1959?",
+          "choices": [
+            "Alaska",
+            "Hawaii",
+            "Arizona",
+            "New Mexico"
+          ],
+          "answer": "Hawaii",
+          "note": "Alaska became the 49th earlier that same year."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "That's All",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Miranda Priestly in The Devil Wears Prada (2006)?",
+          "choices": [
+            "Glenn Close",
+            "Helen Mirren",
+            "Sigourney Weaver",
+            "Meryl Streep"
+          ],
+          "answer": "Meryl Streep",
+          "note": "The boss everyone tiptoes around. I am told I am similar at 5 a.m."
+        },
+        {
+          "value": 200,
+          "text": "In The Devil Wears Prada (2006), Andy must track down the unpublished manuscript of which book series for Miranda's twins?",
+          "choices": [
+            "Twilight",
+            "The Hunger Games",
+            "A Series of Unfortunate Events",
+            "Harry Potter"
+          ],
+          "answer": "Harry Potter",
+          "note": "An impossible errand, done before lunch."
+        },
+        {
+          "value": 300,
+          "text": "In The Devil Wears Prada (2006), what is the name of Miranda's St. Bernard?",
+          "choices": [
+            "Priscilla",
+            "Patricia",
+            "Penelope",
+            "Gertrude"
+          ],
+          "answer": "Patricia",
+          "note": "A very big dog with a very proper name."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Add to Cat Cart",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When Amazon opened online in 1995, what did it sell?",
+          "choices": [
+            "Music CDs",
+            "Electronics",
+            "Books",
+            "Toys"
+          ],
+          "answer": "Books",
+          "note": "Now it mostly sells boxes for me to sit in."
+        },
+        {
+          "value": 200,
+          "text": "eBay started in 1995 under which original name?",
+          "choices": [
+            "AuctionWeb",
+            "BidNet",
+            "TradePost",
+            "Web Bazaar"
+          ],
+          "answer": "AuctionWeb",
+          "note": "It became eBay in 1997."
+        },
+        {
+          "value": 300,
+          "text": "In 1994, Jeff Bezos first named the company that became Amazon after which magic word?",
+          "choices": [
+            "Presto",
+            "Cadabra",
+            "Shazam",
+            "Alakazam"
+          ],
+          "answer": "Cadabra",
+          "note": "As in abracadabra. He soon switched to the name of a very big river."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Ridge Lines",
+    "text": "The raised ridges that run down corduroy fabric are called...",
+    "choices": [
+      "Wales",
+      "Selvages",
+      "Plackets",
+      "Gussets"
+    ],
+    "answer": "Wales",
+    "note": "The wale count is the number of ridges per inch."
+  }
+}

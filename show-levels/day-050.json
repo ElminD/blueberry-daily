@@ -1,0 +1,144 @@
+{
+  "day": 50,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Take It Off!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted the first season of The Masked Singer in the US, in 2019?",
+          "choices": [
+            "Nick Cannon",
+            "Ryan Seacrest",
+            "Terry Crews",
+            "Joel McHale"
+          ],
+          "answer": "Nick Cannon",
+          "note": "I would be unmasked at once. The tail gives it away."
+        },
+        {
+          "value": 200,
+          "text": "In season 1 of The Masked Singer (US), which singer was unmasked as the winning Monster?",
+          "choices": [
+            "Ne-Yo",
+            "Akon",
+            "T-Pain",
+            "Usher"
+          ],
+          "answer": "T-Pain",
+          "note": "A fuzzy one-eyed monster with a huge voice."
+        },
+        {
+          "value": 300,
+          "text": "In season 2 of The Masked Singer (US), which entertainer was unmasked as the winning Fox?",
+          "choices": [
+            "Jamie Foxx",
+            "Wayne Brady",
+            "Taye Diggs",
+            "Terrence Howard"
+          ],
+          "answer": "Wayne Brady",
+          "note": "Jamie Foxx would have been too easy."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Spa Day",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At nail-trim time, the pink core inside a claw that you avoid cutting is called the...",
+          "choices": [
+            "Cuticle",
+            "Pulp",
+            "Marrow",
+            "Quick"
+          ],
+          "answer": "Quick",
+          "note": "It holds the blood vessels and nerves. Trim only the clear tip, please."
+        },
+        {
+          "value": 200,
+          "text": "Which powder is kept nearby in case a nail gets clipped a little too short?",
+          "choices": [
+            "Talcum powder",
+            "Flea powder",
+            "Catnip powder",
+            "Styptic powder"
+          ],
+          "answer": "Styptic powder",
+          "note": "It stops a little bleeding fast."
+        },
+        {
+          "value": 300,
+          "text": "Which veterinarian founded the Fear Free program for calmer vet visits in 2016?",
+          "choices": [
+            "Dr. Andy Roark",
+            "Dr. Marty Becker",
+            "Dr. Evan Antin",
+            "Dr. Jeff Werber"
+          ],
+          "answer": "Dr. Marty Becker",
+          "note": "Calm visits and plenty of treats. I support the treats part."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Bounce and Tumble",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On ABC's Wipeout (2008), which obstacle was made of four giant red spheres?",
+          "choices": [
+            "The Sucker Punch",
+            "The Sweeper",
+            "The Big Balls",
+            "The Dizzy Dummy"
+          ],
+          "answer": "The Big Balls",
+          "note": "Four big bouncy balls. I would have nailed it."
+        },
+        {
+          "value": 200,
+          "text": "Which NBA star is an executive producer of NBC's game show The Wall (2016)?",
+          "choices": [
+            "LeBron James",
+            "Stephen Curry",
+            "Shaquille O'Neal",
+            "Kevin Durant"
+          ],
+          "answer": "LeBron James",
+          "note": "A four-story pegboard. Things falling off high places is my favorite genre."
+        },
+        {
+          "value": 300,
+          "text": "On ABC's Wipeout (2008), who was the original sideline co-host alongside John Anderson and John Henson?",
+          "choices": [
+            "Brooke Burke",
+            "Jill Wagner",
+            "Erin Andrews",
+            "Maria Menounos"
+          ],
+          "answer": "Jill Wagner",
+          "note": "The two Johns stayed dry in the booth."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Spiny Nursery",
+    "text": "A baby echidna is informally called a...",
+    "choices": [
+      "Puggle",
+      "Joey",
+      "Pinkie",
+      "Kit"
+    ],
+    "answer": "Puggle",
+    "note": "It hatches from an egg. Echidnas are monotremes, like the platypus."
+  }
+}

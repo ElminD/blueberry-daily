@@ -1,0 +1,144 @@
+{
+  "day": 75,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Wednesday Surgery",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Finish the 2018 meme: 'They did surgery on a...'",
+          "choices": [
+            "Cherry",
+            "Grape",
+            "Blueberry",
+            "Olive"
+          ],
+          "answer": "Grape",
+          "note": "Not a blueberry. I checked. I am fine."
+        },
+        {
+          "value": 200,
+          "text": "The 'It is Wednesday, my dudes' meme pictures which kind of animal?",
+          "choices": [
+            "Cat",
+            "Lizard",
+            "Owl",
+            "Frog"
+          ],
+          "answer": "Frog",
+          "note": "A Budgett's frog, to be exact."
+        },
+        {
+          "value": 300,
+          "text": "The video behind the 2018 fruit-surgery meme was showing off which surgical robot system?",
+          "choices": [
+            "da Vinci",
+            "Mako",
+            "ROSA",
+            "CyberKnife"
+          ],
+          "answer": "da Vinci",
+          "note": "A robot built for tiny, careful work. So, not a cat."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Ear Flaps Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which of these can hear the highest-pitched sounds?",
+          "choices": [
+            "A human",
+            "A dog",
+            "A cat",
+            "An elephant"
+          ],
+          "answer": "A cat",
+          "note": "Which is how I hear a chip bag open from three rooms away."
+        },
+        {
+          "value": 200,
+          "text": "The proper name for a cat's outer ear flap is the...",
+          "choices": [
+            "Pinna",
+            "Cochlea",
+            "Incus",
+            "Eustachian tube"
+          ],
+          "answer": "Pinna",
+          "note": "The little pouch on its edge is nicknamed Henry's pocket."
+        },
+        {
+          "value": 300,
+          "text": "The hollow bony chamber of a cat's skull that houses the middle ear is the...",
+          "choices": [
+            "Guttural pouch",
+            "Frontal sinus",
+            "Cribriform plate",
+            "Tympanic bulla"
+          ],
+          "answer": "Tympanic bulla",
+          "note": "In cats, a bony septum divides it into two compartments."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Tree Hill Tales",
+      "clues": [
+        {
+          "value": 100,
+          "text": "One Tree Hill is set in the fictional town of Tree Hill in which US state?",
+          "choices": [
+            "South Carolina",
+            "North Carolina",
+            "Georgia",
+            "Virginia"
+          ],
+          "answer": "North Carolina",
+          "note": "It was filmed in Wilmington, North Carolina."
+        },
+        {
+          "value": 200,
+          "text": "Who sings I Don't Want to Be, the One Tree Hill theme song?",
+          "choices": [
+            "Jason Mraz",
+            "John Mayer",
+            "Gavin DeGraw",
+            "Howie Day"
+          ],
+          "answer": "Gavin DeGraw",
+          "note": "I don't want to be anything other than a cat."
+        },
+        {
+          "value": 300,
+          "text": "On One Tree Hill, Peyton books bands at which Tree Hill nightclub?",
+          "choices": [
+            "Tric",
+            "The Bait Shop",
+            "P3",
+            "The Bronze"
+          ],
+          "answer": "Tric",
+          "note": "The Bait Shop is The O.C., P3 is Charmed and The Bronze is Buffy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Started, So I'll Finish",
+    "text": "Who was the original host of the UK quiz Mastermind, famous for saying 'I've started so I'll finish'?",
+    "choices": [
+      "Bamber Gascoigne",
+      "Jeremy Paxman",
+      "Bruce Forsyth",
+      "Magnus Magnusson"
+    ],
+    "answer": "Magnus Magnusson",
+    "note": "He hosted from 1972 to 1997. I never finish what I start, except dinner."
+  }
+}

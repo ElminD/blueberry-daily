@@ -1,0 +1,144 @@
+{
+  "day": 54,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Million Dollar Moves",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The original Million Dollar Listing, which premiered in 2006, is set in which city?",
+          "choices": [
+            "Los Angeles",
+            "Chicago",
+            "Dallas",
+            "Las Vegas"
+          ],
+          "answer": "Los Angeles",
+          "note": "I only tour homes with sunny windowsills."
+        },
+        {
+          "value": 200,
+          "text": "Million Dollar Listing New York's Fredrik Eklund celebrates with which signature move?",
+          "choices": [
+            "Backflip",
+            "Cartwheel",
+            "High kick",
+            "Moonwalk"
+          ],
+          "answer": "High kick",
+          "note": "Usually with a 'Weee!' to go with it."
+        },
+        {
+          "value": 300,
+          "text": "Before real estate, Million Dollar Listing New York's Ryan Serhant acted on which soap opera?",
+          "choices": [
+            "Guiding Light",
+            "As the World Turns",
+            "All My Children",
+            "One Life to Live"
+          ],
+          "answer": "As the World Turns",
+          "note": "From daytime drama to open houses."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Pins and Profiles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Pinterest, a collection where you save your Pins is called a...",
+          "choices": [
+            "Wall",
+            "Album",
+            "Folder",
+            "Board"
+          ],
+          "answer": "Board",
+          "note": "Mine would be titled 'Boxes I Have Loved.'"
+        },
+        {
+          "value": 200,
+          "text": "Which company bought LinkedIn in 2016?",
+          "choices": [
+            "Google",
+            "Salesforce",
+            "Oracle",
+            "Microsoft"
+          ],
+          "answer": "Microsoft",
+          "note": "My profile: host, snack inspector, professional napper."
+        },
+        {
+          "value": 300,
+          "text": "LinkedIn launched in which year?",
+          "choices": [
+            "2000",
+            "2003",
+            "2006",
+            "2008"
+          ],
+          "answer": "2003",
+          "note": "That makes it older than Facebook, YouTube and Twitter."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Halftime Headliners",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which pop star headlined the Super Bowl LI halftime show in 2017, opening from the stadium roof?",
+          "choices": [
+            "Katy Perry",
+            "Pink",
+            "Lady Gaga",
+            "Kesha"
+          ],
+          "answer": "Lady Gaga",
+          "note": "A very good jump. I rate it as a professional."
+        },
+        {
+          "value": 200,
+          "text": "Who co-headlined the Super Bowl LIV halftime show in 2020 with Shakira?",
+          "choices": [
+            "Jennifer Lopez",
+            "Christina Aguilera",
+            "Camila Cabello",
+            "Gwen Stefani"
+          ],
+          "answer": "Jennifer Lopez",
+          "note": "The game was played in Miami Gardens, Florida."
+        },
+        {
+          "value": 300,
+          "text": "Which pop group headlined the Super Bowl XLV halftime show in 2011?",
+          "choices": [
+            "OneRepublic",
+            "The Black Eyed Peas",
+            "The Pussycat Dolls",
+            "Fall Out Boy"
+          ],
+          "answer": "The Black Eyed Peas",
+          "note": "With special guests Usher and Slash."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Survey Says: 1999",
+    "text": "When Family Feud was revived in 1999, which comedian was its first host?",
+    "choices": [
+      "Louie Anderson",
+      "Drew Carey",
+      "Jeff Foxworthy",
+      "Howie Mandel"
+    ],
+    "answer": "Louie Anderson",
+    "note": "Survey says: dinner time."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 45,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Kitten Season",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In temperate climates, 'kitten season' at animal shelters begins in which season?",
+          "choices": [
+            "Summer",
+            "Fall",
+            "Winter",
+            "Spring"
+          ],
+          "answer": "Spring",
+          "note": "The best season: more cats."
+        },
+        {
+          "value": 200,
+          "text": "Which environmental cue switches on a cat's breeding season?",
+          "choices": [
+            "Rising temperatures",
+            "Lengthening daylight",
+            "Spring rainfall",
+            "The full moon"
+          ],
+          "answer": "Lengthening daylight",
+          "note": "Cats are long-day breeders."
+        },
+        {
+          "value": 300,
+          "text": "Queens cycle again and again, but only during part of the year. The term for this is...",
+          "choices": [
+            "Seasonally polyestrous",
+            "Seasonally monoestrous",
+            "Nonseasonally polyestrous",
+            "Nonseasonally monoestrous"
+          ],
+          "answer": "Seasonally polyestrous",
+          "note": "Poly for many cycles, seasonally for the time of year."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Go West, Young Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which ship carried the Pilgrims to Plymouth in 1620?",
+          "choices": [
+            "Santa Maria",
+            "Golden Hind",
+            "Mayflower",
+            "Discovery"
+          ],
+          "answer": "Mayflower",
+          "note": "Ships' cats were common back then. Just saying."
+        },
+        {
+          "value": 200,
+          "text": "In 1803, the United States bought the Louisiana Territory from which country?",
+          "choices": [
+            "Spain",
+            "Britain",
+            "France",
+            "Mexico"
+          ],
+          "answer": "France",
+          "note": "The deal roughly doubled the size of the country."
+        },
+        {
+          "value": 300,
+          "text": "Gold was found at Sutter's Mill, setting off the California Gold Rush, in which year?",
+          "choices": [
+            "1848",
+            "1849",
+            "1846",
+            "1852"
+          ],
+          "answer": "1848",
+          "note": "Found in 1848. The famous forty-niners rushed in the next year."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Selena and Demi",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Before going solo, Selena Gomez fronted a pop band called Selena Gomez & the...",
+          "choices": [
+            "Machine",
+            "Scene",
+            "Heartbreakers",
+            "Stars"
+          ],
+          "answer": "Scene",
+          "note": "Florence has the Machine. Tom Petty had the Heartbreakers."
+        },
+        {
+          "value": 200,
+          "text": "Demi Lovato's devoted fans are known as...",
+          "choices": [
+            "Selenators",
+            "Swifties",
+            "Arianators",
+            "Lovatics"
+          ],
+          "answer": "Lovatics",
+          "note": "My fans are called humans."
+        },
+        {
+          "value": 300,
+          "text": "Selena Gomez was named after Selena Quintanilla, a star of which music genre?",
+          "choices": [
+            "Tejano",
+            "Reggaeton",
+            "Bossa nova",
+            "Flamenco"
+          ],
+          "answer": "Tejano",
+          "note": "Tejano music comes from Texas, where both Selenas were born."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Costume Royalty",
+    "text": "Which costume designer dressed both Sex and the City (the TV series) and The Devil Wears Prada (2006)?",
+    "choices": [
+      "Sandy Powell",
+      "Colleen Atwood",
+      "Ruth E. Carter",
+      "Patricia Field"
+    ],
+    "answer": "Patricia Field",
+    "note": "The tutu and the cerulean sweater speech, one closet."
+  }
+}

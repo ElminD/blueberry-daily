@@ -1,0 +1,144 @@
+{
+  "day": 80,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Vander-Spin-Offs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vanderpump Villa premiered in 2024 on which streaming service?",
+          "choices": [
+            "Peacock",
+            "Netflix",
+            "Hulu",
+            "Max"
+          ],
+          "answer": "Hulu",
+          "note": "Season 1 was set at a chateau in France, run Lisa's way."
+        },
+        {
+          "value": 200,
+          "text": "Overserved with Lisa Vanderpump aired in 2021 on which cable network?",
+          "choices": [
+            "E!",
+            "Bravo",
+            "Food Network",
+            "TLC"
+          ],
+          "answer": "E!",
+          "note": "Dinner parties at Villa Rosa. My invitation got lost."
+        },
+        {
+          "value": 300,
+          "text": "Vanderpump Dogs premiered in 2021 on which streaming service?",
+          "choices": [
+            "Hulu",
+            "Discovery+",
+            "Paramount+",
+            "Peacock"
+          ],
+          "answer": "Peacock",
+          "note": "A whole show about dogs. I will allow it, once."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Feeling Lucky",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Google's homepage has long had a button that reads 'I'm Feeling...'",
+          "choices": [
+            "Brave",
+            "Lucky",
+            "Clever",
+            "Ready"
+          ],
+          "answer": "Lucky",
+          "note": "I'm feeling hungry. Always."
+        },
+        {
+          "value": 200,
+          "text": "Google's name is a play on which number word?",
+          "choices": [
+            "Gross",
+            "Myriad",
+            "Gazillion",
+            "Googol"
+          ],
+          "answer": "Googol",
+          "note": "A googol is a 1 followed by 100 zeros."
+        },
+        {
+          "value": 300,
+          "text": "What did Larry Page and Sergey Brin first call the search engine they built at Stanford?",
+          "choices": [
+            "BackRub",
+            "WebCrawler",
+            "AltaVista",
+            "Excite"
+          ],
+          "answer": "BackRub",
+          "note": "BackRub. Finally, a tech company that understood cats."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Body Language 101",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat flattens his ears out sideways, the look is nicknamed...",
+          "choices": [
+            "Helicopter ears",
+            "Satellite ears",
+            "Airplane ears",
+            "Umbrella ears"
+          ],
+          "answer": "Airplane ears",
+          "note": "Ears out like wings means I am not amused."
+        },
+        {
+          "value": 200,
+          "text": "A cat raising his rear end when scratched at the base of the tail is nicknamed...",
+          "choices": [
+            "Forklift hips",
+            "Elevator butt",
+            "Rocket rump",
+            "Drawbridge tail"
+          ],
+          "answer": "Elevator butt",
+          "note": "Going up!"
+        },
+        {
+          "value": 300,
+          "text": "What is the term for cats rubbing their bodies against each other?",
+          "choices": [
+            "Allogrooming",
+            "Flehmen",
+            "Kneading",
+            "Allorubbing"
+          ],
+          "answer": "Allorubbing",
+          "note": "Allogrooming is when cats groom each other."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Full of Hot Air",
+    "text": "The Dyson Airwrap, launched in 2018, wraps hair around its barrel using which aerodynamic effect?",
+    "choices": [
+      "Coanda effect",
+      "Venturi effect",
+      "Doppler effect",
+      "Magnus effect"
+    ],
+    "answer": "Coanda effect",
+    "note": "Fast air follows a curved surface and takes the hair with it."
+  }
+}
