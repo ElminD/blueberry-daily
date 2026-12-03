@@ -1,0 +1,144 @@
+{
+  "day": 357,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Before the Diamond",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Before joining RHOBH, Denise Richards starred in which 1999 James Bond film?",
+          "choices": [
+            "GoldenEye",
+            "The World Is Not Enough",
+            "Tomorrow Never Dies",
+            "Die Another Day"
+          ],
+          "answer": "The World Is Not Enough",
+          "note": "She played a nuclear physicist, Dr. Christmas Jones."
+        },
+        {
+          "value": 200,
+          "text": "Before joining RHOBH, Garcelle Beauvais played Fancy on which 1990s sitcom?",
+          "choices": [
+            "Martin",
+            "Moesha",
+            "The Jamie Foxx Show",
+            "Living Single"
+          ],
+          "answer": "The Jamie Foxx Show",
+          "note": "Fancy worked the front desk at the family hotel."
+        },
+        {
+          "value": 300,
+          "text": "Before joining RHOBH, Eileen Davidson played which long-running character on The Young and the Restless?",
+          "choices": [
+            "Victoria Newman",
+            "Nikki Newman",
+            "Sharon Newman",
+            "Ashley Abbott"
+          ],
+          "answer": "Ashley Abbott",
+          "note": "A soap legend before she was a Housewife."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Fin-tastic Sharks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which gentle, spotted, filter-feeding shark is the largest living fish?",
+          "choices": [
+            "Whale shark",
+            "Great white shark",
+            "Hammerhead shark",
+            "Tiger shark"
+          ],
+          "answer": "Whale shark",
+          "note": "Gentle giants that eat plankton."
+        },
+        {
+          "value": 200,
+          "text": "What are the tiny tooth-like scales that cover a shark's skin called?",
+          "choices": [
+            "Cycloid scales",
+            "Dermal denticles",
+            "Scutes",
+            "Setae"
+          ],
+          "answer": "Dermal denticles",
+          "note": "Sharkskin feels like sandpaper, thanks to them."
+        },
+        {
+          "value": 300,
+          "text": "What are the jelly-filled pores on a shark's snout that detect electric fields called?",
+          "choices": [
+            "Lateral line",
+            "Swim bladders",
+            "Ampullae of Lorenzini",
+            "Gill rakers"
+          ],
+          "answer": "Ampullae of Lorenzini",
+          "note": "A sixth sense for finding hidden prey."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Body of Knowledge",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many chambers are in the human heart?",
+          "choices": [
+            "2",
+            "3",
+            "6",
+            "4"
+          ],
+          "answer": "4",
+          "note": "Two atria and two ventricles."
+        },
+        {
+          "value": 200,
+          "text": "What is the largest organ of the human body?",
+          "choices": [
+            "Skin",
+            "Brain",
+            "Lungs",
+            "Heart"
+          ],
+          "answer": "Skin",
+          "note": "Your skin is an organ, and it's the biggest."
+        },
+        {
+          "value": 300,
+          "text": "Which tiny bone in the middle ear is the smallest in the human body?",
+          "choices": [
+            "Malleus",
+            "Stapes",
+            "Incus",
+            "Lacrimal"
+          ],
+          "answer": "Stapes",
+          "note": "Also called the stirrup, because of its shape."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Peas Please",
+    "text": "What do the initials in the Black Eyed Peas' 2009 album title The E.N.D. stand for?",
+    "choices": [
+      "Everybody Needs Dancing",
+      "The Earth Never Dims",
+      "The Energy Never Dies",
+      "Every Noise Drops"
+    ],
+    "answer": "The Energy Never Dies",
+    "note": "Their album came with big hits and a very big beat."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 361,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Desert Plumbing",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which organs concentrate a cat's urine, helping it save water?",
+          "choices": [
+            "Liver",
+            "Kidneys",
+            "Pancreas",
+            "Spleen"
+          ],
+          "answer": "Kidneys",
+          "note": "Cats are masters of water saving."
+        },
+        {
+          "value": 200,
+          "text": "The cat's low thirst and water-saving body were shaped by ancestors living in which dry habitat?",
+          "choices": [
+            "Rainforest",
+            "Arctic tundra",
+            "Desert",
+            "Wetland"
+          ],
+          "answer": "Desert",
+          "note": "That's why many cats prefer moving water, but still drink little."
+        },
+        {
+          "value": 300,
+          "text": "Per IRIS guidelines, a cat's urine is considered concentrated above which specific gravity?",
+          "choices": [
+            "1.025",
+            "1.015",
+            "1.010",
+            "1.035"
+          ],
+          "answer": "1.035",
+          "note": "Concentrated urine means the kidneys are doing their job."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Crowned in Mallorca",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who won Love Island UK series 8 (2022) alongside Davide Sanclimenti?",
+          "choices": [
+            "Ekin-Su Culculoglu",
+            "Tasha Ghouri",
+            "Gemma Owen",
+            "Indiyah Polack"
+          ],
+          "answer": "Ekin-Su Culculoglu",
+          "note": "A Mallorca-set win."
+        },
+        {
+          "value": 200,
+          "text": "Who won Love Island UK series 4 (2018) alongside Jack Fincham?",
+          "choices": [
+            "Laura Anderson",
+            "Dani Dyer",
+            "Megan Barton-Hanson",
+            "Amber Davies"
+          ],
+          "answer": "Dani Dyer",
+          "note": "The couple who took the crown that summer."
+        },
+        {
+          "value": 300,
+          "text": "Who won Love Island UK series 1 (2015)?",
+          "choices": [
+            "Cara De La Hoyde and Nathan Massey",
+            "Kem Cetinay and Amber Davies",
+            "Jess Hayes and Max Morley",
+            "Amber Gill and Greg O'Shea"
+          ],
+          "answer": "Jess Hayes and Max Morley",
+          "note": "The very first winners of the UK format."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Puzzle Pages",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the NYT game Connections, how many groups do you sort the 16 words into?",
+          "choices": [
+            "3",
+            "5",
+            "8",
+            "4"
+          ],
+          "answer": "4",
+          "note": "Four groups of four."
+        },
+        {
+          "value": 200,
+          "text": "In the NYT game Spelling Bee, how many letters appear in each day's honeycomb?",
+          "choices": [
+            "7",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": "7",
+          "note": "One center letter and six around it."
+        },
+        {
+          "value": 300,
+          "text": "In NYT Spelling Bee, what title do you earn for finding every word in a puzzle?",
+          "choices": [
+            "Genius",
+            "Queen Bee",
+            "Amazing",
+            "Solid"
+          ],
+          "answer": "Queen Bee",
+          "note": "Buzzworthy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Fair Warning",
+    "text": "What is the term for the bright warning coloration that advertises toxicity?",
+    "choices": [
+      "Camouflage",
+      "Countershading",
+      "Aposematism",
+      "Mimicry"
+    ],
+    "answer": "Aposematism",
+    "note": "Bright colors can mean 'back off, I'm toxic.' Poison dart frogs wear them well."
+  }
+}

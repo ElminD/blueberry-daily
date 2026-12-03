@@ -1,0 +1,144 @@
+{
+  "day": 349,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Creek Week",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Dawson's Creek character is played by Katie Holmes?",
+          "choices": [
+            "Jen Lindley",
+            "Joey Potter",
+            "Andie McPhee",
+            "Audrey Liddell"
+          ],
+          "answer": "Joey Potter",
+          "note": "Joey, the girl with the dock view."
+        },
+        {
+          "value": 200,
+          "text": "Dawson's Creek is set in which fictional Massachusetts town?",
+          "choices": [
+            "Cape Harbor",
+            "Sunnydale",
+            "Capeside",
+            "Mystic Falls"
+          ],
+          "answer": "Capeside",
+          "note": "A small town with big feelings."
+        },
+        {
+          "value": 300,
+          "text": "In the summer of 2000, Pacey sails away with his love on a boat named what?",
+          "choices": [
+            "Sea Breeze",
+            "Lucky Break",
+            "Windward",
+            "True Love"
+          ],
+          "answer": "True Love",
+          "note": "A boat with a very on-the-nose name."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Tufts of Luck",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lynxes are famous for the black ___ of hair at the tips of their ears.",
+          "choices": [
+            "Tufts",
+            "Ruffs",
+            "Whorls",
+            "Bristles"
+          ],
+          "answer": "Tufts",
+          "note": "A wild cat with fancy ear accessories."
+        },
+        {
+          "value": 200,
+          "text": "The Canada lynx has oversized, furry paws that work like what?",
+          "choices": [
+            "Flippers",
+            "Snowshoes",
+            "Rollerblades",
+            "Crampons"
+          ],
+          "answer": "Snowshoes",
+          "note": "Big paws spread the weight on top of the snow."
+        },
+        {
+          "value": 300,
+          "text": "Which North American wild cat has the scientific name Lynx rufus?",
+          "choices": [
+            "Cougar",
+            "Canada lynx",
+            "Bobcat",
+            "Ocelot"
+          ],
+          "answer": "Bobcat",
+          "note": "A short-tailed cousin of the lynx, spotted and sassy."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Happy Hour Homework",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which fruit juice is mixed with sparkling wine to make a mimosa?",
+          "choices": [
+            "Grapefruit juice",
+            "Pineapple juice",
+            "Cranberry juice",
+            "Orange juice"
+          ],
+          "answer": "Orange juice",
+          "note": "Brunch trivia, my specialty."
+        },
+        {
+          "value": 200,
+          "text": "Which base spirit is used in a mojito?",
+          "choices": [
+            "Rum",
+            "Vodka",
+            "Gin",
+            "Tequila"
+          ],
+          "answer": "Rum",
+          "note": "Rum, mint, lime, sugar and soda."
+        },
+        {
+          "value": 300,
+          "text": "Which fizzy mixer joins vodka and lime in a Moscow mule?",
+          "choices": [
+            "Tonic water",
+            "Ginger beer",
+            "Club soda",
+            "Cola"
+          ],
+          "answer": "Ginger beer",
+          "note": "Traditionally served in a copper mug."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Good Job, Bub",
+    "text": "Lil Bub, the internet-famous cat with a tiny tongue, was based in Bloomington in which US state?",
+    "choices": [
+      "Illinois",
+      "Ohio",
+      "Indiana",
+      "Kentucky"
+    ],
+    "answer": "Indiana",
+    "note": "A Hoosier cat with a worldwide fan club."
+  }
+}

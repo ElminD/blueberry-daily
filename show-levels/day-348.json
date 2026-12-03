@@ -1,0 +1,144 @@
+{
+  "day": 348,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Hare Care",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a male rabbit called?",
+          "choices": [
+            "Buck",
+            "Boar",
+            "Tom",
+            "Stag"
+          ],
+          "answer": "Buck",
+          "note": "A buck, a doe and a kit."
+        },
+        {
+          "value": 200,
+          "text": "What is a rabbit's happy twisting jump in the air called?",
+          "choices": [
+            "Flop",
+            "Binky",
+            "Thump",
+            "Loaf"
+          ],
+          "answer": "Binky",
+          "note": "A binky means a bunny is feeling great."
+        },
+        {
+          "value": 300,
+          "text": "What are the soft, nutrient-rich droppings a rabbit eats directly from its body called?",
+          "choices": [
+            "Pellets",
+            "Hairballs",
+            "Cecotropes",
+            "Castings"
+          ],
+          "answer": "Cecotropes",
+          "note": "A rabbit's second chance to digest, and totally normal."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Watch This Face",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The colorful plastic Swatch watch brand comes from which country?",
+          "choices": [
+            "Japan",
+            "Germany",
+            "Italy",
+            "Switzerland"
+          ],
+          "answer": "Switzerland",
+          "note": "A very Swiss idea, but with bold colors."
+        },
+        {
+          "value": 200,
+          "text": "After Apollo 11 in 1969, the Omega Speedmaster earned which nickname?",
+          "choices": [
+            "Moonwatch",
+            "Starwatch",
+            "Skywatch",
+            "Astrowatch"
+          ],
+          "answer": "Moonwatch",
+          "note": "The first watch on the Moon, officially."
+        },
+        {
+          "value": 300,
+          "text": "In 1904 Cartier made a wristwatch for Alberto Santos-Dumont. What was his profession?",
+          "choices": [
+            "Sailor",
+            "Aviator",
+            "Polar explorer",
+            "Diver"
+          ],
+          "answer": "Aviator",
+          "note": "Cartier made a wristwatch so he could keep both hands on the controls."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "WeHo Address Book",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Vanderpump Rules, SUR is located in which city within Los Angeles County?",
+          "choices": [
+            "Beverly Hills",
+            "Santa Monica",
+            "West Hollywood",
+            "Burbank"
+          ],
+          "answer": "West Hollywood",
+          "note": "A glamorous address for dinner, drama and sparkly dresses."
+        },
+        {
+          "value": 200,
+          "text": "On Vanderpump Rules, SUR's address is on which boulevard?",
+          "choices": [
+            "Melrose Avenue",
+            "Sunset Boulevard",
+            "La Cienega Boulevard",
+            "Robertson Boulevard"
+          ],
+          "answer": "Robertson Boulevard",
+          "note": "Lisa Vanderpump's restaurant, a landmark of reality TV."
+        },
+        {
+          "value": 300,
+          "text": "Lisa Vanderpump says the name SUR stands for what?",
+          "choices": [
+            "Sexy Unique Restaurant",
+            "Sweet Upscale Room",
+            "Seaside Urban Retreat",
+            "Stylish Upper Reserve"
+          ],
+          "answer": "Sexy Unique Restaurant",
+          "note": "Sexy, unique and always full of sparkle."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Fatty Acid Trip",
+    "text": "Cats cannot make which essential fatty acid from linoleic acid, so they need it from animal fat?",
+    "choices": [
+      "Oleic acid",
+      "Arachidonic acid",
+      "Palmitic acid",
+      "Stearic acid"
+    ],
+    "answer": "Arachidonic acid",
+    "note": "That is why obligate carnivores like me read the label, and the meat."
+  }
+}

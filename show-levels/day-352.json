@@ -1,0 +1,144 @@
+{
+  "day": 352,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Mite Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Mange in dogs is caused by which kind of tiny parasite?",
+          "choices": [
+            "Mites",
+            "Fleas",
+            "Lice",
+            "Ticks"
+          ],
+          "answer": "Mites",
+          "note": "Mange is no fun, but treatable."
+        },
+        {
+          "value": 200,
+          "text": "Demodex mites live inside which skin structure?",
+          "choices": [
+            "Ear canal",
+            "Hair follicles",
+            "Gut lining",
+            "Blood vessels"
+          ],
+          "answer": "Hair follicles",
+          "note": "Demodex mites are normal in small numbers on healthy dogs."
+        },
+        {
+          "value": 300,
+          "text": "Otodectes cynotis, a common mite in dogs and cats, infests which body part?",
+          "choices": [
+            "Paws",
+            "Eyes",
+            "Ears",
+            "Nose"
+          ],
+          "answer": "Ears",
+          "note": "Dark, crusty debris in the ear is the classic sign."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Date Card Decoder",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Bachelor, what is the week called when the lead visits the final four contestants' families?",
+          "choices": [
+            "Homecoming",
+            "Roots Week",
+            "Family Week",
+            "Hometowns"
+          ],
+          "answer": "Hometowns",
+          "note": "Meeting the family, nerves and all."
+        },
+        {
+          "value": 200,
+          "text": "On The Bachelor, what is the private overnight suite offered on a date card in the final-three week called?",
+          "choices": [
+            "Fantasy suite",
+            "Dream Suite",
+            "Honeymoon Suite",
+            "Rose Suite"
+          ],
+          "answer": "Fantasy suite",
+          "note": "Fantasy suites are the final-three tradition."
+        },
+        {
+          "value": 300,
+          "text": "On The Bachelor, what is the date called where two contestants go out with the lead and usually only one stays?",
+          "choices": [
+            "Group date",
+            "Two-on-one date",
+            "One-on-one date",
+            "Chaperone date"
+          ],
+          "answer": "Two-on-one date",
+          "note": "Two go in, only one leaves with the rose."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "What's the Sitch?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Kim Possible, what is the name of Kim's best friend and sidekick?",
+          "choices": [
+            "Wade Load",
+            "Rufus",
+            "Ron Stoppable",
+            "Josh Mankey"
+          ],
+          "answer": "Ron Stoppable",
+          "note": "Rufus, the naked mole-rat, is Ron's pet, not his name."
+        },
+        {
+          "value": 200,
+          "text": "In Kim Possible, what is the name of Dr. Drakken's green-glowing sidekick?",
+          "choices": [
+            "Camille Leon",
+            "Bonnie Rockwaller",
+            "Monique",
+            "Shego"
+          ],
+          "answer": "Shego",
+          "note": "Shego is the most fun villain on the show."
+        },
+        {
+          "value": 300,
+          "text": "In Kim Possible, at which fast-food restaurant do Kim and Ron hang out?",
+          "choices": [
+            "Bueno Nacho",
+            "Taco Loco",
+            "Pizza Planet",
+            "Burger Barn"
+          ],
+          "answer": "Bueno Nacho",
+          "note": "Naco, anyone?"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Diamond in the Mail",
+    "text": "In 1958, jeweler Harry Winston sent the Hope Diamond to the Smithsonian in which way?",
+    "choices": [
+      "By armored truck",
+      "By registered mail",
+      "By private jet",
+      "By train courier"
+    ],
+    "answer": "By registered mail",
+    "note": "The trip cost $145.29, mostly insurance, and the package arrived safely."
+  }
+}

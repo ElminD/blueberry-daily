@@ -1,0 +1,144 @@
+{
+  "day": 354,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Pocket Ears",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's two outer ears can swivel in which way?",
+          "choices": [
+            "Only together",
+            "Only forward",
+            "Independently of each other",
+            "Not at all"
+          ],
+          "answer": "Independently of each other",
+          "note": "My ears are like two tiny radar dishes."
+        },
+        {
+          "value": 200,
+          "text": "What is the nickname for the little pouch of folded skin on the outer edge of a cat's ear?",
+          "choices": [
+            "Darwin's pocket",
+            "Pinna notch",
+            "Tragus pocket",
+            "Henry's pocket"
+          ],
+          "answer": "Henry's pocket",
+          "note": "Nobody is totally sure what Henry's pocket is for."
+        },
+        {
+          "value": 300,
+          "text": "Anatomists call that little ear pocket by which formal name?",
+          "choices": [
+            "Cutaneous marginal pouch",
+            "Auricular fold",
+            "Tragal sulcus",
+            "Conchal fossa"
+          ],
+          "answer": "Cutaneous marginal pouch",
+          "note": "A very fancy name for a very small pocket."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Cash Me Abroad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the currency of Japan?",
+          "choices": [
+            "Yuan",
+            "Yen",
+            "Won",
+            "Baht"
+          ],
+          "answer": "Yen",
+          "note": "Pack your yen for the trip."
+        },
+        {
+          "value": 200,
+          "text": "What is the currency of India?",
+          "choices": [
+            "Rupiah",
+            "Ringgit",
+            "Rupee",
+            "Dirham"
+          ],
+          "answer": "Rupee",
+          "note": "India's currency is the rupee."
+        },
+        {
+          "value": 300,
+          "text": "What is the currency of South Africa?",
+          "choices": [
+            "Rial",
+            "Real",
+            "Ringgit",
+            "Rand"
+          ],
+          "answer": "Rand",
+          "note": "The rand is named after the Witwatersrand, a famous gold-mining ridge."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Spice Up the 2000s",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Spice Girl is known as Sporty Spice?",
+          "choices": [
+            "Melanie Chisholm",
+            "Melanie Brown",
+            "Emma Bunton",
+            "Victoria Beckham"
+          ],
+          "answer": "Melanie Chisholm",
+          "note": "Mel C, from Merseyside."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the Spice Girls' third album, released in 2000 by the four-piece lineup?",
+          "choices": [
+            "Spiceworld",
+            "Forever",
+            "Spice",
+            "Greatest Hits"
+          ],
+          "answer": "Forever",
+          "note": "They were a four-piece for that one."
+        },
+        {
+          "value": 300,
+          "text": "At which 2012 London event did all five Spice Girls reunite to perform on top of black cabs?",
+          "choices": [
+            "The Diamond Jubilee Concert",
+            "Live 8",
+            "The Olympics closing ceremony",
+            "The Brit Awards"
+          ],
+          "answer": "The Olympics closing ceremony",
+          "note": "Taxis, sparkles and a very big crowd."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Two for the Road",
+    "text": "What is the two-humped camel of Central Asia called?",
+    "choices": [
+      "Dromedary",
+      "Alpaca",
+      "Guanaco",
+      "Bactrian camel"
+    ],
+    "answer": "Bactrian camel",
+    "note": "Two humps for the Bactrian, one for the dromedary."
+  }
+}
