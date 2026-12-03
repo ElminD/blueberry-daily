@@ -1,0 +1,144 @@
+{
+  "day": 79,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Bey Watch",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Beyoncé's fan base goes by which buzzing nickname?",
+          "choices": [
+            "The Beyhive",
+            "The Navy",
+            "The Barbz",
+            "Little Monsters"
+          ],
+          "answer": "The Beyhive",
+          "note": "The Navy is Rihanna's, the Barbz are Nicki Minaj's, Little Monsters are Lady Gaga's."
+        },
+        {
+          "value": 200,
+          "text": "Destiny's Child was formed in which Texas city?",
+          "choices": [
+            "Dallas",
+            "Austin",
+            "San Antonio",
+            "Houston"
+          ],
+          "answer": "Houston",
+          "note": "Beyoncé's hometown."
+        },
+        {
+          "value": 300,
+          "text": "Which 2019 Beyoncé concert film and live album came from her 2018 Coachella shows?",
+          "choices": [
+            "Lemonade",
+            "Black Is King",
+            "Homecoming",
+            "Renaissance"
+          ],
+          "answer": "Homecoming",
+          "note": "Fans renamed that festival Beychella."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Get Your Goat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A female goat is nicknamed a nanny. A male goat is nicknamed a...",
+          "choices": [
+            "Tom",
+            "Billy",
+            "Jack",
+            "Drake"
+          ],
+          "answer": "Billy",
+          "note": "A tom is a cat, a jack is a donkey and a drake is a duck."
+        },
+        {
+          "value": 200,
+          "text": "A goat's pupil is which shape?",
+          "choices": [
+            "Vertical slit",
+            "Circle",
+            "W shape",
+            "Horizontal rectangle"
+          ],
+          "answer": "Horizontal rectangle",
+          "note": "It gives them a wide view of the horizon. The W belongs to the cuttlefish."
+        },
+        {
+          "value": 300,
+          "text": "Which American dairy goat breed is known for its very tiny external ears?",
+          "choices": [
+            "LaMancha",
+            "Nubian",
+            "Alpine",
+            "Saanen"
+          ],
+          "answer": "LaMancha",
+          "note": "The two ear types are called gopher and elf."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Boot Scootin'",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Dr. Martens boots are known for welt stitching in which color?",
+          "choices": [
+            "Red",
+            "White",
+            "Yellow",
+            "Green"
+          ],
+          "answer": "Yellow",
+          "note": "Plus a heel loop that is perfect for batting."
+        },
+        {
+          "value": 200,
+          "text": "Toms built its name on which buy-a-pair, give-a-pair promise?",
+          "choices": [
+            "Pair for Pair",
+            "One for One",
+            "Step for Step",
+            "Sole for Soul"
+          ],
+          "answer": "One for One",
+          "note": "One for you, one for me. That is also how I share snacks."
+        },
+        {
+          "value": 300,
+          "text": "Dr. Martens's original eight-eyelet boot is known by which four-digit number?",
+          "choices": [
+            "1461",
+            "1914",
+            "1490",
+            "1460"
+          ],
+          "answer": "1460",
+          "note": "Named for the day it was first made: April 1, 1960."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Trish Across the Pond",
+    "text": "In 2017, YouTuber Trisha Paytas entered which UK reality show as a housemate?",
+    "choices": [
+      "Celebrity Big Brother",
+      "Love Island",
+      "Strictly Come Dancing",
+      "The X Factor"
+    ],
+    "answer": "Celebrity Big Brother",
+    "note": "I am a full-time housemate myself."
+  }
+}

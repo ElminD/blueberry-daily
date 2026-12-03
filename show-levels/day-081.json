@@ -1,0 +1,144 @@
+{
+  "day": 81,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Help Me, I'm Poor",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who co-wrote Bridesmaids (2011) and stars as maid of honor Annie?",
+          "choices": [
+            "Maya Rudolph",
+            "Kristen Wiig",
+            "Melissa McCarthy",
+            "Rose Byrne"
+          ],
+          "answer": "Kristen Wiig",
+          "note": "She wrote it with Annie Mumolo, the nervous passenger on the plane."
+        },
+        {
+          "value": 200,
+          "text": "Which vocal trio performs at Lillian's wedding in Bridesmaids?",
+          "choices": [
+            "Destiny's Child",
+            "TLC",
+            "The Chicks",
+            "Wilson Phillips"
+          ],
+          "answer": "Wilson Phillips",
+          "note": "They sing their 1990 hit Hold On."
+        },
+        {
+          "value": 300,
+          "text": "In Bridesmaids, what was the name of Annie's bakery that went out of business?",
+          "choices": [
+            "Sweet Annie's",
+            "Batter Up",
+            "Cake Baby",
+            "Sugar Mama"
+          ],
+          "answer": "Cake Baby",
+          "note": "A cake shop closing is the saddest thing I can imagine."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Toad-ally Awesome",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The swimming larva of a frog is called a...",
+          "choices": [
+            "Tadpole",
+            "Fry",
+            "Nymph",
+            "Grub"
+          ],
+          "answer": "Tadpole",
+          "note": "Also known as a pollywog."
+        },
+        {
+          "value": 200,
+          "text": "The process that turns a frog's larva into an adult frog is called...",
+          "choices": [
+            "Hibernation",
+            "Mitosis",
+            "Metamorphosis",
+            "Estivation"
+          ],
+          "answer": "Metamorphosis",
+          "note": "Thyroid hormone runs the whole show."
+        },
+        {
+          "value": 300,
+          "text": "Frogs and toads make up which order, whose name means 'without tail'?",
+          "choices": [
+            "Caudata",
+            "Gymnophiona",
+            "Squamata",
+            "Anura"
+          ],
+          "answer": "Anura",
+          "note": "Caudata is the salamanders, who kept their tails."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Big Bucks Backstory",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress became the host of ABC's Press Your Luck revival in 2019?",
+          "choices": [
+            "Leslie Jones",
+            "Elizabeth Banks",
+            "Jane Lynch",
+            "Tiffany Haddish"
+          ],
+          "answer": "Elizabeth Banks",
+          "note": "Big bucks, no Whammies!"
+        },
+        {
+          "value": 200,
+          "text": "Who hosted the original CBS run of Press Your Luck from 1983 to 1986?",
+          "choices": [
+            "Jim Perry",
+            "Bob Eubanks",
+            "Jim Lange",
+            "Peter Tomarken"
+          ],
+          "answer": "Peter Tomarken",
+          "note": "The Whammy steals your winnings. I relate to the Whammy."
+        },
+        {
+          "value": 300,
+          "text": "In 1984, Michael Larson memorized Press Your Luck's board patterns and won how much in cash and prizes?",
+          "choices": [
+            "$110,237",
+            "$25,500",
+            "$64,000",
+            "$1,000,000"
+          ],
+          "answer": "$110,237",
+          "note": "His game ran so long it aired as two episodes."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Clay Day",
+    "text": "In 1947, which Michigan businessman began selling bags of clay as 'Kitty Litter'?",
+    "choices": [
+      "William Danforth",
+      "Mark Morris",
+      "Ed Lowe",
+      "James Spratt"
+    ],
+    "answer": "Ed Lowe",
+    "note": "He later created Tidy Cats. On behalf of all indoor cats: thank you."
+  }
+}

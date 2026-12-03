@@ -1,0 +1,144 @@
+{
+  "day": 82,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Left Shark Lives",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Left Shark was the offbeat dancer in which pop star's 2015 Super Bowl halftime show?",
+          "choices": [
+            "Taylor Swift",
+            "Ariana Grande",
+            "Katy Perry",
+            "Miley Cyrus"
+          ],
+          "answer": "Katy Perry",
+          "note": "Dance like Left Shark: badly, and with confidence."
+        },
+        {
+          "value": 200,
+          "text": "Which US state hosted the 2015 Super Bowl where Left Shark danced?",
+          "choices": [
+            "Arizona",
+            "California",
+            "Florida",
+            "Texas"
+          ],
+          "answer": "Arizona",
+          "note": "The stadium is in Glendale, near Phoenix."
+        },
+        {
+          "value": 300,
+          "text": "Left Shark danced at which Super Bowl, by Roman numeral?",
+          "choices": [
+            "XLVIII",
+            "L",
+            "LI",
+            "XLIX"
+          ],
+          "answer": "XLIX",
+          "note": "That is 49. The Patriots beat the Seahawks, 28 to 24."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Deck Dictionary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Below Deck, the yacht's kitchen is called the...",
+          "choices": [
+            "Bridge",
+            "Galley",
+            "Bilge",
+            "Helm"
+          ],
+          "answer": "Galley",
+          "note": "The most important room on any boat."
+        },
+        {
+          "value": 200,
+          "text": "On Below Deck, what is the title of the crew member who usually leads the deck team?",
+          "choices": [
+            "Purser",
+            "Chief stew",
+            "Chef",
+            "Bosun"
+          ],
+          "answer": "Bosun",
+          "note": "Short for boatswain."
+        },
+        {
+          "value": 300,
+          "text": "On Below Deck Sailing Yacht, what is the term for the boat leaning over sideways under sail?",
+          "choices": [
+            "Heeling",
+            "Tacking",
+            "Jibing",
+            "Luffing"
+          ],
+          "answer": "Heeling",
+          "note": "Everything slides off the table. My favorite kind of boat."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Love and Serpents",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bulgari's Serpenti jewelry and watches coil around the wrist like which animal?",
+          "choices": [
+            "Panther",
+            "Peacock",
+            "Snake",
+            "Swan"
+          ],
+          "answer": "Snake",
+          "note": "The panther is Cartier's cat. Excellent taste."
+        },
+        {
+          "value": 200,
+          "text": "Cartier's Love bracelet, designed in 1969, comes with which small tool to fasten it?",
+          "choices": [
+            "Screwdriver",
+            "Padlock",
+            "Pliers",
+            "Magnet"
+          ],
+          "answer": "Screwdriver",
+          "note": "Aldo Cipullo designed it in New York."
+        },
+        {
+          "value": 300,
+          "text": "Van Cleef & Arpels opened its first boutique in 1906 on which Paris square?",
+          "choices": [
+            "Place de la Concorde",
+            "Place Vendôme",
+            "Place des Vosges",
+            "Place de la Madeleine"
+          ],
+          "answer": "Place Vendôme",
+          "note": "At number 22, across from the Ritz."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Snow Day Debut",
+    "text": "Which French town hosted the first Winter Olympics in 1924?",
+    "choices": [
+      "Annecy",
+      "Megève",
+      "Courchevel",
+      "Chamonix"
+    ],
+    "answer": "Chamonix",
+    "note": "It sits at the foot of Mont Blanc."
+  }
+}

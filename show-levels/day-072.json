@@ -1,0 +1,144 @@
+{
+  "day": 72,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Crowned Queens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which insult-comic queen won season 6 of RuPaul's Drag Race?",
+          "choices": [
+            "Adore Delano",
+            "Courtney Act",
+            "Jinkx Monsoon",
+            "Bianca Del Rio"
+          ],
+          "answer": "Bianca Del Rio",
+          "note": "Adore and Courtney were her runners-up."
+        },
+        {
+          "value": 200,
+          "text": "Who won the very first season of RuPaul's Drag Race?",
+          "choices": [
+            "Nina Flowers",
+            "BeBe Zahara Benet",
+            "Ongina",
+            "Rebecca Glasscock"
+          ],
+          "answer": "BeBe Zahara Benet",
+          "note": "Season 1 aired in 2009."
+        },
+        {
+          "value": 300,
+          "text": "Who won season 3 of RuPaul's Drag Race?",
+          "choices": [
+            "Raja",
+            "Manila Luzon",
+            "Alexis Mateo",
+            "Yara Sofia"
+          ],
+          "answer": "Raja",
+          "note": "Manila Luzon was the runner-up."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Scroll Patrol",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the term for a video of someone opening a brand-new product on camera?",
+          "choices": [
+            "Livestreaming",
+            "Speedrunning",
+            "Unboxing",
+            "Photobombing"
+          ],
+          "answer": "Unboxing",
+          "note": "I only care about the box."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for endlessly scrolling through bad news on your phone?",
+          "choices": [
+            "Doomscrolling",
+            "Rickrolling",
+            "Catfishing",
+            "Ghosting"
+          ],
+          "answer": "Doomscrolling",
+          "note": "The cure is to put the phone down and pet a cat."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for a block of text copied and pasted over and over across the internet?",
+          "choices": [
+            "Creepypasta",
+            "Clickbait",
+            "Subtweet",
+            "Copypasta"
+          ],
+          "answer": "Copypasta",
+          "note": "Creepypasta, the spooky-story kind, got its name from it."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Heel Yeah",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Christian Louboutin's sky-high So Kate pump is named for which Kate?",
+          "choices": [
+            "Kate Middleton",
+            "Kate Moss",
+            "Kate Winslet",
+            "Kate Hudson"
+          ],
+          "answer": "Kate Moss",
+          "note": "A very tall, very thin heel. I would bat it under the couch."
+        },
+        {
+          "value": 200,
+          "text": "Shoemaker Jimmy Choo was born in what is now which country?",
+          "choices": [
+            "Singapore",
+            "China",
+            "Malaysia",
+            "Vietnam"
+          ],
+          "answer": "Malaysia",
+          "note": "He was born in Penang, into a family of shoemakers."
+        },
+        {
+          "value": 300,
+          "text": "The split-toe Tabi boot debuted in the first show of which Paris house?",
+          "choices": [
+            "Maison Margiela",
+            "Balenciaga",
+            "Givenchy",
+            "Courrèges"
+          ],
+          "answer": "Maison Margiela",
+          "note": "It is based on the traditional Japanese split-toe sock."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Rom-Com Wingman",
+    "text": "In Hitch (2005), who plays Hitch's lovestruck client Albert Brennaman?",
+    "choices": [
+      "Jack Black",
+      "Seth Rogen",
+      "Jonah Hill",
+      "Kevin James"
+    ],
+    "answer": "Kevin James",
+    "note": "His dance moves are a gift. Start the fire, make the pizza."
+  }
+}

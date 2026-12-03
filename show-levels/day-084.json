@@ -1,0 +1,144 @@
+{
+  "day": 84,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Web Design",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many legs does a spider have?",
+          "choices": [
+            "Six",
+            "Ten",
+            "Eight",
+            "Twelve"
+          ],
+          "answer": "Eight",
+          "note": "Eight legs, and I will still catch it."
+        },
+        {
+          "value": 200,
+          "text": "Which organs at the tip of a spider's abdomen spin silk?",
+          "choices": [
+            "Spinnerets",
+            "Book lungs",
+            "Spiracles",
+            "Ovipositors"
+          ],
+          "answer": "Spinnerets",
+          "note": "Silk leaves as a liquid and hardens as it is pulled out."
+        },
+        {
+          "value": 300,
+          "text": "Which fang-bearing mouthparts do spiders use to deliver venom?",
+          "choices": [
+            "Pedipalps",
+            "Mandibles",
+            "Proboscis",
+            "Chelicerae"
+          ],
+          "answer": "Chelicerae",
+          "note": "Pedipalps are the little leg-like feelers next to them."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Swinging Sixties",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Carnaby Street, the heart of 1960s mod fashion, is in which city?",
+          "choices": [
+            "Liverpool",
+            "London",
+            "Manchester",
+            "Paris"
+          ],
+          "answer": "London",
+          "note": "It is in Soho, in the West End."
+        },
+        {
+          "value": 200,
+          "text": "Which British designer is most credited with popularizing the miniskirt from her shop Bazaar?",
+          "choices": [
+            "Vivienne Westwood",
+            "Barbara Hulanicki",
+            "Zandra Rhodes",
+            "Mary Quant"
+          ],
+          "answer": "Mary Quant",
+          "note": "Bazaar opened on the King's Road in Chelsea in 1955."
+        },
+        {
+          "value": 300,
+          "text": "Yves Saint Laurent's 1965 color-block shift dresses were inspired by the grids of which Dutch painter?",
+          "choices": [
+            "Piet Mondrian",
+            "Johannes Vermeer",
+            "M.C. Escher",
+            "Vincent van Gogh"
+          ],
+          "answer": "Piet Mondrian",
+          "note": "Black lines, white blocks and squares of primary color."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Pyramid Scheme",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The pyramids of Giza stand in which modern country?",
+          "choices": [
+            "Sudan",
+            "Iraq",
+            "Egypt",
+            "Jordan"
+          ],
+          "answer": "Egypt",
+          "note": "A country that worshipped cats. They had it right."
+        },
+        {
+          "value": 200,
+          "text": "Which London museum has displayed the Rosetta Stone since 1802?",
+          "choices": [
+            "Victoria and Albert Museum",
+            "British Museum",
+            "Natural History Museum",
+            "National Gallery"
+          ],
+          "answer": "British Museum",
+          "note": "One decree, written in three scripts."
+        },
+        {
+          "value": 300,
+          "text": "The Great Pyramid of Giza was built for which pharaoh?",
+          "choices": [
+            "Khafre",
+            "Menkaure",
+            "Sneferu",
+            "Khufu"
+          ],
+          "answer": "Khufu",
+          "note": "Khafre and Menkaure own the other two big ones at Giza."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "A Purr-fect Host",
+    "text": "Which British presenter took over as host of the US So You Think You Can Dance in season 2?",
+    "choices": [
+      "Cat Deeley",
+      "Tess Daly",
+      "Holly Willoughby",
+      "Fearne Cotton"
+    ],
+    "answer": "Cat Deeley",
+    "note": "A host named Cat. I see no problem with this."
+  }
+}

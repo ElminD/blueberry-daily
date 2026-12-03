@@ -1,0 +1,144 @@
+{
+  "day": 58,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Six Across the Board",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jeopardy!, how many categories are on the board in each of the first two rounds?",
+          "choices": [
+            "5",
+            "7",
+            "8",
+            "6"
+          ],
+          "answer": "6",
+          "note": "My show has three. I am a cat, I get tired."
+        },
+        {
+          "value": 200,
+          "text": "On Jeopardy!, how many seconds do contestants get to write their Final Jeopardy! response?",
+          "choices": [
+            "15",
+            "30",
+            "45",
+            "60"
+          ],
+          "answer": "30",
+          "note": "Just long enough for that famous think music."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Jeopardy! double its clue values, making the first round's top clue $1,000?",
+          "choices": [
+            "2001",
+            "1997",
+            "2005",
+            "2009"
+          ],
+          "answer": "2001",
+          "note": "Before that, the top clue in the first round was worth $500."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "That's a Wrap",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Diane von Furstenberg is famous for which style of dress, introduced in 1974?",
+          "choices": [
+            "Slip dress",
+            "Bandage dress",
+            "Wrap dress",
+            "Shift dress"
+          ],
+          "answer": "Wrap dress",
+          "note": "I also wrap. Mostly around ankles, at dinner time."
+        },
+        {
+          "value": 200,
+          "text": "Designer Oscar de la Renta was born in which Caribbean country?",
+          "choices": [
+            "Dominican Republic",
+            "Cuba",
+            "Haiti",
+            "Jamaica"
+          ],
+          "answer": "Dominican Republic",
+          "note": "He was born in Santo Domingo."
+        },
+        {
+          "value": 300,
+          "text": "Halston's 1972 shirtdress made which washable, suede-like fabric famous?",
+          "choices": [
+            "Neoprene",
+            "Lycra",
+            "Tencel",
+            "Ultrasuede"
+          ],
+          "answer": "Ultrasuede",
+          "note": "Suede you can wash. Still not safe from my claws."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Singing the Blues",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Chartreux, a blue-gray cat known for its 'smile', comes from which country?",
+          "choices": [
+            "Russia",
+            "France",
+            "Thailand",
+            "England"
+          ],
+          "answer": "France",
+          "note": "A smiling French cat. Très chic."
+        },
+        {
+          "value": 200,
+          "text": "An old nickname for the Russian Blue is the '... cat', after a northern Russian port.",
+          "choices": [
+            "Murmansk",
+            "Vladivostok",
+            "Archangel",
+            "Kaliningrad"
+          ],
+          "answer": "Archangel",
+          "note": "The port is Arkhangelsk, on the White Sea."
+        },
+        {
+          "value": 300,
+          "text": "In Thailand, the silver-blue Korat is known by which name?",
+          "choices": [
+            "Si-Sawat",
+            "Wichien Maat",
+            "Khao Manee",
+            "Suphalak"
+          ],
+          "answer": "Si-Sawat",
+          "note": "Wichien Maat is the Thai name for the Siamese."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Coastal Secrets",
+    "text": "HBO's Big Little Lies is set in which California coastal city?",
+    "choices": [
+      "Santa Barbara",
+      "Malibu",
+      "Santa Cruz",
+      "Monterey"
+    ],
+    "answer": "Monterey",
+    "note": "The novel was set in Australia. The show moved the drama to California."
+  }
+}

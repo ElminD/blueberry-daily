@@ -1,0 +1,144 @@
+{
+  "day": 69,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Let's Play Legends",
+      "clues": [
+        {
+          "value": 100,
+          "text": "YouTuber PewDiePie comes from which country?",
+          "choices": [
+            "Norway",
+            "Denmark",
+            "Sweden",
+            "Finland"
+          ],
+          "answer": "Sweden",
+          "note": "His real name is Felix Kjellberg. Felix! A fine cat name."
+        },
+        {
+          "value": 200,
+          "text": "YouTuber Jacksepticeye comes from which country?",
+          "choices": [
+            "Ireland",
+            "Scotland",
+            "Australia",
+            "Canada"
+          ],
+          "answer": "Ireland",
+          "note": "Top of the mornin' to ya."
+        },
+        {
+          "value": 300,
+          "text": "YouTuber Markiplier grew up in which Ohio city?",
+          "choices": [
+            "Cleveland",
+            "Columbus",
+            "Toledo",
+            "Cincinnati"
+          ],
+          "answer": "Cincinnati",
+          "note": "He was born in Honolulu, Hawaii."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Master of Disguise",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the word for coloring that helps an animal blend in with its surroundings?",
+          "choices": [
+            "Hibernation",
+            "Camouflage",
+            "Migration",
+            "Molting"
+          ],
+          "answer": "Camouflage",
+          "note": "My stripes are camouflage. You cannot see me on the couch."
+        },
+        {
+          "value": 200,
+          "text": "In which type of mimicry does a harmless species copy the look of a harmful one?",
+          "choices": [
+            "Batesian mimicry",
+            "Müllerian mimicry",
+            "Aggressive mimicry",
+            "Wasmannian mimicry"
+          ],
+          "answer": "Batesian mimicry",
+          "note": "Named for the naturalist Henry Walter Bates."
+        },
+        {
+          "value": 300,
+          "text": "In which type of mimicry do two harmful species share the same warning look?",
+          "choices": [
+            "Batesian mimicry",
+            "Mertensian mimicry",
+            "Vavilovian mimicry",
+            "Müllerian mimicry"
+          ],
+          "answer": "Müllerian mimicry",
+          "note": "Named for the naturalist Fritz Müller."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "But First...",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which broadcast network has aired the US version of Big Brother since it began in 2000?",
+          "choices": [
+            "NBC",
+            "ABC",
+            "CBS",
+            "Fox"
+          ],
+          "answer": "CBS",
+          "note": "Cameras watching all day and night. So, life with cats."
+        },
+        {
+          "value": 200,
+          "text": "Finish the Big Brother motto: 'Expect the...'",
+          "choices": [
+            "Worst",
+            "Unexpected",
+            "Twist",
+            "Impossible"
+          ],
+          "answer": "Unexpected",
+          "note": "I expect dinner. It is never unexpected."
+        },
+        {
+          "value": 300,
+          "text": "Big Brother host Julie Chen Moonves has embraced which fan nickname on air?",
+          "choices": [
+            "Chenbot",
+            "Zingbot",
+            "J-Chen",
+            "The Chenerator"
+          ],
+          "answer": "Chenbot",
+          "note": "Zingbot is the robot who shows up to roast the houseguests."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Team Sheet",
+    "text": "In soccer, how many players does each team have on the field at kickoff, goalkeeper included?",
+    "choices": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": "11",
+    "note": "Eleven players chasing one ball. Amateurs. I chase it alone."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 64,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "I've Got a Text",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Island, when a phone pings, an Islander shouts 'I've got a ...!'",
+          "choices": [
+            "Date",
+            "Match",
+            "Text",
+            "Rose"
+          ],
+          "answer": "Text",
+          "note": "I have got a snack! Nobody ever texts me that."
+        },
+        {
+          "value": 200,
+          "text": "On Love Island, where do the Islanders gather for recouplings and dumpings?",
+          "choices": [
+            "The fire pit",
+            "The hideaway",
+            "The terrace",
+            "The beach hut"
+          ],
+          "answer": "The fire pit",
+          "note": "A warm spot where everyone stares at you. I would thrive."
+        },
+        {
+          "value": 300,
+          "text": "On Love Island UK, the winning couple shares a prize of how much?",
+          "choices": [
+            "£25,000",
+            "£100,000",
+            "£250,000",
+            "£50,000"
+          ],
+          "answer": "£50,000",
+          "note": "That is a lot of Cheez-Its, even in pounds."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Pound Sign Pride",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which symbol starts every hashtag?",
+          "choices": [
+            "The at sign (@)",
+            "The pound sign (#)",
+            "The ampersand (&)",
+            "The asterisk (*)"
+          ],
+          "answer": "The pound sign (#)",
+          "note": "Also known as the number sign or, for the fancy, the octothorpe."
+        },
+        {
+          "value": 200,
+          "text": "Using the hashtag to group posts was first proposed in 2007 on which platform?",
+          "choices": [
+            "Facebook",
+            "Tumblr",
+            "Myspace",
+            "Twitter"
+          ],
+          "answer": "Twitter",
+          "note": "#Blueberry. Trending in this house since forever."
+        },
+        {
+          "value": 300,
+          "text": "Who first proposed the hashtag in August 2007?",
+          "choices": [
+            "Chris Messina",
+            "Jack Dorsey",
+            "Biz Stone",
+            "Evan Williams"
+          ],
+          "answer": "Chris Messina",
+          "note": "His example was #barcamp. The other three are Twitter co-founders."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Going Undercover",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Superbad, what single name is printed on Fogell's fake ID?",
+          "choices": [
+            "McFly",
+            "McDreamy",
+            "McLovin",
+            "McQueen"
+          ],
+          "answer": "McLovin",
+          "note": "A 25-year-old from Hawaii, according to the card."
+        },
+        {
+          "value": 200,
+          "text": "In White Chicks, who plays basketball star Latrell Spencer?",
+          "choices": [
+            "Shaquille O'Neal",
+            "Terry Crews",
+            "Michael Clarke Duncan",
+            "Tyrese Gibson"
+          ],
+          "answer": "Terry Crews",
+          "note": "His car sing-along to A Thousand Miles is a classic."
+        },
+        {
+          "value": 300,
+          "text": "In White Chicks, the two agents go undercover as socialite sisters with which surname?",
+          "choices": [
+            "Vandergeld",
+            "Hilton",
+            "Copeland",
+            "Wilson"
+          ],
+          "answer": "Wilson",
+          "note": "Vandergeld is the rival sisters, and Copeland is the agents' own name."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Angels Take Flight",
+    "text": "The first Victoria's Secret Fashion Show, in 1995, was held at which New York hotel?",
+    "choices": [
+      "The Plaza",
+      "The Waldorf Astoria",
+      "The Pierre",
+      "The St. Regis"
+    ],
+    "answer": "The Plaza",
+    "note": "The Plaza: home of Eloise, and for one night, a very famous runway."
+  }
+}
