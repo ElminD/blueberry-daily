@@ -1,0 +1,144 @@
+{
+  "day": 242,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "One Small Step",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the first person to walk on the Moon?",
+          "choices": [
+            "Buzz Aldrin",
+            "Michael Collins",
+            "Neil Armstrong",
+            "John Glenn"
+          ],
+          "answer": "Neil Armstrong",
+          "note": "One small step for man..."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Apollo 11 land the first crew on the Moon?",
+          "choices": [
+            "1965",
+            "1972",
+            "1961",
+            "1969"
+          ],
+          "answer": "1969",
+          "note": "A big leap for humanity."
+        },
+        {
+          "value": 300,
+          "text": "Which Apollo 11 astronaut stayed in lunar orbit while the other two walked on the Moon?",
+          "choices": [
+            "Michael Collins",
+            "Buzz Aldrin",
+            "Neil Armstrong",
+            "Alan Shepard"
+          ],
+          "answer": "Michael Collins",
+          "note": "The one who kept the ship."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Douze Points",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which country won Eurovision in 2021 with the rock band Maneskin?",
+          "choices": [
+            "France",
+            "Italy",
+            "Spain",
+            "Greece"
+          ],
+          "answer": "Italy",
+          "note": "Rock and roll wins."
+        },
+        {
+          "value": 200,
+          "text": "Which Finnish band in monster costumes won Eurovision 2006 with 'Hard Rock Hallelujah'?",
+          "choices": [
+            "Nightwish",
+            "HIM",
+            "Lordi",
+            "Apocalyptica"
+          ],
+          "answer": "Lordi",
+          "note": "Monster costumes, huge hit."
+        },
+        {
+          "value": 300,
+          "text": "Which violin-playing singer won Eurovision 2009 for Norway with 'Fairytale'?",
+          "choices": [
+            "Loreen",
+            "Conchita Wurst",
+            "Salvador Sobral",
+            "Alexander Rybak"
+          ],
+          "answer": "Alexander Rybak",
+          "note": "A violin and a smile."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Potomac Passports",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOP season 3, the cast took a trip to the French Riviera in which European country?",
+          "choices": [
+            "France",
+            "Italy",
+            "Spain",
+            "Monaco"
+          ],
+          "answer": "France",
+          "note": "Riviera drama."
+        },
+        {
+          "value": 200,
+          "text": "On RHOP season 5, the cast visited which European country?",
+          "choices": [
+            "Greece",
+            "Portugal",
+            "Spain",
+            "Croatia"
+          ],
+          "answer": "Portugal",
+          "note": "Sun and sparkling feuds."
+        },
+        {
+          "value": 300,
+          "text": "On RHOP season 4, the cast visited which Caribbean islands?",
+          "choices": [
+            "Virgin Islands",
+            "Turks and Caicos",
+            "Cayman Islands",
+            "Bahamas"
+          ],
+          "answer": "Cayman Islands",
+          "note": "Another island vacation."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Bargain Swoosh",
+    "text": "How much was student Carolyn Davidson paid for designing the Nike Swoosh in 1971?",
+    "choices": [
+      "$350",
+      "$3,500",
+      "$1,000",
+      "$35"
+    ],
+    "answer": "$35",
+    "note": "A very good deal for Nike."
+  }
+}

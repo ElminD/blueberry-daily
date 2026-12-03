@@ -1,0 +1,144 @@
+{
+  "day": 234,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Dental Chart Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the hard outer coating of a tooth's crown?",
+          "choices": [
+            "Dentin",
+            "Cementum",
+            "Enamel",
+            "Pulp"
+          ],
+          "answer": "Enamel",
+          "note": "The hardest substance in the body."
+        },
+        {
+          "value": 200,
+          "text": "What is the name for the scissor-like shearing cheek teeth of carnivores?",
+          "choices": [
+            "Incisors",
+            "Canines",
+            "Molars",
+            "Carnassials"
+          ],
+          "answer": "Carnassials",
+          "note": "Great for slicing food. I prefer to steal it."
+        },
+        {
+          "value": 300,
+          "text": "In cats, which upper tooth is the carnassial?",
+          "choices": [
+            "Upper fourth premolar",
+            "Upper canine",
+            "Upper first molar",
+            "Upper third incisor"
+          ],
+          "answer": "Upper fourth premolar",
+          "note": "A vet-level fact for a vet."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Postcard Places",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country does the prehistoric stone circle Stonehenge stand?",
+          "choices": [
+            "Ireland",
+            "England",
+            "France",
+            "Spain"
+          ],
+          "answer": "England",
+          "note": "A very old circle."
+        },
+        {
+          "value": 200,
+          "text": "In which country does the Maya pyramid city of Chichen Itza stand?",
+          "choices": [
+            "Peru",
+            "Guatemala",
+            "Mexico",
+            "Belize"
+          ],
+          "answer": "Mexico",
+          "note": "A big pyramid with a big view."
+        },
+        {
+          "value": 300,
+          "text": "In which Indian city does the Taj Mahal stand?",
+          "choices": [
+            "Delhi",
+            "Jaipur",
+            "Mumbai",
+            "Agra"
+          ],
+          "answer": "Agra",
+          "note": "A monument to a lovely story."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Grande Entrance",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the nickname of Ariana Grande's fans?",
+          "choices": [
+            "Arianators",
+            "Grandees",
+            "Arianas",
+            "Arilovers"
+          ],
+          "answer": "Arianators",
+          "note": "A fan club with a high ponytail."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Ariana Grande's 2013 debut album?",
+          "choices": [
+            "Sweetener",
+            "Yours Truly",
+            "Positions",
+            "Dangerous Woman"
+          ],
+          "answer": "Yours Truly",
+          "note": "The start of many hits."
+        },
+        {
+          "value": 300,
+          "text": "In which Florida city was Ariana Grande born?",
+          "choices": [
+            "Miami",
+            "Orlando",
+            "Boca Raton",
+            "Tampa"
+          ],
+          "answer": "Boca Raton",
+          "note": "Sunny state, sunny voice."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Atlanta Real Estate",
+    "text": "On RHOA, what name did Sheree Whitfield give the mansion she spent years building?",
+    "choices": [
+      "Sheree Manor",
+      "Whitfield Estate",
+      "Peach Palace",
+      "Chateau Sheree"
+    ],
+    "answer": "Chateau Sheree",
+    "note": "A very long build, very fancy."
+  }
+}

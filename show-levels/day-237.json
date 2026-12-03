@@ -1,0 +1,144 @@
+{
+  "day": 237,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Galaxy Brain Basics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the galaxy that contains our solar system?",
+          "choices": [
+            "Andromeda",
+            "Milky Way",
+            "Whirlpool",
+            "Sombrero"
+          ],
+          "answer": "Milky Way",
+          "note": "Milk! I'm listening."
+        },
+        {
+          "value": 200,
+          "text": "A light-year measures which kind of quantity?",
+          "choices": [
+            "Time",
+            "Speed",
+            "Distance",
+            "Brightness"
+          ],
+          "answer": "Distance",
+          "note": "Not a time, even though it has 'year' in it."
+        },
+        {
+          "value": 300,
+          "text": "In which year was the Hubble Space Telescope launched into orbit?",
+          "choices": [
+            "1985",
+            "1995",
+            "2000",
+            "1990"
+          ],
+          "answer": "1990",
+          "note": "A giant eye in the sky."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Bird Watching",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 'Angry Birds', which green animals steal the birds' eggs?",
+          "choices": [
+            "Pigs",
+            "Rats",
+            "Snakes",
+            "Frogs"
+          ],
+          "answer": "Pigs",
+          "note": "Wild how much trouble they cause."
+        },
+        {
+          "value": 200,
+          "text": "The developer of 'Angry Birds', Rovio, is based in which country?",
+          "choices": [
+            "Sweden",
+            "Finland",
+            "Norway",
+            "Denmark"
+          ],
+          "answer": "Finland",
+          "note": "Fun from Helsinki."
+        },
+        {
+          "value": 300,
+          "text": "Dong Nguyen, who developed 'Flappy Bird', is from which country?",
+          "choices": [
+            "Thailand",
+            "Japan",
+            "Vietnam",
+            "Korea"
+          ],
+          "answer": "Vietnam",
+          "note": "One tap, so many retries."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Dinner Party From Hell",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOBH season 1, which Housewife hosted 'The Dinner Party from Hell'?",
+          "choices": [
+            "Kyle Richards",
+            "Lisa Vanderpump",
+            "Adrienne Maloof",
+            "Camille Grammer"
+          ],
+          "answer": "Camille Grammer",
+          "note": "A famous episode title."
+        },
+        {
+          "value": 200,
+          "text": "On RHOBH season 1, what is the profession of dinner party guest Allison DuBois?",
+          "choices": [
+            "Psychic medium",
+            "Chef",
+            "Doctor",
+            "Lawyer"
+          ],
+          "answer": "Psychic medium",
+          "note": "She had a good eye for a story."
+        },
+        {
+          "value": 300,
+          "text": "Which NBC drama series was inspired by RHOBH guest Allison DuBois?",
+          "choices": [
+            "Ghost Whisperer",
+            "Medium",
+            "Charmed",
+            "Heroes"
+          ],
+          "answer": "Medium",
+          "note": "A TV hit based on a real person."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Garfield's Bedtime",
+    "text": "In the Garfield comic strip, what is the name of Garfield's teddy bear?",
+    "choices": [
+      "Odie",
+      "Nermal",
+      "Pooky",
+      "Arlene"
+    ],
+    "answer": "Pooky",
+    "note": "Every cat deserves a cuddle buddy."
+  }
+}
