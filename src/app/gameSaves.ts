@@ -13,8 +13,8 @@ import { REHEARSAL_KEY_SUFFIX } from './storage';
 
 /** The last day with a bundled Where's Blueberry? Level (levels/map/day-001 to day-365; checked by a test). */
 export const MAP_LAST_DAY = 365;
-/** The last day with a bundled Blueberry Show Level (show-levels/day-001 to day-140; checked by a test). */
-export const SHOW_LAST_DAY = 140;
+/** The last day with a bundled Blueberry Show Level (show-levels/day-001 to day-196; checked by a test). */
+export const SHOW_LAST_DAY = 196;
 
 /** Blueberry's Word never runs out: its word list starts over after the last word. */
 export function hasWordLevel(day: number): boolean {
