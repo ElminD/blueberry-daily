@@ -1,0 +1,144 @@
+{
+  "day": 273,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "The Shell Game",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What gem do oysters form around an irritant?",
+          "choices": [
+            "Coral",
+            "Pearl",
+            "Opal",
+            "Amber"
+          ],
+          "answer": "Pearl",
+          "note": "Layers of nacre make it shine."
+        },
+        {
+          "value": 200,
+          "text": "Which cephalopod has a coiled, chambered outer shell?",
+          "choices": [
+            "Octopus",
+            "Cuttlefish",
+            "Nautilus",
+            "Squid"
+          ],
+          "answer": "Nautilus",
+          "note": "A living fossil."
+        },
+        {
+          "value": 300,
+          "text": "What is the tube that runs through a nautilus shell's chambers and helps adjust buoyancy?",
+          "choices": [
+            "Septum",
+            "Mantle",
+            "Funnel",
+            "Siphuncle"
+          ],
+          "answer": "Siphuncle",
+          "note": "It lets the nautilus fine-tune its float."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "The Original Supers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In a 1992 Super Bowl ad, Cindy Crawford buys which soda from a vending machine in denim cutoffs?",
+          "choices": [
+            "Pepsi",
+            "Coca-Cola",
+            "Dr Pepper",
+            "Sprite"
+          ],
+          "answer": "Pepsi",
+          "note": "An ad that became iconic."
+        },
+        {
+          "value": 200,
+          "text": "Which 1990 George Michael song featured Naomi, Linda, Christy, Cindy and Tatjana lip-syncing in its video?",
+          "choices": [
+            "Faith",
+            "Freedom! '90",
+            "Careless Whisper",
+            "Fastlove"
+          ],
+          "answer": "Freedom! '90",
+          "note": "The supermodels starred in his video."
+        },
+        {
+          "value": 300,
+          "text": "Which photographer shot the January 1990 British Vogue cover with five future supermodels?",
+          "choices": [
+            "Herb Ritts",
+            "Steven Meisel",
+            "Peter Lindbergh",
+            "Patrick Demarchelier"
+          ],
+          "answer": "Peter Lindbergh",
+          "note": "He shot a black-and-white classic."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Watt's in a Name",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which unit of power printed on light bulbs is named after a Scottish engineer?",
+          "choices": [
+            "Joule",
+            "Volt",
+            "Newton",
+            "Watt"
+          ],
+          "answer": "Watt",
+          "note": "Named for James Watt."
+        },
+        {
+          "value": 200,
+          "text": "What is the SI unit of frequency, equal to one cycle per second?",
+          "choices": [
+            "Hertz",
+            "Becquerel",
+            "Radian",
+            "Tesla"
+          ],
+          "answer": "Hertz",
+          "note": "Used for radio and sound."
+        },
+        {
+          "value": 300,
+          "text": "What is the SI unit of electrical resistance?",
+          "choices": [
+            "Ampere",
+            "Ohm",
+            "Farad",
+            "Siemens"
+          ],
+          "answer": "Ohm",
+          "note": "Named for Georg Ohm."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Series Three Champs",
+    "text": "Which Islander won Love Island UK series 3 in 2017 alongside Kem Cetinay?",
+    "choices": [
+      "Camilla Thurlow",
+      "Gabby Allen",
+      "Amber Davies",
+      "Olivia Attwood"
+    ],
+    "answer": "Amber Davies",
+    "note": "A winning couple."
+  }
+}

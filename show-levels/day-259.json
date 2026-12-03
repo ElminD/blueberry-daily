@@ -1,0 +1,144 @@
+{
+  "day": 259,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Pop's New Class",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the title of Sabrina Carpenter's 2024 album that includes Espresso?",
+          "choices": [
+            "Emails I Can't Send",
+            "Man's Best Friend",
+            "Singular Act II",
+            "Short n' Sweet"
+          ],
+          "answer": "Short n' Sweet",
+          "note": "Short and sweet, like a catnap."
+        },
+        {
+          "value": 200,
+          "text": "Chappell Roan's 2023 debut album is The Rise and Fall of a Midwest...",
+          "choices": [
+            "Princess",
+            "Queen",
+            "Girl",
+            "Dreamer"
+          ],
+          "answer": "Princess",
+          "note": "A glittery debut."
+        },
+        {
+          "value": 300,
+          "text": "Chappell Roan took her stage name from the name of which family member?",
+          "choices": [
+            "Her father",
+            "Her grandfather",
+            "Her great-grandmother",
+            "A childhood friend"
+          ],
+          "answer": "Her grandfather",
+          "note": "A family name worn with pride."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Bachelor Nation Lore",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At a Bachelor rose ceremony, what does the lead hand out to the contestants who stay?",
+          "choices": [
+            "Keys",
+            "Rings",
+            "Roses",
+            "Letters"
+          ],
+          "answer": "Roses",
+          "note": "No rose, no stay."
+        },
+        {
+          "value": 200,
+          "text": "Which Bachelorette from season 14 (2018) used the catchphrase 'Let's do the damn thing'?",
+          "choices": [
+            "Rachel Lindsay",
+            "Hannah Brown",
+            "JoJo Fletcher",
+            "Becca Kufrin"
+          ],
+          "answer": "Becca Kufrin",
+          "note": "She and Arie started the phrase on his season."
+        },
+        {
+          "value": 300,
+          "text": "On The Bachelor season 21, what was the first name of Corinne Olympios's much-mentioned nanny?",
+          "choices": [
+            "Raquel",
+            "Rebecca",
+            "Rachel",
+            "Rosa"
+          ],
+          "answer": "Raquel",
+          "note": "Corinne's nanny became a legend."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Windsor Wedding",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which French fashion house made Meghan Markle's 2018 wedding dress?",
+          "choices": [
+            "Dior",
+            "Givenchy",
+            "Chanel",
+            "Balmain"
+          ],
+          "answer": "Givenchy",
+          "note": "Designed by Clare Waight Keller."
+        },
+        {
+          "value": 200,
+          "text": "Which British designer made Meghan Markle's halter-neck evening reception dress in 2018?",
+          "choices": [
+            "Victoria Beckham",
+            "Burberry",
+            "Stella McCartney",
+            "Erdem"
+          ],
+          "answer": "Stella McCartney",
+          "note": "A second dress for dancing."
+        },
+        {
+          "value": 300,
+          "text": "Meghan Markle's 2018 veil was embroidered with flowers representing how many Commonwealth countries?",
+          "choices": [
+            "52",
+            "54",
+            "55",
+            "53"
+          ],
+          "answer": "53",
+          "note": "A veil full of flowers from every member country."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Cube Roots",
+    "text": "The Rubik's Cube was invented in 1974 by Erno Rubik of which country?",
+    "choices": [
+      "Hungary",
+      "Austria",
+      "Czech Republic",
+      "Romania"
+    ],
+    "answer": "Hungary",
+    "note": "Six sides, 43 quintillion positions. I just bat it."
+  }
+}

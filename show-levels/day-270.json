@@ -1,0 +1,144 @@
+{
+  "day": 270,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "And the Oscar Goes To",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which South Korean film won Best Picture at the 2020 Oscars?",
+          "choices": [
+            "Burning",
+            "Okja",
+            "Parasite",
+            "Train to Busan"
+          ],
+          "answer": "Parasite",
+          "note": "The first non-English film to win Best Picture."
+        },
+        {
+          "value": 200,
+          "text": "Which movie musical won Best Picture at the 2003 Oscars?",
+          "choices": [
+            "Moulin Rouge!",
+            "Cabaret",
+            "Dreamgirls",
+            "Chicago"
+          ],
+          "answer": "Chicago",
+          "note": "All that jazz."
+        },
+        {
+          "value": 300,
+          "text": "Which mostly silent black-and-white film won Best Picture at the 2012 Oscars?",
+          "choices": [
+            "The Artist",
+            "Hugo",
+            "Blancanieves",
+            "Silent Movie"
+          ],
+          "answer": "The Artist",
+          "note": "A silent movie with a dog star."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Utah Getaways",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOSLC season 1, the cast took a trip to which Nevada city?",
+          "choices": [
+            "Reno",
+            "Las Vegas",
+            "Henderson",
+            "Laughlin"
+          ],
+          "answer": "Las Vegas",
+          "note": "What happens in Vegas goes on Bravo."
+        },
+        {
+          "value": 200,
+          "text": "On RHOSLC season 4, the cast stayed at the Trixie Motel in which California desert city?",
+          "choices": [
+            "Joshua Tree",
+            "Indio",
+            "Palm Springs",
+            "Santa Barbara"
+          ],
+          "answer": "Palm Springs",
+          "note": "A pink retro motel."
+        },
+        {
+          "value": 300,
+          "text": "On RHOSLC season 4, the cast took a trip to which Atlantic island?",
+          "choices": [
+            "Bahamas",
+            "Barbados",
+            "Jamaica",
+            "Bermuda"
+          ],
+          "answer": "Bermuda",
+          "note": "Pink sand and loud arguments."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Size Matters, Globally",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which country is the largest in the world by area?",
+          "choices": [
+            "Russia",
+            "China",
+            "Canada",
+            "United States"
+          ],
+          "answer": "Russia",
+          "note": "It spans eleven time zones."
+        },
+        {
+          "value": 200,
+          "text": "What is the smallest independent country in the world, an enclave inside Rome?",
+          "choices": [
+            "Monaco",
+            "Vatican City",
+            "San Marino",
+            "Liechtenstein"
+          ],
+          "answer": "Vatican City",
+          "note": "It is smaller than most parks."
+        },
+        {
+          "value": 300,
+          "text": "Which country is the second largest in the world by total area?",
+          "choices": [
+            "China",
+            "United States",
+            "Canada",
+            "Brazil"
+          ],
+          "answer": "Canada",
+          "note": "Only Russia is bigger."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Four of a Kind",
+    "text": "A normal litter of nine-banded armadillos has how many identical young?",
+    "choices": [
+      "Two",
+      "Six",
+      "Eight",
+      "Four"
+    ],
+    "answer": "Four",
+    "note": "One egg splits into four. Quadruplets every time."
+  }
+}

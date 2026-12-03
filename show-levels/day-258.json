@@ -1,0 +1,144 @@
+{
+  "day": 258,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Overhead Shot Eats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which media company launched the overhead recipe-video brand Tasty in 2015?",
+          "choices": [
+            "Food Network",
+            "Vox Media",
+            "BuzzFeed",
+            "Condé Nast"
+          ],
+          "answer": "BuzzFeed",
+          "note": "Hands, pans and fast-forward cheese."
+        },
+        {
+          "value": 200,
+          "text": "In the web series Worth It, what differs sharply among the three restaurants visited in each episode?",
+          "choices": [
+            "Cuisine",
+            "Location",
+            "Decor",
+            "Price"
+          ],
+          "answer": "Price",
+          "note": "Cheap, mid-range and fancy, same food idea."
+        },
+        {
+          "value": 300,
+          "text": "Emily Mariko became famous on TikTok in 2021 for a leftover rice bowl with which fish?",
+          "choices": [
+            "Salmon",
+            "Tuna",
+            "Shrimp",
+            "Eel"
+          ],
+          "answer": "Salmon",
+          "note": "Salmon is a cat's dream. I approve."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Monarch Business",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The eastern population of monarch butterflies spends the winter in which country?",
+          "choices": [
+            "Brazil",
+            "Mexico",
+            "Cuba",
+            "Canada"
+          ],
+          "answer": "Mexico",
+          "note": "Millions cluster in the mountain forests."
+        },
+        {
+          "value": 200,
+          "text": "Monarch caterpillars depend on which plant to eat?",
+          "choices": [
+            "Clover",
+            "Goldenrod",
+            "Milkweed",
+            "Sunflower"
+          ],
+          "answer": "Milkweed",
+          "note": "No milkweed, no monarchs."
+        },
+        {
+          "value": 300,
+          "text": "Monarchs store which heart-affecting toxins from their food plant, making them taste bad to predators?",
+          "choices": [
+            "Alkaloids",
+            "Cyanide",
+            "Tannins",
+            "Cardiac glycosides"
+          ],
+          "answer": "Cardiac glycosides",
+          "note": "Also called cardenolides. Bright wings are a warning."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Name That Yacht",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the yacht in Below Deck Sailing Yacht, season 1?",
+          "choices": [
+            "Parsifal III",
+            "Eros",
+            "Ionian Princess",
+            "Sirocco"
+          ],
+          "answer": "Parsifal III",
+          "note": "A sailboat with a lot of drama."
+        },
+        {
+          "value": 200,
+          "text": "What is the on-show name of the yacht in Below Deck season 1 (2013)?",
+          "choices": [
+            "Mustique",
+            "Honor",
+            "Valor",
+            "Lady Michelle"
+          ],
+          "answer": "Honor",
+          "note": "Honor was the first charter."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the yacht in Below Deck Mediterranean season 1 (2016)?",
+          "choices": [
+            "Honor",
+            "Parsifal III",
+            "Ionian Princess",
+            "Lady Michelle"
+          ],
+          "answer": "Ionian Princess",
+          "note": "A princess of the Mediterranean."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Cat in a Box",
+    "text": "Which Austrian physicist is behind the famous 1935 cat-in-a-box thought experiment?",
+    "choices": [
+      "Werner Heisenberg",
+      "Niels Bohr",
+      "Max Planck",
+      "Erwin Schrödinger"
+    ],
+    "answer": "Erwin Schrödinger",
+    "note": "I love boxes. My cat is always fine in them."
+  }
+}

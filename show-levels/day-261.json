@@ -1,0 +1,144 @@
+{
+  "day": 261,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Bred for the Job",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which farm animal was the Border Collie bred to herd?",
+          "choices": [
+            "Goats",
+            "Sheep",
+            "Ducks",
+            "Pigs"
+          ],
+          "answer": "Sheep",
+          "note": "The famous eye stare keeps the flock in line."
+        },
+        {
+          "value": 200,
+          "text": "Which pest was the Yorkshire Terrier bred to catch in English mills and mines?",
+          "choices": [
+            "Foxes",
+            "Moles",
+            "Rats",
+            "Badgers"
+          ],
+          "answer": "Rats",
+          "note": "A tiny dog with a big job."
+        },
+        {
+          "value": 300,
+          "text": "Which prized food does the Italian Lagotto Romagnolo sniff out?",
+          "choices": [
+            "Mushrooms",
+            "Wild boar",
+            "Game birds",
+            "Truffles"
+          ],
+          "answer": "Truffles",
+          "note": "A nose worth its weight in gold."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Trunk Show",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Louis Vuitton was founded to make which travel item?",
+          "choices": [
+            "Trunks",
+            "Hats",
+            "Gloves",
+            "Perfume"
+          ],
+          "answer": "Trunks",
+          "note": "A trunk maker turned fashion house."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Louis Vuitton's checkerboard canvas pattern?",
+          "choices": [
+            "Monogram",
+            "Damier",
+            "Epi",
+            "Tartan"
+          ],
+          "answer": "Damier",
+          "note": "Introduced in 1888."
+        },
+        {
+          "value": 300,
+          "text": "In which year was Louis Vuitton founded in Paris?",
+          "choices": [
+            "1837",
+            "1888",
+            "1854",
+            "1921"
+          ],
+          "answer": "1854",
+          "note": "Over 170 years of luggage."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Gorga Goods",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHONJ, how is Melissa Gorga related to Teresa Giudice?",
+          "choices": [
+            "Cousin",
+            "Aunt",
+            "Best friend",
+            "Sister-in-law"
+          ],
+          "answer": "Sister-in-law",
+          "note": "Melissa is married to Teresa's brother."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Melissa Gorga's 2011 debut single?",
+          "choices": [
+            "On Display",
+            "Hot Mess",
+            "Gorgeous",
+            "Tre Sorelle"
+          ],
+          "answer": "On Display",
+          "note": "A pop single for a Housewife."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Melissa Gorga's clothing boutique in Montclair?",
+          "choices": [
+            "Posh",
+            "Envy",
+            "Bella",
+            "Glam"
+          ],
+          "answer": "Envy",
+          "note": "Envy by Melissa Gorga."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Ogre Overture",
+    "text": "Which Smash Mouth song plays over the opening of Shrek (2001)?",
+    "choices": [
+      "Walkin' on the Sun",
+      "I'm a Believer",
+      "All Star",
+      "Holding Out for a Hero"
+    ],
+    "answer": "All Star",
+    "note": "Somebody once told me. Layers like an onion."
+  }
+}

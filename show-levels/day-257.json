@@ -1,0 +1,144 @@
+{
+  "day": 257,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Scene-Stealing Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Austin Powers films, what is the name of Dr. Evil's hairless cat?",
+          "choices": [
+            "Mr. Whiskers",
+            "Mr. Bigglesworth",
+            "Mr. Mittens",
+            "Mr. Snuggles"
+          ],
+          "answer": "Mr. Bigglesworth",
+          "note": "A Sphynx is a cat with style and no coat."
+        },
+        {
+          "value": 200,
+          "text": "In Alien (1979), what is the name of the Nostromo's ship cat?",
+          "choices": [
+            "Ripley",
+            "Mittens",
+            "Jonesy",
+            "Tiger"
+          ],
+          "answer": "Jonesy",
+          "note": "The calmest crew member on the ship."
+        },
+        {
+          "value": 300,
+          "text": "In Captain Marvel (2019), Goose the 'cat' is really which kind of alien?",
+          "choices": [
+            "A Skrull",
+            "A Kree",
+            "A Chitauri",
+            "A Flerken"
+          ],
+          "answer": "A Flerken",
+          "note": "Looks like a cat. Acts like a cat. Mostly."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Big Number Energy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many zeros are in the number one million?",
+          "choices": [
+            "6",
+            "5",
+            "7",
+            "9"
+          ],
+          "answer": "6",
+          "note": "1,000,000. Count them."
+        },
+        {
+          "value": 200,
+          "text": "An old word for a count of twenty things, like years, is a...",
+          "choices": [
+            "Dozen",
+            "Score",
+            "Gross",
+            "Quorum"
+          ],
+          "answer": "Score",
+          "note": "Four score and seven years ago."
+        },
+        {
+          "value": 300,
+          "text": "A googol is the digit 1 followed by how many zeros?",
+          "choices": [
+            "10",
+            "1,000",
+            "100",
+            "1 million"
+          ],
+          "answer": "100",
+          "note": "The search engine misspelled it on purpose."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Ohana Means Trivia",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Lilo & Stitch (2002), the story is set in which US state?",
+          "choices": [
+            "Alaska",
+            "California",
+            "Florida",
+            "Hawaii"
+          ],
+          "answer": "Hawaii",
+          "note": "Ohana means family. Cats count."
+        },
+        {
+          "value": 200,
+          "text": "In Lilo & Stitch (2002), what is Stitch's experiment number?",
+          "choices": [
+            "626",
+            "625",
+            "627",
+            "6262"
+          ],
+          "answer": "626",
+          "note": "The number every fan remembers."
+        },
+        {
+          "value": 300,
+          "text": "In Lilo & Stitch (2002), what is the name of Lilo's homemade rag doll?",
+          "choices": [
+            "Pudge",
+            "Scrump",
+            "Stumpy",
+            "Mr. Stuffins"
+          ],
+          "answer": "Scrump",
+          "note": "Scrump is one lucky doll."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Page Not Found",
+    "text": "Which three-digit HTTP error code means a web page cannot be found?",
+    "choices": [
+      "403",
+      "500",
+      "404",
+      "301"
+    ],
+    "answer": "404",
+    "note": "I have found the cookie cake. Page found."
+  }
+}

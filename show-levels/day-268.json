@@ -1,0 +1,144 @@
+{
+  "day": 268,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Stable Vocabulary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What word means a baby horse of either sex?",
+          "choices": [
+            "Foal",
+            "Colt",
+            "Filly",
+            "Yearling"
+          ],
+          "answer": "Foal",
+          "note": "A colt or filly is a foal with a gender."
+        },
+        {
+          "value": 200,
+          "text": "What is a castrated male horse called?",
+          "choices": [
+            "Stallion",
+            "Gelding",
+            "Colt",
+            "Mare"
+          ],
+          "answer": "Gelding",
+          "note": "A gentle, steady riding horse."
+        },
+        {
+          "value": 300,
+          "text": "On what date do all Northern Hemisphere Thoroughbreds officially turn a year older?",
+          "choices": [
+            "July 1",
+            "April 1",
+            "January 1",
+            "The foaling date"
+          ],
+          "answer": "January 1",
+          "note": "A shared birthday for the whole herd."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Boy Band Battle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Both *NSYNC and the Backstreet Boys formed in which Florida city?",
+          "choices": [
+            "Miami",
+            "Tampa",
+            "Jacksonville",
+            "Orlando"
+          ],
+          "answer": "Orlando",
+          "note": "Boy bands love a theme park city."
+        },
+        {
+          "value": 200,
+          "text": "Which 2000 *NSYNC album includes Bye Bye Bye?",
+          "choices": [
+            "No Strings Attached",
+            "Celebrity",
+            "Pop",
+            "Home for Christmas"
+          ],
+          "answer": "No Strings Attached",
+          "note": "Cats love strings. Not this kind."
+        },
+        {
+          "value": 300,
+          "text": "Which Backstreet Boys member is Brian Littrell's cousin?",
+          "choices": [
+            "Nick Carter",
+            "Kevin Richardson",
+            "AJ McLean",
+            "Howie Dorough"
+          ],
+          "answer": "Kevin Richardson",
+          "note": "Cousins in the same group."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Circle, Message",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Circle US, what is the term for a player who competes with a fake profile?",
+          "choices": [
+            "Imposter",
+            "Troll",
+            "Catfish",
+            "Bot"
+          ],
+          "answer": "Catfish",
+          "note": "Cats love fish. This is a different kind."
+        },
+        {
+          "value": 200,
+          "text": "Which comedian hosts The Circle US?",
+          "choices": [
+            "Mel B",
+            "Ali Wong",
+            "Wanda Sykes",
+            "Michelle Buteau"
+          ],
+          "answer": "Michelle Buteau",
+          "note": "The voice of the Circle."
+        },
+        {
+          "value": 300,
+          "text": "Who won season 1 of The Circle US in 2020?",
+          "choices": [
+            "Joey Sasso",
+            "Chloe Veitch",
+            "Shubham Goel",
+            "Lance Bass"
+          ],
+          "answer": "Joey Sasso",
+          "note": "He played as himself, then won."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Half Moon Mani",
+    "text": "What is the name of the pale half-moon at the base of a fingernail?",
+    "choices": [
+      "Cuticle",
+      "Lunula",
+      "Eponychium",
+      "Matrix"
+    ],
+    "answer": "Lunula",
+    "note": "Lunula means little moon in Latin."
+  }
+}
