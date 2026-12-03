@@ -1,0 +1,144 @@
+{
+  "day": 71,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Ears to You",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Servals, the long-legged, big-eared spotted cats, live wild on which continent?",
+          "choices": [
+            "Asia",
+            "South America",
+            "Africa",
+            "Australia"
+          ],
+          "answer": "Africa",
+          "note": "Those ears can hear rodents moving under the grass."
+        },
+        {
+          "value": 200,
+          "text": "The caracal's name comes from the Turkish 'karakulak', which means...",
+          "choices": [
+            "Black ear",
+            "Sand cat",
+            "Red coat",
+            "High jumper"
+          ],
+          "answer": "Black ear",
+          "note": "Black ears with long tufts on top. Show-offs."
+        },
+        {
+          "value": 300,
+          "text": "The serval is the only living member of which genus?",
+          "choices": [
+            "Caracal",
+            "Felis",
+            "Leopardus",
+            "Leptailurus"
+          ],
+          "answer": "Leptailurus",
+          "note": "I am a Felis. Leopardus is the ocelot's crowd."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Bean There",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Chocolate is made from the seeds of which tree?",
+          "choices": [
+            "Carob",
+            "Cacao",
+            "Kola",
+            "Shea"
+          ],
+          "answer": "Cacao",
+          "note": "Theobroma cacao. Never for cats or dogs, as Maggie will tell you."
+        },
+        {
+          "value": 200,
+          "text": "A caffè americano is espresso with what added?",
+          "choices": [
+            "Steamed milk",
+            "Milk foam",
+            "Chocolate syrup",
+            "Hot water"
+          ],
+          "answer": "Hot water",
+          "note": "Add steamed milk instead and you are heading toward a latte."
+        },
+        {
+          "value": 300,
+          "text": "In Italian, what does 'macchiato' mean?",
+          "choices": [
+            "Stained",
+            "Foamy",
+            "Sweetened",
+            "Layered"
+          ],
+          "answer": "Stained",
+          "note": "A dot of milk 'stains' the espresso."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Toon Hounds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Peanuts, Snoopy is which breed of dog?",
+          "choices": [
+            "Basset Hound",
+            "Dalmatian",
+            "Beagle",
+            "Jack Russell Terrier"
+          ],
+          "answer": "Beagle",
+          "note": "He sleeps on top of his house. Finally, a dog with cat sense."
+        },
+        {
+          "value": 200,
+          "text": "Scooby-Doo is which breed of dog?",
+          "choices": [
+            "Mastiff",
+            "Great Dane",
+            "Bloodhound",
+            "Irish Wolfhound"
+          ],
+          "answer": "Great Dane",
+          "note": "A giant dog who works for snacks. Respect."
+        },
+        {
+          "value": 300,
+          "text": "In Disney's Lady and the Tramp (1955), Lady is which breed?",
+          "choices": [
+            "Cavalier King Charles Spaniel",
+            "Irish Setter",
+            "Papillon",
+            "Cocker Spaniel"
+          ],
+          "answer": "Cocker Spaniel",
+          "note": "The film's Siamese cats, Si and Am, are the true stars."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "G'day, Captain",
+    "text": "Who was the captain in season 1 of Below Deck Down Under?",
+    "choices": [
+      "Jason Chambers",
+      "Lee Rosbach",
+      "Glenn Shephard",
+      "Sandy Yawn"
+    ],
+    "answer": "Jason Chambers",
+    "note": "Lee is the original, Glenn sails and Sandy runs the Med."
+  }
+}

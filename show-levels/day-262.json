@@ -1,0 +1,144 @@
+{
+  "day": 262,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Explorers Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was Meriwether Lewis's partner on the 1804 to 1806 expedition across the American West?",
+          "choices": [
+            "Zebulon Pike",
+            "Daniel Boone",
+            "William Clark",
+            "Kit Carson"
+          ],
+          "answer": "William Clark",
+          "note": "Lewis and Clark, the famous duo."
+        },
+        {
+          "value": 200,
+          "text": "Which Portuguese captain led the 1519 expedition that began the first voyage around the world?",
+          "choices": [
+            "Christopher Columbus",
+            "Francis Drake",
+            "Amerigo Vespucci",
+            "Ferdinand Magellan"
+          ],
+          "answer": "Ferdinand Magellan",
+          "note": "He did not live to finish the trip."
+        },
+        {
+          "value": 300,
+          "text": "Which Portuguese explorer made the first sea voyage from Europe to India, arriving in 1498?",
+          "choices": [
+            "Vasco da Gama",
+            "Bartolomeu Dias",
+            "Henry the Navigator",
+            "Pedro Cabral"
+          ],
+          "answer": "Vasco da Gama",
+          "note": "He opened a major sea route to the spices."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "2000s Teen Matinee",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Aquamarine (2006), what kind of creature is Aquamarine?",
+          "choices": [
+            "A fairy",
+            "A mermaid",
+            "A selkie",
+            "A siren with wings"
+          ],
+          "answer": "A mermaid",
+          "note": "A girl with a tail and a splash."
+        },
+        {
+          "value": 200,
+          "text": "In What a Girl Wants (2003), who plays Daphne's British father, Henry Dashwood?",
+          "choices": [
+            "Hugh Grant",
+            "Jude Law",
+            "Colin Firth",
+            "Rupert Everett"
+          ],
+          "answer": "Colin Firth",
+          "note": "Amanda Bynes plays Daphne."
+        },
+        {
+          "value": 300,
+          "text": "In John Tucker Must Die (2006), John Tucker is the school's star player of which sport?",
+          "choices": [
+            "Football",
+            "Baseball",
+            "Soccer",
+            "Basketball"
+          ],
+          "answer": "Basketball",
+          "note": "The plot is a team effort."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Expecting Kittens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the word for a female cat giving birth?",
+          "choices": [
+            "Queening",
+            "Kittening",
+            "Whelping",
+            "Foaling"
+          ],
+          "answer": "Queening",
+          "note": "A breeding female is called a queen."
+        },
+        {
+          "value": 200,
+          "text": "About how many weeks does a cat's pregnancy usually last?",
+          "choices": [
+            "About 6 weeks",
+            "About 9 weeks",
+            "About 12 weeks",
+            "About 16 weeks"
+          ],
+          "answer": "About 9 weeks",
+          "note": "Roughly 63 to 65 days."
+        },
+        {
+          "value": 300,
+          "text": "The cat's placenta is band-shaped and has which name?",
+          "choices": [
+            "Discoid",
+            "Diffuse",
+            "Zonary",
+            "Cotyledonary"
+          ],
+          "answer": "Zonary",
+          "note": "A belt around the middle."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Downtown Housewife",
+    "text": "Which streetwear brand was founded by RHONY season 12 Housewife Leah McSweeney?",
+    "choices": [
+      "Supreme",
+      "Hustle Girl",
+      "Bad Boy Club",
+      "Married to the Mob"
+    ],
+    "answer": "Married to the Mob",
+    "note": "Her brand started in 2004."
+  }
+}

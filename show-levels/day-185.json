@@ -1,0 +1,144 @@
+{
+  "day": 185,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "D'Amelio Family Biz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2020, which coffee chain put a drink called The Charli on its menu?",
+          "choices": [
+            "Starbucks",
+            "Dunkin'",
+            "Peet's",
+            "Tim Hortons"
+          ],
+          "answer": "Dunkin'",
+          "note": "Cold foam and a famous name."
+        },
+        {
+          "value": 200,
+          "text": "The D'Amelio Show premiered in 2021 on which US streaming service?",
+          "choices": [
+            "Netflix",
+            "Disney+",
+            "Hulu",
+            "Max"
+          ],
+          "answer": "Hulu",
+          "note": "A family reality series."
+        },
+        {
+          "value": 300,
+          "text": "Charli D'Amelio was born in Norwalk, in which state?",
+          "choices": [
+            "New York",
+            "New Jersey",
+            "Massachusetts",
+            "Connecticut"
+          ],
+          "answer": "Connecticut",
+          "note": "A Nutmeg State star."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Stateside Villas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Love Island USA season 1 (2019) was filmed in which country?",
+          "choices": [
+            "Fiji",
+            "Thailand",
+            "Mexico",
+            "Costa Rica"
+          ],
+          "answer": "Fiji",
+          "note": "A very beautiful island."
+        },
+        {
+          "value": 200,
+          "text": "Love Island USA season 3 (2021) was filmed in which US state?",
+          "choices": [
+            "Florida",
+            "Hawaii",
+            "California",
+            "Nevada"
+          ],
+          "answer": "Hawaii",
+          "note": "Aloha, islanders."
+        },
+        {
+          "value": 300,
+          "text": "Love Island USA season 2 (2020) used the rooftop of which Las Vegas hotel as its villa?",
+          "choices": [
+            "Bellagio",
+            "Caesars Palace",
+            "The Cromwell",
+            "Wynn"
+          ],
+          "answer": "The Cromwell",
+          "note": "A rooftop villa."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Takeout Bandit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Sesame chicken and lo mein are staples of takeout from which cuisine?",
+          "choices": [
+            "Thai",
+            "Indian",
+            "Greek",
+            "American Chinese"
+          ],
+          "answer": "American Chinese",
+          "note": "A takeout box is a cat toy."
+        },
+        {
+          "value": 200,
+          "text": "Lo mein noodles are made from which grain?",
+          "choices": [
+            "Wheat",
+            "Rice",
+            "Corn",
+            "Potato"
+          ],
+          "answer": "Wheat",
+          "note": "Boiled and tossed."
+        },
+        {
+          "value": 300,
+          "text": "In Cantonese, what does 'lo mein' mean?",
+          "choices": [
+            "Long noodles",
+            "Stirred noodles",
+            "Soft noodles",
+            "Fried noodles"
+          ],
+          "answer": "Stirred noodles",
+          "note": "Stirred, not fried."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Loom With a View",
+    "text": "The Jacquard loom (1804) controlled its woven patterns with what?",
+    "choices": [
+      "Tuning forks",
+      "Magnets",
+      "Punched cards",
+      "Glass slides"
+    ],
+    "answer": "Punched cards",
+    "note": "An ancestor of computer programs."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 32,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Tusk, Tusk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "An elephant's long, flexible nose is called a...",
+          "choices": [
+            "Snout",
+            "Tusk",
+            "Trunk",
+            "Muzzle"
+          ],
+          "answer": "Trunk",
+          "note": "It is a nose and upper lip fused into one very handy tool."
+        },
+        {
+          "value": 200,
+          "text": "An elephant's tusks are overgrown versions of which kind of tooth?",
+          "choices": [
+            "Incisors",
+            "Canines",
+            "Premolars",
+            "Molars"
+          ],
+          "answer": "Incisors",
+          "note": "Walrus tusks are canines. Elephants went with incisors."
+        },
+        {
+          "value": 300,
+          "text": "Bull elephants periodically enter a hormone-driven state marked by temporal gland secretion. It is called...",
+          "choices": [
+            "Estrus",
+            "Torpor",
+            "Brumation",
+            "Musth"
+          ],
+          "answer": "Musth",
+          "note": "Testosterone soars during musth. Best to give him some space."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Wool Gathering",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Angora wool (not mohair) comes from the coat of which small animal?",
+          "choices": [
+            "Angora goat",
+            "Angora rabbit",
+            "Angora cat",
+            "Angora ferret"
+          ],
+          "answer": "Angora rabbit",
+          "note": "The Angora goat gives mohair. I give my hair away for free, on the sofa."
+        },
+        {
+          "value": 200,
+          "text": "Which domesticated Andean animal, a larger pack-carrying cousin of the alpaca, is also sheared for fiber?",
+          "choices": [
+            "Vicuña",
+            "Llama",
+            "Guanaco",
+            "Yak"
+          ],
+          "answer": "Llama",
+          "note": "Vicuñas and guanacos are their wild relatives."
+        },
+        {
+          "value": 300,
+          "text": "The vicuña, source of one of the world's costliest wools, appears on the national coat of arms of which country?",
+          "choices": [
+            "Chile",
+            "Ecuador",
+            "Colombia",
+            "Peru"
+          ],
+          "answer": "Peru",
+          "note": "It stands for the country's animal riches."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat and Mouse Game",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Tom and Jerry cartoons, Tom the cat spends his days chasing Jerry, who is a...",
+          "choices": [
+            "Mouse",
+            "Canary",
+            "Rabbit",
+            "Squirrel"
+          ],
+          "answer": "Mouse",
+          "note": "I respect the hustle. I chase Cheez-Its."
+        },
+        {
+          "value": 200,
+          "text": "Which duo created Tom and Jerry at MGM in 1940?",
+          "choices": [
+            "Walt Disney and Ub Iwerks",
+            "Max and Dave Fleischer",
+            "William Hanna and Joseph Barbera",
+            "Tex Avery and Bob Clampett"
+          ],
+          "answer": "William Hanna and Joseph Barbera",
+          "note": "They went on to found their own studio, Hanna-Barbera."
+        },
+        {
+          "value": 300,
+          "text": "In his 1940 debut short, Puss Gets the Boot, Tom the cat went by which name?",
+          "choices": [
+            "Jinx",
+            "Felix",
+            "Sylvester",
+            "Jasper"
+          ],
+          "answer": "Jasper",
+          "note": "He became Tom in the very next cartoon."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "You Know You Love Me",
+    "text": "In the 2012 series finale of Gossip Girl, which character is revealed to be Gossip Girl?",
+    "choices": [
+      "Nate Archibald",
+      "Georgina Sparks",
+      "Dan Humphrey",
+      "Dorota Kishlovsky"
+    ],
+    "answer": "Dan Humphrey",
+    "note": "Lonely Boy had the laptop all along. XOXO."
+  }
+}

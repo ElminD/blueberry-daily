@@ -1,0 +1,144 @@
+{
+  "day": 141,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Fortune Cookie Flip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Freaky Friday (2003), which actress plays Tess, the mother who swaps bodies with Lindsay Lohan's character?",
+          "choices": [
+            "Meg Ryan",
+            "Jamie Lee Curtis",
+            "Sandra Bullock",
+            "Julia Roberts"
+          ],
+          "answer": "Jamie Lee Curtis",
+          "note": "A mother-daughter swap, and nobody got the cat's body. Rude."
+        },
+        {
+          "value": 200,
+          "text": "In Freaky Friday (2003), what restaurant treat triggers the body swap?",
+          "choices": [
+            "Almond cookies",
+            "Egg rolls",
+            "Fortune cookies",
+            "Mints"
+          ],
+          "answer": "Fortune cookies",
+          "note": "Never eat anything with a mystery message inside. Unless it is tuna."
+        },
+        {
+          "value": 300,
+          "text": "In Freaky Friday (2003), what is the name of Anna's rock band?",
+          "choices": [
+            "Red Card",
+            "Blue Note",
+            "Green Light",
+            "Pink Slip"
+          ],
+          "answer": "Pink Slip",
+          "note": "A very loud band. I prefer a quiet purr."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Terrier Territory",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The West Highland White Terrier is usually called by which short nickname?",
+          "choices": [
+            "Westie",
+            "Whitey",
+            "Highlander",
+            "Scottie"
+          ],
+          "answer": "Westie",
+          "note": "Small, white and full of opinions. A bit like me, minus the barking."
+        },
+        {
+          "value": 200,
+          "text": "Which terrier, the largest of the terrier breeds, is nicknamed the 'King of Terriers'?",
+          "choices": [
+            "Jack Russell Terrier",
+            "Airedale Terrier",
+            "Scottish Terrier",
+            "Bull Terrier"
+          ],
+          "answer": "Airedale Terrier",
+          "note": "It comes from the Aire valley in Yorkshire, England."
+        },
+        {
+          "value": 300,
+          "text": "The word 'terrier' comes from the Latin 'terra'. What does 'terra' mean?",
+          "choices": [
+            "Fire",
+            "Hunter",
+            "Earth",
+            "Small"
+          ],
+          "answer": "Earth",
+          "note": "These dogs were bred to go to ground after burrowing animals."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Cake and Cannoli",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHONJ's Kathy Wakile sells a dessert kit under her Dolci Della Dea line. Which Italian pastry is the kit for?",
+          "choices": [
+            "Tiramisu",
+            "Biscotti",
+            "Sfogliatella",
+            "Cannoli"
+          ],
+          "answer": "Cannoli",
+          "note": "Leave the cannoli, take the... never mind, I will eat the cream."
+        },
+        {
+          "value": 200,
+          "text": "RHONJ: what is the name of Teresa Giudice's line of bottled bellini cocktails?",
+          "choices": [
+            "Fabellini",
+            "Giudicini",
+            "Bellissimo",
+            "Fabulini"
+          ],
+          "answer": "Fabellini",
+          "note": "Bottled and ready for a toast. I will stick to cream."
+        },
+        {
+          "value": 300,
+          "text": "RHONJ: Siggy Flicker is a professional what?",
+          "choices": [
+            "Interior designer",
+            "Matchmaker",
+            "Real estate agent",
+            "Wedding planner"
+          ],
+          "answer": "Matchmaker",
+          "note": "She sets up humans. I have only ever set up the cookie cake for stealing."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Comic Strip Chic",
+    "text": "Mary Jane shoes were named after a character in which early 1900s comic strip?",
+    "choices": [
+      "Little Nemo",
+      "Krazy Kat",
+      "Buster Brown",
+      "The Yellow Kid"
+    ],
+    "answer": "Buster Brown",
+    "note": "Mary Jane was Buster Brown's sweetheart, and the shoes took her name."
+  }
+}

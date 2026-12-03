@@ -1,0 +1,144 @@
+{
+  "day": 308,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Chip Chip Hooray",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A pet microchip is famously about the size of what?",
+          "choices": [
+            "A grain of rice",
+            "A pea",
+            "A coin",
+            "A button"
+          ],
+          "answer": "A grain of rice",
+          "note": "A tiny chip helps get lost pets home."
+        },
+        {
+          "value": 200,
+          "text": "In US and UK practice, where on a cat's body is a microchip normally implanted?",
+          "choices": [
+            "In the ear",
+            "In the tail",
+            "Between the shoulder blades",
+            "In the paw"
+          ],
+          "answer": "Between the shoulder blades",
+          "note": "Quick, like a vaccine."
+        },
+        {
+          "value": 300,
+          "text": "How many digits does an ISO-standard microchip number have?",
+          "choices": [
+            "15",
+            "9",
+            "10",
+            "12"
+          ],
+          "answer": "15",
+          "note": "A unique number that goes with a registry record."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "July on the Calendar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Independence Day in the United States falls on which date?",
+          "choices": [
+            "July 1",
+            "July 14",
+            "July 24",
+            "July 4"
+          ],
+          "answer": "July 4",
+          "note": "Fireworks. I hide."
+        },
+        {
+          "value": 200,
+          "text": "Bastille Day in France falls on which date?",
+          "choices": [
+            "July 4",
+            "July 14",
+            "July 1",
+            "July 28"
+          ],
+          "answer": "July 14",
+          "note": "Vive la France."
+        },
+        {
+          "value": 300,
+          "text": "Canada Day falls on which date?",
+          "choices": [
+            "July 4",
+            "July 14",
+            "July 20",
+            "July 1"
+          ],
+          "answer": "July 1",
+          "note": "Happy Canada Day."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Squid Goals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What dark fluid do squid squirt to escape predators?",
+          "choices": [
+            "Venom",
+            "Mud",
+            "Ink",
+            "Smoke"
+          ],
+          "answer": "Ink",
+          "note": "A very dramatic exit."
+        },
+        {
+          "value": 200,
+          "text": "Which internal shell of the cuttlefish is sold as a calcium source for pet birds?",
+          "choices": [
+            "Cuttlebone",
+            "Pearl",
+            "Spine",
+            "Shell"
+          ],
+          "answer": "Cuttlebone",
+          "note": "Birds love to peck at it."
+        },
+        {
+          "value": 300,
+          "text": "Which pigment cells let cuttlefish and squid change color in an instant?",
+          "choices": [
+            "Melanocytes",
+            "Keratinocytes",
+            "Chromatophores",
+            "Hemocytes"
+          ],
+          "answer": "Chromatophores",
+          "note": "Nature's color-changing skin."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Shore House Abroad",
+    "text": "On Jersey Shore season 4, the roommates lived in which Italian city and worked in a pizzeria?",
+    "choices": [
+      "Rome",
+      "Naples",
+      "Venice",
+      "Florence"
+    ],
+    "answer": "Florence",
+    "note": "From the shore to the Arno."
+  }
+}

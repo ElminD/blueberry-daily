@@ -1,0 +1,144 @@
+{
+  "day": 121,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Chemical Messages",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The chemical signals a cat leaves for other cats, by rubbing or spraying, are called...",
+          "choices": [
+            "Hormones",
+            "Enzymes",
+            "Pheromones",
+            "Antibodies"
+          ],
+          "answer": "Pheromones",
+          "note": "When I rub my cheek on you, I am labeling you as mine."
+        },
+        {
+          "value": 200,
+          "text": "Which oil-producing skin glands are attached to a cat's hair follicles?",
+          "choices": [
+            "Eccrine sweat glands",
+            "Sebaceous glands",
+            "Lacrimal glands",
+            "Salivary glands"
+          ],
+          "answer": "Sebaceous glands",
+          "note": "They keep the coat glossy. You are welcome."
+        },
+        {
+          "value": 300,
+          "text": "The major cat allergen, a protein found in saliva and skin glands, is named...",
+          "choices": [
+            "Fel d 1",
+            "Can f 1",
+            "Der p 1",
+            "Bet v 1"
+          ],
+          "answer": "Fel d 1",
+          "note": "Can f 1 is from dogs, Der p 1 from dust mites and Bet v 1 from birch pollen."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Snout and About",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The extra toe set higher up on the inside of a dog's leg is the...",
+          "choices": [
+            "Dewclaw",
+            "Hock",
+            "Pastern",
+            "Stifle"
+          ],
+          "answer": "Dewclaw",
+          "note": "Cats have them on the front legs too. Mine were excellent."
+        },
+        {
+          "value": 200,
+          "text": "A medium-proportioned dog skull, like a Labrador Retriever's, is described as...",
+          "choices": [
+            "Brachycephalic",
+            "Dolichocephalic",
+            "Macrocephalic",
+            "Mesocephalic"
+          ],
+          "answer": "Mesocephalic",
+          "note": "Also written mesaticephalic. The in-between head."
+        },
+        {
+          "value": 300,
+          "text": "A long, narrow dog skull, like a Greyhound's or Borzoi's, is described as...",
+          "choices": [
+            "Brachycephalic",
+            "Mesocephalic",
+            "Dolichocephalic",
+            "Macrocephalic"
+          ],
+          "answer": "Dolichocephalic",
+          "note": "Brachycephalic is the short-faced one, like a Pug."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Oui Oui Chic",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Jean Paul Gaultier designed the cone bra which pop star wore on her 1990 Blond Ambition tour?",
+          "choices": [
+            "Cher",
+            "Madonna",
+            "Kylie Minogue",
+            "Janet Jackson"
+          ],
+          "answer": "Madonna",
+          "note": "Pointy fashion. As the owner of claws, I salute it."
+        },
+        {
+          "value": 200,
+          "text": "Chloé's mid-2000s padlock bag shares its name with a London station and a storybook bear. It is the...",
+          "choices": [
+            "Waterloo",
+            "Paddington",
+            "Victoria",
+            "Euston"
+          ],
+          "answer": "Paddington",
+          "note": "A bag named like a bear who loves marmalade. Relatable snack thief."
+        },
+        {
+          "value": 300,
+          "text": "When Céline Vipiana opened her house in Paris in 1945, what did Celine first sell?",
+          "choices": [
+            "Children's shoes",
+            "Silk scarves",
+            "Leather luggage",
+            "Riding gloves"
+          ],
+          "answer": "Children's shoes",
+          "note": "Made-to-measure shoes for children. The handbags came later."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Jersey Party Planner",
+    "text": "RHONJ's Dina Manzo starred in which event-planning series on HGTV?",
+    "choices": [
+      "Manzo'd with Children",
+      "My Fair Wedding",
+      "Teresa Checks In",
+      "Dina's Party"
+    ],
+    "answer": "Dina's Party",
+    "note": "Manzo'd with Children was her sister Caroline's Bravo show."
+  }
+}

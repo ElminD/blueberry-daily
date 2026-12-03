@@ -1,0 +1,144 @@
+{
+  "day": 251,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Swift Study",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 2014 Taylor Swift album is named after her birth year?",
+          "choices": [
+            "Red",
+            "Speak Now",
+            "Reputation",
+            "1989"
+          ],
+          "answer": "1989",
+          "note": "Named after the year she was born."
+        },
+        {
+          "value": 200,
+          "text": "Which country star's name is the title of Taylor Swift's 2006 debut single?",
+          "choices": [
+            "Tim McGraw",
+            "Keith Urban",
+            "Kenny Chesney",
+            "Brad Paisley"
+          ],
+          "answer": "Tim McGraw",
+          "note": "How it all began."
+        },
+        {
+          "value": 300,
+          "text": "Which album did Taylor Swift surprise-release in December 2020, as the second of two that year?",
+          "choices": [
+            "Folklore",
+            "Evermore",
+            "Lover",
+            "Midnights"
+          ],
+          "answer": "Evermore",
+          "note": "A cozy sequel."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Turtle Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which RHONY Housewife coined the party cry 'Turtle Time'?",
+          "choices": [
+            "Luann de Lesseps",
+            "Bethenny Frankel",
+            "Ramona Singer",
+            "Sonja Morgan"
+          ],
+          "answer": "Ramona Singer",
+          "note": "Turtle time, anyone?"
+        },
+        {
+          "value": 200,
+          "text": "Which white wine varietal did Ramona Singer launch under her own name?",
+          "choices": [
+            "Chardonnay",
+            "Sauvignon Blanc",
+            "Riesling",
+            "Pinot Grigio"
+          ],
+          "answer": "Pinot Grigio",
+          "note": "A glass of Ramona."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Ramona Singer's jewelry line seen in the early seasons?",
+          "choices": [
+            "True Faith",
+            "True Love",
+            "Bright Gems",
+            "Singer Jewels"
+          ],
+          "answer": "True Faith",
+          "note": "Sparkle all day."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Smiley Faces",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Emoji originated in which country?",
+          "choices": [
+            "South Korea",
+            "Japan",
+            "United States",
+            "China"
+          ],
+          "answer": "Japan",
+          "note": "Emoji means 'picture character' in Japanese."
+        },
+        {
+          "value": 200,
+          "text": "Which emoji did Oxford Dictionaries pick as its Word of the Year for 2015?",
+          "choices": [
+            "Red Heart",
+            "Thumbs Up",
+            "Face with Tears of Joy",
+            "Pile of Poo"
+          ],
+          "answer": "Face with Tears of Joy",
+          "note": "The most popular emoji for a while."
+        },
+        {
+          "value": 300,
+          "text": "Who designed the 1999 emoji set for NTT DoCoMo's mobile service?",
+          "choices": [
+            "Steve Jobs",
+            "Jack Dorsey",
+            "Elon Musk",
+            "Shigetaka Kurita"
+          ],
+          "answer": "Shigetaka Kurita",
+          "note": "The original emoji artist."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Far North Capital",
+    "text": "What is the capital of Alaska (it is not Anchorage)?",
+    "choices": [
+      "Juneau",
+      "Fairbanks",
+      "Sitka",
+      "Nome"
+    ],
+    "answer": "Juneau",
+    "note": "A capital you can't drive to."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 341,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Owl Be Seeing You",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Most owl species hunt at what time of day?",
+          "choices": [
+            "Morning",
+            "Night",
+            "Noon",
+            "Afternoon"
+          ],
+          "answer": "Night",
+          "note": "Whoooo has the best night vision? Not me, I nap."
+        },
+        {
+          "value": 200,
+          "text": "What is the collective noun for a group of owls?",
+          "choices": [
+            "A murder",
+            "A gaggle",
+            "A parliament",
+            "A skulk"
+          ],
+          "answer": "A parliament",
+          "note": "A parliament of owls, wise and silent."
+        },
+        {
+          "value": 300,
+          "text": "An owl has how many neck vertebrae, letting it turn its head so far?",
+          "choices": [
+            "7",
+            "10",
+            "18",
+            "14"
+          ],
+          "answer": "14",
+          "note": "Twice the seven that people and giraffes have."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Hat Trick Styles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The beret, a soft, round, flat cap, is most associated with which country?",
+          "choices": [
+            "France",
+            "Italy",
+            "Germany",
+            "Austria"
+          ],
+          "answer": "France",
+          "note": "Ooh la la, a very French accessory."
+        },
+        {
+          "value": 200,
+          "text": "The French word 'cloche', the name of a 1920s close-fitting hat, means what in English?",
+          "choices": [
+            "Bucket",
+            "Bell",
+            "Bowl",
+            "Crown"
+          ],
+          "answer": "Bell",
+          "note": "A hat shaped like a little bell."
+        },
+        {
+          "value": 300,
+          "text": "The fedora hat is named after an 1882 work by Victorien Sardou. What kind of work was it?",
+          "choices": [
+            "A novel",
+            "A ballet",
+            "A stage play",
+            "A poem"
+          ],
+          "answer": "A stage play",
+          "note": "Sarah Bernhardt played the princess and wore one."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Swift Kitties",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Taylor Swift's cat Meredith Grey is named after a character on which TV medical drama?",
+          "choices": [
+            "House",
+            "ER",
+            "Scrubs",
+            "Grey's Anatomy"
+          ],
+          "answer": "Grey's Anatomy",
+          "note": "A Scottish Fold with a doctor's name."
+        },
+        {
+          "value": 200,
+          "text": "Taylor Swift adopted her cat Benjamin Button on the set of her 2019 video for which song?",
+          "choices": [
+            "ME!",
+            "Lover",
+            "The Man",
+            "Delicate"
+          ],
+          "answer": "ME!",
+          "note": "A kitten on set, a star in the making."
+        },
+        {
+          "value": 300,
+          "text": "Which actor played the title role in the 2008 film that gave Taylor Swift's cat Benjamin Button his name?",
+          "choices": [
+            "Leonardo DiCaprio",
+            "Brad Pitt",
+            "Matt Damon",
+            "George Clooney"
+          ],
+          "answer": "Brad Pitt",
+          "note": "The film's hero ages backward. My nap schedule only goes forward."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "All That Jazz",
+    "text": "On Bravo's Below Deck, the crew member in charge of the interior team is called the chief what?",
+    "choices": [
+      "Bosun",
+      "First mate",
+      "Chief stew",
+      "Chief engineer"
+    ],
+    "answer": "Chief stew",
+    "note": "The chief stew keeps the guests happy. Sound familiar? Cats keep humans happy too."
+  }
+}

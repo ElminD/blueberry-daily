@@ -1,0 +1,144 @@
+{
+  "day": 46,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Charmed and Crystal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Jewelry brand Pandora is best known for which collectible kind of bracelet?",
+          "choices": [
+            "Charm bracelet",
+            "Tennis bracelet",
+            "Friendship bracelet",
+            "Slap bracelet"
+          ],
+          "answer": "Charm bracelet",
+          "note": "Dangly charms are just cat toys you wear."
+        },
+        {
+          "value": 200,
+          "text": "The crystal company Swarovski was founded in 1895 in which country?",
+          "choices": [
+            "Switzerland",
+            "Germany",
+            "Austria",
+            "Sweden"
+          ],
+          "answer": "Austria",
+          "note": "In the Alpine town of Wattens. Its logo is a swan."
+        },
+        {
+          "value": 300,
+          "text": "The jewelry company Pandora was founded in 1982 in which country?",
+          "choices": [
+            "Sweden",
+            "Denmark",
+            "Norway",
+            "Netherlands"
+          ],
+          "answer": "Denmark",
+          "note": "It started as a small jeweler's shop in Copenhagen."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Villa Postcodes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The revived Love Island UK made its summer home in a villa on which Spanish island?",
+          "choices": [
+            "Ibiza",
+            "Tenerife",
+            "Menorca",
+            "Mallorca"
+          ],
+          "answer": "Mallorca",
+          "note": "Sun, a pool and beanbags. I would take the beanbag."
+        },
+        {
+          "value": 200,
+          "text": "Love Island UK's first winter series, in 2020, was filmed in which country?",
+          "choices": [
+            "Australia",
+            "Fiji",
+            "Mexico",
+            "South Africa"
+          ],
+          "answer": "South Africa",
+          "note": "Winter in Britain is summer in Cape Town."
+        },
+        {
+          "value": 300,
+          "text": "The revived Love Island UK premiered in 2015 on which British channel?",
+          "choices": [
+            "Channel 4",
+            "ITV2",
+            "E4",
+            "BBC Three"
+          ],
+          "answer": "ITV2",
+          "note": "I've got a text! It says dinner."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Axolotl Questions",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Axolotls are native to which country?",
+          "choices": [
+            "Japan",
+            "Brazil",
+            "Mexico",
+            "Australia"
+          ],
+          "answer": "Mexico",
+          "note": "They come from the lakes around Mexico City."
+        },
+        {
+          "value": 200,
+          "text": "An axolotl is which kind of amphibian?",
+          "choices": [
+            "Salamander",
+            "Frog",
+            "Toad",
+            "Caecilian"
+          ],
+          "answer": "Salamander",
+          "note": "A salamander that stays in the water its whole life."
+        },
+        {
+          "value": 300,
+          "text": "Axolotls keep juvenile features like external gills as adults. The term for this is...",
+          "choices": [
+            "Metamorphosis",
+            "Neoteny",
+            "Parthenogenesis",
+            "Brumation"
+          ],
+          "answer": "Neoteny",
+          "note": "Forever young, with feathery gills to prove it."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "A Girl's Best Friend",
+    "text": "In The Pink Panther (1963), the 'Pink Panther' of the title is actually a...",
+    "choices": [
+      "Diamond",
+      "Cat burglar",
+      "Sports car",
+      "Nightclub"
+    ],
+    "answer": "Diamond",
+    "note": "A pink diamond with a flaw shaped like a leaping panther."
+  }
+}

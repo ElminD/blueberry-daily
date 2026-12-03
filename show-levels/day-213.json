@@ -1,0 +1,144 @@
+{
+  "day": 213,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Five Letters, Six Tries",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many letters does each Wordle answer have?",
+          "choices": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "answer": "Five",
+          "note": "Blueberry has nine letters. Too many for me."
+        },
+        {
+          "value": 200,
+          "text": "Which company bought Wordle in 2022?",
+          "choices": [
+            "The New York Times",
+            "Google",
+            "Microsoft",
+            "Meta"
+          ],
+          "answer": "The New York Times",
+          "note": "Still free, still a daily habit."
+        },
+        {
+          "value": 300,
+          "text": "Which software engineer created Wordle?",
+          "choices": [
+            "Josh Hutcherson",
+            "Jack Dorsey",
+            "Ben Silbermann",
+            "Josh Wardle"
+          ],
+          "answer": "Josh Wardle",
+          "note": "A daily habit for millions."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Alley Cat Classics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The silent-era cartoon star Felix the Cat has which fur color?",
+          "choices": [
+            "Orange",
+            "Gray",
+            "White",
+            "Black"
+          ],
+          "answer": "Black",
+          "note": "A very dapper black cat."
+        },
+        {
+          "value": 200,
+          "text": "In the 1961 series Top Cat, which police officer patrols T.C.'s alley?",
+          "choices": [
+            "Officer Murphy",
+            "Officer Dobbs",
+            "Officer Dibble",
+            "Officer Dunne"
+          ],
+          "answer": "Officer Dibble",
+          "note": "Top Cat is the boss of the alley."
+        },
+        {
+          "value": 300,
+          "text": "Felix the Cat first appeared in 1919 (as Master Tom) in a short with which title?",
+          "choices": [
+            "Kitty Capers",
+            "Feline Follies",
+            "Tom's Tales",
+            "Whisker Wars"
+          ],
+          "answer": "Feline Follies",
+          "note": "Cartoon cats have been stars for over a century."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Meet Your Matchmaker",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which matchmaker ran the Millionaire's Club on The Millionaire Matchmaker?",
+          "choices": [
+            "Jill Zarin",
+            "Patti Stanger",
+            "Bethenny Frankel",
+            "Sonja Morgan"
+          ],
+          "answer": "Patti Stanger",
+          "note": "Matchmaking with a clipboard."
+        },
+        {
+          "value": 200,
+          "text": "On Indian Matchmaking, which city is matchmaker Sima Taparia's home?",
+          "choices": [
+            "Mumbai",
+            "Delhi",
+            "Bengaluru",
+            "Chennai"
+          ],
+          "answer": "Mumbai",
+          "note": "Sima from Mumbai, ready to introduce you."
+        },
+        {
+          "value": 300,
+          "text": "The original version of Love on the Spectrum premiered in 2019 in which country?",
+          "choices": [
+            "United States",
+            "United Kingdom",
+            "Canada",
+            "Australia"
+          ],
+          "answer": "Australia",
+          "note": "Sweet and sincere."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Fashion Icon Award",
+    "text": "Which designer made the crystal-covered gown Rihanna wore to accept the 2014 CFDA Fashion Icon award?",
+    "choices": [
+      "Zac Posen",
+      "Tom Ford",
+      "Jason Wu",
+      "Adam Selman"
+    ],
+    "answer": "Adam Selman",
+    "note": "A glittering night."
+  }
+}

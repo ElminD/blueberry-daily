@@ -1,0 +1,144 @@
+{
+  "day": 325,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Sonja's Townhouse",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which small kitchen appliance did Sonja Morgan spend seasons trying to bring to market?",
+          "choices": [
+            "A blender",
+            "A toaster oven",
+            "A coffee maker",
+            "A waffle iron"
+          ],
+          "answer": "A toaster oven",
+          "note": "Cooking up an idea."
+        },
+        {
+          "value": 200,
+          "text": "Who famously helped out at Sonja Morgan's townhouse on The Real Housewives of New York?",
+          "choices": [
+            "Interns",
+            "Butlers",
+            "Nannies",
+            "Chefs"
+          ],
+          "answer": "Interns",
+          "note": "A busy household."
+        },
+        {
+          "value": 300,
+          "text": "Which new Housewife moved into Sonja Morgan's townhouse in season 9 of RHONY?",
+          "choices": [
+            "Dorinda Medley",
+            "Carole Radziwill",
+            "Kristen Taekman",
+            "Tinsley Mortimer"
+          ],
+          "answer": "Tinsley Mortimer",
+          "note": "A big move for a socialite."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Mall Crawl",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Abercrombie & Fitch logo shows which animal?",
+          "choices": [
+            "A bear",
+            "An eagle",
+            "A moose",
+            "A wolf"
+          ],
+          "answer": "A moose",
+          "note": "A moose on a graphic tee."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Victoria's Secret's collegiate-style line launched in 2002?",
+          "choices": [
+            "LOVE",
+            "PINK",
+            "BLUSH",
+            "DREAM"
+          ],
+          "answer": "PINK",
+          "note": "Sweatpants and pajamas, dorm-room approved."
+        },
+        {
+          "value": 300,
+          "text": "How did J.Crew sell its clothes when it launched in 1983, before it opened any stores?",
+          "choices": [
+            "By mail-order catalog",
+            "At pop-up tents",
+            "On TV shopping",
+            "Door to door"
+          ],
+          "answer": "By mail-order catalog",
+          "note": "Paper catalogs with preppy outfits."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Glitter and Gadgets",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At which space agency did Mark Rober work as an engineer before YouTube?",
+          "choices": [
+            "SpaceX",
+            "ESA",
+            "Boeing",
+            "NASA"
+          ],
+          "answer": "NASA",
+          "note": "A real rocket scientist, sort of."
+        },
+        {
+          "value": 200,
+          "text": "Which sparkly substance do Mark Rober's booby-trapped decoy packages spray on porch thieves?",
+          "choices": [
+            "Confetti",
+            "Flour",
+            "Glitter",
+            "Paint"
+          ],
+          "answer": "Glitter",
+          "note": "The glitter bomb gets everywhere."
+        },
+        {
+          "value": 300,
+          "text": "Mark Rober spent years as an engineer on which Mars rover?",
+          "choices": [
+            "Spirit",
+            "Curiosity",
+            "Opportunity",
+            "Sojourner"
+          ],
+          "answer": "Curiosity",
+          "note": "Seven minutes of terror, and it landed."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Degrassi Days",
+    "text": "Which Degrassi: The Next Generation character was played by Aubrey Graham, later known as Drake?",
+    "choices": [
+      "Craig Manning",
+      "Marco Del Rossi",
+      "Jimmy Brooks",
+      "Spinner Mason"
+    ],
+    "answer": "Jimmy Brooks",
+    "note": "From the Degrassi hallways to superstardom."
+  }
+}

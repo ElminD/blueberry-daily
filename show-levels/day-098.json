@@ -1,0 +1,144 @@
+{
+  "day": 98,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Glossy Pages",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The fashion magazine Elle takes its name from the French word for...",
+          "choices": [
+            "Beauty",
+            "Style",
+            "She",
+            "Star"
+          ],
+          "answer": "She",
+          "note": "It started in Paris in 1945."
+        },
+        {
+          "value": 200,
+          "text": "The fashion trade paper WWD stands for...",
+          "choices": [
+            "World Wide Designers",
+            "Weekly Wardrobe Digest",
+            "Women's World Dispatch",
+            "Women's Wear Daily"
+          ],
+          "answer": "Women's Wear Daily",
+          "note": "Sometimes called the bible of fashion. I mostly sit on newspapers."
+        },
+        {
+          "value": 300,
+          "text": "In which year was Harper's Bazaar first published?",
+          "choices": [
+            "1867",
+            "1847",
+            "1892",
+            "1913"
+          ],
+          "answer": "1867",
+          "note": "Vogue did not arrive until 1892."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SUR Thing",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country was Lisa Vanderpump born?",
+          "choices": [
+            "Ireland",
+            "Australia",
+            "England",
+            "Canada"
+          ],
+          "answer": "England",
+          "note": "A proper Brit with a very proper dog collection."
+        },
+        {
+          "value": 200,
+          "text": "Vanderpump Rules follows the staff of which West Hollywood restaurant and lounge owned by Lisa Vanderpump?",
+          "choices": [
+            "Villa Blanca",
+            "SUR",
+            "The Pink Door",
+            "Lisa's Lounge"
+          ],
+          "answer": "SUR",
+          "note": "Where the servers have very big feelings and very small trays."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Vanderpump Rules premiere on Bravo?",
+          "choices": [
+            "2011",
+            "2013",
+            "2015",
+            "2017"
+          ],
+          "answer": "2013",
+          "note": "The first season was in the winter. A good time for a blanket nap."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Thirty, Flirty, Thriving",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays grown-up Jenna Rink in 13 Going on 30 (2004)?",
+          "choices": [
+            "Jennifer Aniston",
+            "Reese Witherspoon",
+            "Jennifer Garner",
+            "Kate Hudson"
+          ],
+          "answer": "Jennifer Garner",
+          "note": "Thirty, flirty and thriving. I was thriving at three."
+        },
+        {
+          "value": 200,
+          "text": "In 13 Going on 30, adult Jenna works as an editor at which fashion magazine?",
+          "choices": [
+            "Sparkle",
+            "Poise",
+            "Runway",
+            "Composure"
+          ],
+          "answer": "Poise",
+          "note": "Sparkle is the rival magazine in the film."
+        },
+        {
+          "value": 300,
+          "text": "In 13 Going on 30, which candy do Jenna and Matty share, said to be both a candy and a gum?",
+          "choices": [
+            "Pop Rocks",
+            "Nerds",
+            "Bubble Tape",
+            "Razzles"
+          ],
+          "answer": "Razzles",
+          "note": "A candy that turns into gum. Even I would not steal that."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Three, Three, Three",
+    "text": "A sow's pregnancy lasts about how many days, remembered as 3 months, 3 weeks and 3 days?",
+    "choices": [
+      "114",
+      "63",
+      "150",
+      "283"
+    ],
+    "answer": "114",
+    "note": "63 is a dog, 150 is a ewe, and 283 is a cow. You knew that."
+  }
+}

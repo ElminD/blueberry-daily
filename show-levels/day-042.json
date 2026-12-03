@@ -1,0 +1,144 @@
+{
+  "day": 42,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Beverly Hills Jet Set",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In season 10 of The Real Housewives of Beverly Hills, the cast traveled to which European capital?",
+          "choices": [
+            "Rome",
+            "Athens",
+            "Lisbon",
+            "Vienna"
+          ],
+          "answer": "Rome",
+          "note": "When in Rome, eat the pasta. I would."
+        },
+        {
+          "value": 200,
+          "text": "In season 6 of The Real Housewives of Beverly Hills, the cast visited which Middle Eastern city?",
+          "choices": [
+            "Doha",
+            "Muscat",
+            "Dubai",
+            "Amman"
+          ],
+          "answer": "Dubai",
+          "note": "Camels, desert dunes and a great deal of luggage."
+        },
+        {
+          "value": 300,
+          "text": "In season 7 of The Real Housewives of Beverly Hills, the cast traveled to which Asian city?",
+          "choices": [
+            "Singapore",
+            "Hong Kong",
+            "Bangkok",
+            "Seoul"
+          ],
+          "answer": "Hong Kong",
+          "note": "A long flight. I hope someone fed the cats."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Make It Shine",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Tori Vega on Nickelodeon's Victorious?",
+          "choices": [
+            "Miranda Cosgrove",
+            "Keke Palmer",
+            "Selena Gomez",
+            "Victoria Justice"
+          ],
+          "answer": "Victoria Justice",
+          "note": "A student at Hollywood Arts High School."
+        },
+        {
+          "value": 200,
+          "text": "On Victorious, Ariana Grande plays which red-haired character?",
+          "choices": [
+            "Jade West",
+            "Trina Vega",
+            "Sam Puckett",
+            "Cat Valentine"
+          ],
+          "answer": "Cat Valentine",
+          "note": "A character named Cat. Excellent casting, no notes."
+        },
+        {
+          "value": 300,
+          "text": "On Victorious, what is the name of Robbie Shapiro's sassy puppet?",
+          "choices": [
+            "Sinjin",
+            "Rex",
+            "Gibby",
+            "Fred"
+          ],
+          "answer": "Rex",
+          "note": "Rex Powers, and do not call him a puppet."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Sew Resourceful",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Sound of Music (1965), Maria sews the children's play clothes out of old...",
+          "choices": [
+            "Bedsheets",
+            "Tablecloths",
+            "Curtains",
+            "Flour sacks"
+          ],
+          "answer": "Curtains",
+          "note": "I also have plans for the curtains. Mostly climbing."
+        },
+        {
+          "value": 200,
+          "text": "In which 1939 film does Scarlett O'Hara wear a famous green velvet gown she has made at Tara?",
+          "choices": [
+            "Gone with the Wind",
+            "The Wizard of Oz",
+            "Wuthering Heights",
+            "Ninotchka"
+          ],
+          "answer": "Gone with the Wind",
+          "note": "A very resourceful dressmaker, and a very dramatic entrance."
+        },
+        {
+          "value": 300,
+          "text": "For The Carol Burnett Show's 1976 parody 'Went with the Wind!', who designed the famous dress with a rod across the shoulders?",
+          "choices": [
+            "Edith Head",
+            "Bob Mackie",
+            "Halston",
+            "Oscar de la Renta"
+          ],
+          "answer": "Bob Mackie",
+          "note": "The rod stayed in. Peak fashion comedy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Never Gonna Guess",
+    "text": "Rick Astley's 'Never Gonna Give You Up,' the song behind the Rickroll, was released in which year?",
+    "choices": [
+      "1987",
+      "1984",
+      "1989",
+      "1991"
+    ],
+    "answer": "1987",
+    "note": "A 1987 hit that the internet brought back 20 years later."
+  }
+}

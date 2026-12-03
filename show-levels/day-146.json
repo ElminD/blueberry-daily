@@ -1,0 +1,144 @@
+{
+  "day": 146,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Rotten to the Core",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Descendants (2015), which Disney villain is Mal's mother?",
+          "choices": [
+            "Cruella de Vil",
+            "Ursula",
+            "Maleficent",
+            "Evil Queen"
+          ],
+          "answer": "Maleficent",
+          "note": "Sleeping Beauty's villain. I am the villain of sleeping spots on laptops."
+        },
+        {
+          "value": 200,
+          "text": "In Descendants (2015), what is the island where the villains and their kids are confined?",
+          "choices": [
+            "Isle of the Damned",
+            "Forgotten Isle",
+            "Villain Cove",
+            "Isle of the Lost"
+          ],
+          "answer": "Isle of the Lost",
+          "note": "No magic allowed, and no cat food either."
+        },
+        {
+          "value": 300,
+          "text": "Which Broadway star plays Maleficent in Descendants (2015)?",
+          "choices": [
+            "Kristin Chenoweth",
+            "Idina Menzel",
+            "Sutton Foster",
+            "Audra McDonald"
+          ],
+          "answer": "Kristin Chenoweth",
+          "note": "A tiny star with a huge voice."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Pack Your Knives",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Top Chef: complete the elimination line 'Please pack your ___ and go.'",
+          "choices": [
+            "Aprons",
+            "Knives",
+            "Bags",
+            "Whisks"
+          ],
+          "answer": "Knives",
+          "note": "A chef without knives is like a cat without whiskers."
+        },
+        {
+          "value": 200,
+          "text": "What is the short challenge that opens most Top Chef episodes called?",
+          "choices": [
+            "Speed Dish",
+            "Fast Fork",
+            "Quickfire Challenge",
+            "Dash Bite"
+          ],
+          "answer": "Quickfire Challenge",
+          "note": "Fast, like a cat chasing a laser."
+        },
+        {
+          "value": 300,
+          "text": "Top Chef: what is the recurring team challenge in which chefs open pop-up restaurants?",
+          "choices": [
+            "Kitchen Battle",
+            "Dinner Duel",
+            "Plating Wars",
+            "Restaurant Wars"
+          ],
+          "answer": "Restaurant Wars",
+          "note": "A mini restaurant in one day. Hard. Even for a cat who pours his own bowls."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Deep Sea Glow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A deep-sea anglerfish dangles a glowing lure to do what?",
+          "choices": [
+            "Attract prey",
+            "Keep warm",
+            "Find its way home",
+            "Call for help"
+          ],
+          "answer": "Attract prey",
+          "note": "A fish with a built-in fishing rod."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for light produced by living organisms, like a firefly or a jellyfish?",
+          "choices": [
+            "Phosphorescence",
+            "Bioluminescence",
+            "Incandescence",
+            "Fluorescence"
+          ],
+          "answer": "Bioluminescence",
+          "note": "A lot of deep sea creatures make their own light."
+        },
+        {
+          "value": 300,
+          "text": "What is the fleshy lure at the tip of an anglerfish's 'fishing rod' called?",
+          "choices": [
+            "Illicium",
+            "Fimbria",
+            "Esca",
+            "Cirrus"
+          ],
+          "answer": "Esca",
+          "note": "The rod itself is the illicium. The lure is the esca."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Orbit Number One",
+    "text": "Which Soviet cosmonaut became the first human in space in 1961?",
+    "choices": [
+      "Alexei Leonov",
+      "Gherman Titov",
+      "Valentina Tereshkova",
+      "Yuri Gagarin"
+    ],
+    "answer": "Yuri Gagarin",
+    "note": "One orbit around the Earth. I do one lap around the couch."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 65,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Which End Is Up?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In a four-legged animal, which anatomical term means the belly side?",
+          "choices": [
+            "Dorsal",
+            "Lateral",
+            "Ventral",
+            "Medial"
+          ],
+          "answer": "Ventral",
+          "note": "My ventral side is fluffy and it is a trap."
+        },
+        {
+          "value": 200,
+          "text": "In animal anatomy, which term means toward the head end of the body?",
+          "choices": [
+            "Caudal",
+            "Cranial",
+            "Distal",
+            "Plantar"
+          ],
+          "answer": "Cranial",
+          "note": "Caudal is the opposite: toward the tail."
+        },
+        {
+          "value": 300,
+          "text": "On the head itself, which anatomical term means toward the nose?",
+          "choices": [
+            "Proximal",
+            "Palmar",
+            "Abaxial",
+            "Rostral"
+          ],
+          "answer": "Rostral",
+          "note": "From the Latin rostrum, a beak."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Peak Chic",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Timberland logo shows a...",
+          "choices": [
+            "Tree",
+            "Mountain",
+            "Boot",
+            "Bear"
+          ],
+          "answer": "Tree",
+          "note": "A tree I cannot climb. Disappointing."
+        },
+        {
+          "value": 200,
+          "text": "The North Face logo is based on which Yosemite rock formation?",
+          "choices": [
+            "El Capitan",
+            "Glacier Point",
+            "Cathedral Peak",
+            "Half Dome"
+          ],
+          "answer": "Half Dome",
+          "note": "The curved lines are the dome seen from the side."
+        },
+        {
+          "value": 300,
+          "text": "The Patagonia logo shows the skyline of which mountain?",
+          "choices": [
+            "Aconcagua",
+            "Mount Fitz Roy",
+            "Torres del Paine",
+            "Mount Tronador"
+          ],
+          "answer": "Mount Fitz Roy",
+          "note": "It stands on the border of Argentina and Chile."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Tiny Hunters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat wiggles his rear end during play, what move usually comes next?",
+          "choices": [
+            "The yawn",
+            "The stretch",
+            "The pounce",
+            "The nap"
+          ],
+          "answer": "The pounce",
+          "note": "The wiggle is science. Do not question it."
+        },
+        {
+          "value": 200,
+          "text": "To complete the 'hunt' at the end of a wand-toy session, experts suggest giving a cat...",
+          "choices": [
+            "A treat or small meal",
+            "A quick bath",
+            "A long brushing",
+            "A new collar"
+          ],
+          "answer": "A treat or small meal",
+          "note": "Hunt, catch, eat, groom, sleep. The perfect day."
+        },
+        {
+          "value": 300,
+          "text": "The classic sensitive period for socializing kittens to people is usually given as which ages?",
+          "choices": [
+            "10 to 16 weeks",
+            "16 to 24 weeks",
+            "6 to 12 months",
+            "2 to 7 weeks"
+          ],
+          "answer": "2 to 7 weeks",
+          "note": "Gentle handling in those early weeks makes for a friendlier cat."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Desert Diamonds",
+    "text": "The Real Housewives of Dubai premiered on Bravo in which year?",
+    "choices": [
+      "2020",
+      "2022",
+      "2021",
+      "2023"
+    ],
+    "answer": "2022",
+    "note": "It was the first Bravo-produced Housewives city outside the United States."
+  }
+}

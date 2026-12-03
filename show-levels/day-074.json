@@ -1,0 +1,144 @@
+{
+  "day": 74,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Find Your Match",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On MTV's Are You the One?, the cast can share a grand prize of up to how much for finding every match?",
+          "choices": [
+            "$100,000",
+            "$250,000",
+            "$1 million",
+            "$500,000"
+          ],
+          "answer": "$1 million",
+          "note": "My perfect match is a warm lap."
+        },
+        {
+          "value": 200,
+          "text": "On Are You the One?, which room confirms whether a couple is a perfect match?",
+          "choices": [
+            "Truth Booth",
+            "Match Vault",
+            "Boom Boom Room",
+            "Honeymoon Suite"
+          ],
+          "answer": "Truth Booth",
+          "note": "Confirmed matches got to move on to the Honeymoon Suite."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted the first five seasons of Are You the One?",
+          "choices": [
+            "T.J. Lavin",
+            "Nick Lachey",
+            "Mario Lopez",
+            "Ryan Devlin"
+          ],
+          "answer": "Ryan Devlin",
+          "note": "T.J. Lavin is the host of The Challenge."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Backyard Bandits",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Skunks are famous for defending themselves with...",
+          "choices": [
+            "Sharp quills",
+            "A foul-smelling spray",
+            "A venomous bite",
+            "Loud barking"
+          ],
+          "answer": "A foul-smelling spray",
+          "note": "It comes from their anal glands, and they can aim it."
+        },
+        {
+          "value": 200,
+          "text": "The only marsupial found in the wild in the United States and Canada is the...",
+          "choices": [
+            "Nine-banded armadillo",
+            "Sugar glider",
+            "Common wombat",
+            "Virginia opossum"
+          ],
+          "answer": "Virginia opossum",
+          "note": "She carries her babies in a pouch, then on her back."
+        },
+        {
+          "value": 300,
+          "text": "The Virginia opossum has more teeth than any other North American land mammal. How many?",
+          "choices": [
+            "50",
+            "42",
+            "44",
+            "54"
+          ],
+          "answer": "50",
+          "note": "Dogs have 42. We cats get by on 30."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Sole Mates",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A mule is a style of shoe defined by having no...",
+          "choices": [
+            "Sole",
+            "Insole",
+            "Back around the heel",
+            "Front over the toes"
+          ],
+          "answer": "Back around the heel",
+          "note": "Easy to slip on. Easy for a cat to carry off."
+        },
+        {
+          "value": 200,
+          "text": "On a slingback shoe, where does the single strap sit?",
+          "choices": [
+            "Across the toes",
+            "Behind the heel",
+            "Over the instep",
+            "Between the toes"
+          ],
+          "answer": "Behind the heel",
+          "note": "Chanel's two-tone slingback dates to 1957."
+        },
+        {
+          "value": 300,
+          "text": "The braided sole of a classic espadrille is made from which material?",
+          "choices": [
+            "Cork",
+            "Crepe rubber",
+            "Stacked leather",
+            "Jute or esparto rope"
+          ],
+          "answer": "Jute or esparto rope",
+          "note": "A whole shoe made of scratching-post material. Bring them to me."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Ears Folded",
+    "text": "The gene variant that folds the ears of Scottish Fold cats affects which body tissue?",
+    "choices": [
+      "Cartilage",
+      "Muscle",
+      "Skin",
+      "Nerve"
+    ],
+    "answer": "Cartilage",
+    "note": "It affects cartilage all over the body, not just the ears."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 67,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Celebrity Shelfie",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which singer and actress launched the makeup brand Rare Beauty in 2020?",
+          "choices": [
+            "Ariana Grande",
+            "Selena Gomez",
+            "Lady Gaga",
+            "Rihanna"
+          ],
+          "answer": "Selena Gomez",
+          "note": "Named after her album Rare."
+        },
+        {
+          "value": 200,
+          "text": "In a Kylie Cosmetics Lip Kit, the liquid lipstick comes paired with a...",
+          "choices": [
+            "Lip gloss",
+            "Lip balm",
+            "Lip liner",
+            "Lip scrub"
+          ],
+          "answer": "Lip liner",
+          "note": "The first kits sold out within minutes in 2015."
+        },
+        {
+          "value": 300,
+          "text": "Hailey Bieber's skin care brand Rhode is named after her...",
+          "choices": [
+            "Middle name",
+            "Hometown",
+            "Childhood nickname",
+            "First pet"
+          ],
+          "answer": "Middle name",
+          "note": "Hailey Rhode Bieber. If I had a brand it would be called Snack."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Jersey Road Trips",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In season 12 of RHONJ, the cast took a trip to which Tennessee city?",
+          "choices": [
+            "Memphis",
+            "Knoxville",
+            "Chattanooga",
+            "Nashville"
+          ],
+          "answer": "Nashville",
+          "note": "Music City. Tables stayed mostly upright."
+        },
+        {
+          "value": 200,
+          "text": "In season 3 of RHONJ, the cast traveled to which Caribbean resort town?",
+          "choices": [
+            "Punta Cana",
+            "Montego Bay",
+            "Nassau",
+            "Oranjestad"
+          ],
+          "answer": "Punta Cana",
+          "note": "It is in the Dominican Republic."
+        },
+        {
+          "value": 300,
+          "text": "In season 8 of RHONJ, the cast traveled to which Italian city?",
+          "choices": [
+            "Rome",
+            "Venice",
+            "Milan",
+            "Florence"
+          ],
+          "answer": "Milan",
+          "note": "Fashion capital. Jersey did not pack light."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Crowd Control",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A large group of roosting bats is called a...",
+          "choices": [
+            "Pride",
+            "Colony",
+            "School",
+            "Herd"
+          ],
+          "answer": "Colony",
+          "note": "Some bat colonies hold millions of bats."
+        },
+        {
+          "value": 200,
+          "text": "A group of kangaroos is called a...",
+          "choices": [
+            "Gaggle",
+            "Pod",
+            "Pack",
+            "Mob"
+          ],
+          "answer": "Mob",
+          "note": "A mob that hops. Somehow scarier."
+        },
+        {
+          "value": 300,
+          "text": "A group of giraffes is called a...",
+          "choices": [
+            "Tower",
+            "Parade",
+            "Dazzle",
+            "Crash"
+          ],
+          "answer": "Tower",
+          "note": "A parade is elephants, a dazzle is zebras and a crash is rhinos."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Record of the Year",
+    "text": "Which 2023 single won Miley Cyrus the Grammy for Record of the Year in 2024?",
+    "choices": [
+      "Used to Be Young",
+      "Jaded",
+      "Flowers",
+      "River"
+    ],
+    "answer": "Flowers",
+    "note": "They were her first Grammy wins."
+  }
+}

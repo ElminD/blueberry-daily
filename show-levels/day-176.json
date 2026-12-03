@@ -1,0 +1,144 @@
+{
+  "day": 176,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Waffles and a Walrus",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Lucy opposite Adam Sandler in 50 First Dates (2004)?",
+          "choices": [
+            "Drew Barrymore",
+            "Cameron Diaz",
+            "Reese Witherspoon",
+            "Jennifer Aniston"
+          ],
+          "answer": "Drew Barrymore",
+          "note": "A film with a very big heart."
+        },
+        {
+          "value": 200,
+          "text": "In 50 First Dates, what is Henry Roth's job at Sea Life Park?",
+          "choices": [
+            "Dolphin trainer",
+            "Marine veterinarian",
+            "Park ranger",
+            "Dive instructor"
+          ],
+          "answer": "Marine veterinarian",
+          "note": "A vet in the sun. Very relatable."
+        },
+        {
+          "value": 300,
+          "text": "In 50 First Dates, what is the name of the walrus Henry looks after?",
+          "choices": [
+            "Opie",
+            "Wally",
+            "Jocko",
+            "Tusk"
+          ],
+          "answer": "Jocko",
+          "note": "He is a star of the film."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Bachelor Day Jobs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bachelor season 5 lead Jesse Palmer played which pro sport?",
+          "choices": [
+            "Baseball",
+            "Hockey",
+            "Basketball",
+            "Football"
+          ],
+          "answer": "Football",
+          "note": "He was an NFL quarterback."
+        },
+        {
+          "value": 200,
+          "text": "What was the profession of Bachelor season 16 lead Ben Flajnik?",
+          "choices": [
+            "Winemaker",
+            "Chef",
+            "Pilot",
+            "Architect"
+          ],
+          "answer": "Winemaker",
+          "note": "Grape expectations."
+        },
+        {
+          "value": 300,
+          "text": "Bachelor season 10 lead Andy Baldwin served in which US military branch?",
+          "choices": [
+            "Army",
+            "Navy",
+            "Marines",
+            "Air Force"
+          ],
+          "answer": "Navy",
+          "note": "Officer and a gentleman."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Glossy Mag Web Shows",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The celebrity home-tour series Open Door comes from which magazine?",
+          "choices": [
+            "Vogue",
+            "Elle",
+            "Architectural Digest",
+            "Bon Appetit"
+          ],
+          "answer": "Architectural Digest",
+          "note": "Peeking at cat towers in mansions."
+        },
+        {
+          "value": 200,
+          "text": "Wired's Autocomplete Interview uses suggested searches from which search engine?",
+          "choices": [
+            "Bing",
+            "Yahoo",
+            "DuckDuckGo",
+            "Google"
+          ],
+          "answer": "Google",
+          "note": "The questions come from what people search."
+        },
+        {
+          "value": 300,
+          "text": "Vogue's 73 Questions began in 2014 with which Sex and the City star?",
+          "choices": [
+            "Sarah Jessica Parker",
+            "Kim Cattrall",
+            "Kristin Davis",
+            "Cynthia Nixon"
+          ],
+          "answer": "Sarah Jessica Parker",
+          "note": "Seventy-three questions, one cat question missing."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Taco Cat",
+    "text": "What term describes a word or phrase that reads the same backward and forward?",
+    "choices": [
+      "Anagram",
+      "Palindrome",
+      "Acronym",
+      "Homonym"
+    ],
+    "answer": "Palindrome",
+    "note": "Taco cat, goat cheese, tacocat."
+  }
+}

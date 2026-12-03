@@ -1,0 +1,144 @@
+{
+  "day": 77,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "The Dress Scene",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In How to Lose a Guy in 10 Days, what color is the silk gown Andie wears to the diamond gala?",
+          "choices": [
+            "Red",
+            "Yellow",
+            "Blue",
+            "Pink"
+          ],
+          "answer": "Yellow",
+          "note": "Worn with a big yellow diamond necklace."
+        },
+        {
+          "value": 200,
+          "text": "In Atonement (2007), Keira Knightley wears a famous backless evening gown in which color?",
+          "choices": [
+            "Red",
+            "Gold",
+            "Navy",
+            "Green"
+          ],
+          "answer": "Green",
+          "note": "Costume designer Jacqueline Durran created it."
+        },
+        {
+          "value": 300,
+          "text": "In Atonement, Keira Knightley's famous backless gown is worn by which character?",
+          "choices": [
+            "Cecilia Tallis",
+            "Briony Tallis",
+            "Lola Quincey",
+            "Emily Tallis"
+          ],
+          "answer": "Cecilia Tallis",
+          "note": "Briony is her younger sister, who tells the story."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Even Stevens Evening",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Even Stevens, the sitcom about siblings in the Stevens family, aired on which channel?",
+          "choices": [
+            "Nickelodeon",
+            "Cartoon Network",
+            "Disney Channel",
+            "ABC Family"
+          ],
+          "answer": "Disney Channel",
+          "note": "It ran from 2000 to 2003."
+        },
+        {
+          "value": 200,
+          "text": "On Even Stevens, what is the first name of Louis's overachieving older sister?",
+          "choices": [
+            "Ren",
+            "Tawny",
+            "Ruby",
+            "Monique"
+          ],
+          "answer": "Ren",
+          "note": "Christy Carlson Romano played her."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of the famous musical episode of Even Stevens?",
+          "choices": [
+            "Detention: The Musical",
+            "Homework: The Musical",
+            "Cafeteria: The Musical",
+            "Influenza: The Musical"
+          ],
+          "answer": "Influenza: The Musical",
+          "note": "A sick day with show tunes. I sing at 5 a.m., healthy or not."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Hollywood Hills Diary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Natasha Bedingfield song was the theme of The Hills?",
+          "choices": [
+            "Pocketful of Sunshine",
+            "Unwritten",
+            "These Words",
+            "Soulmate"
+          ],
+          "answer": "Unwritten",
+          "note": "The rest is still unwritten. Unlike my dinner schedule."
+        },
+        {
+          "value": 200,
+          "text": "In The Hills season 1 finale, Lauren Conrad turned down a summer Teen Vogue internship in which city?",
+          "choices": [
+            "London",
+            "Milan",
+            "New York",
+            "Paris"
+          ],
+          "answer": "Paris",
+          "note": "She did get to go there with Whitney in a later season."
+        },
+        {
+          "value": 300,
+          "text": "On The Hills, Lauren and Whitney later worked at which fashion PR firm run by Kelly Cutrone?",
+          "choices": [
+            "Bolthouse Productions",
+            "Epic Records",
+            "People's Revolution",
+            "Diane von Furstenberg"
+          ],
+          "answer": "People's Revolution",
+          "note": "Heidi worked at Bolthouse and Audrina at Epic Records."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Gator Abroad",
+    "text": "Besides the United States, which is the only country with a native alligator species?",
+    "choices": [
+      "China",
+      "Brazil",
+      "Australia",
+      "India"
+    ],
+    "answer": "China",
+    "note": "The Chinese alligator is much smaller than the American one."
+  }
+}

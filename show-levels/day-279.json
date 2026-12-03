@@ -1,0 +1,144 @@
+{
+  "day": 279,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Peach State Starters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOA, NeNe Leakes's catchphrase is 'I said what I ...' what?",
+          "choices": [
+            "Meant",
+            "Did",
+            "Say",
+            "Said"
+          ],
+          "answer": "Said",
+          "note": "She said what she said."
+        },
+        {
+          "value": 200,
+          "text": "Which original RHOA Housewife appeared as a main cast member only in season 1?",
+          "choices": [
+            "DeShawn Snow",
+            "Lisa Wu",
+            "Sheree Whitfield",
+            "Kim Zolciak"
+          ],
+          "answer": "DeShawn Snow",
+          "note": "She was in the very first cast."
+        },
+        {
+          "value": 300,
+          "text": "NeNe Leakes's early RHOA tagline went 'I don't keep up with the ..., I am the ...' What family name?",
+          "choices": [
+            "Kardashians",
+            "Joneses",
+            "Smiths",
+            "Simpsons"
+          ],
+          "answer": "Joneses",
+          "note": "A classic Southern phrase."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "LOLcat Library",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2007 site I Can Has Cheezburger? is named for which food that the cat in its image asks for?",
+          "choices": [
+            "Hot dog",
+            "Tuna",
+            "Cheeseburger",
+            "Pizza"
+          ],
+          "answer": "Cheeseburger",
+          "note": "Cat plus burger. Perfect."
+        },
+        {
+          "value": 200,
+          "text": "In which language are the videos of Henri, le Chat Noir narrated?",
+          "choices": [
+            "Spanish",
+            "Italian",
+            "German",
+            "French"
+          ],
+          "answer": "French",
+          "note": "A brooding, philosophical cat."
+        },
+        {
+          "value": 300,
+          "text": "The Internet Cat Video Festival, first held in 2012 at the Walker Art Center, took place in which city?",
+          "choices": [
+            "Minneapolis",
+            "St. Paul",
+            "Chicago",
+            "Portland"
+          ],
+          "answer": "Minneapolis",
+          "note": "A film festival for cats."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "What, Like It's Hard?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Legally Blonde (2001), which law school does Elle Woods get into?",
+          "choices": [
+            "Yale",
+            "Harvard",
+            "Stanford",
+            "Columbia"
+          ],
+          "answer": "Harvard",
+          "note": "Her pink resume worked."
+        },
+        {
+          "value": 200,
+          "text": "In Legally Blonde (2001), which sorority is Elle in at CULA?",
+          "choices": [
+            "Alpha Delta",
+            "Kappa Kappa Gamma",
+            "Delta Nu",
+            "Zeta Beta"
+          ],
+          "answer": "Delta Nu",
+          "note": "The pink sorority."
+        },
+        {
+          "value": 300,
+          "text": "In Legally Blonde (2001), what is Elle's LSAT score?",
+          "choices": [
+            "170",
+            "180",
+            "175",
+            "179"
+          ],
+          "answer": "179",
+          "note": "A near-perfect score."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Look Up",
+    "text": "Which artist painted the ceiling of the Sistine Chapel from 1508 to 1512?",
+    "choices": [
+      "Michelangelo",
+      "Raphael",
+      "Leonardo da Vinci",
+      "Botticelli"
+    ],
+    "answer": "Michelangelo",
+    "note": "A ceiling that took years."
+  }
+}

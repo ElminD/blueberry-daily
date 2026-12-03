@@ -1,0 +1,144 @@
+{
+  "day": 40,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Carrie On",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Sex and the City, the four friends' signature pink cocktail is the...",
+          "choices": [
+            "Manhattan",
+            "Bellini",
+            "Cosmopolitan",
+            "Mai Tai"
+          ],
+          "answer": "Cosmopolitan",
+          "note": "Pink drink, tiny glass, big conversation."
+        },
+        {
+          "value": 200,
+          "text": "In the 2004 series finale of Sex and the City, Mr. Big's real first name is revealed to be...",
+          "choices": [
+            "John",
+            "James",
+            "Jack",
+            "Richard"
+          ],
+          "answer": "John",
+          "note": "Six seasons of waiting for one name on a phone screen."
+        },
+        {
+          "value": 300,
+          "text": "On Sex and the City, Carrie's column runs in which fictional newspaper?",
+          "choices": [
+            "The New York Ledger",
+            "The Daily Planet",
+            "The New York Inquirer",
+            "The New York Star"
+          ],
+          "answer": "The New York Star",
+          "note": "I couldn't help but wonder: is it dinner time?"
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Chief Mouser Reporting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2011, Larry the tabby cat took up residence at which famous London address?",
+          "choices": [
+            "Buckingham Palace",
+            "10 Downing Street",
+            "221B Baker Street",
+            "Kensington Palace"
+          ],
+          "answer": "10 Downing Street",
+          "note": "A tabby in high office. Naturally."
+        },
+        {
+          "value": 200,
+          "text": "What is Larry the cat's official title?",
+          "choices": [
+            "Royal Ratcatcher General",
+            "Chief Mouser to the Cabinet Office",
+            "First Feline of the Treasury",
+            "Lord High Whisker"
+          ],
+          "answer": "Chief Mouser to the Cabinet Office",
+          "note": "He has stayed on through several prime ministers."
+        },
+        {
+          "value": 300,
+          "text": "Larry the cat was adopted in 2011 from which London animal rescue?",
+          "choices": [
+            "Cats Protection",
+            "Blue Cross",
+            "The Mayhew",
+            "Battersea Dogs & Cats Home"
+          ],
+          "answer": "Battersea Dogs & Cats Home",
+          "note": "From rescue cat to the most famous doorstep in Britain."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Deal Me In",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many cards are in a standard deck, not counting jokers?",
+          "choices": [
+            "52",
+            "48",
+            "54",
+            "56"
+          ],
+          "answer": "52",
+          "note": "Four suits of thirteen. I prefer them scattered on the floor."
+        },
+        {
+          "value": 200,
+          "text": "Opposite faces of a standard six-sided die always add up to...",
+          "choices": [
+            "6",
+            "8",
+            "7",
+            "9"
+          ],
+          "answer": "7",
+          "note": "1 and 6, 2 and 5, 3 and 4."
+        },
+        {
+          "value": 300,
+          "text": "How many tiles are in a standard double-six domino set?",
+          "choices": [
+            "21",
+            "36",
+            "55",
+            "28"
+          ],
+          "answer": "28",
+          "note": "A double-nine set has 55."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Type Cast",
+    "text": "In dog blood typing, what do the letters DEA stand for?",
+    "choices": [
+      "Dog Enzyme Assay",
+      "Donor Erythrocyte Agglutinin",
+      "Dog Erythrocyte Antigen",
+      "Direct Erythrocyte Antibody"
+    ],
+    "answer": "Dog Erythrocyte Antigen",
+    "note": "Erythrocyte is the proper word for a red blood cell."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 131,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "2010s Earworms",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Carly Rae Jepsen topped charts worldwide in 2012 with which song about handing over her phone number?",
+          "choices": [
+            "Good Time",
+            "Call Me Maybe",
+            "I Really Like You",
+            "Cut to the Feeling"
+          ],
+          "answer": "Call Me Maybe",
+          "note": "I never give out my number. I just show up."
+        },
+        {
+          "value": 200,
+          "text": "Kesha's 2009 debut single shares its name with a later video app. What is it?",
+          "choices": [
+            "Tik Tok",
+            "Timber",
+            "Die Young",
+            "We R Who We R"
+          ],
+          "answer": "Tik Tok",
+          "note": "The song came first, by years."
+        },
+        {
+          "value": 300,
+          "text": "Which 2015 Carly Rae Jepsen album includes Run Away with Me?",
+          "choices": [
+            "Kiss",
+            "Dedicated",
+            "Tug of War",
+            "Emotion"
+          ],
+          "answer": "Emotion",
+          "note": "It opens with a saxophone. I respect a loud entrance."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Island Life",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Animal Crossing, which tanuki businessman sells you your home?",
+          "choices": [
+            "Redd",
+            "Blathers",
+            "Tortimer",
+            "Tom Nook"
+          ],
+          "answer": "Tom Nook",
+          "note": "A home loan with no interest. Suspiciously kind."
+        },
+        {
+          "value": 200,
+          "text": "Animal Crossing's guitar-playing dog musician is named...",
+          "choices": [
+            "Kapp'n",
+            "Brewster",
+            "K.K. Slider",
+            "Kicks"
+          ],
+          "answer": "K.K. Slider",
+          "note": "A dog with a guitar. Fine, he can stay."
+        },
+        {
+          "value": 300,
+          "text": "Animal Crossing's secretary Isabelle is based on which dog breed?",
+          "choices": [
+            "Pomeranian",
+            "Shih Tzu",
+            "Cocker Spaniel",
+            "Golden Retriever"
+          ],
+          "answer": "Shih Tzu",
+          "note": "Her Japanese name, Shizue, is a play on the breed."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Apples Abroad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In RHONY season 10, the infamous 'boat ride from hell' happened on a trip to which South American country?",
+          "choices": [
+            "Colombia",
+            "Brazil",
+            "Argentina",
+            "Peru"
+          ],
+          "answer": "Colombia",
+          "note": "The trip was to Cartagena. I stay off boats on principle."
+        },
+        {
+          "value": 200,
+          "text": "In season 4, the RHONY cast traveled to which North African country?",
+          "choices": [
+            "Morocco",
+            "Egypt",
+            "Tunisia",
+            "Algeria"
+          ],
+          "answer": "Morocco",
+          "note": "Camels, a fortune teller and a lot of opinions."
+        },
+        {
+          "value": 300,
+          "text": "In season 6, the RHONY cast took a ranch and fishing trip to which western state?",
+          "choices": [
+            "Wyoming",
+            "Colorado",
+            "Idaho",
+            "Montana"
+          ],
+          "answer": "Montana",
+          "note": "A fishing trip! Someone invite me."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Vogue Makes History",
+    "text": "In December 2020, who became the first man to appear solo on the cover of American Vogue?",
+    "choices": [
+      "Timothée Chalamet",
+      "Justin Bieber",
+      "Harry Styles",
+      "Zayn Malik"
+    ],
+    "answer": "Harry Styles",
+    "note": "He wore a Gucci dress. I wore a navy striped tie. Both iconic."
+  }
+}

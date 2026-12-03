@@ -1,0 +1,144 @@
+{
+  "day": 117,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Weather or Not",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which instrument measures temperature?",
+          "choices": [
+            "Thermometer",
+            "Speedometer",
+            "Odometer",
+            "Metronome"
+          ],
+          "answer": "Thermometer",
+          "note": "I measure it by how close I sit to the heater."
+        },
+        {
+          "value": 200,
+          "text": "Which instrument measures atmospheric pressure?",
+          "choices": [
+            "Anemometer",
+            "Hygrometer",
+            "Seismometer",
+            "Barometer"
+          ],
+          "answer": "Barometer",
+          "note": "An anemometer measures wind and a hygrometer measures humidity."
+        },
+        {
+          "value": 300,
+          "text": "Which high, thin, wispy clouds are made of ice crystals?",
+          "choices": [
+            "Cumulus",
+            "Stratus",
+            "Cirrus",
+            "Nimbostratus"
+          ],
+          "answer": "Cirrus",
+          "note": "The name is Latin for a curl or lock of hair."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Fat Bear Week",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Fat Bear Week celebrates the brown bears of Katmai National Park in which state?",
+          "choices": [
+            "Montana",
+            "Wyoming",
+            "Alaska",
+            "Washington"
+          ],
+          "answer": "Alaska",
+          "note": "A contest for getting round before winter. I would have swept it."
+        },
+        {
+          "value": 200,
+          "text": "Which fish do Katmai's bears gorge on to bulk up for winter?",
+          "choices": [
+            "Rainbow trout",
+            "Sockeye salmon",
+            "Arctic char",
+            "Pacific halibut"
+          ],
+          "answer": "Sockeye salmon",
+          "note": "All-you-can-eat salmon. Those bears are living my dream."
+        },
+        {
+          "value": 300,
+          "text": "The bear cams watch Katmai's bears fishing at which waterfall?",
+          "choices": [
+            "Brooks Falls",
+            "McNeil Falls",
+            "Russian River Falls",
+            "Thunderbird Falls"
+          ],
+          "answer": "Brooks Falls",
+          "note": "The fish jump right up the falls. Delivery service."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Ghibli Kitties",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 1988 Studio Ghibli film features the grinning, many-legged Catbus?",
+          "choices": [
+            "Spirited Away",
+            "Ponyo",
+            "Castle in the Sky",
+            "My Neighbor Totoro"
+          ],
+          "answer": "My Neighbor Totoro",
+          "note": "A cat who is also a bus. We contain multitudes."
+        },
+        {
+          "value": 200,
+          "text": "In Kiki's Delivery Service (1989), what is the name of Kiki's black cat?",
+          "choices": [
+            "Muta",
+            "Luna",
+            "Salem",
+            "Jiji"
+          ],
+          "answer": "Jiji",
+          "note": "Luna is from Sailor Moon and Salem is from Sabrina."
+        },
+        {
+          "value": 300,
+          "text": "The Baron, the dapper cat hero of The Cat Returns (2002), first appeared in which earlier Ghibli film?",
+          "choices": [
+            "Porco Rosso",
+            "Only Yesterday",
+            "Whisper of the Heart",
+            "Pom Poko"
+          ],
+          "answer": "Whisper of the Heart",
+          "note": "A cat in a top hat and tails. I have a tie, so I get it."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Basic Witch Potion",
+    "text": "In 2019, Vanderpump Rules stars Stassi, Katie and Kristen launched a wine called Witches of...",
+    "choices": [
+      "Beverly Hills",
+      "WeHo",
+      "Sunset",
+      "Melrose"
+    ],
+    "answer": "WeHo",
+    "note": "Potion No. 1 was a pinot grigio labeled 'basic witch'."
+  }
+}

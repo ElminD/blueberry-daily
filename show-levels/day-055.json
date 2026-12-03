@@ -1,0 +1,144 @@
+{
+  "day": 55,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Anime Whiskers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Pokémon anime, the talking Meowth belongs to which villainous team with Jessie and James?",
+          "choices": [
+            "Team Magma",
+            "Team Rocket",
+            "Team Skull",
+            "Team Plasma"
+          ],
+          "answer": "Team Rocket",
+          "note": "Meowth, that's right!"
+        },
+        {
+          "value": 200,
+          "text": "Doraemon, the blue robot cat, adores which sweet red-bean pancake snack?",
+          "choices": [
+            "Taiyaki",
+            "Mochi",
+            "Dango",
+            "Dorayaki"
+          ],
+          "answer": "Dorayaki",
+          "note": "A cat with a signature snack. We would get along."
+        },
+        {
+          "value": 300,
+          "text": "In Sailor Moon, the white cat Artemis is the advisor to which Sailor Guardian?",
+          "choices": [
+            "Sailor Mars",
+            "Sailor Mercury",
+            "Sailor Venus",
+            "Sailor Jupiter"
+          ],
+          "answer": "Sailor Venus",
+          "note": "Luna, the black cat, looks after Sailor Moon herself."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "VH1 of Love",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On VH1's Flavor of Love, Flavor Flav handed contestants which object to keep them in the house?",
+          "choices": [
+            "A clock",
+            "A rose",
+            "A gold chain",
+            "A microphone"
+          ],
+          "answer": "A clock",
+          "note": "Because he always knows what time it is."
+        },
+        {
+          "value": 200,
+          "text": "Rock of Love star Bret Michaels is the frontman of which rock band?",
+          "choices": [
+            "Poison",
+            "Warrant",
+            "Whitesnake",
+            "Skid Row"
+          ],
+          "answer": "Poison",
+          "note": "Bandana on, always."
+        },
+        {
+          "value": 300,
+          "text": "At Rock of Love eliminations, Bret Michaels gave each contestant who was staying a...",
+          "choices": [
+            "Guitar pick",
+            "Bandana",
+            "Backstage pass",
+            "Tour jacket"
+          ],
+          "answer": "Backstage pass",
+          "note": "A pass to stay and rock another week."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Big Fat Greek Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who wrote My Big Fat Greek Wedding (2002) and also stars as Toula?",
+          "choices": [
+            "Tina Fey",
+            "Kristen Wiig",
+            "Mindy Kaling",
+            "Nia Vardalos"
+          ],
+          "answer": "Nia Vardalos",
+          "note": "It began as her one-woman stage show."
+        },
+        {
+          "value": 200,
+          "text": "In My Big Fat Greek Wedding (2002), Toula's father Gus believes which household spray cures everything?",
+          "choices": [
+            "Lysol",
+            "Windex",
+            "Febreze",
+            "WD-40"
+          ],
+          "answer": "Windex",
+          "note": "Please do not spray the cat."
+        },
+        {
+          "value": 300,
+          "text": "In My Big Fat Greek Wedding (2002), the Portokalos family restaurant is called...",
+          "choices": [
+            "The Golden Fleece",
+            "Opa! Taverna",
+            "Dancing Zorba's",
+            "Mount Olympus Grill"
+          ],
+          "answer": "Dancing Zorba's",
+          "note": "Any family restaurant is my kind of family business."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Soak It Up",
+    "text": "Sea sponges belong to which phylum, whose name means 'pore bearer'?",
+    "choices": [
+      "Cnidaria",
+      "Porifera",
+      "Echinodermata",
+      "Mollusca"
+    ],
+    "answer": "Porifera",
+    "note": "Water flows in through thousands of tiny pores."
+  }
+}

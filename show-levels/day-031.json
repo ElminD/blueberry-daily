@@ -1,0 +1,144 @@
+{
+  "day": 31,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Upper East Side Scoop",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Gossip Girl (2007), Dan Humphrey and his family live in which New York City borough?",
+          "choices": [
+            "Queens",
+            "Brooklyn",
+            "The Bronx",
+            "Staten Island"
+          ],
+          "answer": "Brooklyn",
+          "note": "A loft in Brooklyn, a long subway ride from the Upper East Side."
+        },
+        {
+          "value": 200,
+          "text": "On Gossip Girl (2007), Blair Waldorf and her friends eat lunch on the steps of which museum?",
+          "choices": [
+            "The Guggenheim",
+            "The Museum of Modern Art",
+            "The Whitney",
+            "The Metropolitan Museum of Art"
+          ],
+          "answer": "The Metropolitan Museum of Art",
+          "note": "Sitting on the top step is a privilege. I always take the top step."
+        },
+        {
+          "value": 300,
+          "text": "On Gossip Girl (2007), what is the first name of Blair Waldorf's loyal housekeeper?",
+          "choices": [
+            "Rosa",
+            "Magda",
+            "Dorota",
+            "Berta"
+          ],
+          "answer": "Dorota",
+          "note": "Everyone deserves a Dorota. I have humans."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Poke Me, Meow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Facebook was launched in 2004 by students at which university?",
+          "choices": [
+            "Harvard",
+            "Stanford",
+            "Yale",
+            "MIT"
+          ],
+          "answer": "Harvard",
+          "note": "It began as a site just for Harvard students."
+        },
+        {
+          "value": 200,
+          "text": "When it launched in February 2004, Facebook went by which name?",
+          "choices": [
+            "TheFacebook",
+            "HarvardConnection",
+            "CampusNetwork",
+            "FaceSpace"
+          ],
+          "answer": "TheFacebook",
+          "note": "The 'The' was dropped in 2005."
+        },
+        {
+          "value": 300,
+          "text": "In 2003, before Facebook, Mark Zuckerberg built which Harvard site for comparing student photos?",
+          "choices": [
+            "CourseMatch",
+            "Synapse",
+            "Facemash",
+            "Wirehog"
+          ],
+          "answer": "Facemash",
+          "note": "The other three were Zuckerberg projects too, but none compared photos."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Meet the Ballroom",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which British head judge sat on the Dancing with the Stars panel from season 1, famous for his strict critiques?",
+          "choices": [
+            "Simon Cowell",
+            "Craig Revel Horwood",
+            "Piers Morgan",
+            "Len Goodman"
+          ],
+          "answer": "Len Goodman",
+          "note": "He was head judge on the British original too."
+        },
+        {
+          "value": 200,
+          "text": "Dancing with the Stars is the US version of which British BBC series?",
+          "choices": [
+            "Britain's Got Talent",
+            "Strictly Come Dancing",
+            "Dancing on Ice",
+            "Come Dine with Me"
+          ],
+          "answer": "Strictly Come Dancing",
+          "note": "Strictly started in 2004, one year before the US show."
+        },
+        {
+          "value": 300,
+          "text": "In season 1 of Dancing with the Stars (2005), who co-hosted alongside Tom Bergeron?",
+          "choices": [
+            "Samantha Harris",
+            "Brooke Burke",
+            "Lisa Canning",
+            "Erin Andrews"
+          ],
+          "answer": "Lisa Canning",
+          "note": "The other three all took the co-host job in later seasons."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Claws on Standby",
+    "text": "A relaxed cat's claws stay tucked in with no muscle effort, held back by stretchy...",
+    "choices": [
+      "Flexor tendons",
+      "Elastic ligaments",
+      "Extensor muscles",
+      "Carpal pads"
+    ],
+    "answer": "Elastic ligaments",
+    "note": "Tucked away is the resting state. Popping them out is the part that takes effort."
+  }
+}

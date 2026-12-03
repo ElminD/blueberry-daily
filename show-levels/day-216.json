@@ -1,0 +1,144 @@
+{
+  "day": 216,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Feud for Thought",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which comedian became host of Family Feud (US) in 2010?",
+          "choices": [
+            "Steve Harvey",
+            "Richard Dawson",
+            "Ray Combs",
+            "Alex Trebek"
+          ],
+          "answer": "Steve Harvey",
+          "note": "Survey says: great hosting."
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host when Family Feud premiered in 1976?",
+          "choices": [
+            "Bob Barker",
+            "Gene Rayburn",
+            "Steve Harvey",
+            "Richard Dawson"
+          ],
+          "answer": "Richard Dawson",
+          "note": "Famous for his kisses."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted the Family Feud revival that ran from 1988 to 1994?",
+          "choices": [
+            "Louie Anderson",
+            "Steve Harvey",
+            "Ray Combs",
+            "Richard Karn"
+          ],
+          "answer": "Ray Combs",
+          "note": "Good answer!"
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Sour Then Sweet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What was the title of Olivia Rodrigo's January 2021 debut single?",
+          "choices": [
+            "Good 4 U",
+            "Deja Vu",
+            "Drivers License",
+            "Brutal"
+          ],
+          "answer": "Drivers License",
+          "note": "It rocketed to the top."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Olivia Rodrigo's 2021 debut album?",
+          "choices": [
+            "Guts",
+            "Sour",
+            "Sweet",
+            "Salty"
+          ],
+          "answer": "Sour",
+          "note": "Sour on the title, sweet on the music."
+        },
+        {
+          "value": 300,
+          "text": "Olivia Rodrigo's song 'Can't Catch Me Now' is from the 2023 prequel to which film franchise?",
+          "choices": [
+            "The Hunger Games",
+            "Twilight",
+            "Divergent",
+            "Harry Potter"
+          ],
+          "answer": "The Hunger Games",
+          "note": "Her song for Panem."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Burma Bound",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Birman breed is traditionally called the 'Sacred Cat of ___'?",
+          "choices": [
+            "Burma",
+            "Siam",
+            "Persia",
+            "Tibet"
+          ],
+          "answer": "Burma",
+          "note": "Blue eyes and white gloves."
+        },
+        {
+          "value": 200,
+          "text": "The Tonkinese breed was created by crossing the Siamese with which breed?",
+          "choices": [
+            "Birman",
+            "Abyssinian",
+            "Persian",
+            "Burmese"
+          ],
+          "answer": "Burmese",
+          "note": "A mix of two chatty breeds."
+        },
+        {
+          "value": 300,
+          "text": "The brown female brought to San Francisco in 1930 who founded the Burmese breed in the US was named what?",
+          "choices": [
+            "Mei Ling",
+            "Siam",
+            "Wong Mau",
+            "Mocha"
+          ],
+          "answer": "Wong Mau",
+          "note": "A cat who changed history."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Look Ma, No Legs",
+    "text": "What are the limbless, worm-like amphibians called?",
+    "choices": [
+      "Axolotls",
+      "Newts",
+      "Caecilians",
+      "Salamanders"
+    ],
+    "answer": "Caecilians",
+    "note": "They burrow like worms but are amphibians."
+  }
+}

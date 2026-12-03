@@ -1,0 +1,144 @@
+{
+  "day": 211,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Peak Performance",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the highest mountain on Earth above sea level?",
+          "choices": [
+            "K2",
+            "Kilimanjaro",
+            "Denali",
+            "Mount Everest"
+          ],
+          "answer": "Mount Everest",
+          "note": "Too cold for a cat, too tall for a nap."
+        },
+        {
+          "value": 200,
+          "text": "Mount Everest sits on the border of China and which other country?",
+          "choices": [
+            "India",
+            "Bhutan",
+            "Nepal",
+            "Pakistan"
+          ],
+          "answer": "Nepal",
+          "note": "Home of the Sherpas."
+        },
+        {
+          "value": 300,
+          "text": "Which Siberian lake is the deepest lake in the world?",
+          "choices": [
+            "Lake Superior",
+            "Lake Baikal",
+            "Lake Victoria",
+            "Lake Titicaca"
+          ],
+          "answer": "Lake Baikal",
+          "note": "Cold enough to keep tuna fresh."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Where in Bravo?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The original Married to Medicine series is set in which city?",
+          "choices": [
+            "Dallas",
+            "Atlanta",
+            "Miami",
+            "Houston"
+          ],
+          "answer": "Atlanta",
+          "note": "Doctors and their wives."
+        },
+        {
+          "value": 200,
+          "text": "The Bravo show Family Karma follows Indian American families in which Florida city?",
+          "choices": [
+            "Miami",
+            "Orlando",
+            "Tampa",
+            "Jacksonville"
+          ],
+          "answer": "Miami",
+          "note": "Big families, big feelings."
+        },
+        {
+          "value": 300,
+          "text": "On Ladies of London, Julie Montagu's husband's family owns which Dorset estate?",
+          "choices": [
+            "Highclere",
+            "Longleat",
+            "Chatsworth",
+            "Mapperton"
+          ],
+          "answer": "Mapperton",
+          "note": "Gardens fit for a Downton cat."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Tiptoe Tabby",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The soft cushions under a cat's toes that make walking so quiet are called what?",
+          "choices": [
+            "Spurs",
+            "Webs",
+            "Plates",
+            "Paw pads"
+          ],
+          "answer": "Paw pads",
+          "note": "Silent steps. Perfect for sneaking snacks."
+        },
+        {
+          "value": 200,
+          "text": "Animals such as cats and dogs that walk on their toes are called what?",
+          "choices": [
+            "Plantigrade",
+            "Unguligrade",
+            "Digitigrade",
+            "Bipedal"
+          ],
+          "answer": "Digitigrade",
+          "note": "Always ready to pounce."
+        },
+        {
+          "value": 300,
+          "text": "Walking flat on the whole sole of the foot, as humans do, is called what?",
+          "choices": [
+            "Digitigrade",
+            "Plantigrade",
+            "Unguligrade",
+            "Quadrupedal"
+          ],
+          "answer": "Plantigrade",
+          "note": "Bears walk this way too."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Sheldon's Lullaby",
+    "text": "On The Big Bang Theory, which song does Sheldon want sung to him when he is sick?",
+    "choices": [
+      "Happy Cat",
+      "Soft Kitty",
+      "Warm Kitten",
+      "Sweet Tabby"
+    ],
+    "answer": "Soft Kitty",
+    "note": "A purr-fect lullaby for a sick day."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 56,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Rock Solid Answers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Earth's thin outermost layer is called the...",
+          "choices": [
+            "Mantle",
+            "Outer core",
+            "Crust",
+            "Inner core"
+          ],
+          "answer": "Crust",
+          "note": "Like the best part of a cookie cake."
+        },
+        {
+          "value": 200,
+          "text": "The Richter scale was created to measure the magnitude of...",
+          "choices": [
+            "Earthquakes",
+            "Hurricanes",
+            "Tornadoes",
+            "Volcanic eruptions"
+          ],
+          "answer": "Earthquakes",
+          "note": "Charles Richter introduced it in 1935."
+        },
+        {
+          "value": 300,
+          "text": "The Mohs scale ranks minerals from 1 to 10 by which property?",
+          "choices": [
+            "Density",
+            "Luster",
+            "Cleavage",
+            "Hardness"
+          ],
+          "answer": "Hardness",
+          "note": "Talc is 1 and diamond is 10."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Otterly Adorable",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Sea otters crack open shellfish on their chests using which tool?",
+          "choices": [
+            "A stick",
+            "A rock",
+            "A clump of kelp",
+            "A crab claw"
+          ],
+          "answer": "A rock",
+          "note": "They tuck a favorite rock into a pouch of loose skin under the arm."
+        },
+        {
+          "value": 200,
+          "text": "Unlike seals and whales, sea otters lack which insulating layer?",
+          "choices": [
+            "Underfur",
+            "Blubber",
+            "Guard hairs",
+            "Skin"
+          ],
+          "answer": "Blubber",
+          "note": "They make up for it with the densest fur of any animal."
+        },
+        {
+          "value": 300,
+          "text": "Sea otters share which family with weasels and badgers?",
+          "choices": [
+            "Procyonidae",
+            "Phocidae",
+            "Otariidae",
+            "Mustelidae"
+          ],
+          "answer": "Mustelidae",
+          "note": "The others are the raccoons, the true seals and the eared seals."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "As If!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Clueless (1995), Cher Horowitz's famous plaid skirt suit is which color?",
+          "choices": [
+            "Yellow",
+            "Pink",
+            "Red",
+            "Blue"
+          ],
+          "answer": "Yellow",
+          "note": "Yellow plaid, knee socks, total confidence."
+        },
+        {
+          "value": 200,
+          "text": "In Clueless (1995), when a mugger orders Cher to the ground in her red dress, she protests by naming which designer?",
+          "choices": [
+            "Versace",
+            "Calvin Klein",
+            "Alaïa",
+            "Dolce & Gabbana"
+          ],
+          "answer": "Alaïa",
+          "note": "Azzedine Alaïa, a totally important designer."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer of Clueless (1995)?",
+          "choices": [
+            "Patricia Field",
+            "Arianne Phillips",
+            "Ruth E. Carter",
+            "Mona May"
+          ],
+          "answer": "Mona May",
+          "note": "She also dressed Romy and Michele's High School Reunion."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Model Turned Mirrorball",
+    "text": "Which Dancing with the Stars season 22 winner had also won cycle 22 of America's Next Top Model?",
+    "choices": [
+      "Keith Carlos",
+      "Jordan Fisher",
+      "Nyle DiMarco",
+      "Alfonso Ribeiro"
+    ],
+    "answer": "Nyle DiMarco",
+    "note": "Two shows, two wins, both numbered 22."
+  }
+}

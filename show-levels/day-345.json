@@ -1,0 +1,144 @@
+{
+  "day": 345,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Emo Night",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the title of My Chemical Romance's 2006 concept album?",
+          "choices": [
+            "Three Cheers for Sweet Revenge",
+            "The Black Parade",
+            "Danger Days",
+            "Conventional Weapons"
+          ],
+          "answer": "The Black Parade",
+          "note": "Black outfits, marching band, big feelings."
+        },
+        {
+          "value": 200,
+          "text": "Who is the lead singer of Paramore?",
+          "choices": [
+            "Amy Lee",
+            "Lzzy Hale",
+            "Hayley Williams",
+            "Brody Dalle"
+          ],
+          "answer": "Hayley Williams",
+          "note": "Brand new eyes? Mine are on the snack drawer."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Fall Out Boy's 2005 album that includes Sugar, We're Goin Down?",
+          "choices": [
+            "Infinity on High",
+            "Folie a Deux",
+            "Save Rock and Roll",
+            "From Under the Cork Tree"
+          ],
+          "answer": "From Under the Cork Tree",
+          "note": "Guyliner and good hooks."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Hen Party",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the fleshy red crest on top of a chicken's head called?",
+          "choices": [
+            "Comb",
+            "Wattle",
+            "Crop",
+            "Spur"
+          ],
+          "answer": "Comb",
+          "note": "The wattle hangs below the beak, the comb stays on top."
+        },
+        {
+          "value": 200,
+          "text": "What is the muscular chicken stomach that grinds food with swallowed grit called?",
+          "choices": [
+            "Crop",
+            "Gizzard",
+            "Syrinx",
+            "Cecum"
+          ],
+          "answer": "Gizzard",
+          "note": "Chickens carry their own teeth inside, in the form of grit."
+        },
+        {
+          "value": 300,
+          "text": "In birds, which single chamber do the digestive, urinary and reproductive tracts all empty into?",
+          "choices": [
+            "Syrinx",
+            "Crop",
+            "Cloaca",
+            "Cecum"
+          ],
+          "answer": "Cloaca",
+          "note": "One exit for everything. Efficient, if not elegant."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "LOL Cat Speak",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In internet slang, what does LOL stand for?",
+          "choices": [
+            "Little old lady",
+            "Look out, lad",
+            "Late on lunch",
+            "Laughing out loud"
+          ],
+          "answer": "Laughing out loud",
+          "note": "LOLcats were my big break."
+        },
+        {
+          "value": 200,
+          "text": "In internet slang, what does FOMO stand for?",
+          "choices": [
+            "Fear of missing out",
+            "Fear of mixing outfits",
+            "Fun on my own",
+            "Free of messy opinions"
+          ],
+          "answer": "Fear of missing out",
+          "note": "I get FOMO whenever the fridge opens."
+        },
+        {
+          "value": 300,
+          "text": "In internet slang, what does TL;DR stand for?",
+          "choices": [
+            "Talk later; don't reply",
+            "Too long; didn't read",
+            "Take less; deliver right",
+            "Tap left; drag right"
+          ],
+          "answer": "Too long; didn't read",
+          "note": "The summary is: more naps."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Manzo Roll Call",
+    "text": "On RHONJ, Caroline Manzo's children include sons Albie and Chris and which daughter?",
+    "choices": [
+      "Alexa",
+      "Bianca",
+      "Lauren",
+      "Delilah"
+    ],
+    "answer": "Lauren",
+    "note": "The Manzo family stuck together like cat hair on a sweater."
+  }
+}

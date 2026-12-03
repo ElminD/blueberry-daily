@@ -1,0 +1,144 @@
+{
+  "day": 193,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Wedge Issues",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On US Wheel of Fortune, which wedge wipes out a player's cash for the round?",
+          "choices": [
+            "Lose a Turn",
+            "Bankrupt",
+            "Free Play",
+            "Wild Card"
+          ],
+          "answer": "Bankrupt",
+          "note": "Spin and pray."
+        },
+        {
+          "value": 200,
+          "text": "On US Wheel of Fortune, which wedge ends a turn without costing a player money?",
+          "choices": [
+            "Free Play",
+            "Wild Card",
+            "Lose a Turn",
+            "Million Dollar Wedge"
+          ],
+          "answer": "Lose a Turn",
+          "note": "Wait for the next spin."
+        },
+        {
+          "value": 300,
+          "text": "How many wedges are on the US Wheel of Fortune wheel?",
+          "choices": [
+            "20",
+            "16",
+            "30",
+            "24"
+          ],
+          "answer": "24",
+          "note": "Spin it again."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Shut Up, It's Smosh",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which two friends founded the comedy channel Smosh?",
+          "choices": [
+            "Ian Hecox and Anthony Padilla",
+            "Rhett and Link",
+            "Ryan Higa and Kevin Wu",
+            "Dan and Phil"
+          ],
+          "answer": "Ian Hecox and Anthony Padilla",
+          "note": "Early YouTube comedy."
+        },
+        {
+          "value": 200,
+          "text": "The Smosh founders grew up in the suburbs of which California capital?",
+          "choices": [
+            "Fresno",
+            "Sacramento",
+            "Oakland",
+            "San Diego"
+          ],
+          "answer": "Sacramento",
+          "note": "They made videos at home."
+        },
+        {
+          "value": 300,
+          "text": "Smosh's famous November 2005 lip-sync video uses the theme from which Nintendo franchise?",
+          "choices": [
+            "Mario",
+            "Zelda",
+            "Pokemon",
+            "Kirby"
+          ],
+          "answer": "Pokemon",
+          "note": "One of the first viral videos."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "The Naked Truth",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Sphynx cats are famous for (mostly) lacking what?",
+          "choices": [
+            "Claws",
+            "A tail",
+            "Teeth",
+            "Fur"
+          ],
+          "answer": "Fur",
+          "note": "They have fine down, not a full coat."
+        },
+        {
+          "value": 200,
+          "text": "In which country did the Sphynx breed begin in 1966?",
+          "choices": [
+            "Canada",
+            "Egypt",
+            "France",
+            "Russia"
+          ],
+          "answer": "Canada",
+          "note": "Despite the name, not Egypt."
+        },
+        {
+          "value": 300,
+          "text": "What fruity name was the hairless kitten born in Toronto in 1966 who started the breed given?",
+          "choices": [
+            "Peach",
+            "Prune",
+            "Plum",
+            "Apricot"
+          ],
+          "answer": "Prune",
+          "note": "The first hairless founder."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "I Spy a Castaway",
+    "text": "On Survivor: Cagayan, what hideout did Tony Vlachos build to eavesdrop on tribemates?",
+    "choices": [
+      "Sniper Nest",
+      "Eagle's Perch",
+      "Spy Shack",
+      "Hobbit Hut"
+    ],
+    "answer": "Spy Shack",
+    "note": "Sneakiness is a cat's right."
+  }
+}

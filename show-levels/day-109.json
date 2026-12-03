@@ -1,0 +1,144 @@
+{
+  "day": 109,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Curtain Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Andrew Lloyd Webber musical about the Jellicle tribe opened on Broadway in 1982?",
+          "choices": [
+            "Evita",
+            "Starlight Express",
+            "Cats",
+            "The Phantom of the Opera"
+          ],
+          "answer": "Cats",
+          "note": "A whole musical about us. It ran for nearly 18 years. Deserved."
+        },
+        {
+          "value": 200,
+          "text": "Who composed the ballet The Nutcracker?",
+          "choices": [
+            "Pyotr Ilyich Tchaikovsky",
+            "Igor Stravinsky",
+            "Sergei Prokofiev",
+            "Johann Strauss II"
+          ],
+          "answer": "Pyotr Ilyich Tchaikovsky",
+          "note": "He also wrote Swan Lake and The Sleeping Beauty. Sleeping is my specialty."
+        },
+        {
+          "value": 300,
+          "text": "The 1957 musical West Side Story is based on which Shakespeare play?",
+          "choices": [
+            "The Taming of the Shrew",
+            "Twelfth Night",
+            "A Midsummer Night's Dream",
+            "Romeo and Juliet"
+          ],
+          "answer": "Romeo and Juliet",
+          "note": "The Taming of the Shrew became Kiss Me, Kate."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Workroom Wisdom",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Project Runway mentor is famous for telling designers to 'make it work'?",
+          "choices": [
+            "Michael Kors",
+            "Tim Gunn",
+            "Zac Posen",
+            "Isaac Mizrahi"
+          ],
+          "answer": "Tim Gunn",
+          "note": "Make it work. I say this to the can opener."
+        },
+        {
+          "value": 200,
+          "text": "The early seasons of Project Runway used the workroom of which New York design school?",
+          "choices": [
+            "FIT",
+            "Pratt Institute",
+            "School of Visual Arts",
+            "Parsons"
+          ],
+          "answer": "Parsons",
+          "note": "Tim Gunn was on the faculty there."
+        },
+        {
+          "value": 300,
+          "text": "Project Runway judge Nina Garcia was fashion director of which magazine during the show's first seasons?",
+          "choices": [
+            "Elle",
+            "Glamour",
+            "Vogue",
+            "InStyle"
+          ],
+          "answer": "Elle",
+          "note": "The first winner got a fashion spread in its pages."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Direwolves and Dragons",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Game of Thrones, how many dragons does Daenerys Targaryen hatch?",
+          "choices": [
+            "Two",
+            "Five",
+            "Three",
+            "Seven"
+          ],
+          "answer": "Three",
+          "note": "Drogon, Rhaegal and Viserion. Basically large, scaly cats."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Jon Snow's white direwolf on Game of Thrones?",
+          "choices": [
+            "Grey Wind",
+            "Ghost",
+            "Summer",
+            "Shaggydog"
+          ],
+          "answer": "Ghost",
+          "note": "A very good boy, for a wolf."
+        },
+        {
+          "value": 300,
+          "text": "On Game of Thrones, what is the name of Arya Stark's direwolf?",
+          "choices": [
+            "Lady",
+            "Grey Wind",
+            "Summer",
+            "Nymeria"
+          ],
+          "answer": "Nymeria",
+          "note": "Named after a warrior queen."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Finicky Eater",
+    "text": "Morris, the famously finicky orange tabby of TV ads, is the mascot of which cat food brand?",
+    "choices": [
+      "Meow Mix",
+      "Friskies",
+      "Fancy Feast",
+      "9Lives"
+    ],
+    "answer": "9Lives",
+    "note": "Finicky is not my brand. I will eat a SunChip off the floor."
+  }
+}

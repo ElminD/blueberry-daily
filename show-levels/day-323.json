@@ -1,0 +1,144 @@
+{
+  "day": 323,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Carrie's Closet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Sex and the City opening credits, Carrie wears what ballet-style skirt?",
+          "choices": [
+            "A poodle skirt",
+            "A kilt",
+            "A sarong",
+            "A tutu"
+          ],
+          "answer": "A tutu",
+          "note": "Splashed by a bus in a perfect pink tutu."
+        },
+        {
+          "value": 200,
+          "text": "Which shoe designer's brand is Carrie Bradshaw's favorite?",
+          "choices": [
+            "Jimmy Choo",
+            "Christian Louboutin",
+            "Manolo Blahnik",
+            "Stuart Weitzman"
+          ],
+          "answer": "Manolo Blahnik",
+          "note": "Manolos for the fabulous feet."
+        },
+        {
+          "value": 300,
+          "text": "Who designed the gown Carrie wears for her wedding to Mr. Big in the 2008 Sex and the City movie?",
+          "choices": [
+            "Vera Wang",
+            "Vivienne Westwood",
+            "Carolina Herrera",
+            "Monique Lhuillier"
+          ],
+          "answer": "Vivienne Westwood",
+          "note": "A very dramatic dress."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Tom and Queen",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the traditional name for a male cat?",
+          "choices": [
+            "Tom",
+            "Jack",
+            "Buck",
+            "Stud"
+          ],
+          "answer": "Tom",
+          "note": "A tom is an intact male cat."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for an intact female cat used for breeding?",
+          "choices": [
+            "Jenny",
+            "Sow",
+            "Hen",
+            "Queen"
+          ],
+          "answer": "Queen",
+          "note": "A queen is an intact female cat."
+        },
+        {
+          "value": 300,
+          "text": "Cats and rabbits release eggs only after mating. What is this called?",
+          "choices": [
+            "Spontaneous ovulation",
+            "Delayed implantation",
+            "Induced ovulation",
+            "Silent heat"
+          ],
+          "answer": "Induced ovulation",
+          "note": "Mating itself triggers egg release."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Long May They Reign",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many wives did England's King Henry VIII have?",
+          "choices": [
+            "Four",
+            "Six",
+            "Five",
+            "Eight"
+          ],
+          "answer": "Six",
+          "note": "Divorced, beheaded, died; divorced, beheaded, survived."
+        },
+        {
+          "value": 200,
+          "text": "Who was Queen Victoria's husband, the prince consort?",
+          "choices": [
+            "Prince Albert",
+            "Prince Philip",
+            "Prince Edward",
+            "Prince George"
+          ],
+          "answer": "Prince Albert",
+          "note": "He popularized the Christmas tree in Britain."
+        },
+        {
+          "value": 300,
+          "text": "In which year was Queen Elizabeth II crowned at Westminster Abbey?",
+          "choices": [
+            "1947",
+            "1952",
+            "1957",
+            "1953"
+          ],
+          "answer": "1953",
+          "note": "She became queen in 1952, crowned the next year."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Butler Service",
+    "text": "Which cocktail was Patricia Altschul's longtime Southern Charm butler, Michael, famous for making her?",
+    "choices": [
+      "A martini",
+      "A margarita",
+      "A mimosa",
+      "A mojito"
+    ],
+    "answer": "A martini",
+    "note": "His gin martini was a fan favorite."
+  }
+}

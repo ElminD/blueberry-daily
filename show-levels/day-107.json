@@ -1,0 +1,144 @@
+{
+  "day": 107,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Page to Screen",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Jay Gatsby in The Great Gatsby (2013)?",
+          "choices": [
+            "Leonardo DiCaprio",
+            "Tobey Maguire",
+            "Joel Edgerton",
+            "Brad Pitt"
+          ],
+          "answer": "Leonardo DiCaprio",
+          "note": "He raises a glass, old sport. I raise a paw."
+        },
+        {
+          "value": 200,
+          "text": "Who plays Jo March in Little Women (2019)?",
+          "choices": [
+            "Emma Watson",
+            "Florence Pugh",
+            "Saoirse Ronan",
+            "Eliza Scanlen"
+          ],
+          "answer": "Saoirse Ronan",
+          "note": "The other three play her sisters: Meg, Amy and Beth."
+        },
+        {
+          "value": 300,
+          "text": "Who directed Pride & Prejudice (2005), starring Keira Knightley?",
+          "choices": [
+            "Ang Lee",
+            "Tom Hooper",
+            "Greta Gerwig",
+            "Joe Wright"
+          ],
+          "answer": "Joe Wright",
+          "note": "It was his first feature film."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Paws on Film",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The title dog in Beethoven (1992) is which breed?",
+          "choices": [
+            "Newfoundland",
+            "St. Bernard",
+            "Great Dane",
+            "Bernese Mountain Dog"
+          ],
+          "answer": "St. Bernard",
+          "note": "So much drool. I could never."
+        },
+        {
+          "value": 200,
+          "text": "Marley in Marley & Me (2008) is which breed?",
+          "choices": [
+            "Golden Retriever",
+            "Beagle",
+            "Labrador Retriever",
+            "Irish Setter"
+          ],
+          "answer": "Labrador Retriever",
+          "note": "A yellow Lab who eats everything. We would have been rivals."
+        },
+        {
+          "value": 300,
+          "text": "Hooch in Turner & Hooch (1989) is which breed?",
+          "choices": [
+            "Dogue de Bordeaux",
+            "Bullmastiff",
+            "Neapolitan Mastiff",
+            "Boxer"
+          ],
+          "answer": "Dogue de Bordeaux",
+          "note": "Also called the French Mastiff. Also very drooly."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Named After Her",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Hermès Kelly bag is named after which actress turned princess?",
+          "choices": [
+            "Audrey Hepburn",
+            "Rita Hayworth",
+            "Elizabeth Taylor",
+            "Grace Kelly"
+          ],
+          "answer": "Grace Kelly",
+          "note": "A bag fit for a princess. I fit in most bags, too."
+        },
+        {
+          "value": 200,
+          "text": "Gucci's Jackie bag is named after which former First Lady?",
+          "choices": [
+            "Jacqueline Kennedy Onassis",
+            "Nancy Reagan",
+            "Betty Ford",
+            "Lady Bird Johnson"
+          ],
+          "answer": "Jacqueline Kennedy Onassis",
+          "note": "She was photographed with it so often that the name stuck."
+        },
+        {
+          "value": 300,
+          "text": "Marc Jacobs's 2005 Stam bag is named after which Canadian model?",
+          "choices": [
+            "Daria Werbowy",
+            "Jessica Stam",
+            "Coco Rocha",
+            "Linda Evangelista"
+          ],
+          "answer": "Jessica Stam",
+          "note": "Quilted leather with a chunky chain. Very 2005."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Sister Single",
+    "text": "What is the title of Dixie D'Amelio's 2020 debut single?",
+    "choices": [
+      "One Whole Day",
+      "Psycho",
+      "Be Happy",
+      "Roommates"
+    ],
+    "answer": "Be Happy",
+    "note": "Be happy. Easy: find a sunbeam."
+  }
+}

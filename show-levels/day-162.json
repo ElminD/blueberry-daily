@@ -1,0 +1,144 @@
+{
+  "day": 162,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Chatterbox",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's jaw often chatters when he watches which of these through the window?",
+          "choices": [
+            "Thunderstorms",
+            "Mail carriers",
+            "Birds",
+            "Vacuum cleaners"
+          ],
+          "answer": "Birds",
+          "note": "That chatter is pure hunting excitement. I do it for sparrows."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the short, rolled, closed-mouth 'brrrp' sound cats use as a greeting?",
+          "choices": [
+            "A yowl",
+            "A hiss",
+            "A growl",
+            "A trill"
+          ],
+          "answer": "A trill",
+          "note": "A trill means hello, come here, I have an idea."
+        },
+        {
+          "value": 300,
+          "text": "A 2009 study named the urgent purr with a cry hidden inside it, which cats use at mealtime. What is it called?",
+          "choices": [
+            "Solicitation purr",
+            "Contentment purr",
+            "Healing purr",
+            "Greeting purr"
+          ],
+          "answer": "Solicitation purr",
+          "note": "I use it before dinner and before breakfast. And during dinner."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Dressed to Deal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Let's Make a Deal, what do audience members famously wear in hopes of being picked to play?",
+          "choices": [
+            "Name tags",
+            "Costumes",
+            "Matching shirts",
+            "Party hats"
+          ],
+          "answer": "Costumes",
+          "note": "A chicken costume might get you picked. I would go as a tuna."
+        },
+        {
+          "value": 200,
+          "text": "On Let's Make a Deal, what is the final, biggest deal of each episode, hidden behind three doors, called?",
+          "choices": [
+            "The Grand Door",
+            "The Mega Swap",
+            "The Big Deal",
+            "The Last Chance"
+          ],
+          "answer": "The Big Deal",
+          "note": "Door number one, door number two, door number three."
+        },
+        {
+          "value": 300,
+          "text": "Who was the announcer and sidekick to Wayne Brady on the 2009 CBS version of Let's Make a Deal?",
+          "choices": [
+            "Rich Fields",
+            "Johnny Gilbert",
+            "Gene Rayburn",
+            "Jonathan Mangum"
+          ],
+          "answer": "Jonathan Mangum",
+          "note": "A funny sidekick for a funny host."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Duet With Me",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On TikTok, which feature plays your video side by side with someone else's?",
+          "choices": [
+            "Duet",
+            "Stitch",
+            "Remix",
+            "Split"
+          ],
+          "answer": "Duet",
+          "note": "A duet is a bit like me and Lemon on the sofa."
+        },
+        {
+          "value": 200,
+          "text": "Which Chinese company created TikTok?",
+          "choices": [
+            "Tencent",
+            "ByteDance",
+            "Alibaba",
+            "Baidu"
+          ],
+          "answer": "ByteDance",
+          "note": "A global app from a very big tech company."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of TikTok's sister app for mainland China?",
+          "choices": [
+            "Kuaishou",
+            "WeChat",
+            "Douyin",
+            "Weibo"
+          ],
+          "answer": "Douyin",
+          "note": "Two apps, one idea."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Tap Tap Tap",
+    "text": "Which Madagascar lemur taps on wood and hooks out grubs with a long, thin middle finger?",
+    "choices": [
+      "Indri",
+      "Sifaka",
+      "Ring-tailed lemur",
+      "Aye-aye"
+    ],
+    "answer": "Aye-aye",
+    "note": "It listens to the taps to find hollow tunnels. A tiny finger with a big job."
+  }
+}

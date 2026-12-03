@@ -1,0 +1,144 @@
+{
+  "day": 246,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Reblog If You Purr",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Tumblr, what is sharing someone else's post to your own blog called?",
+          "choices": [
+            "Repost",
+            "Retweet",
+            "Reblog",
+            "Repin"
+          ],
+          "answer": "Reblog",
+          "note": "Cat pictures spread like wildfire."
+        },
+        {
+          "value": 200,
+          "text": "Which company bought Tumblr in 2013?",
+          "choices": [
+            "Google",
+            "Facebook",
+            "Microsoft",
+            "Yahoo"
+          ],
+          "answer": "Yahoo",
+          "note": "A big deal in blog land."
+        },
+        {
+          "value": 300,
+          "text": "Who founded Tumblr in 2007?",
+          "choices": [
+            "David Karp",
+            "Jack Dorsey",
+            "Evan Williams",
+            "Biz Stone"
+          ],
+          "answer": "David Karp",
+          "note": "The founder of a very cozy corner of the internet."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Outer Banks Treasure",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'Outer Banks', what do John B and his working-class friends call themselves?",
+          "choices": [
+            "Kooks",
+            "Pogues",
+            "Locals",
+            "Drifters"
+          ],
+          "answer": "Pogues",
+          "note": "The rest are Kooks."
+        },
+        {
+          "value": 200,
+          "text": "On 'Outer Banks', what is the nickname of John B's Volkswagen van?",
+          "choices": [
+            "The Biscuit",
+            "The Cupcake",
+            "The Twinkie",
+            "The Pogue Mobile"
+          ],
+          "answer": "The Twinkie",
+          "note": "A sweet ride."
+        },
+        {
+          "value": 300,
+          "text": "In season 1 of 'Outer Banks', the gold being hunted is aboard which shipwreck?",
+          "choices": [
+            "Black Pearl",
+            "Santa Maria",
+            "Golden Hind",
+            "Royal Merchant"
+          ],
+          "answer": "Royal Merchant",
+          "note": "Treasure!"
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Champs, Please",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Heather Dubrow is a Housewife in which city's RHO franchise?",
+          "choices": [
+            "Orange County",
+            "Beverly Hills",
+            "Atlanta",
+            "Potomac"
+          ],
+          "answer": "Orange County",
+          "note": "Not a Beverly Hills housewife."
+        },
+        {
+          "value": 200,
+          "text": "Which two-word nickname did castmates give RHOC's Heather Dubrow?",
+          "choices": [
+            "Princess Pants",
+            "Fancy Pants",
+            "Silk Sheets",
+            "Champagne Cat"
+          ],
+          "answer": "Fancy Pants",
+          "note": "A nickname with sass."
+        },
+        {
+          "value": 300,
+          "text": "At Heather Dubrow's name-change party on RHOC season 7, a guest ate which part of the cake decoration?",
+          "choices": [
+            "A sugar rose",
+            "A fondant heart",
+            "A fondant bow",
+            "A sugar pearl"
+          ],
+          "answer": "A fondant bow",
+          "note": "A cake with a famous bow, and a famous bite."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Accidental Purple",
+    "text": "Which English chemist, at age 18 in 1856, accidentally made the first synthetic dye, mauve?",
+    "choices": [
+      "Humphry Davy",
+      "Michael Faraday",
+      "John Dalton",
+      "William Henry Perkin"
+    ],
+    "answer": "William Henry Perkin",
+    "note": "A teenager invented purple."
+  }
+}

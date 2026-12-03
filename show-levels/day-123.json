@@ -1,0 +1,144 @@
+{
+  "day": 123,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Monkey See, Monkey Clue",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Most monkeys have which body part that apes do not?",
+          "choices": [
+            "Thumbs",
+            "A tail",
+            "Fingernails",
+            "Canine teeth"
+          ],
+          "answer": "A tail",
+          "note": "No tail, no thanks. Mine was my best feature."
+        },
+        {
+          "value": 200,
+          "text": "Which New World monkey is named for its far-carrying, roaring calls?",
+          "choices": [
+            "Howler monkey",
+            "Spider monkey",
+            "Capuchin monkey",
+            "Squirrel monkey"
+          ],
+          "answer": "Howler monkey",
+          "note": "Among the loudest land animals. I only yelled at breakfast time."
+        },
+        {
+          "value": 300,
+          "text": "The big-nosed proboscis monkey lives wild only on which island?",
+          "choices": [
+            "Sumatra",
+            "Madagascar",
+            "Sulawesi",
+            "Borneo"
+          ],
+          "answer": "Borneo",
+          "note": "The males have the biggest noses. Very distinguished."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Flax to Fabulous",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Linen is made from the fibers of which plant?",
+          "choices": [
+            "Hemp",
+            "Jute",
+            "Bamboo",
+            "Flax"
+          ],
+          "answer": "Flax",
+          "note": "Wrinkles easily. So does a blanket once I have nested in it."
+        },
+        {
+          "value": 200,
+          "text": "The fluffy seed pod that cotton is picked from is called a...",
+          "choices": [
+            "Bale",
+            "Husk",
+            "Boll",
+            "Bract"
+          ],
+          "answer": "Boll",
+          "note": "A natural puffball. I would have batted it under the couch."
+        },
+        {
+          "value": 300,
+          "text": "Denim takes its name from a French phrase meaning 'from' which city?",
+          "choices": [
+            "Lyon",
+            "Marseille",
+            "Nîmes",
+            "Bordeaux"
+          ],
+          "answer": "Nîmes",
+          "note": "De Nîmes became denim. A fabric that has outlasted every trend."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Stream Team",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Discord, a community space that users join is called a...",
+          "choices": [
+            "Server",
+            "Subreddit",
+            "Board",
+            "Circle"
+          ],
+          "answer": "Server",
+          "note": "I would join a server that only posts pictures of snacks."
+        },
+        {
+          "value": 200,
+          "text": "Which company bought Twitch in 2014?",
+          "choices": [
+            "Amazon",
+            "Google",
+            "Microsoft",
+            "Facebook"
+          ],
+          "answer": "Amazon",
+          "note": "Amazon also makes the boxes. Truly a company for cats."
+        },
+        {
+          "value": 300,
+          "text": "Twitch was spun off in 2011 from which live-video site?",
+          "choices": [
+            "Ustream",
+            "Stickam",
+            "YouNow",
+            "Justin.tv"
+          ],
+          "answer": "Justin.tv",
+          "note": "It was named after co-founder Justin Kan, who streamed his life around the clock."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Ladies Celebrating",
+    "text": "On Parks and Recreation, Leslie Knope celebrates Galentine's Day on which date?",
+    "choices": [
+      "February 14",
+      "February 15",
+      "February 13",
+      "March 8"
+    ],
+    "answer": "February 13",
+    "note": "Breakfast food and friends. Waffles are worth stealing."
+  }
+}

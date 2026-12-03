@@ -1,0 +1,144 @@
+{
+  "day": 97,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Crab Mentality",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Hermit crabs protect their soft bodies by moving into empty...",
+          "choices": [
+            "Sea urchins",
+            "Snail shells",
+            "Birds' nests",
+            "Turtle shells"
+          ],
+          "answer": "Snail shells",
+          "note": "If it fits, I sits. They understand."
+        },
+        {
+          "value": 200,
+          "text": "What color is the blood of a horseshoe crab?",
+          "choices": [
+            "Green",
+            "Yellow",
+            "Clear",
+            "Blue"
+          ],
+          "answer": "Blue",
+          "note": "It carries oxygen with copper-based hemocyanin instead of hemoglobin."
+        },
+        {
+          "value": 300,
+          "text": "The LAL test, made from horseshoe crab blood cells, detects what in medical products?",
+          "choices": [
+            "Heavy metals",
+            "Viral particles",
+            "Bacterial endotoxins",
+            "Residual antibiotics"
+          ],
+          "answer": "Bacterial endotoxins",
+          "note": "The cells are called amebocytes, and they clot around endotoxin."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Jeopardy! Juggernauts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which IBM computer beat Ken Jennings and Brad Rutter in a 2011 Jeopardy! exhibition match?",
+          "choices": [
+            "Watson",
+            "Deep Blue",
+            "AlphaGo",
+            "Summit"
+          ],
+          "answer": "Watson",
+          "note": "A machine that knows everything and has no thumbs. We have that in common."
+        },
+        {
+          "value": 200,
+          "text": "How many consecutive Jeopardy! games did James Holzhauer win in 2019?",
+          "choices": [
+            "19",
+            "25",
+            "32",
+            "74"
+          ],
+          "answer": "32",
+          "note": "Ken Jennings won 74 in a row back in 2004."
+        },
+        {
+          "value": 300,
+          "text": "How many consecutive Jeopardy! games did Amy Schneider win in her 2021 to 2022 streak?",
+          "choices": [
+            "21",
+            "40",
+            "38",
+            "46"
+          ],
+          "answer": "40",
+          "note": "Along the way she passed Matt Amodio's streak of 38."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Streak Week",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Snapchat, which emoji appears beside a friend's name when you have a Snapstreak going?",
+          "choices": [
+            "Lightning bolt",
+            "Rocket",
+            "Trophy",
+            "Fire"
+          ],
+          "answer": "Fire",
+          "note": "My longest streak is breakfast. Never missed one."
+        },
+        {
+          "value": 200,
+          "text": "In 2016, Snap bought Bitstrips, the maker of which personalized cartoon avatar app?",
+          "choices": [
+            "Bitmoji",
+            "Memoji",
+            "Zepeto",
+            "Genies"
+          ],
+          "answer": "Bitmoji",
+          "note": "A cartoon version of yourself. I already look like one."
+        },
+        {
+          "value": 300,
+          "text": "What are Snap's camera sunglasses, first released in 2016, called?",
+          "choices": [
+            "Snap Shades",
+            "Goggles",
+            "Spectacles",
+            "Peepers"
+          ],
+          "answer": "Spectacles",
+          "note": "They were first sold from bright yellow vending machines called Snapbots."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Lip Sync Verdict",
+    "text": "On RuPaul's Drag Race, what does RuPaul say to the queen who wins the lip sync and stays?",
+    "choices": [
+      "Sashay, you stay",
+      "Shantay, you stay",
+      "Slay, you stay",
+      "Hooray, you stay"
+    ],
+    "answer": "Shantay, you stay",
+    "note": "I say it to the humans every time they try to leave for work."
+  }
+}

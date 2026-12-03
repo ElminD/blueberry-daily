@@ -1,0 +1,144 @@
+{
+  "day": 247,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Whelp Wanted",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the word for a group of puppies born to one mother at one time?",
+          "choices": [
+            "Brood",
+            "Clutch",
+            "Pack",
+            "Litter"
+          ],
+          "answer": "Litter",
+          "note": "A whole litter of cuteness."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for a dog giving birth?",
+          "choices": [
+            "Whelping",
+            "Kittening",
+            "Foaling",
+            "Queening"
+          ],
+          "answer": "Whelping",
+          "note": "Queening is for cats."
+        },
+        {
+          "value": 300,
+          "text": "What is the veterinary word for a difficult or obstructed birth?",
+          "choices": [
+            "Eclampsia",
+            "Dystocia",
+            "Pyometra",
+            "Mastitis"
+          ],
+          "answer": "Dystocia",
+          "note": "A vet-level word."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Ancient Hiss-tory",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ship's cats were kept aboard to catch which stowaway pests?",
+          "choices": [
+            "Birds",
+            "Fleas",
+            "Rats and mice",
+            "Snakes"
+          ],
+          "answer": "Rats and mice",
+          "note": "A cat on every ship."
+        },
+        {
+          "value": 200,
+          "text": "The word 'tabby' originally described a striped cloth made of which fabric?",
+          "choices": [
+            "Cotton",
+            "Wool",
+            "Linen",
+            "Silk"
+          ],
+          "answer": "Silk",
+          "note": "A cat named for fabric."
+        },
+        {
+          "value": 300,
+          "text": "The word 'tabby' comes from a quarter of which city?",
+          "choices": [
+            "Baghdad",
+            "Cairo",
+            "Damascus",
+            "Istanbul"
+          ],
+          "answer": "Baghdad",
+          "note": "The Attabiy quarter, long ago."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Golden Age Games",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'What's My Line?', what did the panel try to guess about each ordinary contestant?",
+          "choices": [
+            "Their age",
+            "Their occupation",
+            "Their hometown",
+            "Their hobby"
+          ],
+          "answer": "Their occupation",
+          "note": "Blindfolds and guessing."
+        },
+        {
+          "value": 200,
+          "text": "Which mustached comedian hosted the original 'You Bet Your Life'?",
+          "choices": [
+            "Harpo Marx",
+            "Milton Berle",
+            "Groucho Marx",
+            "Jack Benny"
+          ],
+          "answer": "Groucho Marx",
+          "note": "A very funny host."
+        },
+        {
+          "value": 300,
+          "text": "On the original Groucho 'You Bet Your Life', what toy animal dropped down when a contestant said the secret word?",
+          "choices": [
+            "A cat",
+            "A goose",
+            "A parrot",
+            "A duck"
+          ],
+          "answer": "A duck",
+          "note": "Sorry, not a cat."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Flute Solo",
+    "text": "What is the name Lizzo gave her flute?",
+    "choices": [
+      "Sasha Flute",
+      "Flute Loops",
+      "Beyonce Flute",
+      "Fluty McFlute"
+    ],
+    "answer": "Sasha Flute",
+    "note": "Even flutes have names."
+  }
+}

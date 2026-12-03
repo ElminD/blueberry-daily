@@ -1,0 +1,144 @@
+{
+  "day": 57,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Riverdale Riddles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The CW's Riverdale is based on characters from which comic book company?",
+          "choices": [
+            "Marvel Comics",
+            "Archie Comics",
+            "DC Comics",
+            "Dark Horse Comics"
+          ],
+          "answer": "Archie Comics",
+          "note": "Archie, Betty, Veronica and Jughead, all the way from the funny pages."
+        },
+        {
+          "value": 200,
+          "text": "On Riverdale, the gang drinks milkshakes at which diner?",
+          "choices": [
+            "The Peach Pit",
+            "Luke's Diner",
+            "Pop's Chock'lit Shoppe",
+            "Arnold's Drive-In"
+          ],
+          "answer": "Pop's Chock'lit Shoppe",
+          "note": "The Peach Pit is 90210, Luke's is Gilmore Girls and Arnold's is Happy Days."
+        },
+        {
+          "value": 300,
+          "text": "On Riverdale, Jughead Jones joins which biker gang?",
+          "choices": [
+            "The Southside Serpents",
+            "The Ghoulies",
+            "The Pretty Poisons",
+            "The T-Birds"
+          ],
+          "answer": "The Southside Serpents",
+          "note": "A snake on a leather jacket. I would wear a tabby on mine."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Tack Room Talk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which piece of horse tack is the leather seat strapped to the horse's back for a rider?",
+          "choices": [
+            "Bridle",
+            "Halter",
+            "Stirrup",
+            "Saddle"
+          ],
+          "answer": "Saddle",
+          "note": "I have ridden the back of a couch. Close enough."
+        },
+        {
+          "value": 200,
+          "text": "Which part of a bridle sits inside the horse's mouth?",
+          "choices": [
+            "Browband",
+            "Bit",
+            "Noseband",
+            "Throatlatch"
+          ],
+          "answer": "Bit",
+          "note": "It rests in the gap between the front teeth and the cheek teeth."
+        },
+        {
+          "value": 300,
+          "text": "English riders call it a girth. On a Western saddle, the same strap is called a...",
+          "choices": [
+            "Martingale",
+            "Surcingle",
+            "Cinch",
+            "Crupper"
+          ],
+          "answer": "Cinch",
+          "note": "Which is why an easy job is 'a cinch'."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Mention It All",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bethenny Frankel's first RHONY spin-off was titled Bethenny Getting...",
+          "choices": [
+            "Married",
+            "Rich",
+            "Real",
+            "Even"
+          ],
+          "answer": "Married",
+          "note": "It was later renamed Bethenny Ever After."
+        },
+        {
+          "value": 200,
+          "text": "In 2005, Bethenny Frankel was the runner-up on which mogul's edition of The Apprentice?",
+          "choices": [
+            "Oprah Winfrey",
+            "Rachael Ray",
+            "Ina Garten",
+            "Martha Stewart"
+          ],
+          "answer": "Martha Stewart",
+          "note": "Second place, then a whole Bravo career. Not a bad consolation prize."
+        },
+        {
+          "value": 300,
+          "text": "What was the name of Bethenny Frankel's dog, seen throughout her original RHONY run?",
+          "choices": [
+            "Biscuit",
+            "Cookie",
+            "Cupcake",
+            "Giggy"
+          ],
+          "answer": "Cookie",
+          "note": "Giggy was Lisa Vanderpump's Pomeranian. And a dog named Cookie? I am suddenly hungry."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Gem of a Nation",
+    "text": "In 1993, which country named the opal its national gemstone?",
+    "choices": [
+      "Mexico",
+      "Ethiopia",
+      "Australia",
+      "Brazil"
+    ],
+    "answer": "Australia",
+    "note": "A stone with every color in it. Like Lemon's coat, but shinier."
+  }
+}

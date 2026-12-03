@@ -1,0 +1,144 @@
+{
+  "day": 184,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Swoosh Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is Nike's checkmark-shaped logo called?",
+          "choices": [
+            "Swoosh",
+            "Whoosh",
+            "Zoom",
+            "Dash"
+          ],
+          "answer": "Swoosh",
+          "note": "It cost very little to design."
+        },
+        {
+          "value": 200,
+          "text": "In which US state is Nike headquartered, near Beaverton?",
+          "choices": [
+            "Washington",
+            "Oregon",
+            "California",
+            "Texas"
+          ],
+          "answer": "Oregon",
+          "note": "Pacific Northwest sneakers."
+        },
+        {
+          "value": 300,
+          "text": "What was Nike's original name when it was founded in 1964?",
+          "choices": [
+            "Winged Victory Co.",
+            "Pacific Runner",
+            "Blue Ribbon Sports",
+            "Tiger Athletic"
+          ],
+          "answer": "Blue Ribbon Sports",
+          "note": "It became Nike in 1971."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Gosh! Tina's Dinner",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Napoleon Dynamite (2004), which friend does Napoleon help run for class president?",
+          "choices": [
+            "Kip",
+            "Rico",
+            "Deb",
+            "Pedro"
+          ],
+          "answer": "Pedro",
+          "note": "Vote for Pedro."
+        },
+        {
+          "value": 200,
+          "text": "In which US state is Napoleon Dynamite set?",
+          "choices": [
+            "Idaho",
+            "Utah",
+            "Montana",
+            "Nebraska"
+          ],
+          "answer": "Idaho",
+          "note": "Potatoes."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the family llama Napoleon feeds?",
+          "choices": [
+            "Lola",
+            "Tina",
+            "Gertie",
+            "Penny"
+          ],
+          "answer": "Tina",
+          "note": "Tina, you fat lard, come get some dinner!"
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Cattle Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is an intact adult male of cattle called?",
+          "choices": [
+            "Steer",
+            "Ox",
+            "Bull",
+            "Bullock"
+          ],
+          "answer": "Bull",
+          "note": "Not castrated."
+        },
+        {
+          "value": 200,
+          "text": "What is a young female of cattle that has not yet had a calf called?",
+          "choices": [
+            "Steer",
+            "Cow",
+            "Calf",
+            "Heifer"
+          ],
+          "answer": "Heifer",
+          "note": "Before the first calf."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for a naturally hornless animal of a cattle breed?",
+          "choices": [
+            "Polled",
+            "Roan",
+            "Brindled",
+            "Dewlapped"
+          ],
+          "answer": "Polled",
+          "note": "Angus cattle are polled."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Sew Very Craig",
+    "text": "Southern Charm's Craig Conover wrote a 2022 memoir with which main title?",
+    "choices": [
+      "Thread Count",
+      "Pillow Talk",
+      "Stitch Please",
+      "Seams Southern"
+    ],
+    "answer": "Pillow Talk",
+    "note": "The main title is two words."
+  }
+}

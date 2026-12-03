@@ -1,0 +1,144 @@
+{
+  "day": 52,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "The Purr Box",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Purring starts in the larynx. What is the everyday name for the larynx?",
+          "choices": [
+            "Windpipe",
+            "Gullet",
+            "Voice box",
+            "Tonsils"
+          ],
+          "answer": "Voice box",
+          "note": "Mine comes with a built-in motor."
+        },
+        {
+          "value": 200,
+          "text": "Does a cat purr while breathing in, breathing out, or both?",
+          "choices": [
+            "Both in and out",
+            "Only breathing in",
+            "Only breathing out",
+            "Only between breaths"
+          ],
+          "answer": "Both in and out",
+          "note": "Nonstop, in and out. A meow only happens on the way out."
+        },
+        {
+          "value": 300,
+          "text": "Which small set of bones supports the tongue and larynx, and is fully bony in the domestic cat?",
+          "choices": [
+            "Turbinates",
+            "Auditory ossicles",
+            "Sesamoids",
+            "Hyoid apparatus"
+          ],
+          "answer": "Hyoid apparatus",
+          "note": "In lions and tigers, part of it is a stretchy ligament instead."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "OC Roll Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the profession of The Real Housewives of Orange County's Emily Simpson?",
+          "choices": [
+            "Dentist",
+            "Attorney",
+            "Pilot",
+            "Architect"
+          ],
+          "answer": "Attorney",
+          "note": "I object! To the empty food bowl."
+        },
+        {
+          "value": 200,
+          "text": "The Real Housewives of Orange County's Gina Kirschenheiter comes from which part of New York?",
+          "choices": [
+            "Staten Island",
+            "Long Island",
+            "Buffalo",
+            "Westchester"
+          ],
+          "answer": "Long Island",
+          "note": "The accent came with her to California."
+        },
+        {
+          "value": 300,
+          "text": "In season 12 of The Real Housewives of Orange County, who was billed as the 100th Real Housewife?",
+          "choices": [
+            "Lydia McLaughlin",
+            "Kelly Dodd",
+            "Meghan King Edmonds",
+            "Peggy Sulahian"
+          ],
+          "answer": "Peggy Sulahian",
+          "note": "One hundred Housewives. That is a lot of taglines."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "It Girls Online",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Emma Chamberlain's company, founded in 2019, is built around which drink?",
+          "choices": [
+            "Coffee",
+            "Kombucha",
+            "Lemonade",
+            "Smoothies"
+          ],
+          "answer": "Coffee",
+          "note": "Chamberlain Coffee. I prefer the cream."
+        },
+        {
+          "value": 200,
+          "text": "In 2021, Emma Chamberlain began interviewing stars for Vogue on the red carpet of which fashion event?",
+          "choices": [
+            "Paris Fashion Week",
+            "The CFDA Fashion Awards",
+            "The Met Gala",
+            "The Fashion Awards"
+          ],
+          "answer": "The Met Gala",
+          "note": "Fashion's biggest night, on the museum steps."
+        },
+        {
+          "value": 300,
+          "text": "In 2023, the creator Tinx published an advice book whose main title is...",
+          "choices": [
+            "Rich Mom Energy",
+            "Box Theory",
+            "Hot Takes",
+            "The Shift"
+          ],
+          "answer": "The Shift",
+          "note": "Rich moms and box theory are two of her best-known bits."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "All Star Deal",
+    "text": "Which sportswear giant bought Converse in 2003?",
+    "choices": [
+      "Adidas",
+      "Reebok",
+      "Nike",
+      "Puma"
+    ],
+    "answer": "Nike",
+    "note": "Chuck Taylors have great laces. I have tested them."
+  }
+}

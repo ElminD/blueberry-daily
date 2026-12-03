@@ -1,0 +1,144 @@
+{
+  "day": 104,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Cheez-It Caper",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Blueberry steals them whenever he can. A classic Cheez-It cracker is what shape?",
+          "choices": [
+            "Circle",
+            "Triangle",
+            "Hexagon",
+            "Square"
+          ],
+          "answer": "Square",
+          "note": "With a little hole in the middle. I have studied them closely."
+        },
+        {
+          "value": 200,
+          "text": "Blueberry's favorite loot has history. In which year did Cheez-Its first go on sale?",
+          "choices": [
+            "1901",
+            "1921",
+            "1947",
+            "1965"
+          ],
+          "answer": "1921",
+          "note": "Over a hundred years of crackers, and not one handed to me willingly."
+        },
+        {
+          "value": 300,
+          "text": "Cheez-Its were first made by the Green & Green Company in which Ohio city?",
+          "choices": [
+            "Dayton",
+            "Cleveland",
+            "Cincinnati",
+            "Toledo"
+          ],
+          "answer": "Dayton",
+          "note": "I should make a pilgrimage."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "On Your Mark, Get Messy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Nickelodeon's Double Dare, the messy stunts teams perform instead of answering are called...",
+          "choices": [
+            "Slime rounds",
+            "Triple dares",
+            "Physical challenges",
+            "Messy missions"
+          ],
+          "answer": "Physical challenges",
+          "note": "Knocking a full glass off a table would qualify."
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host of Double Dare when it premiered in 1986?",
+          "choices": [
+            "Kirk Fogg",
+            "Phil Moore",
+            "Mike O'Malley",
+            "Marc Summers"
+          ],
+          "answer": "Marc Summers",
+          "note": "A very tidy man hosting the messiest show on TV."
+        },
+        {
+          "value": 300,
+          "text": "How many obstacles made up Double Dare's 60-second obstacle course?",
+          "choices": [
+            "8",
+            "6",
+            "10",
+            "12"
+          ],
+          "answer": "8",
+          "note": "A flag at every obstacle. I would get stuck at the first box, on purpose."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Tough Exterior",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name for a skeleton worn on the outside of the body, as in insects and crabs?",
+          "choices": [
+            "Endoskeleton",
+            "Exoskeleton",
+            "Hydrostatic skeleton",
+            "Notochord"
+          ],
+          "answer": "Exoskeleton",
+          "note": "Crunchy on the outside. That is all I will say about bugs."
+        },
+        {
+          "value": 200,
+          "text": "The outer armor of insects and crabs is built largely from which tough carbohydrate?",
+          "choices": [
+            "Keratin",
+            "Cellulose",
+            "Collagen",
+            "Chitin"
+          ],
+          "answer": "Chitin",
+          "note": "Keratin and collagen are proteins. Claws are keratin, by the way."
+        },
+        {
+          "value": 300,
+          "text": "The hardened plates that make up an arthropod's outer armor are called...",
+          "choices": [
+            "Osteoderms",
+            "Scutes",
+            "Sclerites",
+            "Spicules"
+          ],
+          "answer": "Sclerites",
+          "note": "On each segment, the top plate is a tergite and the bottom one a sternite."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Fake Fortune",
+    "text": "On Joe Millionaire (2003), contestants were falsely told Evan Marriott had inherited how much money?",
+    "choices": [
+      "$50 million",
+      "$10 million",
+      "$100 million",
+      "$1 billion"
+    ],
+    "answer": "$50 million",
+    "note": "He was really a construction worker. I am really this handsome."
+  }
+}

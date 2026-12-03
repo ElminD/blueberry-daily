@@ -1,0 +1,144 @@
+{
+  "day": 94,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Bravo Postcards",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Southern Charm is set in which South Carolina city?",
+          "choices": [
+            "Columbia",
+            "Greenville",
+            "Charleston",
+            "Myrtle Beach"
+          ],
+          "answer": "Charleston",
+          "note": "Porches, pastels, and plenty of sweet tea. I prefer a sunny windowsill."
+        },
+        {
+          "value": 200,
+          "text": "The Summer House cast shares a rental each summer in the Hamptons, a beachy area of which US state?",
+          "choices": [
+            "Connecticut",
+            "New York",
+            "Massachusetts",
+            "New Jersey"
+          ],
+          "answer": "New York",
+          "note": "A share house with a lot of roommates. I have a share house too, and the share is mine."
+        },
+        {
+          "value": 300,
+          "text": "The Valley, the Vanderpump Rules spin-off that premiered in 2024, is set in which California valley?",
+          "choices": [
+            "Napa Valley",
+            "Coachella Valley",
+            "San Fernando Valley",
+            "Silicon Valley"
+          ],
+          "answer": "San Fernando Valley",
+          "note": "Sunshine, pools, and big feelings. Sounds like my sunny spot."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Formula for Fun",
+      "clues": [
+        {
+          "value": 100,
+          "text": "H2O is the chemical formula for...",
+          "choices": [
+            "Hydrogen peroxide",
+            "Ammonia",
+            "Vinegar",
+            "Water"
+          ],
+          "answer": "Water",
+          "note": "Best served fresh, in a bowl, far away from the food."
+        },
+        {
+          "value": 200,
+          "text": "Sodium chloride, NaCl, is better known in the kitchen as...",
+          "choices": [
+            "Table salt",
+            "Baking soda",
+            "Sugar",
+            "Cream of tartar"
+          ],
+          "answer": "Table salt",
+          "note": "The best part of a SunChip, in my professional opinion."
+        },
+        {
+          "value": 300,
+          "text": "CH4 is the chemical formula for which gas?",
+          "choices": [
+            "Propane",
+            "Ethane",
+            "Methane",
+            "Butane"
+          ],
+          "answer": "Methane",
+          "note": "The main ingredient in natural gas. Cows make plenty of it too."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "YA Chosen Ones",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Percy Jackson & the Olympians: The Lightning Thief, which Greek god is Percy's father?",
+          "choices": [
+            "Zeus",
+            "Poseidon",
+            "Hades",
+            "Ares"
+          ],
+          "answer": "Poseidon",
+          "note": "God of the sea. So, technically, god of fish. Great dad."
+        },
+        {
+          "value": 200,
+          "text": "In Divergent (2014), which faction does Tris choose at the Choosing Ceremony?",
+          "choices": [
+            "Erudite",
+            "Amity",
+            "Candor",
+            "Dauntless"
+          ],
+          "answer": "Dauntless",
+          "note": "The brave ones who jump off moving trains. I jump off refrigerators."
+        },
+        {
+          "value": 300,
+          "text": "In Divergent (2014), Tris was born and raised in which faction?",
+          "choices": [
+            "Abnegation",
+            "Amity",
+            "Candor",
+            "Erudite"
+          ],
+          "answer": "Abnegation",
+          "note": "The selfless faction. I could not relate less."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Genome Girl",
+    "text": "The first published cat genome sequence, in 2007, came from an Abyssinian cat named...",
+    "choices": [
+      "Nutmeg",
+      "Ginger",
+      "Cinnamon",
+      "Clove"
+    ],
+    "answer": "Cinnamon",
+    "note": "One cat spoke for all of us. I would have asked for a bigger fee."
+  }
+}

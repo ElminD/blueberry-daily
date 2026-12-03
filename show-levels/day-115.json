@@ -1,0 +1,144 @@
+{
+  "day": 115,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "If You're a Bird",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Notebook (2004), who plays young Allie?",
+          "choices": [
+            "Amanda Seyfried",
+            "Rachel McAdams",
+            "Reese Witherspoon",
+            "Kate Hudson"
+          ],
+          "answer": "Rachel McAdams",
+          "note": "Ryan Gosling plays Noah. There is a lot of rain."
+        },
+        {
+          "value": 200,
+          "text": "The Notebook is based on a novel by which author?",
+          "choices": [
+            "Nicholas Sparks",
+            "John Green",
+            "Nora Roberts",
+            "Jojo Moyes"
+          ],
+          "answer": "Nicholas Sparks",
+          "note": "It was his first published novel, from 1996."
+        },
+        {
+          "value": 300,
+          "text": "In the 2004 film The Notebook, Noah and Allie meet in 1940 in which South Carolina town?",
+          "choices": [
+            "Beaufort",
+            "Georgetown",
+            "Summerville",
+            "Seabrook"
+          ],
+          "answer": "Seabrook",
+          "note": "The novel is set in New Bern, North Carolina instead."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Alan's Castle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Scottish actor hosts the US version of The Traitors?",
+          "choices": [
+            "Ewan McGregor",
+            "David Tennant",
+            "Gerard Butler",
+            "Alan Cumming"
+          ],
+          "answer": "Alan Cumming",
+          "note": "The capes. The tartan. A host after my own heart."
+        },
+        {
+          "value": 200,
+          "text": "The US version of The Traitors premiered in 2023 on which streaming service?",
+          "choices": [
+            "Hulu",
+            "Netflix",
+            "Peacock",
+            "Max"
+          ],
+          "answer": "Peacock",
+          "note": "A streaming service named for a bird. I am watching closely."
+        },
+        {
+          "value": 300,
+          "text": "Which Survivor legend won season 1 of The Traitors US, taking the whole prize pot as a Traitor?",
+          "choices": [
+            "Parvati Shallow",
+            "Cirie Fields",
+            "Sandra Diaz-Twine",
+            "'Boston Rob' Mariano"
+          ],
+          "answer": "Cirie Fields",
+          "note": "She played it sweet and took it all. Very cat of her."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Word of the Year",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Oxford's Word of the Year for 2013 means a photo you take of yourself. What is it?",
+          "choices": [
+            "Selfie",
+            "Emoji",
+            "Hashtag",
+            "Photobomb"
+          ],
+          "answer": "Selfie",
+          "note": "I have never taken one. Someone always does it for me."
+        },
+        {
+          "value": 200,
+          "text": "Oxford's Word of the Year for 2023 is slang linked to 'charisma'. What is it?",
+          "choices": [
+            "Rizz",
+            "Slay",
+            "Drip",
+            "Aura"
+          ],
+          "answer": "Rizz",
+          "note": "Unspoken rizz: sitting on the laptop until you are noticed."
+        },
+        {
+          "value": 300,
+          "text": "Oxford's 2022 Word of the Year, the first chosen by public vote, was which two-word phrase?",
+          "choices": [
+            "Quiet quitting",
+            "Vibe shift",
+            "Touch grass",
+            "Goblin mode"
+          ],
+          "answer": "Goblin mode",
+          "note": "Lazy, greedy and unbothered. Cats call that Tuesday."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "One Litter, Many Dads",
+    "text": "When kittens in one litter have different fathers, it is called...",
+    "choices": [
+      "Superfetation",
+      "Parthenogenesis",
+      "Superfecundation",
+      "Polyembryony"
+    ],
+    "answer": "Superfecundation",
+    "note": "It is one reason littermates can look nothing alike."
+  }
+}

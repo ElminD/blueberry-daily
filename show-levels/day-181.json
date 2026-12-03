@@ -1,0 +1,144 @@
+{
+  "day": 181,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Earworm Archive",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Rickrolling prank links lead to which Rick Astley song?",
+          "choices": [
+            "Together Forever",
+            "Never Gonna Give You Up",
+            "Whenever You Need Somebody",
+            "Cry for Help"
+          ],
+          "answer": "Never Gonna Give You Up",
+          "note": "Never gonna let a cat down."
+        },
+        {
+          "value": 200,
+          "text": "Which deep-voiced singer wrote and performed the 2007 viral hit Chocolate Rain?",
+          "choices": [
+            "Antoine Dodson",
+            "Gary Brolsma",
+            "Tay Zonday",
+            "Keenan Cahill"
+          ],
+          "answer": "Tay Zonday",
+          "note": "Very low voice, very high views."
+        },
+        {
+          "value": 300,
+          "text": "The viral Numa Numa video lip-syncs a song by which Moldovan group?",
+          "choices": [
+            "Eiffel 65",
+            "Vengaboys",
+            "Aqua",
+            "O-Zone"
+          ],
+          "answer": "O-Zone",
+          "note": "The song is Dragostea Din Tei."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Save the Date",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which year was the US Declaration of Independence adopted?",
+          "choices": [
+            "1776",
+            "1789",
+            "1812",
+            "1754"
+          ],
+          "answer": "1776",
+          "note": "Adopted on July 4."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Christopher Columbus first sail across the Atlantic to the Americas?",
+          "choices": [
+            "1620",
+            "1492",
+            "1519",
+            "1607"
+          ],
+          "answer": "1492",
+          "note": "In fourteen hundred ninety-two."
+        },
+        {
+          "value": 300,
+          "text": "Which year saw the Battle of Hastings and the Norman conquest of England?",
+          "choices": [
+            "1215",
+            "1415",
+            "1066",
+            "1588"
+          ],
+          "answer": "1066",
+          "note": "The most famous date in English history."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Own It, Rinna",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor is married to RHOBH's Lisa Rinna?",
+          "choices": [
+            "Patrick Dempsey",
+            "Tom Selleck",
+            "John Stamos",
+            "Harry Hamlin"
+          ],
+          "answer": "Harry Hamlin",
+          "note": "Hollywood royalty."
+        },
+        {
+          "value": 200,
+          "text": "RHOBH's Lisa Rinna competed on Dancing with the Stars season 2 with which pro partner?",
+          "choices": [
+            "Louis van Amstel",
+            "Derek Hough",
+            "Maksim Chmerkovskiy",
+            "Tony Dovolani"
+          ],
+          "answer": "Louis van Amstel",
+          "note": "She got a lot of fans on the floor."
+        },
+        {
+          "value": 300,
+          "text": "Lisa Rinna played which character on the soap Days of Our Lives?",
+          "choices": [
+            "Marlena Evans",
+            "Billie Reed",
+            "Sami Brady",
+            "Hope Williams"
+          ],
+          "answer": "Billie Reed",
+          "note": "A soap role and a Housewives role."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Scissor Teeth",
+    "text": "In a cat's lower jaw, which tooth is the carnassial?",
+    "choices": [
+      "The canine",
+      "The second premolar",
+      "The first molar",
+      "The third incisor"
+    ],
+    "answer": "The first molar",
+    "note": "The upper and lower carnassials slice like scissors."
+  }
+}

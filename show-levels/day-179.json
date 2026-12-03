@@ -1,0 +1,144 @@
+{
+  "day": 179,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Broadcast Yourself",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which company bought YouTube in 2006?",
+          "choices": [
+            "Facebook",
+            "Yahoo",
+            "Microsoft",
+            "Google"
+          ],
+          "answer": "Google",
+          "note": "Cat videos found their home."
+        },
+        {
+          "value": 200,
+          "text": "In which year was YouTube founded?",
+          "choices": [
+            "2005",
+            "2003",
+            "2007",
+            "2009"
+          ],
+          "answer": "2005",
+          "note": "The first video was uploaded in 2005."
+        },
+        {
+          "value": 300,
+          "text": "All three YouTube founders had worked at which payments company?",
+          "choices": [
+            "eBay",
+            "PayPal",
+            "Google",
+            "Amazon"
+          ],
+          "answer": "PayPal",
+          "note": "The PayPal Mafia strikes again."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Gold Medal Mirrorball",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Olympic champion figure skater won Dancing with the Stars (US) season 6?",
+          "choices": [
+            "Michelle Kwan",
+            "Tara Lipinski",
+            "Kristi Yamaguchi",
+            "Dorothy Hamill"
+          ],
+          "answer": "Kristi Yamaguchi",
+          "note": "Twirls and a Mirrorball."
+        },
+        {
+          "value": 200,
+          "text": "Which Olympic gymnast won Dancing with the Stars (US) season 8?",
+          "choices": [
+            "Nastia Liukin",
+            "Mary Lou Retton",
+            "Gabby Douglas",
+            "Shawn Johnson"
+          ],
+          "answer": "Shawn Johnson",
+          "note": "Her partner was Mark Ballas."
+        },
+        {
+          "value": 300,
+          "text": "Which Olympic short-track speed skater won Dancing with the Stars (US) season 4?",
+          "choices": [
+            "Apolo Anton Ohno",
+            "Evan Lysacek",
+            "Shaun White",
+            "Michael Phelps"
+          ],
+          "answer": "Apolo Anton Ohno",
+          "note": "Fast skater, quick feet."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Stripes and Snouts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a baby zebra called?",
+          "choices": [
+            "Calf",
+            "Foal",
+            "Kit",
+            "Cub"
+          ],
+          "answer": "Foal",
+          "note": "Same word as a baby horse."
+        },
+        {
+          "value": 200,
+          "text": "The okapi, with its zebra-striped legs, is closest to which living animal?",
+          "choices": [
+            "Zebra",
+            "Horse",
+            "Giraffe",
+            "Antelope"
+          ],
+          "answer": "Giraffe",
+          "note": "Stripes are just a disguise."
+        },
+        {
+          "value": 300,
+          "text": "How many toes are on each front foot of a tapir? (The hind feet have three.)",
+          "choices": [
+            "Three",
+            "Five",
+            "Two",
+            "Four"
+          ],
+          "answer": "Four",
+          "note": "Odd-toed ungulates, with a twist."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Little Sister Label",
+    "text": "Miu Miu takes its name from the family nickname of which designer?",
+    "choices": [
+      "Miuccia Prada",
+      "Donatella Versace",
+      "Stella McCartney",
+      "Phoebe Philo"
+    ],
+    "answer": "Miuccia Prada",
+    "note": "Prada's playful little sister brand."
+  }
+}

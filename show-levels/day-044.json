@@ -1,0 +1,144 @@
+{
+  "day": 44,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Stretch Goals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lululemon's first leggings and pants were designed for which activity?",
+          "choices": [
+            "Running",
+            "Ballet",
+            "Yoga",
+            "Rock climbing"
+          ],
+          "answer": "Yoga",
+          "note": "I do yoga daily. Mostly one long stretch, then a nap."
+        },
+        {
+          "value": 200,
+          "text": "Reebok takes its name from the rhebok, which kind of African animal?",
+          "choices": [
+            "Antelope",
+            "Wild cat",
+            "Bird of prey",
+            "Wild dog"
+          ],
+          "answer": "Antelope",
+          "note": "Reebok is the Afrikaans spelling."
+        },
+        {
+          "value": 300,
+          "text": "ASICS grew out of a company founded in 1949 and known for which big-cat brand name?",
+          "choices": [
+            "Mizuno Panther",
+            "Kobe Lion",
+            "Osaka Leopard",
+            "Onitsuka Tiger"
+          ],
+          "answer": "Onitsuka Tiger",
+          "note": "Named for founder Kihachiro Onitsuka. A shoe named for a cat has my vote."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Six Second Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2013, Shawn Mendes first found fans by posting cover songs on which short-video app?",
+          "choices": [
+            "Musical.ly",
+            "Vine",
+            "Dubsmash",
+            "Snapchat"
+          ],
+          "answer": "Vine",
+          "note": "Six seconds at a time."
+        },
+        {
+          "value": 200,
+          "text": "Former Vine star Lele Pons was born in which South American country?",
+          "choices": [
+            "Colombia",
+            "Venezuela",
+            "Argentina",
+            "Chile"
+          ],
+          "answer": "Venezuela",
+          "note": "Born in Caracas, raised in Miami."
+        },
+        {
+          "value": 300,
+          "text": "What is the real name of former Vine star King Bach?",
+          "choices": [
+            "Rudy Mancuso",
+            "DeStorm Power",
+            "Marcus Johns",
+            "Andrew Bachelor"
+          ],
+          "answer": "Andrew Bachelor",
+          "note": "Bach is short for Bachelor."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Galley Gossip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ben Robinson, Below Deck's original chef, comes from which country?",
+          "choices": [
+            "England",
+            "Australia",
+            "South Africa",
+            "New Zealand"
+          ],
+          "answer": "England",
+          "note": "A chef at sea. I would never leave that galley."
+        },
+        {
+          "value": 200,
+          "text": "Which chef cooked on Below Deck Mediterranean seasons 2 and 3 and on Below Deck Sailing Yacht season 1?",
+          "choices": [
+            "Ben Robinson",
+            "Kevin Dobson",
+            "Adam Glick",
+            "Matt Burns"
+          ],
+          "answer": "Adam Glick",
+          "note": "One chef, two shows, three seasons."
+        },
+        {
+          "value": 300,
+          "text": "In season 4 of Below Deck Mediterranean, which third stew stepped up to cook as chef partway through the season?",
+          "choices": [
+            "Aesha Scott",
+            "June Foster",
+            "Hannah Ferrier",
+            "Anastasia Surmava"
+          ],
+          "answer": "Anastasia Surmava",
+          "note": "From folding laundry to feeding the whole yacht."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Eras Opening Night",
+    "text": "Taylor Swift opened The Eras Tour in March 2023 in which Arizona city?",
+    "choices": [
+      "Phoenix",
+      "Tempe",
+      "Glendale",
+      "Scottsdale"
+    ],
+    "answer": "Glendale",
+    "note": "Glendale symbolically renamed itself Swift City for the occasion."
+  }
+}

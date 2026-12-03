@@ -1,6 +1,7 @@
 // The home screen with all five Games: Blueberry's Word, Where's Blueberry? and The
 // Blueberry Show load lazily, keep their own per-day saves and record completions in
 // the progress record. Real timers, since the Games load with a dynamic import.
+import { SHOW_LAST_DAY } from './gameSaves';
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { loadLevels } from '../daily/levels';
@@ -127,7 +128,7 @@ describe('the home screen with five Games', () => {
   });
 
   it('naps The Blueberry Show after its last Level and keeps the other cards', () => {
-    open(35);
+    open(SHOW_LAST_DAY + 7);
     expect(within(cardOf('The Blueberry Show')).getByText('Blueberry is napping. A new one is coming soon.')).toBeTruthy();
     expect(cardBadge("Blueberry's Word")).toBe('Not started');
   });

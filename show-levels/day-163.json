@@ -1,0 +1,144 @@
+{
+  "day": 163,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Turf Legends",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 1973 Triple Crown winner was nicknamed 'Big Red'?",
+          "choices": [
+            "Seabiscuit",
+            "Man o' War",
+            "Affirmed",
+            "Secretariat"
+          ],
+          "answer": "Secretariat",
+          "note": "A big red horse. I am more of a medium-size striped horse."
+        },
+        {
+          "value": 200,
+          "text": "Which horse won the Triple Crown in 2015, ending a 37-year wait?",
+          "choices": [
+            "American Pharoah",
+            "Justify",
+            "Seattle Slew",
+            "California Chrome"
+          ],
+          "answer": "American Pharoah",
+          "note": "Thirty-seven years of waiting. That is a lot of naps."
+        },
+        {
+          "value": 300,
+          "text": "By how many lengths did Secretariat win the 1973 Belmont Stakes?",
+          "choices": [
+            "11",
+            "31",
+            "21",
+            "41"
+          ],
+          "answer": "31",
+          "note": "A record that has stood for decades."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Villa Rosa Petting Zoo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHOBH: what are the large white birds named Hanky and Panky that Lisa Vanderpump keeps at Villa Rosa?",
+          "choices": [
+            "Geese",
+            "Peacocks",
+            "Swans",
+            "Cranes"
+          ],
+          "answer": "Swans",
+          "note": "I would never chase swans. Well, I would think about it."
+        },
+        {
+          "value": 200,
+          "text": "RHOBH: Lisa Vanderpump has miniature animals at Villa Rosa named Diamonds and Rosé. What kind?",
+          "choices": [
+            "Alpacas",
+            "Goats",
+            "Pigs",
+            "Miniature horses"
+          ],
+          "answer": "Miniature horses",
+          "note": "A tiny horse. I want a tiny horse."
+        },
+        {
+          "value": 300,
+          "text": "RHOBH: what is the name of original Housewife Adrienne Maloof's little dog?",
+          "choices": [
+            "Jackpot",
+            "Lucky",
+            "Bingo",
+            "Ace"
+          ],
+          "answer": "Jackpot",
+          "note": "A little dog with a very big name."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "104 Days of Summer",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Phineas and Ferb, what kind of animal is the boys' pet Perry?",
+          "choices": [
+            "A beaver",
+            "A platypus",
+            "An otter",
+            "A mole"
+          ],
+          "answer": "A platypus",
+          "note": "A secret agent platypus. I would be a secret agent tabby."
+        },
+        {
+          "value": 200,
+          "text": "On Phineas and Ferb, which evil scientist is Agent P's nemesis?",
+          "choices": [
+            "Dr. Robotnik",
+            "Dr. Octavius",
+            "Dr. Heinz Doofenshmirtz",
+            "Dr. Drakken"
+          ],
+          "answer": "Dr. Heinz Doofenshmirtz",
+          "note": "Every cartoon needs a scientist with a doomsday-inator."
+        },
+        {
+          "value": 300,
+          "text": "On Phineas and Ferb, which commander gives Agent P his missions?",
+          "choices": [
+            "Colonel Sanders",
+            "General Grievous",
+            "Captain Hook",
+            "Major Monogram"
+          ],
+          "answer": "Major Monogram",
+          "note": "Good morning, Agent P. Good morning, Major M."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Story Time!",
+    "text": "Which YouTube series, created by Thomas Sanders, stars the sides of his own personality?",
+    "choices": [
+      "Sanders Sides",
+      "Thomas Talks",
+      "Inner Voices",
+      "The Many Thomases"
+    ],
+    "answer": "Sanders Sides",
+    "note": "A series where one person plays all the parts. I am a team of one."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 78,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Stripes and Bounces",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who is the bouncy tiger of the Hundred Acre Wood?",
+          "choices": [
+            "Hobbes",
+            "Rajah",
+            "Tigger",
+            "Shere Khan"
+          ],
+          "answer": "Tigger",
+          "note": "Bouncing is what Tiggers do best. Stripes are what tabbies do best."
+        },
+        {
+          "value": 200,
+          "text": "In The Jungle Book, which black panther looks after Mowgli?",
+          "choices": [
+            "Baloo",
+            "Bagheera",
+            "Akela",
+            "Kaa"
+          ],
+          "answer": "Bagheera",
+          "note": "A responsible cat. We do exist."
+        },
+        {
+          "value": 300,
+          "text": "In Disney's 1967 The Jungle Book, who voiced the tiger Shere Khan?",
+          "choices": [
+            "Sebastian Cabot",
+            "Phil Harris",
+            "Sterling Holloway",
+            "George Sanders"
+          ],
+          "answer": "George Sanders",
+          "note": "Cabot was Bagheera, Harris was Baloo and Holloway was Kaa."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Full Circle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many degrees are in a full circle?",
+          "choices": [
+            "360",
+            "100",
+            "270",
+            "400"
+          ],
+          "answer": "360",
+          "note": "I turn about 1,080 of them before lying down."
+        },
+        {
+          "value": 200,
+          "text": "The interior angles of any flat triangle add up to how many degrees?",
+          "choices": [
+            "90",
+            "270",
+            "180",
+            "120"
+          ],
+          "answer": "180",
+          "note": "Three corners, one answer."
+        },
+        {
+          "value": 300,
+          "text": "Pi is the ratio of a circle's circumference to its...",
+          "choices": [
+            "Radius",
+            "Diameter",
+            "Area",
+            "Chord"
+          ],
+          "answer": "Diameter",
+          "note": "Pi is nice. Cookie cake is better."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Strings and Harmonies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lindsey Stirling is famous for dancing in her YouTube videos while playing which instrument?",
+          "choices": [
+            "Cello",
+            "Harp",
+            "Flute",
+            "Violin"
+          ],
+          "answer": "Violin",
+          "note": "She was the runner-up on Dancing with the Stars season 25."
+        },
+        {
+          "value": 200,
+          "text": "YouTube-famous group Pentatonix performs which instrument-free style of singing?",
+          "choices": [
+            "A cappella",
+            "Karaoke",
+            "Scat",
+            "Yodeling"
+          ],
+          "answer": "A cappella",
+          "note": "They won season 3 of The Sing-Off."
+        },
+        {
+          "value": 300,
+          "text": "Which pianist founded the vintage-cover collective Postmodern Jukebox?",
+          "choices": [
+            "Jon Batiste",
+            "Ben Folds",
+            "Scott Bradlee",
+            "Jacob Collier"
+          ],
+          "answer": "Scott Bradlee",
+          "note": "Modern hits, played like it is 1925."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "PPG Forever",
+    "text": "On Love Island USA season 6, Serena, JaNa and Leah were nicknamed 'PPG' after which cartoon trio?",
+    "choices": [
+      "The Chipettes",
+      "The Powerpuff Girls",
+      "The Cheetah Girls",
+      "Totally Spies"
+    ],
+    "answer": "The Powerpuff Girls",
+    "note": "Sugar, spice and everything nice."
+  }
+}

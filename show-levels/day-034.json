@@ -1,0 +1,144 @@
+{
+  "day": 34,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Oscar Night Gowns",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 1999 Oscars, Gwyneth Paltrow accepted Best Actress in a Ralph Lauren gown of which color?",
+          "choices": [
+            "Pink",
+            "Black",
+            "White",
+            "Red"
+          ],
+          "answer": "Pink",
+          "note": "Bubblegum pink taffeta. A whole decade copied it for prom."
+        },
+        {
+          "value": 200,
+          "text": "Halle Berry won Best Actress at the 2002 Oscars in a burgundy gown by which Lebanese designer?",
+          "choices": [
+            "Zuhair Murad",
+            "Reem Acra",
+            "Elie Saab",
+            "Georges Hobeika"
+          ],
+          "answer": "Elie Saab",
+          "note": "A sheer embroidered top and a sweeping burgundy skirt."
+        },
+        {
+          "value": 300,
+          "text": "At the 2014 Oscars, Lupita Nyong'o said the pale blue of her Prada gown reminded her of which African capital?",
+          "choices": [
+            "Kampala",
+            "Nairobi",
+            "Accra",
+            "Addis Ababa"
+          ],
+          "answer": "Nairobi",
+          "note": "She called it Nairobi blue."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Lizzie's Locker",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who played the title character on Disney Channel's Lizzie McGuire?",
+          "choices": [
+            "Raven-Symoné",
+            "Lindsay Lohan",
+            "Amanda Bynes",
+            "Hilary Duff"
+          ],
+          "answer": "Hilary Duff",
+          "note": "With a cartoon Lizzie saying what she was really thinking."
+        },
+        {
+          "value": 200,
+          "text": "In The Lizzie McGuire Movie (2003), Lizzie's class trip takes her to which city?",
+          "choices": [
+            "Paris",
+            "London",
+            "Barcelona",
+            "Rome"
+          ],
+          "answer": "Rome",
+          "note": "A Trevi Fountain wish and a ride on a Vespa."
+        },
+        {
+          "value": 300,
+          "text": "In The Lizzie McGuire Movie (2003), Lizzie is mistaken for an Italian pop star with which first name?",
+          "choices": [
+            "Francesca",
+            "Isabella",
+            "Gabriella",
+            "Bianca"
+          ],
+          "answer": "Isabella",
+          "note": "Hilary Duff played both roles."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Whale of a Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which species is the largest animal known to have ever lived?",
+          "choices": [
+            "African elephant",
+            "Sperm whale",
+            "Blue whale",
+            "Whale shark"
+          ],
+          "answer": "Blue whale",
+          "note": "Bigger than any dinosaur we know of. I am the largest animal on this sofa."
+        },
+        {
+          "value": 200,
+          "text": "A blue whale's diet is made up almost entirely of which small shrimp-like crustaceans?",
+          "choices": [
+            "Krill",
+            "Barnacles",
+            "Prawns",
+            "Crayfish"
+          ],
+          "answer": "Krill",
+          "note": "The biggest animal eats one of the smallest snacks. By the ton."
+        },
+        {
+          "value": 300,
+          "text": "Toothed whales have one blowhole. How many do baleen whales have?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": "Two",
+          "note": "Two blowholes, side by side, like nostrils on top of the head."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "The Price Was Right",
+    "text": "Who hosted the original version of The Price Is Right when it premiered in 1956?",
+    "choices": [
+      "Bill Cullen",
+      "Bob Barker",
+      "Monty Hall",
+      "Gene Rayburn"
+    ],
+    "answer": "Bill Cullen",
+    "note": "Bob Barker took over the new version in 1972."
+  }
+}

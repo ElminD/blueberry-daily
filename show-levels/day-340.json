@@ -1,0 +1,144 @@
+{
+  "day": 340,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Dunder Mifflin Daily",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Office (US), which actor plays regional manager Michael Scott?",
+          "choices": [
+            "Steve Carell",
+            "Rainn Wilson",
+            "John Krasinski",
+            "Ed Helms"
+          ],
+          "answer": "Steve Carell",
+          "note": "That's what she said. Wait, I mean that's what the cat said."
+        },
+        {
+          "value": 200,
+          "text": "On The Office (US), which vegetable does Dwight Schrute grow on his family farm?",
+          "choices": [
+            "Corn",
+            "Beets",
+            "Potatoes",
+            "Pumpkins"
+          ],
+          "answer": "Beets",
+          "note": "Schrute Farms also runs a bed and breakfast."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Michael Scott's homemade action movie in The Office (US)?",
+          "choices": [
+            "The Scarn Identity",
+            "Michael Scarn: Origins",
+            "Threat Level Midnight",
+            "Code Red Midnight"
+          ],
+          "answer": "Threat Level Midnight",
+          "note": "Agent Michael Scarn takes on Goldenface at the NHL All-Star Game."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Challenge Accepted",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2016 Mannequin Challenge videos, what does everyone do while the camera moves?",
+          "choices": [
+            "Dance in sync",
+            "Pour ice water",
+            "Lip-sync",
+            "Freeze in place"
+          ],
+          "answer": "Freeze in place",
+          "note": "Freezing in place is my specialty. I do it every time the vacuum comes out."
+        },
+        {
+          "value": 200,
+          "text": "Which Rae Sremmurd song became the soundtrack of the 2016 Mannequin Challenge?",
+          "choices": [
+            "Black Beatles",
+            "No Type",
+            "Powerglide",
+            "Come Get Her"
+          ],
+          "answer": "Black Beatles",
+          "note": "Rae Sremmurd had the whole internet standing still."
+        },
+        {
+          "value": 300,
+          "text": "The In My Feelings challenge of 2018 was started by which comedian's dance video?",
+          "choices": [
+            "Zach King",
+            "Shiggy",
+            "Lele Pons",
+            "Brent Rivera"
+          ],
+          "answer": "Shiggy",
+          "note": "Drake's song, Shiggy's dance, a whole summer of car dancing."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "OC You Later",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Selling the OC, what does 'OC' stand for?",
+          "choices": [
+            "Ocean City",
+            "Oakland City",
+            "Orange County",
+            "Old Colony"
+          ],
+          "answer": "Orange County",
+          "note": "Selling sunshine in California."
+        },
+        {
+          "value": 200,
+          "text": "The Oppenheim Group's office on Selling the OC is in which coastal city?",
+          "choices": [
+            "Laguna Beach",
+            "Huntington Beach",
+            "Irvine",
+            "Newport Beach"
+          ],
+          "answer": "Newport Beach",
+          "note": "Beach-front listings, no beach naps for the agents."
+        },
+        {
+          "value": 300,
+          "text": "Selling the OC's Tyler Stanaland is known for which sport?",
+          "choices": [
+            "Surfing",
+            "Skateboarding",
+            "Volleyball",
+            "Snowboarding"
+          ],
+          "answer": "Surfing",
+          "note": "Hang ten, hang five, hang on."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Wisdom Tooth Fairy",
+    "text": "A full set of adult human teeth, wisdom teeth included, has how many teeth?",
+    "choices": [
+      "28",
+      "32",
+      "30",
+      "34"
+    ],
+    "answer": "32",
+    "note": "A cat has 30 adult teeth, in case anyone is counting."
+  }
+}

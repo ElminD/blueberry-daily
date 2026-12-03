@@ -1,0 +1,144 @@
+{
+  "day": 47,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Popcorn Blockbusters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Avatar (2009), the Na'vi live on which moon?",
+          "choices": [
+            "Endor",
+            "Pandora",
+            "Europa",
+            "Titan"
+          ],
+          "answer": "Pandora",
+          "note": "Blue and striped. They have excellent taste."
+        },
+        {
+          "value": 200,
+          "text": "In Top Gun: Maverick (2022), what is the call sign of Miles Teller's character, Bradley Bradshaw?",
+          "choices": [
+            "Hangman",
+            "Phoenix",
+            "Goose",
+            "Rooster"
+          ],
+          "answer": "Rooster",
+          "note": "Goose was his father's call sign."
+        },
+        {
+          "value": 300,
+          "text": "In Avatar (2009), which valuable mineral are the humans mining?",
+          "choices": [
+            "Vibranium",
+            "Kryptonite",
+            "Unobtanium",
+            "Adamantium"
+          ],
+          "answer": "Unobtanium",
+          "note": "Hard to obtain. It is right there in the name."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Your Move, Friend",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The mobile hit Words with Friends plays like which classic board game?",
+          "choices": [
+            "Scrabble",
+            "Monopoly",
+            "Clue",
+            "Risk"
+          ],
+          "answer": "Scrabble",
+          "note": "My best word is 'meow.' It always wins."
+        },
+        {
+          "value": 200,
+          "text": "FarmVille launched in 2009 on which social network?",
+          "choices": [
+            "Facebook",
+            "Myspace",
+            "Twitter",
+            "Friendster"
+          ],
+          "answer": "Facebook",
+          "note": "Your crops need harvesting. They always did."
+        },
+        {
+          "value": 300,
+          "text": "Which company developed FarmVille?",
+          "choices": [
+            "King",
+            "Rovio",
+            "Zynga",
+            "Supercell"
+          ],
+          "answer": "Zynga",
+          "note": "Named after founder Mark Pincus's bulldog, Zinga."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Spot the Difference",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The rose-shaped markings on the coats of leopards and jaguars are called...",
+          "choices": [
+            "Ocelli",
+            "Chevrons",
+            "Florets",
+            "Rosettes"
+          ],
+          "answer": "Rosettes",
+          "note": "Spots are nice. I went with stripes."
+        },
+        {
+          "value": 200,
+          "text": "Which big cat's rosettes usually have small spots inside them?",
+          "choices": [
+            "Leopard",
+            "Jaguar",
+            "Cheetah",
+            "Snow leopard"
+          ],
+          "answer": "Jaguar",
+          "note": "Leopard rosettes are usually empty in the middle."
+        },
+        {
+          "value": 300,
+          "text": "What is the jaguar's scientific name?",
+          "choices": [
+            "Panthera pardus",
+            "Panthera uncia",
+            "Panthera onca",
+            "Puma concolor"
+          ],
+          "answer": "Panthera onca",
+          "note": "Pardus is the leopard and uncia is the snow leopard."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Type Casting",
+    "text": "In human blood donation, which type is known as the universal red blood cell donor?",
+    "choices": [
+      "O positive",
+      "O negative",
+      "AB positive",
+      "AB negative"
+    ],
+    "answer": "O negative",
+    "note": "AB is the universal plasma donor. O negative covers the red cells."
+  }
+}

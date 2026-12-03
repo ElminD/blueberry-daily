@@ -1,0 +1,144 @@
+{
+  "day": 151,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Rocks of Ages",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Heart of the Ocean necklace was a prop for which 1997 film?",
+          "choices": [
+            "Pretty Woman",
+            "Moulin Rouge!",
+            "The Great Gatsby",
+            "Titanic"
+          ],
+          "answer": "Titanic",
+          "note": "I will never let go, unless a better treat comes along."
+        },
+        {
+          "value": 200,
+          "text": "What color is the 45.52-carat Hope Diamond?",
+          "choices": [
+            "Blue",
+            "Pink",
+            "Yellow",
+            "Red"
+          ],
+          "answer": "Blue",
+          "note": "It glows red under ultraviolet light, but its body color is blue."
+        },
+        {
+          "value": 300,
+          "text": "The Hope Diamond has been on display in Washington, D.C. since 1958 at which institution?",
+          "choices": [
+            "The Louvre",
+            "The Smithsonian",
+            "The Library of Congress",
+            "The White House"
+          ],
+          "answer": "The Smithsonian",
+          "note": "A diamond that is famous for being gazed at. Like me."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Nerdfighter Notes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Vlogbrothers, John and Hank, share which surname?",
+          "choices": [
+            "Brown",
+            "White",
+            "Green",
+            "Black"
+          ],
+          "answer": "Green",
+          "note": "Green vlogs. And a lot of facts about stuff."
+        },
+        {
+          "value": 200,
+          "text": "The Vlogbrothers' sign-off DFTBA stands for 'Don't Forget to Be...' what?",
+          "choices": [
+            "Amazing",
+            "Alive",
+            "Adorable",
+            "Awesome"
+          ],
+          "answer": "Awesome",
+          "note": "I never forget. Each day is a new pounce."
+        },
+        {
+          "value": 300,
+          "text": "In 2007, the Vlogbrothers began a year of swapping video blogs instead of text. What was the project called?",
+          "choices": [
+            "Brotherhood 2.0",
+            "Vlog Swap",
+            "Green Mail",
+            "Year of Videos"
+          ],
+          "answer": "Brotherhood 2.0",
+          "note": "A whole year of video letters between brothers."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Lounge Lizards",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Chameleons are famous for changing what?",
+          "choices": [
+            "Their size",
+            "Their color",
+            "Their scent",
+            "Their legs"
+          ],
+          "answer": "Their color",
+          "note": "Even a tabby cannot change stripes. I would like to try."
+        },
+        {
+          "value": 200,
+          "text": "In which country do Komodo dragons live in the wild?",
+          "choices": [
+            "Australia",
+            "Madagascar",
+            "Indonesia",
+            "Philippines"
+          ],
+          "answer": "Indonesia",
+          "note": "The biggest lizards on Earth, and not at all like a house cat."
+        },
+        {
+          "value": 300,
+          "text": "Geckos can climb glass using microscopic hairs on their toe pads. What are those hairs called?",
+          "choices": [
+            "Vibrissae",
+            "Cilia",
+            "Villi",
+            "Setae"
+          ],
+          "answer": "Setae",
+          "note": "Millions of setae stick through tiny forces between molecules."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Boarding Pass",
+    "text": "On Zoey 101, what does PCA, the boarding school Zoey attends, stand for?",
+    "choices": [
+      "Pacific Coast Academy",
+      "Palm Coast Academy",
+      "Prep Coast Academy",
+      "Pacific City Academy"
+    ],
+    "answer": "Pacific Coast Academy",
+    "note": "Chase and Zoey and a boarding school by the sea. Very 2000s."
+  }
+}

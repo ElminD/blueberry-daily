@@ -1,0 +1,144 @@
+{
+  "day": 260,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Designer Details",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Munchkin cat is famous for which extra short body part?",
+          "choices": [
+            "Legs",
+            "Ears",
+            "Tail",
+            "Whiskers"
+          ],
+          "answer": "Legs",
+          "note": "Short legs, big personality."
+        },
+        {
+          "value": 200,
+          "text": "The domestic Pixie-bob is bred to resemble which North American wild cat?",
+          "choices": [
+            "Cougar",
+            "Bobcat",
+            "Ocelot",
+            "Serval"
+          ],
+          "answer": "Bobcat",
+          "note": "A wild look, a house cat heart."
+        },
+        {
+          "value": 300,
+          "text": "The American Curl breed was founded in 1981 by a stray black cat found in Lakewood, California. What was her name?",
+          "choices": [
+            "Fluffy",
+            "Midnight",
+            "Shulamith",
+            "Salem"
+          ],
+          "answer": "Shulamith",
+          "note": "Her curled ears started a whole breed."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Face-Off Facts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many family members are on each team in the standard Family Feud (US) format?",
+          "choices": [
+            "4",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": "5",
+          "note": "Five is the usual team size."
+        },
+        {
+          "value": 200,
+          "text": "What is the one-on-one buzzer showdown that opens each Family Feud question called?",
+          "choices": [
+            "Face-off",
+            "Big Money",
+            "Buzz-off",
+            "Head to head"
+          ],
+          "answer": "Face-off",
+          "note": "Whoever buzzes first gets the chance."
+        },
+        {
+          "value": 300,
+          "text": "Family Feud ends with a bonus round where two players give five answers. What is it called?",
+          "choices": [
+            "Big Money",
+            "Fast Money",
+            "Mystery Round",
+            "Super Match"
+          ],
+          "answer": "Fast Money",
+          "note": "Fast answers, big cash."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "I Ship It",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In fandom slang, 'ship' is short for which longer word?",
+          "choices": [
+            "Friendship",
+            "Ownership",
+            "Relationship",
+            "Partnership"
+          ],
+          "answer": "Relationship",
+          "note": "Fans root for couples."
+        },
+        {
+          "value": 200,
+          "text": "The word 'stan' comes from a 2000 song by which rapper?",
+          "choices": [
+            "Jay-Z",
+            "Snoop Dogg",
+            "Dr. Dre",
+            "Eminem"
+          ],
+          "answer": "Eminem",
+          "note": "Now it means a super fan."
+        },
+        {
+          "value": 300,
+          "text": "In fandom slang, what does OTP stand for?",
+          "choices": [
+            "One true pairing",
+            "One true person",
+            "Only two partners",
+            "Our top pick"
+          ],
+          "answer": "One true pairing",
+          "note": "Your favorite couple, forever."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Lab Report",
+    "text": "The Labrador Retriever's ancestors, St. John's water dogs, came from which Canadian island?",
+    "choices": [
+      "Vancouver Island",
+      "Newfoundland",
+      "Prince Edward Island",
+      "Cape Breton Island"
+    ],
+    "answer": "Newfoundland",
+    "note": "Water-loving dogs from the cold Atlantic."
+  }
+}

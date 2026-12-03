@@ -1,0 +1,144 @@
+{
+  "day": 51,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Double G Whiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Guccio Gucci founded the house of Gucci in 1921 in which Italian city?",
+          "choices": [
+            "Milan",
+            "Florence",
+            "Rome",
+            "Venice"
+          ],
+          "answer": "Florence",
+          "note": "It began as a leather goods and luggage shop."
+        },
+        {
+          "value": 200,
+          "text": "Gucci's famous 1947 bag has a curved handle made of which plant material?",
+          "choices": [
+            "Rattan",
+            "Cork",
+            "Olive wood",
+            "Bamboo"
+          ],
+          "answer": "Bamboo",
+          "note": "The bamboo is heated and bent into shape."
+        },
+        {
+          "value": 300,
+          "text": "Gucci's classic Web stripe runs in which three-band color order?",
+          "choices": [
+            "Red, green, red",
+            "Green, white, red",
+            "Green, red, green",
+            "Red, white, green"
+          ],
+          "answer": "Green, red, green",
+          "note": "Inspired by the girth strap that holds a horse's saddle."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Sparkle in Forks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Bella Swan in Twilight (2008)?",
+          "choices": [
+            "Kristen Stewart",
+            "Emma Roberts",
+            "Shailene Woodley",
+            "Jennifer Lawrence"
+          ],
+          "answer": "Kristen Stewart",
+          "note": "Opposite Robert Pattinson as Edward Cullen."
+        },
+        {
+          "value": 200,
+          "text": "In the Twilight saga, what is the first name of Dr. Cullen, head of the Cullen family?",
+          "choices": [
+            "Carlisle",
+            "Emmett",
+            "Jasper",
+            "Charlie"
+          ],
+          "answer": "Carlisle",
+          "note": "Emmett and Jasper are his adopted sons. Charlie is Bella's dad."
+        },
+        {
+          "value": 300,
+          "text": "In The Twilight Saga: New Moon (2009), the Volturi make their home in which Italian city?",
+          "choices": [
+            "Siena",
+            "Verona",
+            "Volterra",
+            "Perugia"
+          ],
+          "answer": "Volterra",
+          "note": "The Volterra scenes were actually filmed in Montepulciano."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Unwelcome Guests",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Despite its name, ringworm in pets is caused by a...",
+          "choices": [
+            "Worm",
+            "Virus",
+            "Mite",
+            "Fungus"
+          ],
+          "answer": "Fungus",
+          "note": "No worm involved. The proper name is dermatophytosis."
+        },
+        {
+          "value": 200,
+          "text": "A dog picks up the tapeworm Dipylidium caninum by swallowing which infected insect?",
+          "choices": [
+            "Mosquito",
+            "Flea",
+            "Housefly",
+            "Ant"
+          ],
+          "answer": "Flea",
+          "note": "One more reason to keep up with flea control."
+        },
+        {
+          "value": 300,
+          "text": "What is the scientific name of the canine heartworm?",
+          "choices": [
+            "Toxocara canis",
+            "Ancylostoma caninum",
+            "Dirofilaria immitis",
+            "Trichuris vulpis"
+          ],
+          "answer": "Dirofilaria immitis",
+          "note": "The others are a roundworm, a hookworm and a whipworm."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Red Light, Green Light",
+    "text": "How many contestants competed in MrBeast's 2021 real-life Squid Game video?",
+    "choices": [
+      "100",
+      "456",
+      "250",
+      "1,000"
+    ],
+    "answer": "456",
+    "note": "The same number as in the series."
+  }
+}

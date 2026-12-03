@@ -1,0 +1,144 @@
+{
+  "day": 200,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Keeping Up With Kyle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Kyle Richards of RHOBH has which famous hotel-heiress niece?",
+          "choices": [
+            "Paris Hilton",
+            "Nicky Hilton",
+            "Kim Kardashian",
+            "Nicole Richie"
+          ],
+          "answer": "Paris Hilton",
+          "note": "That's hot."
+        },
+        {
+          "value": 200,
+          "text": "On RHOBH, guests at Kyle Richards's famous party all wear which color?",
+          "choices": [
+            "Black",
+            "Red",
+            "Pink",
+            "White"
+          ],
+          "answer": "White",
+          "note": "Cats and white outfits do not mix."
+        },
+        {
+          "value": 300,
+          "text": "Kyle Richards opened a Beverly Hills boutique in 2012 with which name?",
+          "choices": [
+            "Kyle's Closet",
+            "Rich Girl Rack",
+            "Kyle by Alene Too",
+            "Alene Avenue"
+          ],
+          "answer": "Kyle by Alene Too",
+          "note": "Her own shop, her own style."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Think Pink Birds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A resting flamingo famously stands on how many legs?",
+          "choices": [
+            "Two",
+            "Three",
+            "One",
+            "Four"
+          ],
+          "answer": "One",
+          "note": "Balance like a yoga cat."
+        },
+        {
+          "value": 200,
+          "text": "What is the collective noun for a group of flamingos?",
+          "choices": [
+            "A parade",
+            "A flamboyance",
+            "A blush",
+            "A chorus"
+          ],
+          "answer": "A flamboyance",
+          "note": "The most fitting group name ever."
+        },
+        {
+          "value": 300,
+          "text": "The backward-bending 'knee' of a flamingo is actually which joint?",
+          "choices": [
+            "The ankle",
+            "The wrist",
+            "The hip",
+            "The elbow"
+          ],
+          "answer": "The ankle",
+          "note": "The real knee is hiding higher up near the body."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Tailor Made Terms",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A bespoke suit is one that is...",
+          "choices": [
+            "Made to order for one customer",
+            "Sold off the rack",
+            "Made from silk only",
+            "Imported from Italy"
+          ],
+          "answer": "Made to order for one customer",
+          "note": "Custom fit, like a cat in a box."
+        },
+        {
+          "value": 200,
+          "text": "What is the stitched, tapering fold that shapes flat fabric to the body's curves?",
+          "choices": [
+            "A pleat",
+            "A hem",
+            "A gusset",
+            "A dart"
+          ],
+          "answer": "A dart",
+          "note": "Tiny stitches, big shape."
+        },
+        {
+          "value": 300,
+          "text": "On a loom, the lengthwise threads held taut are called the...",
+          "choices": [
+            "Weft",
+            "Selvage",
+            "Warp",
+            "Bobbin"
+          ],
+          "answer": "Warp",
+          "note": "Weft crosses the warp."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Twice the Douze",
+    "text": "Which Swedish singer won Eurovision in both 2012 and 2023?",
+    "choices": [
+      "Zara Larsson",
+      "Robyn",
+      "Loreen",
+      "Tove Lo"
+    ],
+    "answer": "Loreen",
+    "note": "Double the trophies, double the glitter."
+  }
+}
