@@ -1,0 +1,144 @@
+{
+  "day": 130,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "True Colors Closet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The deep red color burgundy is named after which product of that French region?",
+          "choices": [
+            "Cheese",
+            "Wine",
+            "Velvet",
+            "Roses"
+          ],
+          "answer": "Wine",
+          "note": "A color named after a drink. Mine would be Cheez-It orange."
+        },
+        {
+          "value": 200,
+          "text": "The blue-green color teal is named after a kind of...",
+          "choices": [
+            "Parrot",
+            "Duck",
+            "Kingfisher",
+            "Peacock"
+          ],
+          "answer": "Duck",
+          "note": "The teal duck has a blue-green stripe on its head."
+        },
+        {
+          "value": 300,
+          "text": "Taupe, the gray-brown color, takes its name from the French word for which small animal?",
+          "choices": [
+            "Mole",
+            "Mouse",
+            "Dormouse",
+            "Shrew"
+          ],
+          "answer": "Mole",
+          "note": "A whole color named after a small digging mammal. I am intrigued."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Pod Squad Careers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Is Blind season 2, Abhishek 'Shake' Chatterjee worked in which animal-care profession?",
+          "choices": [
+            "Zookeeper",
+            "Dog trainer",
+            "Pet groomer",
+            "Veterinarian"
+          ],
+          "answer": "Veterinarian",
+          "note": "A vet in the pods. It is the best profession, in my expert opinion."
+        },
+        {
+          "value": 200,
+          "text": "On Love Is Blind season 4, what was Zack Goytowski's profession?",
+          "choices": [
+            "Family doctor",
+            "Civil engineer",
+            "Criminal defense attorney",
+            "Firefighter"
+          ],
+          "answer": "Criminal defense attorney",
+          "note": "I could have used one after the cookie cake incident."
+        },
+        {
+          "value": 300,
+          "text": "On Love Is Blind season 1, Amber Pike had worked as a mechanic on which military vehicle?",
+          "choices": [
+            "Helicopter",
+            "Submarine",
+            "Tank",
+            "Fighter jet"
+          ],
+          "answer": "Tank",
+          "note": "She married Matt Barnett in the season 1 finale."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Big Bird Energy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the largest living bird?",
+          "choices": [
+            "Emu",
+            "Ostrich",
+            "Cassowary",
+            "Rhea"
+          ],
+          "answer": "Ostrich",
+          "note": "Too big to stalk. I would have watched from the window."
+        },
+        {
+          "value": 200,
+          "text": "How many toes are on each ostrich foot?",
+          "choices": [
+            "Two",
+            "One",
+            "Three",
+            "Four"
+          ],
+          "answer": "Two",
+          "note": "The only living bird with just two. Built for running."
+        },
+        {
+          "value": 300,
+          "text": "Uniquely among birds, a kiwi's nostrils are found where on its bill?",
+          "choices": [
+            "At the base",
+            "Halfway along",
+            "It has none",
+            "At the tip"
+          ],
+          "answer": "At the tip",
+          "note": "It sniffs out worms underground. A nose after my own heart."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Loud Painting",
+    "text": "Which Norwegian artist painted The Scream (1893)?",
+    "choices": [
+      "Gustav Klimt",
+      "Vincent van Gogh",
+      "Wassily Kandinsky",
+      "Edvard Munch"
+    ],
+    "answer": "Edvard Munch",
+    "note": "Me, when the food bowl is half empty."
+  }
+}

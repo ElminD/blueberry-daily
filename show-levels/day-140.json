@@ -1,0 +1,144 @@
+{
+  "day": 140,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Shape Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many sides does a hexagon have?",
+          "choices": [
+            "5",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": "6",
+          "note": "Like one cell of a honeycomb."
+        },
+        {
+          "value": 200,
+          "text": "How many sides does a heptagon have?",
+          "choices": [
+            "5",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": "7",
+          "note": "My favorite shape is a circle. Specifically, a bowl."
+        },
+        {
+          "value": 300,
+          "text": "How many sides does a dodecagon have?",
+          "choices": [
+            "10",
+            "12",
+            "16",
+            "20"
+          ],
+          "answer": "12",
+          "note": "Dodeka is Greek for twelve."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Change Is Good",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A beetle's larva is commonly called a...",
+          "choices": [
+            "Maggot",
+            "Caterpillar",
+            "Grub",
+            "Nymph"
+          ],
+          "answer": "Grub",
+          "note": "Maggots are fly larvae and caterpillars are moth and butterfly larvae."
+        },
+        {
+          "value": 200,
+          "text": "Complete metamorphosis has four stages: egg, larva, ___ and adult.",
+          "choices": [
+            "Nymph",
+            "Pupa",
+            "Naiad",
+            "Instar"
+          ],
+          "answer": "Pupa",
+          "note": "The big makeover stage. Everyone deserves one."
+        },
+        {
+          "value": 300,
+          "text": "An insect with incomplete metamorphosis (egg, nymph, adult) is described as...",
+          "choices": [
+            "Holometabolous",
+            "Hemimetabolous",
+            "Ametabolous",
+            "Heterotrophic"
+          ],
+          "answer": "Hemimetabolous",
+          "note": "Grasshoppers and dragonflies do it this way."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Pop Star Labels",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which No Doubt singer is behind the fashion label L.A.M.B.?",
+          "choices": [
+            "Gwen Stefani",
+            "Fergie",
+            "Avril Lavigne",
+            "Pink"
+          ],
+          "answer": "Gwen Stefani",
+          "note": "It stands for Love. Angel. Music. Baby."
+        },
+        {
+          "value": 200,
+          "text": "Which singer and actress launched the label Sweetface in 2003?",
+          "choices": [
+            "Beyoncé",
+            "Jessica Simpson",
+            "Hilary Duff",
+            "Jennifer Lopez"
+          ],
+          "answer": "Jennifer Lopez",
+          "note": "Sweetface. I have been called that."
+        },
+        {
+          "value": 300,
+          "text": "Which pop star co-founded the denim label William Rast in 2005?",
+          "choices": [
+            "Usher",
+            "Nick Lachey",
+            "Justin Timberlake",
+            "Adam Levine"
+          ],
+          "answer": "Justin Timberlake",
+          "note": "He started it with his childhood friend Trace Ayala."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "I Love You How Much?",
+    "text": "In Avengers: Endgame (2019), Morgan Stark tells Tony 'I love you' followed by which number?",
+    "choices": [
+      "1000",
+      "9000",
+      "3000",
+      "1,000,000"
+    ],
+    "answer": "3000",
+    "note": "I love you 3000 Cheez-Its."
+  }
+}

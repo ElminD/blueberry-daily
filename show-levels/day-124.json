@@ -1,0 +1,144 @@
+{
+  "day": 124,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Raining Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the idiom for a very heavy downpour, it is raining cats and...",
+          "choices": [
+            "Dogs",
+            "Frogs",
+            "Mice",
+            "Buckets"
+          ],
+          "answer": "Dogs",
+          "note": "I would never go out in that. Nor would any sensible cat."
+        },
+        {
+          "value": 200,
+          "text": "The two-person hand game cat's cradle is played with which single item?",
+          "choices": [
+            "A loop of string",
+            "A deck of cards",
+            "A rubber ball",
+            "A pair of dice"
+          ],
+          "answer": "A loop of string",
+          "note": "String, held still, right in front of my face? That is a trap."
+        },
+        {
+          "value": 300,
+          "text": "If a shop is 'kitty-corner' from your house, where is it?",
+          "choices": [
+            "Right next door",
+            "Directly behind",
+            "Straight across",
+            "Diagonally across"
+          ],
+          "answer": "Diagonally across",
+          "note": "Also 'catty-corner'. Sadly it has nothing to do with cats."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Smize for Me",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On America's Next Top Model, Tyra Banks coined the word 'smize'. What does it mean?",
+          "choices": [
+            "Smile and freeze",
+            "Smirk and size up",
+            "Smile with your eyes",
+            "Small, mysterious smile"
+          ],
+          "answer": "Smile with your eyes",
+          "note": "Cats invented it. It is called the slow blink."
+        },
+        {
+          "value": 200,
+          "text": "On America's Next Top Model, runway coach J. Alexander is better known as...",
+          "choices": [
+            "Mr. Jay",
+            "Miss J",
+            "Queen J",
+            "Mama J"
+          ],
+          "answer": "Miss J",
+          "note": "Mr. Jay was Jay Manuel, who directed the photo shoots."
+        },
+        {
+          "value": 300,
+          "text": "Who won cycle 1 of America's Next Top Model in 2003?",
+          "choices": [
+            "Yoanna House",
+            "Adrianne Curry",
+            "Eva Pigford",
+            "Naima Mora"
+          ],
+          "answer": "Adrianne Curry",
+          "note": "The other three won cycles 2, 3 and 4."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Dance Floor Auditions",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Save the Last Dance (2001), Sara trained in which classical dance style?",
+          "choices": [
+            "Ballet",
+            "Tap",
+            "Ballroom",
+            "Flamenco"
+          ],
+          "answer": "Ballet",
+          "note": "Graceful leaps and perfect landings. So, cat stuff."
+        },
+        {
+          "value": 200,
+          "text": "In Save the Last Dance (2001), Sara auditions for which New York performing arts school?",
+          "choices": [
+            "NYU Tisch",
+            "The New School",
+            "Barnard College",
+            "Juilliard"
+          ],
+          "answer": "Juilliard",
+          "note": "Julia Stiles plays Sara."
+        },
+        {
+          "value": 300,
+          "text": "Step Up (2006), with its fictional Maryland School of the Arts, is set in which city?",
+          "choices": [
+            "Annapolis",
+            "Philadelphia",
+            "Baltimore",
+            "Washington, D.C."
+          ],
+          "answer": "Baltimore",
+          "note": "It stars Channing Tatum and Jenna Dewan."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Seventy Years a Queen",
+    "text": "Who is the longest-reigning monarch in British history?",
+    "choices": [
+      "Victoria",
+      "Elizabeth I",
+      "Elizabeth II",
+      "Anne"
+    ],
+    "answer": "Elizabeth II",
+    "note": "Seventy years on the throne, with corgis underfoot."
+  }
+}

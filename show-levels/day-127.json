@@ -1,0 +1,144 @@
+{
+  "day": 127,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Cheftestant Champs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Top Chef season 10 winner became the show's host in season 21?",
+          "choices": [
+            "Brooke Williamson",
+            "Melissa King",
+            "Carla Hall",
+            "Kristen Kish"
+          ],
+          "answer": "Kristen Kish",
+          "note": "She won in Seattle, after fighting her way back through Last Chance Kitchen."
+        },
+        {
+          "value": 200,
+          "text": "Who won season 4 of Top Chef, set in Chicago?",
+          "choices": [
+            "Richard Blais",
+            "Antonia Lofaso",
+            "Stephanie Izard",
+            "Dale Talde"
+          ],
+          "answer": "Stephanie Izard",
+          "note": "She was the first woman to win Top Chef."
+        },
+        {
+          "value": 300,
+          "text": "Who won the very first season of Top Chef, set in San Francisco?",
+          "choices": [
+            "Ilan Hall",
+            "Harold Dieterle",
+            "Hung Huynh",
+            "Hosea Rosenberg"
+          ],
+          "answer": "Harold Dieterle",
+          "note": "The other three won seasons 2, 3 and 5."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Toy Box",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which handheld gadget sends cats chasing a little red dot across the floor?",
+          "choices": [
+            "Flashlight",
+            "Laser pointer",
+            "TV remote",
+            "Stud finder"
+          ],
+          "answer": "Laser pointer",
+          "note": "I never caught it. I remain suspicious of it."
+        },
+        {
+          "value": 200,
+          "text": "When a cat 'bunny kicks' a kicker toy, which legs do the kicking?",
+          "choices": [
+            "Hind legs",
+            "Front legs",
+            "All four at once",
+            "One front, one hind"
+          ],
+          "answer": "Hind legs",
+          "note": "Hug with the front, kick with the back. Textbook form."
+        },
+        {
+          "value": 300,
+          "text": "Go Cat's classic feather wand toy is called 'Da ___'.",
+          "choices": [
+            "Wing",
+            "Feather",
+            "Fish",
+            "Bird"
+          ],
+          "answer": "Bird",
+          "note": "It spins like real wings in flight. Irresistible."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Consonant, Please",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On the UK game show Countdown, how many seconds are on the famous clock?",
+          "choices": [
+            "30",
+            "45",
+            "60",
+            "90"
+          ],
+          "answer": "30",
+          "note": "With a tune that every British person can hum."
+        },
+        {
+          "value": 200,
+          "text": "How many letters are chosen in each letters round of Countdown?",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "9",
+          "note": "Nine letters, one for each of my lives."
+        },
+        {
+          "value": 300,
+          "text": "Who was Countdown's original host when it launched Channel 4 in 1982?",
+          "choices": [
+            "Bruce Forsyth",
+            "Richard Whiteley",
+            "Bob Monkhouse",
+            "Terry Wogan"
+          ],
+          "answer": "Richard Whiteley",
+          "note": "It was the very first show Channel 4 ever aired."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Lights, Camera, Lumos",
+    "text": "Who directed the first two Harry Potter films?",
+    "choices": [
+      "Chris Columbus",
+      "Steven Spielberg",
+      "Peter Jackson",
+      "Tim Burton"
+    ],
+    "answer": "Chris Columbus",
+    "note": "He also directed Home Alone and Mrs. Doubtfire."
+  }
+}

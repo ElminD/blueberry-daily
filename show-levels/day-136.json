@@ -1,0 +1,144 @@
+{
+  "day": 136,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Charmers at Work",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Southern Charm, what is Madison LeCroy's profession?",
+          "choices": [
+            "Real estate agent",
+            "Interior designer",
+            "Hairstylist",
+            "Attorney"
+          ],
+          "answer": "Hairstylist",
+          "note": "I did my own hair. Every day. With my tongue."
+        },
+        {
+          "value": 200,
+          "text": "Southern Charm's Austen Kroll launched a beer called...",
+          "choices": [
+            "Hop Charming",
+            "Low Tide Lager",
+            "Trop Hop",
+            "Palmetto Pale"
+          ],
+          "answer": "Trop Hop",
+          "note": "Hop is what I did onto the counter."
+        },
+        {
+          "value": 300,
+          "text": "Southern Charm's Naomie Olindo co-founded which clothing line?",
+          "choices": [
+            "Sewing Down South",
+            "L'Abeye",
+            "Maison Naomie",
+            "Belle Rivière"
+          ],
+          "answer": "L'Abeye",
+          "note": "Sewing Down South is Craig Conover's pillow company."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Antwerp Six-Pack",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Antwerp Six, a group of designers who broke out in the 1980s, come from which country?",
+          "choices": [
+            "Belgium",
+            "Netherlands",
+            "Denmark",
+            "Germany"
+          ],
+          "answer": "Belgium",
+          "note": "Six designers, one rented truck to London and fashion history."
+        },
+        {
+          "value": 200,
+          "text": "Belgian designer Raf Simons was creative director of which French house from 2012 to 2015?",
+          "choices": [
+            "Givenchy",
+            "Saint Laurent",
+            "Balenciaga",
+            "Dior"
+          ],
+          "answer": "Dior",
+          "note": "The documentary Dior and I follows his first collection there."
+        },
+        {
+          "value": 300,
+          "text": "All of the Antwerp Six studied at which school?",
+          "choices": [
+            "Central Saint Martins",
+            "La Cambre",
+            "Parsons School of Design",
+            "Royal Academy of Fine Arts"
+          ],
+          "answer": "Royal Academy of Fine Arts",
+          "note": "The members include Dries Van Noten and Ann Demeulemeester."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "FYP to Fame",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Addison Rae starred in which 2021 Netflix teen rom-com remake?",
+          "choices": [
+            "The Kissing Booth",
+            "Tall Girl",
+            "He's All That",
+            "To All the Boys"
+          ],
+          "answer": "He's All That",
+          "note": "It flips the 1999 film She's All That."
+        },
+        {
+          "value": 200,
+          "text": "TikTok star Addison Rae, from Lafayette, hails from which state?",
+          "choices": [
+            "Indiana",
+            "Louisiana",
+            "Georgia",
+            "Texas"
+          ],
+          "answer": "Louisiana",
+          "note": "There is a Lafayette in Indiana too. Sneaky."
+        },
+        {
+          "value": 300,
+          "text": "Before TikTok fame, Bella Poarch served in which US military branch?",
+          "choices": [
+            "Navy",
+            "Army",
+            "Air Force",
+            "Marine Corps"
+          ],
+          "answer": "Navy",
+          "note": "From the sea to the For You page."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Hairball, Formally",
+    "text": "What is the medical term for a hairball?",
+    "choices": [
+      "Trichobezoar",
+      "Phytobezoar",
+      "Trichophyton",
+      "Pilonidal cyst"
+    ],
+    "answer": "Trichobezoar",
+    "note": "A fancy word for my least fancy gift."
+  }
+}

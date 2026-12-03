@@ -1,0 +1,144 @@
+{
+  "day": 139,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Storybook Stripes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Calvin and Hobbes, Hobbes is which kind of animal?",
+          "choices": [
+            "Lion",
+            "Tiger",
+            "Bobcat",
+            "Leopard"
+          ],
+          "answer": "Tiger",
+          "note": "A striped cat who loves tuna sandwiches and pouncing. Family."
+        },
+        {
+          "value": 200,
+          "text": "Pete the Cat's first picture book is titled I Love My ___ Shoes.",
+          "choices": [
+            "White",
+            "Red",
+            "Blue",
+            "Brown"
+          ],
+          "answer": "White",
+          "note": "He steps in strawberries, mud and, yes, blueberries. Great taste."
+        },
+        {
+          "value": 300,
+          "text": "The Cat in the Hat by Dr. Seuss was first published in which year?",
+          "choices": [
+            "1947",
+            "1957",
+            "1962",
+            "1971"
+          ],
+          "answer": "1957",
+          "note": "A cat in a hat. I had a tie. We all have a look."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "One-Hit Wonderland",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which group recorded the 2000 hit Who Let the Dogs Out?",
+          "choices": [
+            "Vengaboys",
+            "Smash Mouth",
+            "Aqua",
+            "Baha Men"
+          ],
+          "answer": "Baha Men",
+          "note": "An excellent question. Who did? I would like a word."
+        },
+        {
+          "value": 200,
+          "text": "Which band recorded the 2003 hit Stacy's Mom?",
+          "choices": [
+            "Wheatus",
+            "Weezer",
+            "Fountains of Wayne",
+            "Sum 41"
+          ],
+          "answer": "Fountains of Wayne",
+          "note": "The band took its name from a lawn ornament store in New Jersey."
+        },
+        {
+          "value": 300,
+          "text": "Which Canadian singer recorded the 2005 hit Bad Day?",
+          "choices": [
+            "Michael Bublé",
+            "Daniel Powter",
+            "Corey Hart",
+            "Tom Cochrane"
+          ],
+          "answer": "Daniel Powter",
+          "note": "A bad day is when the bowl is only half full."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Square Photo Days",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Instagram launched in which year?",
+          "choices": [
+            "2007",
+            "2010",
+            "2012",
+            "2014"
+          ],
+          "answer": "2010",
+          "note": "Square photos and heavy filters. Simpler times."
+        },
+        {
+          "value": 200,
+          "text": "In August 2016, Instagram added which feature for posts that vanish after 24 hours?",
+          "choices": [
+            "Stories",
+            "Reels",
+            "Snaps",
+            "Moments"
+          ],
+          "answer": "Stories",
+          "note": "Gone in 24 hours. Like any snack left on the counter."
+        },
+        {
+          "value": 300,
+          "text": "Instagram grew out of a check-in app that Kevin Systrom built, called...",
+          "choices": [
+            "Gowalla",
+            "Foursquare",
+            "Brightkite",
+            "Burbn"
+          ],
+          "answer": "Burbn",
+          "note": "They cut everything but the photos. Good instinct."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Sneaky Nominations",
+    "text": "On Big Brother (US), naming a target as a replacement nominee so they never play for the veto is called a...",
+    "choices": [
+      "Pawn play",
+      "Showmance",
+      "Backdoor",
+      "Floater"
+    ],
+    "answer": "Backdoor",
+    "note": "I prefer the cat door. Same idea, fewer tears."
+  }
+}

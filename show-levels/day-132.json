@@ -1,0 +1,144 @@
+{
+  "day": 132,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Spice Rack Attack",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does the Scoville scale measure?",
+          "choices": [
+            "The heat of chili peppers",
+            "The sweetness of fruit",
+            "The strength of coffee",
+            "The sourness of citrus"
+          ],
+          "answer": "The heat of chili peppers",
+          "note": "One food I never tried to steal."
+        },
+        {
+          "value": 200,
+          "text": "Saffron is made from the dried stigmas of which flower?",
+          "choices": [
+            "Crocus",
+            "Marigold",
+            "Tulip",
+            "Lily"
+          ],
+          "answer": "Crocus",
+          "note": "Each flower has only three stigmas, picked by hand."
+        },
+        {
+          "value": 300,
+          "text": "Which compound makes chili peppers taste hot?",
+          "choices": [
+            "Piperine",
+            "Allicin",
+            "Gingerol",
+            "Capsaicin"
+          ],
+          "answer": "Capsaicin",
+          "note": "Piperine is black pepper, allicin is garlic and gingerol is ginger."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Gracie Lou Freebush",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Miss Congeniality (2000), Gracie Hart is an agent for which federal agency?",
+          "choices": [
+            "CIA",
+            "Secret Service",
+            "FBI",
+            "DEA"
+          ],
+          "answer": "FBI",
+          "note": "Undercover in heels. I go undercover in a laundry basket."
+        },
+        {
+          "value": 200,
+          "text": "In Miss Congeniality (2000), undercover 'Gracie Lou Freebush' represents which state in the pageant?",
+          "choices": [
+            "New York",
+            "New Jersey",
+            "Texas",
+            "Ohio"
+          ],
+          "answer": "New Jersey",
+          "note": "The pageant itself is held in San Antonio, Texas."
+        },
+        {
+          "value": 300,
+          "text": "In Miss Congeniality (2000), which date does Miss Rhode Island describe as her perfect date?",
+          "choices": [
+            "June 1st",
+            "April 25th",
+            "May 5th",
+            "October 3rd"
+          ],
+          "answer": "April 25th",
+          "note": "Not too hot, not too cold. All you need is a light jacket."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Rainforest Kitties",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ocelots live in the wild in which part of the world?",
+          "choices": [
+            "The Americas",
+            "Africa",
+            "Asia",
+            "Australia"
+          ],
+          "answer": "The Americas",
+          "note": "Spotted cousins of mine, from Texas down to Argentina."
+        },
+        {
+          "value": 200,
+          "text": "Which Surrealist painter famously traveled with his pet ocelot, Babou?",
+          "choices": [
+            "René Magritte",
+            "Max Ernst",
+            "Joan Miró",
+            "Salvador Dalí"
+          ],
+          "answer": "Salvador Dalí",
+          "note": "A cat person with a mustache like whiskers. It checks out."
+        },
+        {
+          "value": 300,
+          "text": "Which small wild cat can rotate its hind ankles 180 degrees to climb down trees headfirst?",
+          "choices": [
+            "Oncilla",
+            "Jaguarundi",
+            "Margay",
+            "Kodkod"
+          ],
+          "answer": "Margay",
+          "note": "Headfirst, like a squirrel. Show-off."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Double Bachelorette",
+    "text": "In The Bachelorette season 19 (2022), who shared the lead role all season with Rachel Recchia?",
+    "choices": [
+      "Michelle Young",
+      "Katie Thurston",
+      "Gabby Windey",
+      "Susie Evans"
+    ],
+    "answer": "Gabby Windey",
+    "note": "Two leads, one season. Twice the roses to knock off a table."
+  }
+}

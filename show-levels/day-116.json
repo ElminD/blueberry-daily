@@ -1,0 +1,144 @@
+{
+  "day": 116,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Cold-Blooded Classics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Animals like reptiles, which rely on outside heat to warm their bodies, are properly called...",
+          "choices": [
+            "Ectotherms",
+            "Endotherms",
+            "Homeotherms",
+            "Monotremes"
+          ],
+          "answer": "Ectotherms",
+          "note": "I also rely on outside heat. It is called a sunbeam."
+        },
+        {
+          "value": 200,
+          "text": "When a lizard drops its own tail to escape a predator, it is called...",
+          "choices": [
+            "Autotomy",
+            "Ecdysis",
+            "Brumation",
+            "Apoptosis"
+          ],
+          "answer": "Autotomy",
+          "note": "Ecdysis is shedding skin and brumation is the reptile winter slowdown."
+        },
+        {
+          "value": 300,
+          "text": "Which New Zealand reptile is the only living member of the order Rhynchocephalia?",
+          "choices": [
+            "Tokay gecko",
+            "Frilled lizard",
+            "Gharial",
+            "Tuatara"
+          ],
+          "answer": "Tuatara",
+          "note": "It looks like a lizard, but it is in an order of its own."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Little Blue Box",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tiffany & Co.'s signature blue is often compared to the egg of which bird?",
+          "choices": [
+            "Blue jay",
+            "Peacock",
+            "Robin",
+            "Duck"
+          ],
+          "answer": "Robin",
+          "note": "A box the color of a bird egg. Now you have my attention."
+        },
+        {
+          "value": 200,
+          "text": "Tiffany & Co.'s flagship store stands on which New York avenue?",
+          "choices": [
+            "Madison Avenue",
+            "Fifth Avenue",
+            "Park Avenue",
+            "Lexington Avenue"
+          ],
+          "answer": "Fifth Avenue",
+          "note": "Breakfast at Tiffany made the window famous. I would have brought SunChips."
+        },
+        {
+          "value": 300,
+          "text": "Tiffany's custom Pantone blue is numbered after the year the company was founded. Which year?",
+          "choices": [
+            "1812",
+            "1837",
+            "1886",
+            "1901"
+          ],
+          "answer": "1837",
+          "note": "Pantone 1837 Blue. You cannot find it in the regular swatch books."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SURvers' Hometowns",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vanderpump Rules DJ James Kennedy was born in which city?",
+          "choices": [
+            "London",
+            "Los Angeles",
+            "Dublin",
+            "Sydney"
+          ],
+          "answer": "London",
+          "note": "A British DJ in West Hollywood. The accent does a lot of work."
+        },
+        {
+          "value": 200,
+          "text": "Vanderpump Rules star Tom Sandoval hails from which city?",
+          "choices": [
+            "Kansas City",
+            "Chicago",
+            "Louisville",
+            "St. Louis"
+          ],
+          "answer": "St. Louis",
+          "note": "Missouri raised, West Hollywood styled."
+        },
+        {
+          "value": 300,
+          "text": "Vanderpump Rules star Tom Schwartz hails from which state?",
+          "choices": [
+            "Wisconsin",
+            "Ohio",
+            "Minnesota",
+            "Iowa"
+          ],
+          "answer": "Minnesota",
+          "note": "Woodbury, Minnesota. Midwest nice, with great hair."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Wrong Envelope",
+    "text": "At the 2017 Oscars, La La Land was announced as Best Picture by mistake. Which film really won?",
+    "choices": [
+      "Manchester by the Sea",
+      "Arrival",
+      "Moonlight",
+      "Hidden Figures"
+    ],
+    "answer": "Moonlight",
+    "note": "The presenters had been handed the envelope for Best Actress."
+  }
+}

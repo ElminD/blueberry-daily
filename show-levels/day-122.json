@@ -1,0 +1,144 @@
+{
+  "day": 122,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Get Your Kicks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Historic Route 66 began in which Illinois city?",
+          "choices": [
+            "Springfield",
+            "Chicago",
+            "Peoria",
+            "Rockford"
+          ],
+          "answer": "Chicago",
+          "note": "The Mother Road. A very long walk to a food bowl."
+        },
+        {
+          "value": 200,
+          "text": "From 1936, Route 66 ended in which California beach city?",
+          "choices": [
+            "Long Beach",
+            "Santa Monica",
+            "Malibu",
+            "Santa Barbara"
+          ],
+          "answer": "Santa Monica",
+          "note": "Before that, the road ended in downtown Los Angeles."
+        },
+        {
+          "value": 300,
+          "text": "How many states did historic Route 66 pass through?",
+          "choices": [
+            "Eight",
+            "Six",
+            "Seven",
+            "Ten"
+          ],
+          "answer": "Eight",
+          "note": "Illinois, Missouri, Kansas, Oklahoma, Texas, New Mexico, Arizona and California."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Oh Brother",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who is the oldest of the three brothers in the Jonas Brothers?",
+          "choices": [
+            "Joe",
+            "Nick",
+            "Frankie",
+            "Kevin"
+          ],
+          "answer": "Kevin",
+          "note": "Frankie is the youngest Jonas, but he is not in the band."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the Jonas Brothers' 2019 comeback single?",
+          "choices": [
+            "Burnin' Up",
+            "Jealous",
+            "Sucker",
+            "Year 3000"
+          ],
+          "answer": "Sucker",
+          "note": "It was their first Hot 100 number one."
+        },
+        {
+          "value": 300,
+          "text": "Joe Jonas fronts which band behind the 2015 hit Cake by the Ocean?",
+          "choices": [
+            "LANY",
+            "MKTO",
+            "DNCE",
+            "AJR"
+          ],
+          "answer": "DNCE",
+          "note": "Cake by the ocean. Cookie cake on the counter. Same energy."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Baby Gorgeous",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which RHOSLC Housewife is known for the catchphrase 'Baby Gorgeous'?",
+          "choices": [
+            "Heather Gay",
+            "Lisa Barlow",
+            "Meredith Marks",
+            "Whitney Rose"
+          ],
+          "answer": "Lisa Barlow",
+          "note": "I answer to Baby Gorgeous too."
+        },
+        {
+          "value": 200,
+          "text": "The 'Baby Gorgeous' Housewife of RHOSLC founded which tequila brand?",
+          "choices": [
+            "Vida",
+            "Casamigos",
+            "818",
+            "Teremana"
+          ],
+          "answer": "Vida",
+          "note": "Those belong to George Clooney and friends, Kendall Jenner and The Rock."
+        },
+        {
+          "value": 300,
+          "text": "The teenage sons of RHOSLC's tequila queen launched a grooming brand called...",
+          "choices": [
+            "Lone Cub",
+            "Clean Coyote",
+            "Young Fox",
+            "Fresh Wolf"
+          ],
+          "answer": "Fresh Wolf",
+          "note": "Grooming is a noble calling. I did mine daily, by tongue."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Spa Buddies",
+    "text": "When one cat grooms another, the behavior is called...",
+    "choices": [
+      "Autogrooming",
+      "Allorubbing",
+      "Bunting",
+      "Allogrooming"
+    ],
+    "answer": "Allogrooming",
+    "note": "Bunting is the head bump. Allogrooming is the spa treatment."
+  }
+}

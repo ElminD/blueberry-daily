@@ -1,0 +1,144 @@
+{
+  "day": 137,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Here We Go Again",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The songs of which pop group make up the soundtrack of Mamma Mia! (2008)?",
+          "choices": [
+            "Bee Gees",
+            "Ace of Base",
+            "ABBA",
+            "Roxette"
+          ],
+          "answer": "ABBA",
+          "note": "Dancing queen, young and sweet, only 17 pounds."
+        },
+        {
+          "value": 200,
+          "text": "Who plays Donna in Mamma Mia! (2008)?",
+          "choices": [
+            "Glenn Close",
+            "Meryl Streep",
+            "Diane Keaton",
+            "Michelle Pfeiffer"
+          ],
+          "answer": "Meryl Streep",
+          "note": "She does the splits in midair. I could do that. Probably."
+        },
+        {
+          "value": 300,
+          "text": "In Mamma Mia! (2008), Donna runs her hotel on which fictional Greek island?",
+          "choices": [
+            "Kalokairi",
+            "Thalassos",
+            "Agapiros",
+            "Kalimeros"
+          ],
+          "answer": "Kalokairi",
+          "note": "The name is the Greek word for summer."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Balance Beam Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's balance organs sit in which part of the ear?",
+          "choices": [
+            "Inner ear",
+            "Middle ear",
+            "Outer ear",
+            "Ear flap"
+          ],
+          "answer": "Inner ear",
+          "note": "It is why we land on our feet and act like we meant it."
+        },
+        {
+          "value": 200,
+          "text": "A cat's ear canal, with its vertical and horizontal parts, is shaped like which letter?",
+          "choices": [
+            "S",
+            "T",
+            "U",
+            "L"
+          ],
+          "answer": "L",
+          "note": "Down, then a turn inward. Tricky to clean, as you know."
+        },
+        {
+          "value": 300,
+          "text": "The inner-ear system of canals that senses head position and motion is the...",
+          "choices": [
+            "Limbic system",
+            "Lymphatic system",
+            "Vestibular system",
+            "Olfactory system"
+          ],
+          "answer": "Vestibular system",
+          "note": "It powers the righting reflex. Gymnasts wish."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Straits and Narrows",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The canal linking the Atlantic and Pacific, opened in 1914, crosses which Central American country?",
+          "choices": [
+            "Nicaragua",
+            "Panama",
+            "Costa Rica",
+            "Honduras"
+          ],
+          "answer": "Panama",
+          "note": "A shortcut between oceans. I respect a good shortcut over the couch."
+        },
+        {
+          "value": 200,
+          "text": "Which strait separates Spain from Morocco?",
+          "choices": [
+            "Strait of Messina",
+            "Strait of Gibraltar",
+            "Strait of Hormuz",
+            "Strait of Dover"
+          ],
+          "answer": "Strait of Gibraltar",
+          "note": "At its narrowest it is only about 8 miles across."
+        },
+        {
+          "value": 300,
+          "text": "Which strait runs through Istanbul, dividing Europe from Asia?",
+          "choices": [
+            "Bosporus",
+            "Dardanelles",
+            "Strait of Kerch",
+            "Strait of Malacca"
+          ],
+          "answer": "Bosporus",
+          "note": "Istanbul is famous for its street cats. My kind of city."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Swedish Lesson",
+    "text": "The H in H&M stands for Hennes. What does that Swedish word mean in English?",
+    "choices": [
+      "His",
+      "Ours",
+      "Yours",
+      "Hers"
+    ],
+    "answer": "Hers",
+    "note": "The M is for Mauritz, a hunting and fishing shop it bought in 1968."
+  }
+}

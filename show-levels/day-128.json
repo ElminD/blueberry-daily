@@ -1,0 +1,144 @@
+{
+  "day": 128,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Horse of Another Color",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A horse with a golden coat and a white or flaxen mane and tail is a...",
+          "choices": [
+            "Pinto",
+            "Appaloosa",
+            "Palomino",
+            "Dapple gray"
+          ],
+          "answer": "Palomino",
+          "note": "A golden blonde. Very Barbie horse."
+        },
+        {
+          "value": 200,
+          "text": "A horse with a reddish-brown body and black mane, tail and lower legs is a...",
+          "choices": [
+            "Chestnut",
+            "Sorrel",
+            "Bay",
+            "Black"
+          ],
+          "answer": "Bay",
+          "note": "Those black areas are called the points."
+        },
+        {
+          "value": 300,
+          "text": "One cream gene on a bay coat gives which tan-gold color with black points?",
+          "choices": [
+            "Dun",
+            "Buckskin",
+            "Perlino",
+            "Cremello"
+          ],
+          "answer": "Buckskin",
+          "note": "Two cream genes on a bay make a perlino instead."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Prep Rally",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lilly Pulitzer began selling her colorful shift dresses in Palm Beach, in which state?",
+          "choices": [
+            "Florida",
+            "Georgia",
+            "South Carolina",
+            "California"
+          ],
+          "answer": "Florida",
+          "note": "The bright prints hid the stains from her juice stand."
+        },
+        {
+          "value": 200,
+          "text": "Which bird appears on the Dooney & Bourke logo?",
+          "choices": [
+            "Swan",
+            "Goose",
+            "Pelican",
+            "Duck"
+          ],
+          "answer": "Duck",
+          "note": "A bird on a handbag. I would stare at it for hours."
+        },
+        {
+          "value": 300,
+          "text": "The quilted-bag company Vera Bradley was founded in 1982 in which Indiana city?",
+          "choices": [
+            "Indianapolis",
+            "South Bend",
+            "Evansville",
+            "Fort Wayne"
+          ],
+          "answer": "Fort Wayne",
+          "note": "Quilted cotton. Basically a blanket you can carry."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Sketchy Beginnings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2006, Bo Burnham first posted comedy songs from his bedroom on which website?",
+          "choices": [
+            "Myspace",
+            "Tumblr",
+            "YouTube",
+            "Facebook"
+          ],
+          "answer": "YouTube",
+          "note": "Bedroom to comedy specials. I also do my best work in the bedroom: naps."
+        },
+        {
+          "value": 200,
+          "text": "Who created and played the squeaky-voiced YouTube character Fred Figglehorn?",
+          "choices": [
+            "Ryan Higa",
+            "Lucas Cruikshank",
+            "Ian Hecox",
+            "Rhett McLaughlin"
+          ],
+          "answer": "Lucas Cruikshank",
+          "note": "That voice could summon every cat in the neighborhood."
+        },
+        {
+          "value": 300,
+          "text": "Epic Rap Battles of History was created by which duo?",
+          "choices": [
+            "Nice Peter and EpicLLOYD",
+            "Rhett and Link",
+            "Ian and Anthony",
+            "Jake and Amir"
+          ],
+          "answer": "Nice Peter and EpicLLOYD",
+          "note": "I would battle a vacuum cleaner. I would lose, but with style."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Binx Thinks",
+    "text": "In Hocus Pocus (1993), what is the first name of Binx, the talking black cat?",
+    "choices": [
+      "Thackery",
+      "Zachary",
+      "Ichabod",
+      "Barnabas"
+    ],
+    "answer": "Thackery",
+    "note": "A cat who talks and saves the day. Finally, a realistic movie."
+  }
+}

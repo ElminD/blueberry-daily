@@ -1,0 +1,144 @@
+{
+  "day": 138,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Scent-sational",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In perfume, which notes come after the top notes and the heart notes?",
+          "choices": [
+            "Root notes",
+            "Base notes",
+            "Final notes",
+            "Low notes"
+          ],
+          "answer": "Base notes",
+          "note": "My base note was Cheez-It."
+        },
+        {
+          "value": 200,
+          "text": "Which of these fragrance types is the most concentrated?",
+          "choices": [
+            "Eau de toilette",
+            "Eau de parfum",
+            "Eau de cologne",
+            "Eau fraîche"
+          ],
+          "answer": "Eau de parfum",
+          "note": "More perfume oil means it lasts longer."
+        },
+        {
+          "value": 300,
+          "text": "Eau de Cologne is named after a city in which country?",
+          "choices": [
+            "Germany",
+            "France",
+            "Italy",
+            "Switzerland"
+          ],
+          "answer": "Germany",
+          "note": "Cologne is Köln in German."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Bachelor Babble",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Bachelor's host famously promised 'the most ___ season ever.'",
+          "choices": [
+            "Romantic",
+            "Shocking",
+            "Emotional",
+            "Dramatic"
+          ],
+          "answer": "Dramatic",
+          "note": "Every season. Every single time."
+        },
+        {
+          "value": 200,
+          "text": "On The Bachelor, a doubted contestant is accused of not being here for the...",
+          "choices": [
+            "Final rose",
+            "True love",
+            "Right reasons",
+            "Long haul"
+          ],
+          "answer": "Right reasons",
+          "note": "I was always here for the right reasons: snacks."
+        },
+        {
+          "value": 300,
+          "text": "Bachelor season 18 lead Juan Pablo Galavis repeated which two-word phrase so often it became his catchphrase?",
+          "choices": [
+            "No worries",
+            "Trust me",
+            "It's OK",
+            "My bad"
+          ],
+          "answer": "It's OK",
+          "note": "Fans spelled it the way he said it: ees OK."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Pretty Bird",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which small parrot is known as a 'budgie' for short?",
+          "choices": [
+            "Cockatiel",
+            "Budgerigar",
+            "Lovebird",
+            "Parrotlet"
+          ],
+          "answer": "Budgerigar",
+          "note": "Native to Australia, and very chatty."
+        },
+        {
+          "value": 200,
+          "text": "The expressive feathers a cockatiel raises on its head are called its...",
+          "choices": [
+            "Crest",
+            "Comb",
+            "Hackles",
+            "Mantle"
+          ],
+          "answer": "Crest",
+          "note": "Up means alert, flat means annoyed. Like my ears."
+        },
+        {
+          "value": 300,
+          "text": "The fleshy area above a budgie's beak, whose color helps tell adult males from females, is the...",
+          "choices": [
+            "Wattle",
+            "Caruncle",
+            "Operculum",
+            "Cere"
+          ],
+          "answer": "Cere",
+          "note": "Blue for most adult males, brown or tan for females."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Contestant Turned Icon",
+    "text": "Before Wheel of Fortune, Vanna White appeared as a contestant in 1980 on which game show?",
+    "choices": [
+      "Family Feud",
+      "Card Sharks",
+      "The Joker's Wild",
+      "The Price Is Right"
+    ],
+    "answer": "The Price Is Right",
+    "note": "She did not make it out of Contestants Row. It worked out."
+  }
+}
