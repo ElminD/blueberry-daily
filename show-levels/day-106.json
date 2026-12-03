@@ -1,0 +1,144 @@
+{
+  "day": 106,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Lady Liberty",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Statue of Liberty stands in the harbor of which city?",
+          "choices": [
+            "Boston",
+            "Philadelphia",
+            "New York City",
+            "Baltimore"
+          ],
+          "answer": "New York City",
+          "note": "A very tall lady holding something just out of reach. Rude."
+        },
+        {
+          "value": 200,
+          "text": "The Statue of Liberty stands on which island?",
+          "choices": [
+            "Ellis Island",
+            "Liberty Island",
+            "Governors Island",
+            "Staten Island"
+          ],
+          "answer": "Liberty Island",
+          "note": "It was called Bedloe's Island until 1956."
+        },
+        {
+          "value": 300,
+          "text": "Which French sculptor designed the Statue of Liberty?",
+          "choices": [
+            "Auguste Rodin",
+            "Jean-Baptiste Carpeaux",
+            "Antoine Bourdelle",
+            "Frédéric Auguste Bartholdi"
+          ],
+          "answer": "Frédéric Auguste Bartholdi",
+          "note": "Gustave Eiffel engineered the iron frame inside her."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Download Days",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When the iTunes Music Store opened in 2003, a single song cost...",
+          "choices": [
+            "99 cents",
+            "49 cents",
+            "$1.29",
+            "$1.99"
+          ],
+          "answer": "99 cents",
+          "note": "One song, under a dollar. One treat, priceless."
+        },
+        {
+          "value": 200,
+          "text": "Napster's logo shows which animal wearing headphones?",
+          "choices": [
+            "Fox",
+            "Monkey",
+            "Owl",
+            "Cat"
+          ],
+          "answer": "Cat",
+          "note": "Obviously the coolest logo in tech history."
+        },
+        {
+          "value": 300,
+          "text": "In which year did the original Napster file-sharing service launch?",
+          "choices": [
+            "1997",
+            "2001",
+            "1999",
+            "2003"
+          ],
+          "answer": "1999",
+          "note": "It was created by a teenager, Shawn Fanning."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Stripe Types",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which tabby pattern, with narrow parallel stripes, is named after a fish?",
+          "choices": [
+            "Trout",
+            "Mackerel",
+            "Sardine",
+            "Pike"
+          ],
+          "answer": "Mackerel",
+          "note": "Stripes named after a fish. Fashion and lunch, together at last."
+        },
+        {
+          "value": 200,
+          "text": "Which tabby pattern has bold swirls and a bullseye on each side?",
+          "choices": [
+            "Classic",
+            "Ticked",
+            "Spotted",
+            "Rosetted"
+          ],
+          "answer": "Classic",
+          "note": "Also called blotched. I am a tabby, so this is basically my family tree."
+        },
+        {
+          "value": 300,
+          "text": "Variants of which gene decide whether a tabby cat's stripes are narrow or blotched?",
+          "choices": [
+            "MC1R",
+            "KIT",
+            "Taqpep",
+            "ASIP"
+          ],
+          "answer": "Taqpep",
+          "note": "The same gene turns a cheetah's spots into the stripes of a king cheetah."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Ka-Chow",
+    "text": "In Cars (2006), what is Lightning McQueen's racing number?",
+    "choices": [
+      "43",
+      "86",
+      "51",
+      "95"
+    ],
+    "answer": "95",
+    "note": "For 1995, the year Pixar released Toy Story."
+  }
+}

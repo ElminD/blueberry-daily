@@ -1,0 +1,144 @@
+{
+  "day": 103,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Countess Cabaret",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Luann de Lesseps of The Real Housewives of New York City is known by which noble title?",
+          "choices": [
+            "Duchess",
+            "Baroness",
+            "Countess",
+            "Marchioness"
+          ],
+          "answer": "Countess",
+          "note": "I also hold a title: His Royal Fluffiness."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Luann de Lesseps's 2010 debut single?",
+          "choices": [
+            "Chic C'est la Vie",
+            "Money Can't Buy You Class",
+            "Girl Code",
+            "Viva la Diva"
+          ],
+          "answer": "Money Can't Buy You Class",
+          "note": "Elegance is learned, she says. I was born with it."
+        },
+        {
+          "value": 300,
+          "text": "Luann's 2019 single is titled 'Feelin'...' followed by the name of which dress label?",
+          "choices": [
+            "Jovani",
+            "Sherri Hill",
+            "Mac Duggal",
+            "Tadashi Shoji"
+          ],
+          "answer": "Jovani",
+          "note": "A whole song about a dress. Fashion and music, my two favorite categories."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "DCOM Battle of Bands",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Mitchie Torres in Camp Rock (2008)?",
+          "choices": [
+            "Selena Gomez",
+            "Miley Cyrus",
+            "Vanessa Hudgens",
+            "Demi Lovato"
+          ],
+          "answer": "Demi Lovato",
+          "note": "It was her big Disney Channel breakout."
+        },
+        {
+          "value": 200,
+          "text": "In Camp Rock, the Jonas Brothers play a band called...",
+          "choices": [
+            "Connect 3",
+            "Triple Threat",
+            "Camp Kings",
+            "The Gray Brothers"
+          ],
+          "answer": "Connect 3",
+          "note": "Their characters are Shane, Nate and Jason."
+        },
+        {
+          "value": 300,
+          "text": "In Lemonade Mouth (2011), the five band members first meet in...",
+          "choices": [
+            "Summer school",
+            "Marching band tryouts",
+            "Detention",
+            "The school cafeteria"
+          ],
+          "answer": "Detention",
+          "note": "A band born in detention. Lemon approves of the name."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Holy Trinity of Tube",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Hannah Hart launched which tipsy cooking series on YouTube in 2011?",
+          "choices": [
+            "Tipsy Bartender",
+            "My Drunk Kitchen",
+            "Drunk History",
+            "Binging with Babish"
+          ],
+          "answer": "My Drunk Kitchen",
+          "note": "The first episode was a grilled cheese. A strong start."
+        },
+        {
+          "value": 200,
+          "text": "Grace Helbig, Hannah Hart and Mamrie Hart starred together in which 2014 summer-camp comedy film?",
+          "choices": [
+            "Dirty 30",
+            "Smosh: The Movie",
+            "Laid in America",
+            "Camp Takota"
+          ],
+          "answer": "Camp Takota",
+          "note": "Hannah and Mamrie share a last name but are not related."
+        },
+        {
+          "value": 300,
+          "text": "Jenna Marbles's videos often featured Kermit, a dog of which breed?",
+          "choices": [
+            "Italian Greyhound",
+            "Whippet",
+            "Chihuahua",
+            "Chinese Crested"
+          ],
+          "answer": "Italian Greyhound",
+          "note": "All legs and nerves. A very dramatic little dog."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Knot What You Think",
+    "text": "The cravat takes its name from soldiers of which nationality, whose neckwear caught on in France?",
+    "choices": [
+      "Corsican",
+      "Hungarian",
+      "Croatian",
+      "Polish"
+    ],
+    "answer": "Croatian",
+    "note": "I have a navy striped tie myself. Very distinguished."
+  }
+}

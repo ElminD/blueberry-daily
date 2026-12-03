@@ -1,0 +1,144 @@
+{
+  "day": 100,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Rainbows and Unicorns",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In a 2010 viral video, Paul 'Bear' Vasquez was overjoyed by which sight in the sky?",
+          "choices": [
+            "A solar eclipse",
+            "The northern lights",
+            "A meteor shower",
+            "A double rainbow"
+          ],
+          "answer": "A double rainbow",
+          "note": "All the way across the sky. I react the same way to a full bowl."
+        },
+        {
+          "value": 200,
+          "text": "In the 2005 animation Charlie the Unicorn, where do the other unicorns drag Charlie?",
+          "choices": [
+            "Rainbow Valley",
+            "Candy Mountain",
+            "Gumdrop Forest",
+            "Cloud Castle"
+          ],
+          "answer": "Candy Mountain",
+          "note": "Charlie did not want to go. Charlie is the cat of that cartoon."
+        },
+        {
+          "value": 300,
+          "text": "Paul 'Bear' Vasquez filmed his famous 2010 viral video just outside which national park?",
+          "choices": [
+            "Yosemite",
+            "Yellowstone",
+            "Zion",
+            "Glacier"
+          ],
+          "answer": "Yosemite",
+          "note": "He filmed it from his own front yard."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Letters After the Name",
+      "clues": [
+        {
+          "value": 100,
+          "text": "For a veterinarian, the letters DVM stand for Doctor of...",
+          "choices": [
+            "Veterinary Mastery",
+            "Vertebrate Medicine",
+            "Veterinary Medicine",
+            "Various Mammals"
+          ],
+          "answer": "Veterinary Medicine",
+          "note": "Various Mammals would also be accurate. And birds. And lizards."
+        },
+        {
+          "value": 200,
+          "text": "James Herriot's beloved veterinary books are set in which English county?",
+          "choices": [
+            "Cornwall",
+            "Devon",
+            "Kent",
+            "Yorkshire"
+          ],
+          "answer": "Yorkshire",
+          "note": "All Creatures Great and Small. I am one of the great ones."
+        },
+        {
+          "value": 300,
+          "text": "Which veterinary degree letters does the University of Pennsylvania award instead of DVM?",
+          "choices": [
+            "BVSc",
+            "VMD",
+            "VetMB",
+            "BVMS"
+          ],
+          "answer": "VMD",
+          "note": "Veterinariae Medicinae Doctoris. Latin makes everything fancier."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Logo Zoo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Vineyard Vines logo is a smiling pink...",
+          "choices": [
+            "Whale",
+            "Dolphin",
+            "Lobster",
+            "Flamingo"
+          ],
+          "answer": "Whale",
+          "note": "A pink whale. I would not know where to start."
+        },
+        {
+          "value": 200,
+          "text": "Which bird appears in the logo of French sportswear brand Le Coq Sportif?",
+          "choices": [
+            "Swan",
+            "Eagle",
+            "Rooster",
+            "Peacock"
+          ],
+          "answer": "Rooster",
+          "note": "The name means 'the athletic rooster'."
+        },
+        {
+          "value": 300,
+          "text": "The Brooks Brothers Golden Fleece logo shows which animal hanging from a ribbon?",
+          "choices": [
+            "Goat",
+            "Calf",
+            "Stag",
+            "Sheep"
+          ],
+          "answer": "Sheep",
+          "note": "Dangling in a sling like a cat being carried away from the counter."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Mitten Weather",
+    "text": "On a Birman cat, the white markings on all four paws are called...",
+    "choices": [
+      "Mittens",
+      "Gloves",
+      "Spats",
+      "Boots"
+    ],
+    "answer": "Gloves",
+    "note": "On the back legs, the white runs up the hock in points called laces."
+  }
+}

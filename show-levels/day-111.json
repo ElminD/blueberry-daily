@@ -1,0 +1,144 @@
+{
+  "day": 111,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Chat, Is This Real?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ninja, the streamer famous for his bright blue hair, rose to fame playing which battle royale game?",
+          "choices": [
+            "Apex Legends",
+            "Fortnite",
+            "Fall Guys",
+            "Free Fire"
+          ],
+          "answer": "Fortnite",
+          "note": "A ninja with blue hair. I am a ninja with stripes."
+        },
+        {
+          "value": 200,
+          "text": "In 2021, streamer Valkyrae became a co-owner of which gaming organization?",
+          "choices": [
+            "FaZe Clan",
+            "TSM",
+            "100 Thieves",
+            "Cloud9"
+          ],
+          "answer": "100 Thieves",
+          "note": "One hundred thieves. I am just the one, but I am very good."
+        },
+        {
+          "value": 300,
+          "text": "Streamer Pokimane was born in which North African country?",
+          "choices": [
+            "Morocco",
+            "Algeria",
+            "Tunisia",
+            "Egypt"
+          ],
+          "answer": "Morocco",
+          "note": "She grew up in Canada."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Siam I Am",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Siamese cat is named for Siam, the country now called...",
+          "choices": [
+            "Vietnam",
+            "Myanmar",
+            "Cambodia",
+            "Thailand"
+          ],
+          "answer": "Thailand",
+          "note": "Siamese cats are famously chatty. I prefer a dignified meow."
+        },
+        {
+          "value": 200,
+          "text": "The darkest, original Siamese point color is named for which sea mammal?",
+          "choices": [
+            "Otter",
+            "Walrus",
+            "Seal",
+            "Porpoise"
+          ],
+          "answer": "Seal",
+          "note": "Seal point: deep brown ears, mask, paws and tail."
+        },
+        {
+          "value": 300,
+          "text": "Which Thai name, often translated as 'moon diamond', belongs to the Siamese cat?",
+          "choices": [
+            "Wichienmaat",
+            "Khao Manee",
+            "Suphalak",
+            "Si Sawat"
+          ],
+          "answer": "Wichienmaat",
+          "note": "Si Sawat is the Korat, and Khao Manee is the white 'gem' cat."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Get Out of My Swamp",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who voices Donkey in Shrek (2001)?",
+          "choices": [
+            "Chris Rock",
+            "Mike Myers",
+            "Martin Lawrence",
+            "Eddie Murphy"
+          ],
+          "answer": "Eddie Murphy",
+          "note": "My favorite arrives in the sequel: Puss in Boots, obviously."
+        },
+        {
+          "value": 200,
+          "text": "In Shrek (2001), Lord Farquaad rules which spotless realm?",
+          "choices": [
+            "Duloc",
+            "Far Far Away",
+            "Florin",
+            "Arendelle"
+          ],
+          "answer": "Duloc",
+          "note": "A perfect place, according to its singing welcome booth."
+        },
+        {
+          "value": 300,
+          "text": "In Shrek 2 (2004), the fairy-tale villains gather at which tavern?",
+          "choices": [
+            "The Snuggly Duckling",
+            "The Poison Apple",
+            "The Prancing Pony",
+            "The Leaky Cauldron"
+          ],
+          "answer": "The Poison Apple",
+          "note": "The King goes there looking to hire some help."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Steel City Studio",
+    "text": "In Dance Moms' early seasons, the Abby Lee Dance Company was based just outside which Pennsylvania city?",
+    "choices": [
+      "Philadelphia",
+      "Harrisburg",
+      "Pittsburgh",
+      "Scranton"
+    ],
+    "answer": "Pittsburgh",
+    "note": "Everyone is replaceable, says Abby. Not me."
+  }
+}

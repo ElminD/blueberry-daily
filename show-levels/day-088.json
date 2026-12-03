@@ -1,0 +1,144 @@
+{
+  "day": 88,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Indoor Adventure Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The word 'catio', an enclosed outdoor space for cats, is a blend of 'cat' and...",
+          "choices": [
+            "Studio",
+            "Portico",
+            "Patio",
+            "Radio"
+          ],
+          "answer": "Patio",
+          "note": "Fresh air, live bird TV, and no rain. Peak design."
+        },
+        {
+          "value": 200,
+          "text": "Adding perches, puzzle feeders and play to an indoor cat's home is called environmental...",
+          "choices": [
+            "Enrichment",
+            "Engineering",
+            "Conditioning",
+            "Immersion"
+          ],
+          "answer": "Enrichment",
+          "note": "A cardboard box counts. A cardboard box always counts."
+        },
+        {
+          "value": 300,
+          "text": "The 2016 paper 'Food puzzles for cats: feeding for physical and emotional wellbeing' appeared in which journal?",
+          "choices": [
+            "Veterinary Record",
+            "Journal of Feline Medicine and Surgery",
+            "Journal of Veterinary Internal Medicine",
+            "Journal of Small Animal Practice"
+          ],
+          "answer": "Journal of Feline Medicine and Surgery",
+          "note": "Science says working for snacks is good for cats. I prefer to steal mine."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Slow Your Roll",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which famously slow tree-dwelling mammal of Central and South America hangs upside down from branches?",
+          "choices": [
+            "Koala",
+            "Slow loris",
+            "Kinkajou",
+            "Sloth"
+          ],
+          "answer": "Sloth",
+          "note": "An animal that naps professionally. A colleague."
+        },
+        {
+          "value": 200,
+          "text": "How many teeth does a giant anteater have?",
+          "choices": [
+            "None",
+            "8",
+            "20",
+            "42"
+          ],
+          "answer": "None",
+          "note": "A long sticky tongue does all the work."
+        },
+        {
+          "value": 300,
+          "text": "Sloths, anteaters and armadillos all belong to which superorder?",
+          "choices": [
+            "Afrotheria",
+            "Laurasiatheria",
+            "Xenarthra",
+            "Euarchontoglires"
+          ],
+          "answer": "Xenarthra",
+          "note": "The name means 'strange joints', for the extra spinal joints most of the group has."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Suede Shoes Blues",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Patent leather is known for what kind of finish?",
+          "choices": [
+            "Soft and fuzzy",
+            "Glossy and mirror-like",
+            "Dull and matte",
+            "Rough and pebbled"
+          ],
+          "answer": "Glossy and mirror-like",
+          "note": "Shiny enough to admire my own whiskers in."
+        },
+        {
+          "value": 200,
+          "text": "Suede gets its velvety nap from which part of an animal hide?",
+          "choices": [
+            "The outer grain surface",
+            "The wool left on the hide",
+            "A coating of resin",
+            "The underside of the hide"
+          ],
+          "answer": "The underside of the hide",
+          "note": "Buff the outer grain side instead and you get nubuck."
+        },
+        {
+          "value": 300,
+          "text": "'Suede' comes from the French phrase 'gants de Suède', meaning gloves from which country?",
+          "choices": [
+            "Sweden",
+            "Switzerland",
+            "Spain",
+            "Scotland"
+          ],
+          "answer": "Sweden",
+          "note": "Suède is simply the French word for Sweden."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Father of Housewives",
+    "text": "The Real Housewives of Orange County was created by which Coto de Caza resident?",
+    "choices": [
+      "Andy Cohen",
+      "Slade Smiley",
+      "Scott Dunlop",
+      "Mike Fleiss"
+    ],
+    "answer": "Scott Dunlop",
+    "note": "He pitched a show about his own gated neighborhood. The rest is tagline history."
+  }
+}

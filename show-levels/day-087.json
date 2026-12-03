@@ -1,0 +1,144 @@
+{
+  "day": 87,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Idol Hands",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Survivor (US), what does Jeff Probst snuff out when a player is voted off?",
+          "choices": [
+            "Their lantern",
+            "Their torch",
+            "Their candle",
+            "The campfire"
+          ],
+          "answer": "Their torch",
+          "note": "The tribe has spoken. I say the same thing to closed doors."
+        },
+        {
+          "value": 200,
+          "text": "The hidden immunity idol first appeared in which season of Survivor (US), the show's 11th?",
+          "choices": [
+            "Palau",
+            "Panama",
+            "Cook Islands",
+            "Guatemala"
+          ],
+          "answer": "Guatemala",
+          "note": "Something small hidden in the wild for others to hunt. I invented that with hair ties."
+        },
+        {
+          "value": 300,
+          "text": "On Survivor: Micronesia, what did Erik Reichenbach famously give away at Tribal Council right before being voted out?",
+          "choices": [
+            "His immunity necklace",
+            "A hidden immunity idol",
+            "An extra vote",
+            "His reward trip"
+          ],
+          "answer": "His immunity necklace",
+          "note": "He handed it to Natalie Bolton. Never give up your seat, or your necklace."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Belieber Fever",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Justin Bieber's fans are known as...",
+          "choices": [
+            "Bieberheads",
+            "Justies",
+            "Beliebers",
+            "JBirds"
+          ],
+          "answer": "Beliebers",
+          "note": "My fans are known as people with excellent taste."
+        },
+        {
+          "value": 200,
+          "text": "Which 2015 Justin Bieber album includes 'Sorry' and 'Love Yourself'?",
+          "choices": [
+            "Purpose",
+            "Believe",
+            "Changes",
+            "Justice"
+          ],
+          "answer": "Purpose",
+          "note": "It also has 'What Do You Mean?'. Three number ones on one album."
+        },
+        {
+          "value": 300,
+          "text": "What was the title of Justin Bieber's 2009 debut single?",
+          "choices": [
+            "Baby",
+            "One Less Lonely Girl",
+            "Somebody to Love",
+            "One Time"
+          ],
+          "answer": "One Time",
+          "note": "'Baby' came along the next year. Everyone forgets the opening act."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Toddler Tube",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Cocomelon nursery-rhyme videos, what is the name of the baby at the center?",
+          "choices": [
+            "TomTom",
+            "JJ",
+            "YoYo",
+            "Cody"
+          ],
+          "answer": "JJ",
+          "note": "TomTom and YoYo are his big brother and sister."
+        },
+        {
+          "value": 200,
+          "text": "Ms. Rachel's YouTube series for babies and toddlers originally launched under what name?",
+          "choices": [
+            "Tunes for Tots",
+            "Little Learners Club",
+            "Songs for Littles",
+            "Sing with Me"
+          ],
+          "answer": "Songs for Littles",
+          "note": "Toddlers are kittens with opinions. She has it handled."
+        },
+        {
+          "value": 300,
+          "text": "The YouTube channel Ryan's World launched in 2015 under what original name?",
+          "choices": [
+            "Ryan ToysReview",
+            "Ryan's Toy Box",
+            "Ryan Plays",
+            "Ryan Unboxed"
+          ],
+          "answer": "Ryan ToysReview",
+          "note": "A kid who opens toys for a living. I only want the boxes anyway."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Spotted in a Group",
+    "text": "The traditional collective noun for a group of leopards is a...",
+    "choices": [
+      "Streak",
+      "Pride",
+      "Coalition",
+      "Leap"
+    ],
+    "answer": "Leap",
+    "note": "A leap of leopards. Tigers get a streak and lions get a pride."
+  }
+}

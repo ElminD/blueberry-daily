@@ -1,0 +1,144 @@
+{
+  "day": 99,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Simply Superior",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which is the largest of the five Great Lakes?",
+          "choices": [
+            "Lake Michigan",
+            "Lake Huron",
+            "Lake Superior",
+            "Lake Erie"
+          ],
+          "answer": "Lake Superior",
+          "note": "The name was a hint. I am also simply superior."
+        },
+        {
+          "value": 200,
+          "text": "Which is the only Great Lake that lies entirely within the United States?",
+          "choices": [
+            "Lake Michigan",
+            "Lake Erie",
+            "Lake Huron",
+            "Lake Ontario"
+          ],
+          "answer": "Lake Michigan",
+          "note": "The other four are shared with Canada."
+        },
+        {
+          "value": 300,
+          "text": "Which Great Lake is the smallest by surface area?",
+          "choices": [
+            "Lake Erie",
+            "Lake Michigan",
+            "Lake Huron",
+            "Lake Ontario"
+          ],
+          "answer": "Lake Ontario",
+          "note": "Erie is the shallowest and holds the least water, but Ontario covers the least area."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Aye Aye, Captain",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which captain took the helm on Below Deck Mediterranean starting with season 2?",
+          "choices": [
+            "Lee Rosbach",
+            "Sandy Yawn",
+            "Mark Howard",
+            "Jason Chambers"
+          ],
+          "answer": "Sandy Yawn",
+          "note": "Captain Sandy runs a tight ship. I run a tight kitchen counter."
+        },
+        {
+          "value": 200,
+          "text": "Which captain helmed the sailing yacht Parsifal III on Below Deck Sailing Yacht?",
+          "choices": [
+            "Sean Meagher",
+            "Lee Rosbach",
+            "Jason Chambers",
+            "Glenn Shephard"
+          ],
+          "answer": "Glenn Shephard",
+          "note": "A boat that tips sideways on purpose. No thank you."
+        },
+        {
+          "value": 300,
+          "text": "Who captained the yacht Mercury on Below Deck Adventure (2022)?",
+          "choices": [
+            "Kerry Titheradge",
+            "Jason Chambers",
+            "Sean Meagher",
+            "Lee Rosbach"
+          ],
+          "answer": "Kerry Titheradge",
+          "note": "That season sailed the fjords of Norway."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Night Shift Eyes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cats see far better than humans in what kind of lighting?",
+          "choices": [
+            "Bright sunlight",
+            "Total darkness",
+            "Dim light",
+            "Fluorescent light"
+          ],
+          "answer": "Dim light",
+          "note": "Not total darkness, though. Even I need a little light to find the Cheez-Its."
+        },
+        {
+          "value": 200,
+          "text": "A cat's retina is packed with which photoreceptor cells, built for low-light vision?",
+          "choices": [
+            "Cones",
+            "Rods",
+            "Hair cells",
+            "Purkinje cells"
+          ],
+          "answer": "Rods",
+          "note": "Cones handle color and detail. Rods handle the 3 a.m. zoomies."
+        },
+        {
+          "value": 300,
+          "text": "Instead of a human-style fovea, a cat's retina has which region of sharpest vision?",
+          "choices": [
+            "Macula lutea",
+            "Optic disc",
+            "Tapetum lucidum",
+            "Area centralis"
+          ],
+          "answer": "Area centralis",
+          "note": "It sits just above and to the side of the optic disc."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Class in Session",
+    "text": "Who created Abbott Elementary and also stars as teacher Janine Teagues?",
+    "choices": [
+      "Quinta Brunson",
+      "Ayo Edebiri",
+      "Janelle James",
+      "Sheryl Lee Ralph"
+    ],
+    "answer": "Quinta Brunson",
+    "note": "The school is named after her own sixth-grade teacher, Ms. Abbott."
+  }
+}

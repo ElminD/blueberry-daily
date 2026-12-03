@@ -1,0 +1,144 @@
+{
+  "day": 112,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Let Them Eat Cake",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who directed the 2006 film Marie Antoinette, starring Kirsten Dunst?",
+          "choices": [
+            "Greta Gerwig",
+            "Baz Luhrmann",
+            "Sofia Coppola",
+            "Nancy Meyers"
+          ],
+          "answer": "Sofia Coppola",
+          "note": "Pastel gowns and towers of cake. I would have loved Versailles."
+        },
+        {
+          "value": 200,
+          "text": "In Marie Antoinette (2006), a pair of which modern sneakers is glimpsed on purpose among the queen's shoes?",
+          "choices": [
+            "Vans",
+            "Keds",
+            "Adidas",
+            "Converse"
+          ],
+          "answer": "Converse",
+          "note": "High-tops in the 1700s. A deliberate wink."
+        },
+        {
+          "value": 300,
+          "text": "Which costume designer won an Oscar for Marie Antoinette (2006)?",
+          "choices": [
+            "Milena Canonero",
+            "Colleen Atwood",
+            "Sandy Powell",
+            "Jacqueline Durran"
+          ],
+          "answer": "Milena Canonero",
+          "note": "She had already won for Barry Lyndon and Chariots of Fire."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Seven Bucks and a Dream",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Price Is Right game Lucky Seven, the contestant is handed how many one-dollar bills to start?",
+          "choices": [
+            "Three",
+            "Seven",
+            "Five",
+            "Ten"
+          ],
+          "answer": "Seven",
+          "note": "Keep at least one dollar and you can buy the car. I would spend it all on tuna."
+        },
+        {
+          "value": 200,
+          "text": "In The Price Is Right game Any Number, the board holds a car, a smaller prize and a small cash amount in a...",
+          "choices": [
+            "Cookie jar",
+            "Cash register",
+            "Piggy bank",
+            "Wallet"
+          ],
+          "answer": "Piggy bank",
+          "note": "Nobody wants to win the piggy bank."
+        },
+        {
+          "value": 300,
+          "text": "In The Price Is Right game Master Key, how many keys are on the board?",
+          "choices": [
+            "5",
+            "3",
+            "7",
+            "9"
+          ],
+          "answer": "5",
+          "note": "One of them is the master key, which opens every lock."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Bowl Buddies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Koi are colorful ornamental varieties of which common fish?",
+          "choices": [
+            "Trout",
+            "Perch",
+            "Catfish",
+            "Carp"
+          ],
+          "answer": "Carp",
+          "note": "Expensive, decorative and slow. I am very interested."
+        },
+        {
+          "value": 200,
+          "text": "The betta is also known by which name, after its territorial males?",
+          "choices": [
+            "Siamese fighting fish",
+            "Burmese warrior fish",
+            "Bengal boxing fish",
+            "Javan dueling fish"
+          ],
+          "answer": "Siamese fighting fish",
+          "note": "One male per tank, please."
+        },
+        {
+          "value": 300,
+          "text": "Which organ lets a betta breathe air from the water's surface?",
+          "choices": [
+            "Swim bladder",
+            "Labyrinth organ",
+            "Lateral line",
+            "Weberian apparatus"
+          ],
+          "answer": "Labyrinth organ",
+          "note": "Gouramis have one too."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "World Cup Anthem",
+    "text": "What is the title of Shakira's official song for the 2010 FIFA World Cup?",
+    "choices": [
+      "La La La",
+      "Hips Don't Lie",
+      "Waka Waka (This Time for Africa)",
+      "Whenever, Wherever"
+    ],
+    "answer": "Waka Waka (This Time for Africa)",
+    "note": "Recorded with the South African band Freshlyground."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 92,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Legen-Wait-for-It",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On How I Met Your Mother, the gang's regular hangout is which bar?",
+          "choices": [
+            "Paddy's",
+            "MacLaren's",
+            "Cheers",
+            "The Alibi"
+          ],
+          "answer": "MacLaren's",
+          "note": "Same booth every time. I respect a creature with a spot."
+        },
+        {
+          "value": 200,
+          "text": "On How I Met Your Mother, Robin's stage name as a teen pop star in Canada was...",
+          "choices": [
+            "Robin Starr",
+            "Robin Glitter",
+            "Robin Maple",
+            "Robin Sparkles"
+          ],
+          "answer": "Robin Sparkles",
+          "note": "Her big hit was 'Let's Go to the Mall'."
+        },
+        {
+          "value": 300,
+          "text": "What is the first name of the Mother on How I Met Your Mother, revealed in the final season?",
+          "choices": [
+            "Tracy",
+            "Stella",
+            "Victoria",
+            "Zoey"
+          ],
+          "answer": "Tracy",
+          "note": "Played by Cristin Milioti, with a yellow umbrella."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Doodle Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Pusheen, the chubby cartoon tabby from webcomics and stickers, has fur of which color?",
+          "choices": [
+            "Orange",
+            "White",
+            "Gray",
+            "Black"
+          ],
+          "answer": "Gray",
+          "note": "A round tabby who loves snacks. I feel seen."
+        },
+        {
+          "value": 200,
+          "text": "Simon's Cat, the animated YouTube series, was created by Simon Tofield, who comes from which country?",
+          "choices": [
+            "Australia",
+            "England",
+            "Canada",
+            "Ireland"
+          ],
+          "answer": "England",
+          "note": "Hand-drawn cat chaos since 2008."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of the first Simon's Cat film, uploaded in 2008?",
+          "choices": [
+            "Snow Business",
+            "TV Dinner",
+            "Fly Guy",
+            "Cat Man Do"
+          ],
+          "answer": "Cat Man Do",
+          "note": "A cat tries everything to wake his human for breakfast. A documentary, really."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Sight Unseen",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Married at First Sight (US), each couple announces whether they will stay married on...",
+          "choices": [
+            "Decision Day",
+            "Judgment Day",
+            "Verdict Night",
+            "Promise Day"
+          ],
+          "answer": "Decision Day",
+          "note": "I decided about my humans in one sniff."
+        },
+        {
+          "value": 200,
+          "text": "The Married at First Sight format originated in which European country?",
+          "choices": [
+            "Sweden",
+            "Netherlands",
+            "Denmark",
+            "United Kingdom"
+          ],
+          "answer": "Denmark",
+          "note": "The Danish original is called 'Gift ved første blik'."
+        },
+        {
+          "value": 300,
+          "text": "On which cable network did Married at First Sight (US) premiere in 2014?",
+          "choices": [
+            "TLC",
+            "Bravo",
+            "WE tv",
+            "FYI"
+          ],
+          "answer": "FYI",
+          "note": "FYI: that is the answer and also the network."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Founder's Nickname",
+    "text": "The sportswear name Adidas was formed from founder Adolf Dassler's...",
+    "choices": [
+      "Initials and hometown",
+      "Nickname and surname",
+      "Two children's names",
+      "Favorite motto"
+    ],
+    "answer": "Nickname and surname",
+    "note": "Adi plus Das. His brother Rudolf founded Puma, which has the better mascot."
+  }
+}

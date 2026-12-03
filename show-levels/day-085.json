@@ -1,0 +1,144 @@
+{
+  "day": 85,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Best Shot",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which disease's vaccine is required by law for dogs in most US states?",
+          "choices": [
+            "Parvovirus",
+            "Rabies",
+            "Kennel cough",
+            "Lyme disease"
+          ],
+          "answer": "Rabies",
+          "note": "The one shot that comes with a certificate. I respect paperwork I can sit on."
+        },
+        {
+          "value": 200,
+          "text": "In the canine combination vaccine known as DAPP, what does the D stand for?",
+          "choices": [
+            "Dirofilaria",
+            "Diphtheria",
+            "Distemper",
+            "Dermatophytosis"
+          ],
+          "answer": "Distemper",
+          "note": "That one is for dogs. Cats get their own alphabet soup, the FVRCP."
+        },
+        {
+          "value": 300,
+          "text": "In the DAPP combination vaccine for dogs, what does the A stand for?",
+          "choices": [
+            "Adenovirus",
+            "Anaplasma",
+            "Astrovirus",
+            "Aspergillus"
+          ],
+          "answer": "Adenovirus",
+          "note": "Adenovirus type 2 goes in the vial, and it also protects against type 1, infectious canine hepatitis."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "NeNe's Next Act",
+      "clues": [
+        {
+          "value": 100,
+          "text": "NeNe Leakes of The Real Housewives of Atlanta played coach Roz Washington on which Fox musical series?",
+          "choices": [
+            "Empire",
+            "Star",
+            "Smash",
+            "Glee"
+          ],
+          "answer": "Glee",
+          "note": "A swim coach with zero patience. She did not have to act much."
+        },
+        {
+          "value": 200,
+          "text": "NeNe Leakes had a regular role as Rocky on which NBC sitcom that ran from 2012 to 2013?",
+          "choices": [
+            "Go On",
+            "The New Normal",
+            "Whitney",
+            "Up All Night"
+          ],
+          "answer": "The New Normal",
+          "note": "From the reunion couch to a network sitcom. That is range."
+        },
+        {
+          "value": 300,
+          "text": "In 2014, NeNe Leakes made her Broadway debut as Madame in which musical?",
+          "choices": [
+            "Wicked",
+            "Kinky Boots",
+            "Cinderella",
+            "Pippin"
+          ],
+          "answer": "Cinderella",
+          "note": "Madame is the wicked stepmother. NeNe got to be mean in a ball gown eight shows a week."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Wishful Thinking",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Fairly OddParents, who are Timmy Turner's two fairy godparents?",
+          "choices": [
+            "Cosmo and Wanda",
+            "Chester and A.J.",
+            "Tootie and Trixie",
+            "Crocker and Dinkleberg"
+          ],
+          "answer": "Cosmo and Wanda",
+          "note": "They hide out as goldfish. I have strong feelings about goldfish."
+        },
+        {
+          "value": 200,
+          "text": "On The Fairly OddParents, what is the name of Timmy's mean teenage babysitter?",
+          "choices": [
+            "Trixie",
+            "Tootie",
+            "Veronica",
+            "Vicky"
+          ],
+          "answer": "Vicky",
+          "note": "Icky Vicky. Her little sister Tootie is the sweet one."
+        },
+        {
+          "value": 300,
+          "text": "In which fictional town does Timmy Turner of The Fairly OddParents live?",
+          "choices": [
+            "Retroville",
+            "Dimmsdale",
+            "Bluffington",
+            "Amity Park"
+          ],
+          "answer": "Dimmsdale",
+          "note": "Retroville belongs to Jimmy Neutron. The two boys swapped towns in a crossover special."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Central Perk Cut",
+    "text": "The layered 1990s haircut named for Jennifer Aniston's Friends character is known as...",
+    "choices": [
+      "The Monica",
+      "The Phoebe",
+      "The Rachel",
+      "The Aniston"
+    ],
+    "answer": "The Rachel",
+    "note": "Requested in salons everywhere. My own layers are natural."
+  }
+}

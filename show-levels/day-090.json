@@ -1,0 +1,144 @@
+{
+  "day": 90,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Sea Cow Society",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Manatees are often known by which barnyard nickname?",
+          "choices": [
+            "Sea sheep",
+            "Sea goat",
+            "Sea mule",
+            "Sea cow"
+          ],
+          "answer": "Sea cow",
+          "note": "They graze on sea grass all day. Slow, round and unbothered. Goals."
+        },
+        {
+          "value": 200,
+          "text": "Manatees and dugongs belong to which order, named after the sirens of myth?",
+          "choices": [
+            "Cetacea",
+            "Sirenia",
+            "Pinnipedia",
+            "Proboscidea"
+          ],
+          "answer": "Sirenia",
+          "note": "Sailors supposedly mistook them for mermaids. It had been a long voyage."
+        },
+        {
+          "value": 300,
+          "text": "Unlike a manatee's rounded paddle, a dugong's tail is...",
+          "choices": [
+            "Fluked, like a dolphin's",
+            "Whip-thin, like a stingray's",
+            "Vertical, like a shark's",
+            "Flat and scaly, like a beaver's"
+          ],
+          "answer": "Fluked, like a dolphin's",
+          "note": "Dugongs also stick to the sea, while manatees wander up rivers."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Camp Counselors",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 2022 Met Gala, Blake Lively's Versace gown turned from copper to green in honor of which New York landmark?",
+          "choices": [
+            "Brooklyn Bridge",
+            "Chrysler Building",
+            "Statue of Liberty",
+            "Flatiron Building"
+          ],
+          "answer": "Statue of Liberty",
+          "note": "Copper goes green with age. I prefer to age like a fine tuna."
+        },
+        {
+          "value": 200,
+          "text": "At the 2019 Met Gala, Lady Gaga revealed how many outfits, one after another, on the pink carpet?",
+          "choices": [
+            "Two",
+            "Three",
+            "Five",
+            "Four"
+          ],
+          "answer": "Four",
+          "note": "Four looks in one entrance. I wear one outfit a day and still win."
+        },
+        {
+          "value": 300,
+          "text": "Which design duo made the golden 'Sun God' look Billy Porter wore to the 2019 Met Gala, carried in on a litter?",
+          "choices": [
+            "Viktor & Rolf",
+            "The Blonds",
+            "Dolce & Gabbana",
+            "Badgley Mischka"
+          ],
+          "answer": "The Blonds",
+          "note": "Carried in by six people. This is how I expect to arrive at dinner."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "A-List Animals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "George Clooney's longtime pet Max was what kind of animal?",
+          "choices": [
+            "Pot-bellied pig",
+            "Pygmy goat",
+            "Miniature horse",
+            "Capybara"
+          ],
+          "answer": "Pot-bellied pig",
+          "note": "A roommate who also loved snacks. I get it."
+        },
+        {
+          "value": 200,
+          "text": "Chris Evans gave which name to his rescue dog, a star of his social media?",
+          "choices": [
+            "Bucky",
+            "Scout",
+            "Dodger",
+            "Rocket"
+          ],
+          "answer": "Dodger",
+          "note": "After the dog in Disney's Oliver & Company."
+        },
+        {
+          "value": 300,
+          "text": "Ryan Gosling's dog, who once joined him on a late-night talk show, was named...",
+          "choices": [
+            "Hank",
+            "Winston",
+            "Baxter",
+            "George"
+          ],
+          "answer": "George",
+          "note": "A dog on a talk show couch. Cute, but I host my own show."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Ludwig's List",
+    "text": "How many symphonies did Ludwig van Beethoven complete?",
+    "choices": [
+      "Five",
+      "Nine",
+      "Seven",
+      "Twelve"
+    ],
+    "answer": "Nine",
+    "note": "The Ninth ends with the 'Ode to Joy'. Mine ends with a can opening."
+  }
+}
