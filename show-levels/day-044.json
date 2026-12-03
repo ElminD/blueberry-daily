@@ -31,7 +31,7 @@
         },
         {
           "value": 300,
-          "text": "ASICS started in 1949 under which big-cat brand name?",
+          "text": "ASICS grew out of a company founded in 1949 and known for which big-cat brand name?",
           "choices": [
             "Mizuno Panther",
             "Kobe Lion",
@@ -91,7 +91,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "Ben Robinson, the chef of Below Deck's first four seasons, comes from which country?",
+          "text": "Ben Robinson, Below Deck's original chef, comes from which country?",
           "choices": [
             "England",
             "Australia",

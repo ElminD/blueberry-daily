@@ -81,7 +81,7 @@
             "Cosco"
           ],
           "answer": "Evergreen",
-          "note": "Evergreen operates the ship, and all its ship names start with Ever."
+          "note": "Evergreen operates the ship, and most of its ship names start with Ever."
         }
       ]
     },
@@ -103,7 +103,7 @@
         },
         {
           "value": 200,
-          "text": "A living coelacanth was first identified off South Africa in which year?",
+          "text": "The first living coelacanth known to science was caught off South Africa in which year?",
           "choices": [
             "1898",
             "1958",
