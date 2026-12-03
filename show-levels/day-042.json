@@ -103,7 +103,7 @@
         },
         {
           "value": 200,
-          "text": "In which 1939 film does Scarlett O'Hara have a green velvet gown made from her mother's drapes?",
+          "text": "In which 1939 film does Scarlett O'Hara wear a famous green velvet gown she has made at Tara?",
           "choices": [
             "Gone with the Wind",
             "The Wizard of Oz",
@@ -111,11 +111,11 @@
             "Ninotchka"
           ],
           "answer": "Gone with the Wind",
-          "note": "Curtains: fashion's most underrated fabric store."
+          "note": "A very resourceful dressmaker, and a very dramatic entrance."
         },
         {
           "value": 300,
-          "text": "For The Carol Burnett Show's 1976 parody 'Went with the Wind!', who designed the famous curtain-rod dress?",
+          "text": "For The Carol Burnett Show's 1976 parody 'Went with the Wind!', who designed the famous dress with a rod across the shoulders?",
           "choices": [
             "Edith Head",
             "Bob Mackie",
@@ -123,7 +123,7 @@
             "Oscar de la Renta"
           ],
           "answer": "Bob Mackie",
-          "note": "Curtain rod still attached. Peak fashion comedy."
+          "note": "The rod stayed in. Peak fashion comedy."
         }
       ]
     }

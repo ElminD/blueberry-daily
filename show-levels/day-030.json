@@ -130,15 +130,15 @@
   ],
   "final": {
     "category": "reality-tv",
-    "title": "Outfit of the Day",
-    "text": "Vanderpump Rules star Stassi Schroeder had which date declared National OOTD Day?",
+    "title": "Runway Farewell",
+    "text": "On Project Runway, Heidi Klum tells eliminated designers, 'You're out. Auf...' what?",
     "choices": [
-      "June 30",
-      "April 1",
-      "September 15",
-      "January 30"
+      "Gesundheit",
+      "Willkommen",
+      "Wiedersehen",
+      "Danke schön"
     ],
-    "answer": "June 30",
-    "note": "OOTD means outfit of the day. Mine is always stripes."
+    "answer": "Wiedersehen",
+    "note": "It means until we see each other again. A hopeful way to leave the runway."
   }
 }

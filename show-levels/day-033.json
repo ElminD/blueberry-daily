@@ -49,15 +49,15 @@
       "clues": [
         {
           "value": 100,
-          "text": "When Vanderpump Rules began, what was Jax Taylor's job at SUR?",
+          "text": "SUR, the Lisa Vanderpump restaurant on Vanderpump Rules, is a backronym for which phrase?",
           "choices": [
-            "Busser",
-            "Valet",
-            "Bartender",
-            "Chef"
+            "Sunset Upscale Restaurant",
+            "Sexy Unique Restaurant",
+            "Stylish Urban Retreat",
+            "Social Upbeat Room"
           ],
-          "answer": "Bartender",
-          "note": "Behind the bar, shaking drinks and stirring the pot."
+          "answer": "Sexy Unique Restaurant",
+          "note": "Lisa has explained the name on the show. Sexy, unique and very good at stirring the pot."
         },
         {
           "value": 200,
