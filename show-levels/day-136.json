@@ -31,7 +31,7 @@
         },
         {
           "value": 300,
-          "text": "Southern Charm's Naomie Olindo co-founded which clothing line?",
+          "text": "Southern Charm's Naomie Olindo launched which clothing line?",
           "choices": [
             "Sewing Down South",
             "L'Abeye",
@@ -57,7 +57,7 @@
             "Germany"
           ],
           "answer": "Belgium",
-          "note": "Six designers, one rented truck to London and fashion history."
+          "note": "Six designers, one rented van to London and fashion history."
         },
         {
           "value": 200,
@@ -73,7 +73,7 @@
         },
         {
           "value": 300,
-          "text": "All of the Antwerp Six studied at which school?",
+          "text": "The Antwerp Six trained at which school?",
           "choices": [
             "Central Saint Martins",
             "La Cambre",

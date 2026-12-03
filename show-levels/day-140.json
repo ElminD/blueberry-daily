@@ -133,12 +133,12 @@
     "title": "I Love You How Much?",
     "text": "In Avengers: Endgame (2019), Morgan Stark tells Tony 'I love you' followed by which number?",
     "choices": [
-      "1000",
-      "9000",
-      "3000",
+      "1,000",
+      "9,000",
+      "3,000",
       "1,000,000"
     ],
-    "answer": "3000",
+    "answer": "3,000",
     "note": "I love you 3000 Cheez-Its."
   }
 }

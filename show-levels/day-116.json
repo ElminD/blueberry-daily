@@ -91,27 +91,27 @@
       "clues": [
         {
           "value": 100,
-          "text": "Vanderpump Rules DJ James Kennedy was born in which city?",
+          "text": "Vanderpump Rules star Stassi Schroeder was born in which city?",
           "choices": [
-            "London",
-            "Los Angeles",
-            "Dublin",
-            "Sydney"
+            "Houston",
+            "New Orleans",
+            "Nashville",
+            "Atlanta"
           ],
-          "answer": "London",
-          "note": "A British DJ in West Hollywood. The accent does a lot of work."
+          "answer": "New Orleans",
+          "note": "Born in the Big Easy. The beignets must have been a lot to resist."
         },
         {
           "value": 200,
-          "text": "Vanderpump Rules star Tom Sandoval hails from which city?",
+          "text": "Vanderpump Rules star Scheana Shay was born in which California city?",
           "choices": [
-            "Kansas City",
-            "Chicago",
-            "Louisville",
-            "St. Louis"
+            "Palm Springs",
+            "West Covina",
+            "San Diego",
+            "Sacramento"
           ],
-          "answer": "St. Louis",
-          "note": "Missouri raised, West Hollywood styled."
+          "answer": "West Covina",
+          "note": "A California girl through and through. Sunbeams guaranteed."
         },
         {
           "value": 300,

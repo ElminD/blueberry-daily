@@ -73,15 +73,15 @@
         },
         {
           "value": 300,
-          "text": "Pima cotton is named for the Pima people of which US state?",
+          "text": "Denim takes its name from a French phrase meaning 'from' which city?",
           "choices": [
-            "Georgia",
-            "Arizona",
-            "Mississippi",
-            "Oklahoma"
+            "Lyon",
+            "Marseille",
+            "Nîmes",
+            "Bordeaux"
           ],
-          "answer": "Arizona",
-          "note": "Extra-long fibers make it extra soft. Top-tier napping fabric."
+          "answer": "Nîmes",
+          "note": "De Nîmes became denim. A fabric that has outlasted every trend."
         }
       ]
     },
