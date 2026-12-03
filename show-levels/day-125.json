@@ -27,7 +27,7 @@
             "E"
           ],
           "answer": "E",
-          "note": "Blueberry has three of them. Coincidence? No."
+          "note": "Blueberry has two of them. Coincidence? No."
         },
         {
           "value": 300,
@@ -131,7 +131,7 @@
   "final": {
     "category": "reality-tv",
     "title": "Captain Lee Says",
-    "text": "On Below Deck, what does Captain Lee famously say he will hand a crew member who gets fired?",
+    "text": "On Below Deck, what does Captain Lee famously threaten to give crew members who step out of line?",
     "choices": [
       "A bus pass home",
       "A plane ticket home",

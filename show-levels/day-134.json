@@ -81,7 +81,7 @@
             "Moskva Masquerade"
           ],
           "answer": "Neva Masquerade",
-          "note": "Masquerade, for the mask on its face. Very glamorous."
+          "note": "Said to be for the mask on its face. Very glamorous."
         }
       ]
     },
@@ -131,7 +131,7 @@
   "final": {
     "category": "animals",
     "title": "Sky Diver",
-    "text": "Which falcon tops 200 mph in its hunting dive, called a stoop?",
+    "text": "Which falcon is famed for a hunting dive, or stoop, said to top 200 mph?",
     "choices": [
       "Gyrfalcon",
       "Peregrine falcon",
@@ -139,6 +139,6 @@
       "American kestrel"
     ],
     "answer": "Peregrine falcon",
-    "note": "The fastest animal on Earth. I topped out at hallway speed."
+    "note": "Often called the fastest animal on Earth. I topped out at hallway speed."
   }
 }

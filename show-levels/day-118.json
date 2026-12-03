@@ -91,7 +91,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "Which 2022 Southern Charm spin-off follows the staff of Leva Bonaparte's Charleston nightspot?",
+          "text": "Which 2022 Southern Charm spin-off followed the staff of Leva Bonaparte's Charleston nightspot?",
           "choices": [
             "Southern Charm Savannah",
             "Southern Charm New Orleans",
@@ -103,7 +103,7 @@
         },
         {
           "value": 200,
-          "text": "On Southern Hospitality, the staff work at which King Street venue owned by Leva Bonaparte?",
+          "text": "In season 1 of Southern Hospitality, the staff worked at which King Street venue owned by Leva Bonaparte?",
           "choices": [
             "Halls Chophouse",
             "The Darling Oyster Bar",
@@ -115,7 +115,7 @@
         },
         {
           "value": 300,
-          "text": "Leva Bonaparte's champagne and whiskey bar on King Street is called...",
+          "text": "Southern Charm's Leva Bonaparte opened a King Street lounge with whiskey and champagne rooms called...",
           "choices": [
             "Whiskey N' Pearls",
             "Bourbon N' Bubbles",
