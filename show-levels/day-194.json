@@ -1,0 +1,144 @@
+{
+  "day": 194,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Howl About That",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a family group of wolves called?",
+          "choices": [
+            "Pride",
+            "Herd",
+            "Pack",
+            "Flock"
+          ],
+          "answer": "Pack",
+          "note": "Awoo."
+        },
+        {
+          "value": 200,
+          "text": "Which small Sahara fox is famous for its enormous ears?",
+          "choices": [
+            "Arctic fox",
+            "Red fox",
+            "Gray fox",
+            "Fennec fox"
+          ],
+          "answer": "Fennec fox",
+          "note": "Ears for hearing and cooling."
+        },
+        {
+          "value": 300,
+          "text": "What is the scientific name of the red fox?",
+          "choices": [
+            "Vulpes vulpes",
+            "Canis lupus",
+            "Vulpes lagopus",
+            "Urocyon cinereoargenteus"
+          ],
+          "answer": "Vulpes vulpes",
+          "note": "Double name, double cute."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Pattern Recognition",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which pleated knee-length garment is traditionally made from a clan's tartan?",
+          "choices": [
+            "Sarong",
+            "Kilt",
+            "Tutu",
+            "Poncho"
+          ],
+          "answer": "Kilt",
+          "note": "A Scottish classic."
+        },
+        {
+          "value": 200,
+          "text": "Which jagged two-tone check is named after a dog's tooth?",
+          "choices": [
+            "Gingham",
+            "Argyle",
+            "Houndstooth",
+            "Plaid"
+          ],
+          "answer": "Houndstooth",
+          "note": "Classic for coats."
+        },
+        {
+          "value": 300,
+          "text": "Glen plaid is also known by which royal title?",
+          "choices": [
+            "King's check",
+            "Duke's plaid",
+            "Queen's tartan",
+            "Prince of Wales check"
+          ],
+          "answer": "Prince of Wales check",
+          "note": "A royal wardrobe staple."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Mansion Mews",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which US state is the famous Bachelor mansion?",
+          "choices": [
+            "California",
+            "Florida",
+            "Texas",
+            "Nevada"
+          ],
+          "answer": "California",
+          "note": "A roses-filled property."
+        },
+        {
+          "value": 200,
+          "text": "In which California city is the Bachelor mansion located?",
+          "choices": [
+            "Malibu",
+            "Agoura Hills",
+            "Beverly Hills",
+            "Pasadena"
+          ],
+          "answer": "Agoura Hills",
+          "note": "In the Santa Monica Mountains."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the Bachelor mansion property?",
+          "choices": [
+            "Casa del Sol",
+            "Villa Rosa",
+            "Villa de la Vina",
+            "Rancho Bella"
+          ],
+          "answer": "Villa de la Vina",
+          "note": "Many roses have been given there."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Kitty's Hometown",
+    "text": "In which English city's suburbs was Hello Kitty born, according to Sanrio?",
+    "choices": [
+      "Manchester",
+      "Liverpool",
+      "Bristol",
+      "London"
+    ],
+    "answer": "London",
+    "note": "Hello, Kitty."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 174,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Winter House Warm-Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Winter House season 1, the Summer House cast was joined by the cast of which other Bravo show?",
+          "choices": [
+            "Below Deck",
+            "Vanderpump Rules",
+            "Southern Charm",
+            "RHONY"
+          ],
+          "answer": "Southern Charm",
+          "note": "Cold weather, hot tempers."
+        },
+        {
+          "value": 200,
+          "text": "Winter House seasons 1 and 2 were filmed in which Vermont ski town?",
+          "choices": [
+            "Killington",
+            "Burlington",
+            "Woodstock",
+            "Stowe"
+          ],
+          "answer": "Stowe",
+          "note": "Cozy cabin, no sunbeams."
+        },
+        {
+          "value": 300,
+          "text": "Winter House season 3 was filmed in which Colorado ski town?",
+          "choices": [
+            "Steamboat Springs",
+            "Aspen",
+            "Vail",
+            "Telluride"
+          ],
+          "answer": "Steamboat Springs",
+          "note": "Hot tubs and snow."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Special Delivery",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Oviparous animals reproduce by laying what?",
+          "choices": [
+            "Live young",
+            "Eggs",
+            "Spores",
+            "Seeds"
+          ],
+          "answer": "Eggs",
+          "note": "Birds and many reptiles do it."
+        },
+        {
+          "value": 200,
+          "text": "Animals that give birth to live young are called what?",
+          "choices": [
+            "Oviparous",
+            "Parthenogenic",
+            "Viviparous",
+            "Anamniotic"
+          ],
+          "answer": "Viviparous",
+          "note": "Cats are viviparous, kittens and all."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for eggs that hatch inside the mother, as in many sharks?",
+          "choices": [
+            "Oviparous",
+            "Parthenogenetic",
+            "Metamorphic",
+            "Ovoviviparous"
+          ],
+          "answer": "Ovoviviparous",
+          "note": "Big word, small pups."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Dua Diligence",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which city was Dua Lipa born?",
+          "choices": [
+            "London",
+            "Tirana",
+            "Pristina",
+            "Manchester"
+          ],
+          "answer": "London",
+          "note": "Her family is from Kosovo."
+        },
+        {
+          "value": 200,
+          "text": "Which 2020 Dua Lipa album includes Don't Start Now and Levitating?",
+          "choices": [
+            "Radical Optimism",
+            "Future Nostalgia",
+            "Club Future Nostalgia",
+            "Houdini"
+          ],
+          "answer": "Future Nostalgia",
+          "note": "Disco for the win."
+        },
+        {
+          "value": 300,
+          "text": "With which Scottish DJ did Dua Lipa team up for the 2018 hit One Kiss?",
+          "choices": [
+            "David Guetta",
+            "Avicii",
+            "Calvin Harris",
+            "Martin Garrix"
+          ],
+          "answer": "Calvin Harris",
+          "note": "One kiss, many streams."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Up, Up, Up",
+    "text": "In the stage musical Cats, a chosen Jellicle cat rises to which place for a new life?",
+    "choices": [
+      "Jellicle Heights",
+      "Old Deuteronomy's Roof",
+      "Skimbleshanks Station",
+      "The Heaviside Layer"
+    ],
+    "answer": "The Heaviside Layer",
+    "note": "Jellicle cats are best!"
+  }
+}

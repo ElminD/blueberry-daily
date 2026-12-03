@@ -1,0 +1,144 @@
+{
+  "day": 182,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "All Puffed Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does a pufferfish do when threatened?",
+          "choices": [
+            "Buries itself in sand",
+            "Turns transparent",
+            "Inflates into a ball",
+            "Glows"
+          ],
+          "answer": "Inflates into a ball",
+          "note": "It gulps water to puff up."
+        },
+        {
+          "value": 200,
+          "text": "What is the Japanese name for the delicacy made from pufferfish?",
+          "choices": [
+            "Unagi",
+            "Uni",
+            "Toro",
+            "Fugu"
+          ],
+          "answer": "Fugu",
+          "note": "It is prepared only by licensed chefs."
+        },
+        {
+          "value": 300,
+          "text": "Which potent neurotoxin is found in the organs of pufferfish?",
+          "choices": [
+            "Tetrodotoxin",
+            "Curare",
+            "Strychnine",
+            "Cyanide"
+          ],
+          "answer": "Tetrodotoxin",
+          "note": "Never snack on the pufferfish."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Plastics Dress Code",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Mean Girls (2004), which animal is Karen at the Halloween party?",
+          "choices": [
+            "A cat",
+            "A mouse",
+            "A bat",
+            "A swan"
+          ],
+          "answer": "A mouse",
+          "note": "I'm a mouse, duh."
+        },
+        {
+          "value": 200,
+          "text": "In Mean Girls (2004), the Plastics may wear their hair in what style only once a week?",
+          "choices": [
+            "Braids",
+            "A bun",
+            "A ponytail",
+            "Pigtails"
+          ],
+          "answer": "A ponytail",
+          "note": "On Wednesdays we wear pink."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer for Mean Girls (2004)?",
+          "choices": [
+            "Sandy Powell",
+            "Colleen Atwood",
+            "Patricia Field",
+            "Mary Jane Fort"
+          ],
+          "answer": "Mary Jane Fort",
+          "note": "Costumes were part of the plot."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Click Wheel Classics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Apple's dancing-silhouette iPod ads, what color were the earbuds?",
+          "choices": [
+            "White",
+            "Black",
+            "Red",
+            "Silver"
+          ],
+          "answer": "White",
+          "note": "An iconic white cable."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Apple release the first iPod?",
+          "choices": [
+            "1999",
+            "2001",
+            "2003",
+            "2005"
+          ],
+          "answer": "2001",
+          "note": "Pocket-size music, big sound."
+        },
+        {
+          "value": 300,
+          "text": "The first iPod's slogan promised how many songs in your pocket?",
+          "choices": [
+            "500",
+            "5,000",
+            "1,000",
+            "10,000"
+          ],
+          "answer": "1,000",
+          "note": "Large for 2001."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Spill the Tea",
+    "text": "The Kermit sipping tea meme comes from a 2014 ad for which tea brand?",
+    "choices": [
+      "Tetley",
+      "Twinings",
+      "Celestial Seasonings",
+      "Lipton"
+    ],
+    "answer": "Lipton",
+    "note": "But that's none of my business."
+  }
+}

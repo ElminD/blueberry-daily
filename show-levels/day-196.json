@@ -1,0 +1,144 @@
+{
+  "day": 196,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Dress Code Decoded",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2013 Met Gala theme was '___: Chaos to Couture'. Which music-born style fills the blank?",
+          "choices": [
+            "Punk",
+            "Goth",
+            "Disco",
+            "Glam"
+          ],
+          "answer": "Punk",
+          "note": "Safety pins and couture."
+        },
+        {
+          "value": 200,
+          "text": "The 2015 Met Gala theme was '___: Through the Looking Glass'. Which country fills the blank?",
+          "choices": [
+            "Japan",
+            "China",
+            "India",
+            "France"
+          ],
+          "answer": "China",
+          "note": "Opulent looks."
+        },
+        {
+          "value": 300,
+          "text": "The 2024 Met Gala dress code was 'The Garden of ___'.",
+          "choices": [
+            "Eden",
+            "Dreams",
+            "Time",
+            "Roses"
+          ],
+          "answer": "Time",
+          "note": "Sleeping Beauties exhibition."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Latitude Attitude",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the line at 0 degrees latitude?",
+          "choices": [
+            "Prime Meridian",
+            "Tropic of Cancer",
+            "Arctic Circle",
+            "Equator"
+          ],
+          "answer": "Equator",
+          "note": "Splits north from south."
+        },
+        {
+          "value": 200,
+          "text": "The prime meridian runs through which London district?",
+          "choices": [
+            "Greenwich",
+            "Westminster",
+            "Camden",
+            "Chelsea"
+          ],
+          "answer": "Greenwich",
+          "note": "Zero degrees longitude."
+        },
+        {
+          "value": 300,
+          "text": "Which tropic lies north of the equator?",
+          "choices": [
+            "Tropic of Capricorn",
+            "Tropic of Cancer",
+            "Arctic Circle",
+            "Antarctic Circle"
+          ],
+          "answer": "Tropic of Cancer",
+          "note": "The northern tropic."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "On Porpoise",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a baby bottlenose dolphin called?",
+          "choices": [
+            "Kit",
+            "Joey",
+            "Calf",
+            "Cygnet"
+          ],
+          "answer": "Calf",
+          "note": "Calves stay with their mothers."
+        },
+        {
+          "value": 200,
+          "text": "The tiny vaquita porpoise lives only in which body of water?",
+          "choices": [
+            "Gulf of Mexico",
+            "Persian Gulf",
+            "Bay of Bengal",
+            "Gulf of California"
+          ],
+          "answer": "Gulf of California",
+          "note": "One tiny range."
+        },
+        {
+          "value": 300,
+          "text": "Porpoise teeth are what shape, unlike a dolphin's cone-shaped teeth?",
+          "choices": [
+            "Spade-shaped",
+            "Needle-like",
+            "Hooked",
+            "Saw-edged"
+          ],
+          "answer": "Spade-shaped",
+          "note": "A neat vet tip."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Survival Guide",
+    "text": "Ned's Declassified School Survival Guide's middle school is named after which US president?",
+    "choices": [
+      "Andrew Jackson",
+      "James K. Polk",
+      "Millard Fillmore",
+      "Grover Cleveland"
+    ],
+    "answer": "James K. Polk",
+    "note": "James K. Polk Middle School."
+  }
+}
