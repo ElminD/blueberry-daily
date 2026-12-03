@@ -1,0 +1,144 @@
+{
+  "day": 266,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Hot Questions Hot Wings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosts the interview show Hot Ones, asking celebrities questions over spicy wings?",
+          "choices": [
+            "Chris Schonberger",
+            "Gordon Ramsay",
+            "Sean Evans",
+            "Bobby Flay"
+          ],
+          "answer": "Sean Evans",
+          "note": "Hot questions, hotter wings."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the Hot Ones sauce that guests add to the final wing?",
+          "choices": [
+            "Da' Bomb",
+            "Los Calientes",
+            "The Classic",
+            "The Last Dab"
+          ],
+          "answer": "The Last Dab",
+          "note": "Their own sauce for the last wing."
+        },
+        {
+          "value": 300,
+          "text": "Which notoriously harsh sauce has long held the number 8 spot in the Hot Ones lineup?",
+          "choices": [
+            "Da' Bomb Beyond Insanity",
+            "Mad Dog 357",
+            "Blair's Mega Death",
+            "Dave's Insanity"
+          ],
+          "answer": "Da' Bomb Beyond Insanity",
+          "note": "Guests tend to react very loudly."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Humpback Hits",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What color is an adult beluga whale?",
+          "choices": [
+            "Grey",
+            "White",
+            "Black",
+            "Pink"
+          ],
+          "answer": "White",
+          "note": "Calves are born grey."
+        },
+        {
+          "value": 200,
+          "text": "Beluga whales are nicknamed the 'sea ...' of which songbird, for their chirps and whistles?",
+          "choices": [
+            "Parrot",
+            "Nightingale",
+            "Canary",
+            "Robin"
+          ],
+          "answer": "Canary",
+          "note": "They are very talkative whales."
+        },
+        {
+          "value": 300,
+          "text": "The humpback whale's genus name means 'big wing' after its long flippers. What is it?",
+          "choices": [
+            "Balaenoptera",
+            "Physeter",
+            "Orcinus",
+            "Megaptera"
+          ],
+          "answer": "Megaptera",
+          "note": "Mega plus ptera. Big wings."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Met Gala Calendar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Met Gala is traditionally held on the first Monday of which month?",
+          "choices": [
+            "May",
+            "April",
+            "June",
+            "October"
+          ],
+          "answer": "May",
+          "note": "The fashion world's big night."
+        },
+        {
+          "value": 200,
+          "text": "The 2021 Met Gala was delayed and held in which month?",
+          "choices": [
+            "October",
+            "September",
+            "November",
+            "July"
+          ],
+          "answer": "September",
+          "note": "It was held in September that year."
+        },
+        {
+          "value": 300,
+          "text": "In which year was the very first Met Gala held?",
+          "choices": [
+            "1946",
+            "1963",
+            "1948",
+            "1995"
+          ],
+          "answer": "1948",
+          "note": "Over seven decades of red carpets."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Chaser Chatter",
+    "text": "Who has hosted The Chase (UK, ITV) since the show began in 2009?",
+    "choices": [
+      "Alexander Armstrong",
+      "Ben Shephard",
+      "Jeremy Clarkson",
+      "Bradley Walsh"
+    ],
+    "answer": "Bradley Walsh",
+    "note": "A friendly face against the Chasers."
+  }
+}

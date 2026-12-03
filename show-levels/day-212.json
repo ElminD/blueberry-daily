@@ -1,0 +1,144 @@
+{
+  "day": 212,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Checking In",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Season 1 of The White Lotus is set in which US state?",
+          "choices": [
+            "Hawaii",
+            "Florida",
+            "California",
+            "Texas"
+          ],
+          "answer": "Hawaii",
+          "note": "A resort full of drama."
+        },
+        {
+          "value": 200,
+          "text": "Season 2 of The White Lotus is set on which Italian island?",
+          "choices": [
+            "Sardinia",
+            "Capri",
+            "Elba",
+            "Sicily"
+          ],
+          "answer": "Sicily",
+          "note": "Luxury, lemons and trouble."
+        },
+        {
+          "value": 300,
+          "text": "Which creator wrote and directed the first two seasons of The White Lotus?",
+          "choices": [
+            "Ryan Murphy",
+            "Mike Judge",
+            "Mike White",
+            "Jordan Peele"
+          ],
+          "answer": "Mike White",
+          "note": "Check-in is the best part."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Lost in Translation",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The French name of the Papillon dog breed means which insect?",
+          "choices": [
+            "Moth",
+            "Dragonfly",
+            "Butterfly",
+            "Bee"
+          ],
+          "answer": "Butterfly",
+          "note": "Named for the ears."
+        },
+        {
+          "value": 200,
+          "text": "The name Shih Tzu comes from the Chinese word for which animal?",
+          "choices": [
+            "Tiger",
+            "Lion",
+            "Panda",
+            "Dragon"
+          ],
+          "answer": "Lion",
+          "note": "A lion who loves lap time."
+        },
+        {
+          "value": 300,
+          "text": "Besides running the dog pound, which job did Louis Dobermann have when he created the Doberman Pinscher?",
+          "choices": [
+            "Tax collector",
+            "Sailor",
+            "Baker",
+            "Blacksmith"
+          ],
+          "answer": "Tax collector",
+          "note": "A tax collector who wanted a loyal guard dog."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Very Versace",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which sister of Gianni Versace was the house's longtime creative director?",
+          "choices": [
+            "Donatella",
+            "Gabriella",
+            "Isabella",
+            "Allegra"
+          ],
+          "answer": "Donatella",
+          "note": "Platinum blonde, always glamorous."
+        },
+        {
+          "value": 200,
+          "text": "Versace's Greek key border pattern has which name?",
+          "choices": [
+            "Barocco",
+            "Medusa",
+            "Tribute",
+            "Greca"
+          ],
+          "answer": "Greca",
+          "note": "A pattern as old as Greece."
+        },
+        {
+          "value": 300,
+          "text": "In which southern Italian city was Gianni Versace born?",
+          "choices": [
+            "Naples",
+            "Palermo",
+            "Reggio Calabria",
+            "Bari"
+          ],
+          "answer": "Reggio Calabria",
+          "note": "Right at the toe of the boot."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Brokerage Brothers",
+    "text": "On Selling Sunset, Jason and Brett Oppenheim, who run The Oppenheim Group, are what relation to each other?",
+    "choices": [
+      "Cousins",
+      "Father and son",
+      "Twin brothers",
+      "Half-brothers"
+    ],
+    "answer": "Twin brothers",
+    "note": "Two Oppenheims, double the listings."
+  }
+}

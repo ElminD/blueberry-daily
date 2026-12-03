@@ -1,0 +1,144 @@
+{
+  "day": 225,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Xtina Files",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Christina Aguilera joined an all-star cover of 'Lady Marmalade' for the 2001 soundtrack of which film?",
+          "choices": [
+            "Chicago",
+            "Moulin Rouge!",
+            "Down with Love",
+            "Coyote Ugly"
+          ],
+          "answer": "Moulin Rouge!",
+          "note": "Four singers, one big hit. I stole the spotlight only once."
+        },
+        {
+          "value": 200,
+          "text": "Which 2002 Christina Aguilera album includes 'Beautiful' and 'Fighter'?",
+          "choices": [
+            "Back to Basics",
+            "Bionic",
+            "Stripped",
+            "Lotus"
+          ],
+          "answer": "Stripped",
+          "note": "A big reinvention, and a very good album."
+        },
+        {
+          "value": 300,
+          "text": "Which songwriter and former 4 Non Blondes singer wrote Christina Aguilera's ballad 'Beautiful'?",
+          "choices": [
+            "Alanis Morissette",
+            "Pat Benatar",
+            "Sheryl Crow",
+            "Linda Perry"
+          ],
+          "answer": "Linda Perry",
+          "note": "A songwriter's song, and everybody's favorite."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Cabs Are Here",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jersey Shore, which nickname belongs to cast member Nicole Polizzi?",
+          "choices": [
+            "Snooki",
+            "The Situation",
+            "Pauly D",
+            "JWoww"
+          ],
+          "answer": "Snooki",
+          "note": "A tiny cat-sized legend with a big poof."
+        },
+        {
+          "value": 200,
+          "text": "In season 1 of Jersey Shore, the house was in which New Jersey beach town?",
+          "choices": [
+            "Atlantic City",
+            "Seaside Heights",
+            "Asbury Park",
+            "Wildwood"
+          ],
+          "answer": "Seaside Heights",
+          "note": "Season 1 only. Later seasons moved around."
+        },
+        {
+          "value": 300,
+          "text": "On Jersey Shore, the roommates had to work at which boardwalk T-shirt shop?",
+          "choices": [
+            "Beach Bazaar",
+            "Tee Time",
+            "Shore Store",
+            "Sandy's Tees"
+          ],
+          "answer": "Shore Store",
+          "note": "Work shirts, then GTL. Priorities."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Crown Couture",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Grace Kelly's 1956 wedding made her the princess of which principality?",
+          "choices": [
+            "Liechtenstein",
+            "Andorra",
+            "San Marino",
+            "Monaco"
+          ],
+          "answer": "Monaco",
+          "note": "A film star became a real princess."
+        },
+        {
+          "value": 200,
+          "text": "To pay for the fabric of her 1947 wedding dress, Princess Elizabeth had to save up what?",
+          "choices": [
+            "Ration coupons",
+            "Silver coins",
+            "Gold bars",
+            "War bonds"
+          ],
+          "answer": "Ration coupons",
+          "note": "Even a princess had to follow postwar rules."
+        },
+        {
+          "value": 300,
+          "text": "Which MGM costume designer made Grace Kelly's 1956 wedding dress?",
+          "choices": [
+            "Edith Head",
+            "Helen Rose",
+            "Adrian",
+            "Irene Sharaff"
+          ],
+          "answer": "Helen Rose",
+          "note": "Studio couture at its finest."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Latin Buzz",
+    "text": "Scientific names: Apis mellifera is the Latin name of which insect?",
+    "choices": [
+      "Bumblebee",
+      "Carpenter bee",
+      "Western honeybee",
+      "Yellowjacket wasp"
+    ],
+    "answer": "Western honeybee",
+    "note": "Busy bees. I only knock things off shelves."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 271,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "GIF Reaction Hall",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which rapper is shown rejecting one thing and approving another in a 2015 meme from the Hotline Bling video?",
+          "choices": [
+            "Kanye West",
+            "Lil Wayne",
+            "The Weeknd",
+            "Drake"
+          ],
+          "answer": "Drake",
+          "note": "The meme format is used everywhere."
+        },
+        {
+          "value": 200,
+          "text": "In the Roll Safe meme, what does the grinning man tap with a finger?",
+          "choices": [
+            "His temple",
+            "His forehead",
+            "His chin",
+            "His nose"
+          ],
+          "answer": "His temple",
+          "note": "Can't be broke if you think smart."
+        },
+        {
+          "value": 300,
+          "text": "The Blinking White Guy GIF is from a 2013 video by which video game website?",
+          "choices": [
+            "GameSpot",
+            "Giant Bomb",
+            "IGN",
+            "Kotaku"
+          ],
+          "answer": "Giant Bomb",
+          "note": "Drew Scanlon, the face of the reaction."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Hum Dinger",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What sugary flower liquid do hummingbirds drink?",
+          "choices": [
+            "Pollen",
+            "Sap",
+            "Nectar",
+            "Honey"
+          ],
+          "answer": "Nectar",
+          "note": "They visit hundreds of flowers daily."
+        },
+        {
+          "value": 200,
+          "text": "Hummingbirds are the only birds that can sustain flight in which direction?",
+          "choices": [
+            "Upward",
+            "Sideways",
+            "Downward",
+            "Backward"
+          ],
+          "answer": "Backward",
+          "note": "Their wings rotate in a figure eight."
+        },
+        {
+          "value": 300,
+          "text": "What is the name for the energy-saving nightly state of lowered body temperature and metabolism in hummingbirds?",
+          "choices": [
+            "Torpor",
+            "Hibernation",
+            "Estivation",
+            "Brumation"
+          ],
+          "answer": "Torpor",
+          "note": "A short nap that saves energy."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "It's in the Bag",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do you call a small evening bag with no handles, made to be held in the hand?",
+          "choices": [
+            "Satchel",
+            "Clutch",
+            "Hobo",
+            "Baguette"
+          ],
+          "answer": "Clutch",
+          "note": "Perfect for lipstick and a key."
+        },
+        {
+          "value": 200,
+          "text": "What large open-topped bag with two parallel handles has a name meaning 'to carry'?",
+          "choices": [
+            "Bucket bag",
+            "Duffel",
+            "Tote",
+            "Satchel"
+          ],
+          "answer": "Tote",
+          "note": "The bag that holds everything."
+        },
+        {
+          "value": 300,
+          "text": "What small, hard, jewel-like evening case did Van Cleef & Arpels name?",
+          "choices": [
+            "Reticule",
+            "Pochette",
+            "Clutch",
+            "Minaudière"
+          ],
+          "answer": "Minaudière",
+          "note": "Charles Arpels coined it in the 1930s."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Sugar-Free Zone",
+    "text": "Which sweetener, also labeled as 'birch sugar', is toxic to pets even in small amounts?",
+    "choices": [
+      "Xylitol",
+      "Sorbitol",
+      "Erythritol",
+      "Stevia"
+    ],
+    "answer": "Xylitol",
+    "note": "Check labels. Keep the sugar-free gum out of reach."
+  }
+}

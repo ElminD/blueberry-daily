@@ -1,0 +1,144 @@
+{
+  "day": 275,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Tail Not Included",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which body part is the Manx cat famous for lacking?",
+          "choices": [
+            "Ears",
+            "Whiskers",
+            "Hind legs",
+            "Tail"
+          ],
+          "answer": "Tail",
+          "note": "A cat with no tail, still full of attitude."
+        },
+        {
+          "value": 200,
+          "text": "The Manx breed comes from which island in the Irish Sea?",
+          "choices": [
+            "Isle of Man",
+            "Isle of Wight",
+            "Jersey",
+            "Anglesey"
+          ],
+          "answer": "Isle of Man",
+          "note": "The island gave the breed its name."
+        },
+        {
+          "value": 300,
+          "text": "What is the breeders' term for a Manx with no tail at all?",
+          "choices": [
+            "Stumpy",
+            "Rumpy",
+            "Riser",
+            "Stubby"
+          ],
+          "answer": "Rumpy",
+          "note": "The classic tailless Manx."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Bonus Round Bliss",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Wheel of Fortune (US) bonus round, how many extra consonants does the player pick, besides R, S, T, L, N and E?",
+          "choices": [
+            "2",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": "3",
+          "note": "Plus one vowel."
+        },
+        {
+          "value": 200,
+          "text": "How many seconds does the Wheel of Fortune (US) bonus round player have to solve the puzzle?",
+          "choices": [
+            "5",
+            "15",
+            "20",
+            "10"
+          ],
+          "answer": "10",
+          "note": "Ten seconds on the clock."
+        },
+        {
+          "value": 300,
+          "text": "In what year did Wheel of Fortune (US) begin giving bonus-round players R, S, T, L, N and E for free?",
+          "choices": [
+            "1988",
+            "1975",
+            "1992",
+            "1983"
+          ],
+          "answer": "1988",
+          "note": "A change that made the round more fun."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Coop Couture",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which red-brown chicken breed is named after a small US state?",
+          "choices": [
+            "Delaware",
+            "Rhode Island Red",
+            "New Hampshire",
+            "Plymouth Rock"
+          ],
+          "answer": "Rhode Island Red",
+          "note": "A good backyard bird."
+        },
+        {
+          "value": 200,
+          "text": "Which fluffy chicken breed has fur-like feathers and black skin?",
+          "choices": [
+            "Polish",
+            "Cochin",
+            "Silkie",
+            "Sebright"
+          ],
+          "answer": "Silkie",
+          "note": "A fluffy chicken with black skin."
+        },
+        {
+          "value": 300,
+          "text": "Leghorn chickens are named after which Italian port city?",
+          "choices": [
+            "Genoa",
+            "Naples",
+            "Venice",
+            "Livorno"
+          ],
+          "answer": "Livorno",
+          "note": "Leghorn is the English name for Livorno."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "North Shore Barrels",
+    "text": "In Blue Crush (2002), which famous Oahu surf break does Anne Marie compete at?",
+    "choices": [
+      "Pipeline",
+      "Waimea Bay",
+      "Jaws",
+      "Sunset Beach"
+    ],
+    "answer": "Pipeline",
+    "note": "The big wave of the movie."
+  }
+}

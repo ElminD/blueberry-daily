@@ -1,0 +1,144 @@
+{
+  "day": 285,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Ogres and Minions",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which band's song All Star plays over the opening of the 2001 film Shrek?",
+          "choices": [
+            "Sugar Ray",
+            "Smash Mouth",
+            "Third Eye Blind",
+            "Fountains of Wayne"
+          ],
+          "answer": "Smash Mouth",
+          "note": "Somebody once told me. No, I won't finish the lyric."
+        },
+        {
+          "value": 200,
+          "text": "Which artist wrote and performed Happy for Despicable Me 2?",
+          "choices": [
+            "Bruno Mars",
+            "Justin Timberlake",
+            "Ed Sheeran",
+            "Pharrell Williams"
+          ],
+          "answer": "Pharrell Williams",
+          "note": "Clap along if you feel like a Minion."
+        },
+        {
+          "value": 300,
+          "text": "Which band performed Accidentally in Love in Shrek 2?",
+          "choices": [
+            "Maroon 5",
+            "Counting Crows",
+            "Goo Goo Dolls",
+            "Train"
+          ],
+          "answer": "Counting Crows",
+          "note": "An Oscar-nominated song about falling for an ogre."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Pigment Party",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the general name for the pigment that colors fur, skin and eyes?",
+          "choices": [
+            "Melanin",
+            "Keratin",
+            "Collagen",
+            "Carotene"
+          ],
+          "answer": "Melanin",
+          "note": "Lots of melanin, lots of fabulous."
+        },
+        {
+          "value": 200,
+          "text": "Which form of melanin makes red, orange and cream fur?",
+          "choices": [
+            "Eumelanin",
+            "Neuromelanin",
+            "Pheomelanin",
+            "Carotenoid"
+          ],
+          "answer": "Pheomelanin",
+          "note": "Orange cats have this in spades."
+        },
+        {
+          "value": 300,
+          "text": "Variants of which gene turn a cat's black fur chocolate or cinnamon?",
+          "choices": [
+            "TYRP1 (the B locus)",
+            "The O locus",
+            "The D locus",
+            "The A locus"
+          ],
+          "answer": "TYRP1 (the B locus)",
+          "note": "A vet-level coat-color question for you."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Mood Board",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which New York fabric store do Project Runway designers shop at?",
+          "choices": [
+            "Joann",
+            "Hobby Lobby",
+            "Michaels",
+            "Mood"
+          ],
+          "answer": "Mood",
+          "note": "Mood is a designer's playground."
+        },
+        {
+          "value": 200,
+          "text": "Mood's Boston terrier shop dog, a Project Runway favorite, goes by what name?",
+          "choices": [
+            "Fabric",
+            "Swatch",
+            "Thimble",
+            "Bobbin"
+          ],
+          "answer": "Swatch",
+          "note": "A fabric store dog with a fabric store name."
+        },
+        {
+          "value": 300,
+          "text": "Tim Gunn's famous Project Runway catchphrase is 'Make it...' what?",
+          "choices": [
+            "Pop",
+            "Sing",
+            "Count",
+            "Work"
+          ],
+          "answer": "Work",
+          "note": "Make it work, and then nap on it."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "What's in a Name",
+    "text": "The name Uniqlo is a shortened form of which two English words?",
+    "choices": [
+      "Unique Clothing",
+      "Uniform Collection",
+      "Universal Quality",
+      "United Looks"
+    ],
+    "answer": "Unique Clothing",
+    "note": "Casual clothes for everyone, in a perfectly shortened name."
+  }
+}

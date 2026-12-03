@@ -1,0 +1,144 @@
+{
+  "day": 277,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Oh Say Can You Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many stars are on the current US flag?",
+          "choices": [
+            "48",
+            "50",
+            "51",
+            "13"
+          ],
+          "answer": "50",
+          "note": "One for each state."
+        },
+        {
+          "value": 200,
+          "text": "How many stripes are on the US flag?",
+          "choices": [
+            "50",
+            "7",
+            "13",
+            "15"
+          ],
+          "answer": "13",
+          "note": "One for each original colony."
+        },
+        {
+          "value": 300,
+          "text": "Which lawyer wrote the words of 'The Star-Spangled Banner' in 1814?",
+          "choices": [
+            "John Stafford Smith",
+            "Betsy Ross",
+            "Thomas Jefferson",
+            "Francis Scott Key"
+          ],
+          "answer": "Francis Scott Key",
+          "note": "He wrote the words, not the tune."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Block Party",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Minecraft, which green creature hisses and then explodes?",
+          "choices": [
+            "Creeper",
+            "Enderman",
+            "Zombie",
+            "Ghast"
+          ],
+          "answer": "Creeper",
+          "note": "Sssss... boom."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Minecraft's original default player character?",
+          "choices": [
+            "Alex",
+            "Steve",
+            "Herobrine",
+            "Notch"
+          ],
+          "answer": "Steve",
+          "note": "The classic blocky hero."
+        },
+        {
+          "value": 300,
+          "text": "Which Swedish studio developed Minecraft?",
+          "choices": [
+            "Valve",
+            "Ubisoft",
+            "Mojang",
+            "Rovio"
+          ],
+          "answer": "Mojang",
+          "note": "Founded in Sweden."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Floof Mode Activated",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat is frightened, which body part puffs up into a 'bottle brush'?",
+          "choices": [
+            "The ears",
+            "The whiskers",
+            "The back paws",
+            "The tail"
+          ],
+          "answer": "The tail",
+          "note": "A very fluffy sight."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for hair standing on end?",
+          "choices": [
+            "Piloerection",
+            "Hypertrichosis",
+            "Hyperpilosity",
+            "Alopecia"
+          ],
+          "answer": "Piloerection",
+          "note": "The same thing as goosebumps."
+        },
+        {
+          "value": 300,
+          "text": "Which tiny muscle at each hair follicle raises the hair?",
+          "choices": [
+            "Sebaceous gland",
+            "Arrector pili",
+            "Erector spinae",
+            "Hair papilla"
+          ],
+          "answer": "Arrector pili",
+          "note": "It makes a cat look twice as big."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Not Really a Crab",
+    "text": "Horseshoe crabs are more closely related to which group of land animals than to true crabs?",
+    "choices": [
+      "Crustaceans",
+      "Insects",
+      "Arachnids",
+      "Mollusks"
+    ],
+    "answer": "Arachnids",
+    "note": "Related to spiders and scorpions, not to crabs."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 249,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Vaccine Alphabet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The FVRCP vaccine combines protection against how many diseases?",
+          "choices": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": "Three",
+          "note": "One shot, three diseases."
+        },
+        {
+          "value": 200,
+          "text": "In FVRCP, what does the C stand for?",
+          "choices": [
+            "Chlamydia",
+            "Coronavirus",
+            "Calicivirus",
+            "Cryptococcus"
+          ],
+          "answer": "Calicivirus",
+          "note": "The C stands for calicivirus."
+        },
+        {
+          "value": 300,
+          "text": "In FVRCP, what do the letters FVR stand for?",
+          "choices": [
+            "Feline virus respiratory",
+            "Feline vaccination routine",
+            "Feline vascular reaction",
+            "Feline viral rhinotracheitis"
+          ],
+          "answer": "Feline viral rhinotracheitis",
+          "note": "A vet-level acronym."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Lingo Bingo Abroad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the official language of Brazil?",
+          "choices": [
+            "Portuguese",
+            "Spanish",
+            "French",
+            "Brazilian"
+          ],
+          "answer": "Portuguese",
+          "note": "Not Spanish, which surprises many."
+        },
+        {
+          "value": 200,
+          "text": "What is the official language of Austria?",
+          "choices": [
+            "Austrian",
+            "German",
+            "Hungarian",
+            "Italian"
+          ],
+          "answer": "German",
+          "note": "Wunderbar."
+        },
+        {
+          "value": 300,
+          "text": "What is the official language of Iran, also called Farsi?",
+          "choices": [
+            "Arabic",
+            "Urdu",
+            "Persian",
+            "Turkish"
+          ],
+          "answer": "Persian",
+          "note": "Persian is the same as Farsi."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Puppets and Produce",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the first episode of 'The Annoying Orange' (2009), which fruit does the orange pester with 'Hey!'?",
+          "choices": [
+            "Banana",
+            "Pear",
+            "Grape",
+            "Apple"
+          ],
+          "answer": "Apple",
+          "note": "Hey, apple!"
+        },
+        {
+          "value": 200,
+          "text": "Which 2007 Potter Puppet Pals video features Snape singing his own name?",
+          "choices": [
+            "The Mysterious Ticking Noise",
+            "Wizard Swarm",
+            "Harry's Wand",
+            "Trouble at Hogwarts"
+          ],
+          "answer": "The Mysterious Ticking Noise",
+          "note": "Ticking away."
+        },
+        {
+          "value": 300,
+          "text": "Which creator also voices Orange in 'The Annoying Orange'?",
+          "choices": [
+            "Smosh",
+            "Dane Boedigheimer",
+            "PewDiePie",
+            "Markiplier"
+          ],
+          "answer": "Dane Boedigheimer",
+          "note": "One voice, many fruits."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "The Other Idol Host",
+    "text": "Which comedian co-hosted the first season of 'American Idol' (2002) with Ryan Seacrest?",
+    "choices": [
+      "Jimmy Kimmel",
+      "Seth Meyers",
+      "Brian Dunkleman",
+      "Carson Daly"
+    ],
+    "answer": "Brian Dunkleman",
+    "note": "A one-season co-host."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 263,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Highland Hideaway",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Traitors, in its UK and US versions, takes place in a castle in which country?",
+          "choices": [
+            "Ireland",
+            "Wales",
+            "England",
+            "Scotland"
+          ],
+          "answer": "Scotland",
+          "note": "A very dramatic setting."
+        },
+        {
+          "value": 200,
+          "text": "In The Traitors, where do the Traitors meet at night in their cloaks?",
+          "choices": [
+            "The turret",
+            "The dungeon",
+            "The Round Table",
+            "The library"
+          ],
+          "answer": "The turret",
+          "note": "Cloaks, candles and secrets."
+        },
+        {
+          "value": 300,
+          "text": "Both versions of The Traitors are filmed at which Highland castle?",
+          "choices": [
+            "Balmoral Castle",
+            "Ardross Castle",
+            "Eilean Donan",
+            "Dunrobin Castle"
+          ],
+          "answer": "Ardross Castle",
+          "note": "It is in the Scottish Highlands."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Vine Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2015 'What are those?!' viral video, the camera zooms in on which item of clothing?",
+          "choices": [
+            "Hat",
+            "Jacket",
+            "Shoes",
+            "Jeans"
+          ],
+          "answer": "Shoes",
+          "note": "A meme made of footwear."
+        },
+        {
+          "value": 200,
+          "text": "In the 2014 Vine by Peaches Monroee, what facial feature was 'on fleek'?",
+          "choices": [
+            "Lips",
+            "Nails",
+            "Eyelashes",
+            "Eyebrows"
+          ],
+          "answer": "Eyebrows",
+          "note": "Eyebrow whiskers? Still good."
+        },
+        {
+          "value": 300,
+          "text": "Which creator made the Vine that asks 'Road work ahead?' and answers 'I sure hope it does'?",
+          "choices": [
+            "Drew Gooden",
+            "Logan Paul",
+            "King Bach",
+            "Nash Grier"
+          ],
+          "answer": "Drew Gooden",
+          "note": "The joke is about the word 'does'."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Liars Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Pretty Little Liars (2010), the Liars live in which fictional Pennsylvania town?",
+          "choices": [
+            "Riverdale",
+            "Rosewood",
+            "Stepford",
+            "Hollis"
+          ],
+          "answer": "Rosewood",
+          "note": "A town full of secrets."
+        },
+        {
+          "value": 200,
+          "text": "Which actress plays Aria Montgomery in Pretty Little Liars?",
+          "choices": [
+            "Ashley Benson",
+            "Troian Bellisario",
+            "Lucy Hale",
+            "Shay Mitchell"
+          ],
+          "answer": "Lucy Hale",
+          "note": "She plays the artistic one."
+        },
+        {
+          "value": 300,
+          "text": "Who was unmasked as the original 'A' in the season 2 finale of Pretty Little Liars?",
+          "choices": [
+            "Alison DiLaurentis",
+            "Jenna Marshall",
+            "Spencer Hastings",
+            "Mona Vanderwaal"
+          ],
+          "answer": "Mona Vanderwaal",
+          "note": "Mona was the first A."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Before the Bridal",
+    "text": "Which sport did Vera Wang compete in as a teenager before her fashion career?",
+    "choices": [
+      "Figure skating",
+      "Gymnastics",
+      "Tennis",
+      "Ballet"
+    ],
+    "answer": "Figure skating",
+    "note": "She skated before she stitched."
+  }
+}

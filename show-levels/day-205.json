@@ -1,0 +1,144 @@
+{
+  "day": 205,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "New Apples",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHONY season 14 cast member Jenna Lyons previously led which clothing retailer?",
+          "choices": [
+            "Gap",
+            "J.Crew",
+            "Banana Republic",
+            "Anthropologie"
+          ],
+          "answer": "J.Crew",
+          "note": "Preppy meets Housewife."
+        },
+        {
+          "value": 200,
+          "text": "RHONY season 14 cast member Ubah Hassan sells which food product under the name Ubah Hot?",
+          "choices": [
+            "Hot sauce",
+            "Salsa",
+            "Hummus",
+            "Granola"
+          ],
+          "answer": "Hot sauce",
+          "note": "Too spicy for me. Cream, please."
+        },
+        {
+          "value": 300,
+          "text": "The RHONY season 14 cast trip went to which Caribbean island?",
+          "choices": [
+            "Aruba",
+            "Barbados",
+            "Jamaica",
+            "Anguilla"
+          ],
+          "answer": "Anguilla",
+          "note": "Sun, sand and sparkle."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Duck, Duck, Gander",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a baby goose called?",
+          "choices": [
+            "Cygnet",
+            "Duckling",
+            "Kit",
+            "Gosling"
+          ],
+          "answer": "Gosling",
+          "note": "Cygnets are baby swans."
+        },
+        {
+          "value": 200,
+          "text": "What is an adult male duck called?",
+          "choices": [
+            "A gander",
+            "A cob",
+            "A drake",
+            "A tom"
+          ],
+          "answer": "A drake",
+          "note": "A gander is a male goose."
+        },
+        {
+          "value": 300,
+          "text": "What is the colorful patch on a duck's wing feathers called?",
+          "choices": [
+            "Mantle",
+            "Speculum",
+            "Crest",
+            "Spur"
+          ],
+          "answer": "Speculum",
+          "note": "A little pop of shine on the wing."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Carry-On Kitty",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Samsonite luggage is named after which biblical strongman?",
+          "choices": [
+            "Goliath",
+            "Samson",
+            "Hercules",
+            "Atlas"
+          ],
+          "answer": "Samson",
+          "note": "Built to be tough."
+        },
+        {
+          "value": 200,
+          "text": "Rimowa's grooved aluminum suitcases come from which country?",
+          "choices": [
+            "Germany",
+            "Italy",
+            "France",
+            "Switzerland"
+          ],
+          "answer": "Germany",
+          "note": "Those grooves are on every airport carousel."
+        },
+        {
+          "value": 300,
+          "text": "Tumi luggage is named for a ceremonial knife from which country?",
+          "choices": [
+            "Mexico",
+            "Chile",
+            "Bolivia",
+            "Peru"
+          ],
+          "answer": "Peru",
+          "note": "A knife, but the bag has no claws."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Gotcha, Hollywood",
+    "text": "Who was the original host and co-creator of the 2003 MTV prank show Punk'd?",
+    "choices": [
+      "Justin Timberlake",
+      "Johnny Knoxville",
+      "Tom Green",
+      "Ashton Kutcher"
+    ],
+    "answer": "Ashton Kutcher",
+    "note": "You've been punk'd!"
+  }
+}

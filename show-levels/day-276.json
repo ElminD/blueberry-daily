@@ -1,0 +1,144 @@
+{
+  "day": 276,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Charm Spin Cycle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Southern Charm got a 2017 spin-off set in which Georgia city?",
+          "choices": [
+            "Savannah",
+            "Atlanta",
+            "Augusta",
+            "Macon"
+          ],
+          "answer": "Savannah",
+          "note": "A new city, new drama."
+        },
+        {
+          "value": 200,
+          "text": "On Southern Charm New Orleans, which kind of business did cast member Reagan Charleston run?",
+          "choices": [
+            "Furniture",
+            "Jewelry",
+            "Floral",
+            "Interior design"
+          ],
+          "answer": "Jewelry",
+          "note": "A jewelry and accessories line."
+        },
+        {
+          "value": 300,
+          "text": "Southern Charm New Orleans cast member Jeff Charleston won a Super Bowl with which NFL team?",
+          "choices": [
+            "Indianapolis Colts",
+            "Minnesota Vikings",
+            "New Orleans Saints",
+            "Houston Texans"
+          ],
+          "answer": "New Orleans Saints",
+          "note": "He won Super Bowl XLIV."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Suit and Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the title of Justin Timberlake's 2002 debut solo album?",
+          "choices": [
+            "FutureSex/LoveSounds",
+            "Justin",
+            "Celebrity",
+            "Justified"
+          ],
+          "answer": "Justified",
+          "note": "A great debut."
+        },
+        {
+          "value": 200,
+          "text": "In which Tennessee city was Justin Timberlake born?",
+          "choices": [
+            "Memphis",
+            "Nashville",
+            "Knoxville",
+            "Chattanooga"
+          ],
+          "answer": "Memphis",
+          "note": "A music city."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of the album Justin Timberlake released in two parts in 2013?",
+          "choices": [
+            "Man of the Woods",
+            "The 20/20 Experience",
+            "Justified",
+            "Everything I Thought It Was"
+          ],
+          "answer": "The 20/20 Experience",
+          "note": "Part one and part two, in the same year."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Fast and Fabulous",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country was H&M founded?",
+          "choices": [
+            "Spain",
+            "Denmark",
+            "Sweden",
+            "Germany"
+          ],
+          "answer": "Sweden",
+          "note": "A Swedish fashion giant."
+        },
+        {
+          "value": 200,
+          "text": "In which country was Uniqlo founded?",
+          "choices": [
+            "South Korea",
+            "China",
+            "United States",
+            "Japan"
+          ],
+          "answer": "Japan",
+          "note": "Known for simple, quality basics."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Zara's parent company, founded by Amancio Ortega?",
+          "choices": [
+            "Inditex",
+            "Mango",
+            "Gap",
+            "Fast Retailing"
+          ],
+          "answer": "Inditex",
+          "note": "The company behind Zara."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Gucci! Sign-Off",
+    "text": "Which 2018 film about a teen vlogger did former YouTube comedian Bo Burnham write and direct?",
+    "choices": [
+      "Sixteen Candles",
+      "Eighth Grade",
+      "Booksmart",
+      "Lady Bird"
+    ],
+    "answer": "Eighth Grade",
+    "note": "A comedian turned filmmaker."
+  }
+}

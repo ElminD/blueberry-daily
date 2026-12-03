@@ -1,0 +1,144 @@
+{
+  "day": 254,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Breed Barn",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which heavy draft horse breed pulls the famous Budweiser hitch?",
+          "choices": [
+            "Percheron",
+            "Shire",
+            "Clydesdale",
+            "Belgian"
+          ],
+          "answer": "Clydesdale",
+          "note": "Those feathered feet are show-stoppers."
+        },
+        {
+          "value": 200,
+          "text": "The white stallions of the Spanish Riding School of Vienna are which breed?",
+          "choices": [
+            "Andalusian",
+            "Arabian",
+            "Friesian",
+            "Lipizzaner"
+          ],
+          "answer": "Lipizzaner",
+          "note": "They are actually born dark and turn white as they age."
+        },
+        {
+          "value": 300,
+          "text": "The Byerley Turk, Darley Arabian and Godolphin Arabian were the founding sires of which breed?",
+          "choices": [
+            "Thoroughbred",
+            "Quarter Horse",
+            "Standardbred",
+            "Morgan"
+          ],
+          "answer": "Thoroughbred",
+          "note": "Every Thoroughbred traces back to those three."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Three Stripes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many stripes are in the Adidas trademark?",
+          "choices": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": "Three",
+          "note": "Three stripes, zero tabby stripes."
+        },
+        {
+          "value": 200,
+          "text": "The Adidas Stan Smith shoe is named after a player of which sport?",
+          "choices": [
+            "Basketball",
+            "Golf",
+            "Tennis",
+            "Soccer"
+          ],
+          "answer": "Tennis",
+          "note": "A court classic that works on every street."
+        },
+        {
+          "value": 300,
+          "text": "Adidas was founded in, and is still headquartered in, which Bavarian town?",
+          "choices": [
+            "Nuremberg",
+            "Munich",
+            "Fürth",
+            "Herzogenaurach"
+          ],
+          "answer": "Herzogenaurach",
+          "note": "Say that three times fast. I will just meow."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Brows and Cheeks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The puffy cushions on a cat's muzzle that the main whiskers grow from are called what?",
+          "choices": [
+            "Whisker pads",
+            "Chin pads",
+            "Muzzle fringe",
+            "Scent bulbs"
+          ],
+          "answer": "Whisker pads",
+          "note": "Mine are very well kept, thank you."
+        },
+        {
+          "value": 200,
+          "text": "Where do a cat's superciliary whiskers grow?",
+          "choices": [
+            "On the chin",
+            "Above the eyes",
+            "Under the jaw",
+            "Behind the ears"
+          ],
+          "answer": "Above the eyes",
+          "note": "Eyebrow whiskers. They make me look wise."
+        },
+        {
+          "value": 300,
+          "text": "Where do a cat's genal whiskers grow?",
+          "choices": [
+            "On the forehead",
+            "On the front legs",
+            "On the cheeks",
+            "On the tail"
+          ],
+          "answer": "On the cheeks",
+          "note": "Whiskers all over. Great for measuring snack gaps."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Stassi Before SUR",
+    "text": "Before Vanderpump Rules, Stassi Schroeder raced with her family on which CBS competition show in 2005?",
+    "choices": [
+      "Survivor",
+      "Big Brother",
+      "The Mole",
+      "The Amazing Race"
+    ],
+    "answer": "The Amazing Race",
+    "note": "The Family Edition. Stassi was on a race before SUR."
+  }
+}

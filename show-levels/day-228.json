@@ -1,0 +1,144 @@
+{
+  "day": 228,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Bear Necessities",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which plant makes up nearly all of the giant panda's diet?",
+          "choices": [
+            "Bamboo",
+            "Eucalyptus",
+            "Sugarcane",
+            "Clover"
+          ],
+          "answer": "Bamboo",
+          "note": "Pandas are bears that act like very serious snackers."
+        },
+        {
+          "value": 200,
+          "text": "Which is the only bear species native to South America?",
+          "choices": [
+            "Sun bear",
+            "Spectacled bear",
+            "Sloth bear",
+            "Black bear"
+          ],
+          "answer": "Spectacled bear",
+          "note": "Also called the Andean bear."
+        },
+        {
+          "value": 300,
+          "text": "A giant panda's 'false thumb' is an enlarged version of which wrist bone?",
+          "choices": [
+            "Scaphoid",
+            "Pisiform",
+            "Radial sesamoid",
+            "Lunate"
+          ],
+          "answer": "Radial sesamoid",
+          "note": "It helps pandas grip bamboo."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Seersucker Punch",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Gingham is a cotton fabric famous for which pattern?",
+          "choices": [
+            "Stripes",
+            "Polka dots",
+            "Paisley",
+            "Checks"
+          ],
+          "answer": "Checks",
+          "note": "Picnic blanket chic."
+        },
+        {
+          "value": 200,
+          "text": "Seersucker is a summer suiting fabric defined by which surface texture?",
+          "choices": [
+            "Puckered",
+            "Fuzzy",
+            "Glossy",
+            "Quilted"
+          ],
+          "answer": "Puckered",
+          "note": "The puckers keep it away from your skin in the heat."
+        },
+        {
+          "value": 300,
+          "text": "The word seersucker comes from a Persian phrase for which two foods?",
+          "choices": [
+            "Rice and salt",
+            "Milk and sugar",
+            "Honey and bread",
+            "Tea and sugar"
+          ],
+          "answer": "Milk and sugar",
+          "note": "Smooth like milk, bumpy like sugar."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "OC Side Hustles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Alexis Bellino launched a dress line called 'Alexis ...' what?",
+          "choices": [
+            "Atelier",
+            "Boutique",
+            "Couture",
+            "Glam"
+          ],
+          "answer": "Couture",
+          "note": "A Housewife with a sewing machine."
+        },
+        {
+          "value": 200,
+          "text": "Gretchen Rossi has handbags and beauty products under which brand name?",
+          "choices": [
+            "Gretchen Rose",
+            "Rossi Rouge",
+            "Gigi Rossi",
+            "Gretchen Christine"
+          ],
+          "answer": "Gretchen Christine",
+          "note": "Her middle name made the label."
+        },
+        {
+          "value": 300,
+          "text": "Lynne Curtin designed and sold which type of jewelry?",
+          "choices": [
+            "Cuffs",
+            "Brooches",
+            "Anklets",
+            "Tiaras"
+          ],
+          "answer": "Cuffs",
+          "note": "Bold arm candy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Long Tails, Ears, Hats",
+    "text": "Who plays Josie in the 2001 movie 'Josie and the Pussycats'?",
+    "choices": [
+      "Rosario Dawson",
+      "Rachael Leigh Cook",
+      "Tara Reid",
+      "Alexandra Breckenridge"
+    ],
+    "answer": "Rachael Leigh Cook",
+    "note": "A band of cats! I approve."
+  }
+}

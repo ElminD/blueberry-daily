@@ -1,0 +1,144 @@
+{
+  "day": 248,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Armani Army",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the first name of Armani's founder?",
+          "choices": [
+            "Giorgio",
+            "Gianni",
+            "Giuseppe",
+            "Giovanni"
+          ],
+          "answer": "Giorgio",
+          "note": "The man behind the label."
+        },
+        {
+          "value": 200,
+          "text": "Which bird appears in the Emporio Armani logo?",
+          "choices": [
+            "Hawk",
+            "Eagle",
+            "Falcon",
+            "Swan"
+          ],
+          "answer": "Eagle",
+          "note": "A sharp-eyed logo."
+        },
+        {
+          "value": 300,
+          "text": "Giorgio Armani was born in which northern Italian city?",
+          "choices": [
+            "Milan",
+            "Turin",
+            "Piacenza",
+            "Florence"
+          ],
+          "answer": "Piacenza",
+          "note": "Born in Piacenza, famous in Milan."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Start Your Engines",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'RuPaul's Drag Race', 'Charisma, Uniqueness, Nerve and ___' completes with which word?",
+          "choices": [
+            "Tenacity",
+            "Taste",
+            "Tact",
+            "Talent"
+          ],
+          "answer": "Talent",
+          "note": "The four qualities of a Drag Race star."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the backstage companion series to 'RuPaul's Drag Race'?",
+          "choices": [
+            "Untucked",
+            "Backstage",
+            "Behind the Wig",
+            "Out of Drag"
+          ],
+          "answer": "Untucked",
+          "note": "Post-runway drama."
+        },
+        {
+          "value": 300,
+          "text": "Which network aired the first season of 'RuPaul's Drag Race' in 2009?",
+          "choices": [
+            "VH1",
+            "Logo",
+            "MTV",
+            "Bravo"
+          ],
+          "answer": "Logo",
+          "note": "Later seasons moved around."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Wildcat Encores",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor plays Troy Bolton in 'High School Musical' (2006)?",
+          "choices": [
+            "Chad Michael Murray",
+            "Ashton Kutcher",
+            "Zac Efron",
+            "Drake Bell"
+          ],
+          "answer": "Zac Efron",
+          "note": "A basketball star who sings."
+        },
+        {
+          "value": 200,
+          "text": "Who is East High's dramatic drama teacher in 'High School Musical'?",
+          "choices": [
+            "Mrs. Montez",
+            "Ms. Bolton",
+            "Mrs. Taylor",
+            "Ms. Darbus"
+          ],
+          "answer": "Ms. Darbus",
+          "note": "A drama teacher with big feelings."
+        },
+        {
+          "value": 300,
+          "text": "In 'High School Musical 2' (2007), the Wildcats work at which country club?",
+          "choices": [
+            "Lava Springs",
+            "Pine Ridge",
+            "Blue Lake",
+            "Sun Bay"
+          ],
+          "answer": "Lava Springs",
+          "note": "A summer job with a big finale."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "One Year Only",
+    "text": "How long did Markiplier and Ethan Nestor's channel Unus Annus run before they deleted it in 2020?",
+    "choices": [
+      "Six months",
+      "One year",
+      "Two years",
+      "Three months"
+    ],
+    "answer": "One year",
+    "note": "Unus annus means one year in Latin."
+  }
+}
