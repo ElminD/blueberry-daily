@@ -73,7 +73,7 @@
         },
         {
           "value": 300,
-          "text": "Sloths, anteaters and armadillos all belong to which superorder?",
+          "text": "Anteaters and armadillos belong to which superorder, whose name means 'strange joints'?",
           "choices": [
             "Afrotheria",
             "Laurasiatheria",
@@ -81,7 +81,7 @@
             "Euarchontoglires"
           ],
           "answer": "Xenarthra",
-          "note": "The name means 'strange joints', for the extra spinal joints most of the group has."
+          "note": "Strange joints, strange snouts, and a great talent for digging."
         }
       ]
     },

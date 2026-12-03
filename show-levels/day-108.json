@@ -91,15 +91,15 @@
       "clues": [
         {
           "value": 100,
-          "text": "Vicki Gunvalson of RHOC says she needs affection to fill up her 'love...'",
+          "text": "Vicki Gunvalson was part of the original cast when The Real Housewives of Orange County premiered in which year?",
           "choices": [
-            "Tank",
-            "Cup",
-            "Bucket",
-            "Meter"
+            "2004",
+            "2006",
+            "2008",
+            "2010"
           ],
-          "answer": "Tank",
-          "note": "My love tank takes Cheez-Its."
+          "answer": "2006",
+          "note": "She has been whooping it up since the first season. So have I, with a toy mouse."
         },
         {
           "value": 200,
@@ -115,12 +115,12 @@
         },
         {
           "value": 300,
-          "text": "In a famous early RHOC scene, Vicki Gunvalson was upset when her ride turned out to be a...",
+          "text": "In a famous early RHOC scene, Vicki Gunvalson ordered a limo for the airport but got which vehicle instead?",
           "choices": [
-            "Stretch limo",
-            "Town car",
-            "Party bus",
-            "Family van"
+            "Pickup truck",
+            "Taxi",
+            "Family van",
+            "Golf cart"
           ],
           "answer": "Family van",
           "note": "I feel the same way when the wrong food shows up."

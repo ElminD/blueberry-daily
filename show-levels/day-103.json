@@ -115,15 +115,15 @@
         },
         {
           "value": 300,
-          "text": "Jenna Marbles's videos often featured Kermit, a dog of which breed?",
+          "text": "Mamrie Hart's YouTube cocktail series, which also gave its title to her 2015 book, is called...",
           "choices": [
-            "Italian Greyhound",
-            "Whippet",
-            "Chihuahua",
-            "Chinese Crested"
+            "Cheers with Mamrie",
+            "Shaken Not Stirred",
+            "You Deserve a Drink",
+            "Happy Hour with Hart"
           ],
-          "answer": "Italian Greyhound",
-          "note": "All legs and nerves. A very dramatic little dog."
+          "answer": "You Deserve a Drink",
+          "note": "Deserving is my whole personality. Mine is a treat, not a drink."
         }
       ]
     }

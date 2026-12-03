@@ -3,43 +3,43 @@
   "categories": [
     {
       "category": "reality-tv",
-      "title": "Potomac Side Gigs",
+      "title": "Bravo Postcards",
       "clues": [
         {
           "value": 100,
-          "text": "Karen Huger of The Real Housewives of Potomac launched what kind of product under the name La'Dame?",
+          "text": "Southern Charm is set in which South Carolina city?",
           "choices": [
-            "Hot sauce",
-            "Fragrance",
-            "Handbags",
-            "Swimwear"
+            "Columbia",
+            "Greenville",
+            "Charleston",
+            "Myrtle Beach"
           ],
-          "answer": "Fragrance",
-          "note": "The Grande Dame, bottled."
+          "answer": "Charleston",
+          "note": "Porches, pastels, and plenty of sweet tea. I prefer a sunny windowsill."
         },
         {
           "value": 200,
-          "text": "Oz, the restaurant Ashley Darby ran in the early seasons of RHOP, served which national cuisine?",
+          "text": "The Summer House cast shares a rental each summer in the Hamptons, a beachy area of which US state?",
           "choices": [
-            "Brazilian",
-            "Greek",
-            "Australian",
-            "Ethiopian"
+            "Connecticut",
+            "New York",
+            "Massachusetts",
+            "New Jersey"
           ],
-          "answer": "Australian",
-          "note": "A taste of Down Under in Arlington, Virginia."
+          "answer": "New York",
+          "note": "A share house with a lot of roommates. I have a share house too, and the share is mine."
         },
         {
           "value": 300,
-          "text": "RHOP's Robyn Dixon launched a line of satin-lined caps under which brand name?",
+          "text": "The Valley, the Vanderpump Rules spin-off that premiered in 2024, is set in which California valley?",
           "choices": [
-            "Embellished",
-            "Crowned",
-            "Polished",
-            "Bedazzled"
+            "Napa Valley",
+            "Coachella Valley",
+            "San Fernando Valley",
+            "Silicon Valley"
           ],
-          "answer": "Embellished",
-          "note": "A hat that protects your hairdo. My hairdo protects itself."
+          "answer": "San Fernando Valley",
+          "note": "Sunshine, pools, and big feelings. Sounds like my sunny spot."
         }
       ]
     },

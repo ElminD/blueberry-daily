@@ -45,43 +45,43 @@
     },
     {
       "category": "reality-tv",
-      "title": "Two Toms, One Bar",
+      "title": "SUR Thing",
       "clues": [
         {
           "value": 100,
-          "text": "Vanderpump Rules' Tom Schwartz and Tom Sandoval opened which bar, named for both of them, in 2022?",
+          "text": "In which country was Lisa Vanderpump born?",
           "choices": [
-            "Sandoval & Sons",
-            "Schwartz & Sandy's",
-            "Toms on Franklin",
-            "The Two Toms"
+            "Ireland",
+            "Australia",
+            "England",
+            "Canada"
           ],
-          "answer": "Schwartz & Sandy's",
-          "note": "Two Toms. In cat terms, that is a lot of toms."
+          "answer": "England",
+          "note": "A proper Brit with a very proper dog collection."
         },
         {
           "value": 200,
-          "text": "What is the name of Tom Sandoval's cover band?",
+          "text": "Vanderpump Rules follows the staff of which West Hollywood restaurant and lounge owned by Lisa Vanderpump?",
           "choices": [
-            "Tom Sandoval & The Most Extras",
-            "Tom Sandoval & The Extra Mile",
-            "Tom Sandoval & The Big Finish",
-            "Tom Sandoval & The Encore"
+            "Villa Blanca",
+            "SUR",
+            "The Pink Door",
+            "Lisa's Lounge"
           ],
-          "answer": "Tom Sandoval & The Most Extras",
-          "note": "Extra is right. There is a trumpet involved."
+          "answer": "SUR",
+          "note": "Where the servers have very big feelings and very small trays."
         },
         {
           "value": 300,
-          "text": "Before that, the two Toms partnered with Lisa Vanderpump and Ken Todd on which West Hollywood bar in 2018?",
+          "text": "In which year did Vanderpump Rules premiere on Bravo?",
           "choices": [
-            "SUR",
-            "PUMP",
-            "Villa Blanca",
-            "TomTom"
+            "2011",
+            "2013",
+            "2015",
+            "2017"
           ],
-          "answer": "TomTom",
-          "note": "The only one of the four with the Toms' names on the sign."
+          "answer": "2013",
+          "note": "The first season was in the winter. A good time for a blanket nap."
         }
       ]
     },

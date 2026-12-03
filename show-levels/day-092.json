@@ -133,10 +133,10 @@
     "title": "Founder's Nickname",
     "text": "The sportswear name Adidas was formed from founder Adolf Dassler's...",
     "choices": [
-      "Initials and hometown",
+      "Initials and surname",
+      "Nickname and hometown",
       "Nickname and surname",
-      "Two children's names",
-      "Favorite motto"
+      "Mother's maiden name"
     ],
     "answer": "Nickname and surname",
     "note": "Adi plus Das. His brother Rudolf founded Puma, which has the better mascot."
