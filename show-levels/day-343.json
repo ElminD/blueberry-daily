@@ -1,0 +1,144 @@
+{
+  "day": 343,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Bonjour, Closet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Emily in Paris, Emily Cooper leaves which US city for Paris?",
+          "choices": [
+            "New York",
+            "Los Angeles",
+            "Boston",
+            "Chicago"
+          ],
+          "answer": "Chicago",
+          "note": "A Windy City girl in a Paris wardrobe."
+        },
+        {
+          "value": 200,
+          "text": "In Emily in Paris, Pierre Cadault is a famous fictional French what?",
+          "choices": [
+            "Fashion designer",
+            "Perfumer",
+            "Jeweler",
+            "Photographer"
+          ],
+          "answer": "Fashion designer",
+          "note": "Pierre has big opinions about everything."
+        },
+        {
+          "value": 300,
+          "text": "Which Sex and the City stylist co-designed the costumes for Emily in Paris season 1?",
+          "choices": [
+            "Rachel Zoe",
+            "Patricia Field",
+            "Tim Gunn",
+            "Phillip Lim"
+          ],
+          "answer": "Patricia Field",
+          "note": "She dressed Carrie, then Emily. What a closet."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Heeler Family Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of Bluey's little sister in the series Bluey?",
+          "choices": [
+            "Muffin",
+            "Socks",
+            "Bingo",
+            "Chilli"
+          ],
+          "answer": "Bingo",
+          "note": "Bingo, Bingo, Bingo."
+        },
+        {
+          "value": 200,
+          "text": "What is the first name of Bluey's dad?",
+          "choices": [
+            "Stripe",
+            "Rad",
+            "Trixie",
+            "Bandit"
+          ],
+          "answer": "Bandit",
+          "note": "He is a very good dad and an even better game-player."
+        },
+        {
+          "value": 300,
+          "text": "Bluey is set and made in which Australian city?",
+          "choices": [
+            "Brisbane",
+            "Sydney",
+            "Melbourne",
+            "Perth"
+          ],
+          "answer": "Brisbane",
+          "note": "A cartoon dog family in the sunny city of Brisbane."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Ink Slingers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many arms does an octopus have?",
+          "choices": [
+            "Six",
+            "Eight",
+            "Ten",
+            "Twelve"
+          ],
+          "answer": "Eight",
+          "note": "Eight arms and still not enough to open this can for me."
+        },
+        {
+          "value": 200,
+          "text": "What hard, parrot-like mouthpart does an octopus bite with?",
+          "choices": [
+            "Tusk",
+            "Fang",
+            "Beak",
+            "Proboscis"
+          ],
+          "answer": "Beak",
+          "note": "Hard enough to crack a crab."
+        },
+        {
+          "value": 300,
+          "text": "Octopus blood is blue because it uses which copper-based protein to carry oxygen?",
+          "choices": [
+            "Hemoglobin",
+            "Myoglobin",
+            "Chlorophyll",
+            "Hemocyanin"
+          ],
+          "answer": "Hemocyanin",
+          "note": "Iron makes our blood red, copper makes theirs blue."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Gotta Catch 'Em",
+    "text": "Pokemon Go, the 2016 phenomenon, was developed by which company?",
+    "choices": [
+      "Niantic",
+      "Zynga",
+      "Epic Games",
+      "Rovio"
+    ],
+    "answer": "Niantic",
+    "note": "Everyone walked around looking for Pikachu. I stayed on the couch and looked for snacks."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 356,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Actually, Love",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Love Actually (2003), what job does Hugh Grant's character David hold?",
+          "choices": [
+            "Prime Minister",
+            "Chancellor",
+            "Mayor",
+            "Ambassador"
+          ],
+          "answer": "Prime Minister",
+          "note": "A very charming Prime Minister, and a very good dancer."
+        },
+        {
+          "value": 200,
+          "text": "In Love Actually (2003), which language does Aurelia speak, which Colin Firth's Jamie learns?",
+          "choices": [
+            "Spanish",
+            "Portuguese",
+            "French",
+            "Italian"
+          ],
+          "answer": "Portuguese",
+          "note": "He learns it for love, Actually."
+        },
+        {
+          "value": 300,
+          "text": "In Love Actually (2003), to which US state does Colin Frissell fly to meet American girls?",
+          "choices": [
+            "Ohio",
+            "Texas",
+            "Wisconsin",
+            "Nevada"
+          ],
+          "answer": "Wisconsin",
+          "note": "Colin heads to Milwaukee, where his accent wins over three women."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Meme Kids Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Disaster Girl meme, what is burning behind the smirking little girl?",
+          "choices": [
+            "A school",
+            "A barn",
+            "A car",
+            "A house"
+          ],
+          "answer": "A house",
+          "note": "A very satisfied smirk, thanks to a controlled fire."
+        },
+        {
+          "value": 200,
+          "text": "Side-Eyeing Chloe went viral in 2013 for her reaction to a surprise trip to which place?",
+          "choices": [
+            "Disneyland",
+            "Disney World",
+            "Legoland",
+            "Hawaii"
+          ],
+          "answer": "Disneyland",
+          "note": "Her side-eye became a global meme."
+        },
+        {
+          "value": 300,
+          "text": "What is the first name of the girl in the 2005 Disaster Girl photo?",
+          "choices": [
+            "Emily",
+            "Zoe",
+            "Hannah",
+            "Lucy"
+          ],
+          "answer": "Zoe",
+          "note": "A photo that became one of the earliest big memes."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Pride Rock Roll Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Lion King (1994), what is the name of Simba's father?",
+          "choices": [
+            "Scar",
+            "Rafiki",
+            "Mufasa",
+            "Zazu"
+          ],
+          "answer": "Mufasa",
+          "note": "A good king and a good dad."
+        },
+        {
+          "value": 200,
+          "text": "In The Lion King (1994), what is the name of Simba's mother?",
+          "choices": [
+            "Nala",
+            "Shenzi",
+            "Zira",
+            "Sarabi"
+          ],
+          "answer": "Sarabi",
+          "note": "The queen of Pride Rock."
+        },
+        {
+          "value": 300,
+          "text": "In The Lion King (1994), what is the name of Nala's mother?",
+          "choices": [
+            "Sarafina",
+            "Sarabi",
+            "Zira",
+            "Kiara"
+          ],
+          "answer": "Sarafina",
+          "note": "Sarafina and Sarabi sound alike, which makes this a good trivia trap."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Seoul Shopping Spree",
+    "text": "What is the currency of South Korea?",
+    "choices": [
+      "Yen",
+      "Won",
+      "Yuan",
+      "Baht"
+    ],
+    "answer": "Won",
+    "note": "Pack your won for K-beauty."
+  }
+}

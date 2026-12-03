@@ -1,0 +1,144 @@
+{
+  "day": 315,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Leg Day",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many main body sections does an adult insect have?",
+          "choices": [
+            "Two",
+            "Four",
+            "Five",
+            "Three"
+          ],
+          "answer": "Three",
+          "note": "Head, thorax and abdomen."
+        },
+        {
+          "value": 200,
+          "text": "Most millipede body segments carry how many pairs of legs?",
+          "choices": [
+            "One",
+            "Three",
+            "Two",
+            "Four"
+          ],
+          "answer": "Two",
+          "note": "Centipedes have only one pair per segment."
+        },
+        {
+          "value": 300,
+          "text": "A centipede's venom claws are modified front legs called what?",
+          "choices": [
+            "Pedipalps",
+            "Forcipules",
+            "Chelicerae",
+            "Mandibles"
+          ],
+          "answer": "Forcipules",
+          "note": "Not fangs, but legs in disguise."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Smells Like the 90s",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Grunge fashion grew out of the music scene of which US city?",
+          "choices": [
+            "Seattle",
+            "Portland",
+            "Austin",
+            "Detroit"
+          ],
+          "answer": "Seattle",
+          "note": "Flannel shirts: very cozy, very cat-approved."
+        },
+        {
+          "value": 200,
+          "text": "Geri Halliwell wore a mini dress made from which flag at the 1997 Brit Awards?",
+          "choices": [
+            "The Stars and Stripes",
+            "The Tricolore",
+            "The Maple Leaf",
+            "The Union Jack"
+          ],
+          "answer": "The Union Jack",
+          "note": "It became the look of Girl Power."
+        },
+        {
+          "value": 300,
+          "text": "Which band, fronted by Kurt Cobain, is most associated with the grunge look?",
+          "choices": [
+            "Blur",
+            "Oasis",
+            "Nirvana",
+            "Weezer"
+          ],
+          "answer": "Nirvana",
+          "note": "Cardigans and ripped jeans."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Dearest Gentle Reader",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which character is revealed to be Lady Whistledown at the end of Bridgerton season 1?",
+          "choices": [
+            "Eloise Bridgerton",
+            "Penelope Featherington",
+            "Daphne Bridgerton",
+            "Cressida Cowper"
+          ],
+          "answer": "Penelope Featherington",
+          "note": "The pen was mightier than the sword."
+        },
+        {
+          "value": 200,
+          "text": "The Bridgerton siblings are named alphabetically. Which sister comes between Daphne and Francesca?",
+          "choices": [
+            "Eloise",
+            "Penelope",
+            "Hyacinth",
+            "Violet"
+          ],
+          "answer": "Eloise",
+          "note": "A to H, one child per letter."
+        },
+        {
+          "value": 300,
+          "text": "Which author wrote the novels that Bridgerton is based on?",
+          "choices": [
+            "Jane Austen",
+            "Georgette Heyer",
+            "Philippa Gregory",
+            "Julia Quinn"
+          ],
+          "answer": "Julia Quinn",
+          "note": "Each book follows a different sibling."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Barcelona Masterpiece",
+    "text": "The Sagrada Familia in Barcelona is the best-known work of which Catalan architect?",
+    "choices": [
+      "Antoni Gaudi",
+      "Santiago Calatrava",
+      "Josep Puig",
+      "Pablo Picasso"
+    ],
+    "answer": "Antoni Gaudi",
+    "note": "It is still being finished more than a century later."
+  }
+}

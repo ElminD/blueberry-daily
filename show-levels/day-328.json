@@ -1,0 +1,144 @@
+{
+  "day": 328,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Lucky Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Maneki-neko lucky cat figurine holds up what?",
+          "choices": [
+            "A tail",
+            "A fish",
+            "A paw",
+            "A flower"
+          ],
+          "answer": "A paw",
+          "note": "A friendly wave."
+        },
+        {
+          "value": 200,
+          "text": "What is the literal English translation of the Japanese name Maneki-neko?",
+          "choices": [
+            "Lucky cat",
+            "Beckoning cat",
+            "Golden cat",
+            "Welcome cat"
+          ],
+          "answer": "Beckoning cat",
+          "note": "Come in and bring good fortune."
+        },
+        {
+          "value": 300,
+          "text": "Which Tokyo temple, filled with Maneki-neko offerings, is linked to the legend of its origin?",
+          "choices": [
+            "Gotokuji",
+            "Senso-ji",
+            "Meiji Shrine",
+            "Zojo-ji"
+          ],
+          "answer": "Gotokuji",
+          "note": "A temple full of cats."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Tweet Tweet, Kitty",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What was the original character limit for a tweet on Twitter?",
+          "choices": [
+            "100",
+            "160",
+            "280",
+            "140"
+          ],
+          "answer": "140",
+          "note": "Short and sweet."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Twitter double the tweet limit to 280 characters?",
+          "choices": [
+            "2012",
+            "2015",
+            "2017",
+            "2019"
+          ],
+          "answer": "2017",
+          "note": "More room for the thoughts."
+        },
+        {
+          "value": 300,
+          "text": "What name was given to the bird in Twitter's logo?",
+          "choices": [
+            "Tweety",
+            "Larry",
+            "Blue",
+            "Bluey"
+          ],
+          "answer": "Larry",
+          "note": "Named after a basketball legend."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Total Request",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the original host of MTV's Total Request Live when it launched in 1998?",
+          "choices": [
+            "Carson Daly",
+            "Ryan Seacrest",
+            "Matt Pinfield",
+            "Kurt Loder"
+          ],
+          "answer": "Carson Daly",
+          "note": "Screaming fans and a countdown of videos."
+        },
+        {
+          "value": 200,
+          "text": "Which New York City landmark did the Total Request Live studio overlook?",
+          "choices": [
+            "Central Park",
+            "Brooklyn Bridge",
+            "Rockefeller Center",
+            "Times Square"
+          ],
+          "answer": "Times Square",
+          "note": "Fans packed the street."
+        },
+        {
+          "value": 300,
+          "text": "In which year did the original run of Total Request Live air its final episode?",
+          "choices": [
+            "2004",
+            "2006",
+            "2008",
+            "2010"
+          ],
+          "answer": "2008",
+          "note": "The last countdown."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Breaking Bids",
+    "text": "Which future Breaking Bad star was a contestant on The Price Is Right in 2000?",
+    "choices": [
+      "Bryan Cranston",
+      "Bob Odenkirk",
+      "Giancarlo Esposito",
+      "Aaron Paul"
+    ],
+    "answer": "Aaron Paul",
+    "note": "He later became Jesse Pinkman."
+  }
+}

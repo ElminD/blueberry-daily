@@ -1,0 +1,144 @@
+{
+  "day": 317,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Snowflake Season",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Real Housewives of Salt Lake City is set in which state?",
+          "choices": [
+            "Colorado",
+            "Utah",
+            "Idaho",
+            "Nevada"
+          ],
+          "answer": "Utah",
+          "note": "Great snow, great drama."
+        },
+        {
+          "value": 200,
+          "text": "In which year did The Real Housewives of Salt Lake City premiere on Bravo?",
+          "choices": [
+            "2020",
+            "2018",
+            "2019",
+            "2022"
+          ],
+          "answer": "2020",
+          "note": "It debuted in November."
+        },
+        {
+          "value": 300,
+          "text": "Heather Gay, a RHOSLC cast member, wrote which 2023 memoir?",
+          "choices": [
+            "Good Girl",
+            "Faith Lift",
+            "Salt Lake Secrets",
+            "Bad Mormon"
+          ],
+          "answer": "Bad Mormon",
+          "note": "It became a bestseller."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "To Infinity",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Incredibles (2004), who is the tiny designer who makes superhero suits?",
+          "choices": [
+            "Violet Parr",
+            "Mirage",
+            "Edna Mode",
+            "Syndrome"
+          ],
+          "answer": "Edna Mode",
+          "note": "No capes!"
+        },
+        {
+          "value": 200,
+          "text": "In Toy Story 3 (2010), who does Andy give his toys to?",
+          "choices": [
+            "Molly",
+            "Bonnie",
+            "Sid",
+            "Emily"
+          ],
+          "answer": "Bonnie",
+          "note": "A tearful goodbye and a new playmate."
+        },
+        {
+          "value": 300,
+          "text": "In Up (2009), Carl wants to reach which South American waterfall?",
+          "choices": [
+            "Paradise Falls",
+            "Angel Falls",
+            "Iguazu Falls",
+            "Victoria Falls"
+          ],
+          "answer": "Paradise Falls",
+          "note": "A house with balloons and a dog named Dug."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Worm Report",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The segments of a tapeworm seen on a dog's fur are said to look like which grain?",
+          "choices": [
+            "Wheat",
+            "Oats",
+            "Corn",
+            "Rice"
+          ],
+          "answer": "Rice",
+          "note": "Dog owners often spot them near the tail."
+        },
+        {
+          "value": 200,
+          "text": "What is the common name for the intestinal parasite Toxocara canis?",
+          "choices": [
+            "Hookworm",
+            "Whipworm",
+            "Roundworm",
+            "Heartworm"
+          ],
+          "answer": "Roundworm",
+          "note": "Puppies can be born with them."
+        },
+        {
+          "value": 300,
+          "text": "What is the common name for Trichuris vulpis, an intestinal worm of dogs?",
+          "choices": [
+            "Roundworm",
+            "Whipworm",
+            "Hookworm",
+            "Tapeworm"
+          ],
+          "answer": "Whipworm",
+          "note": "It lives in the cecum and large intestine."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Billion Dollar Chat",
+    "text": "When Facebook agreed to buy WhatsApp in 2014, the announced price was about how many billion US dollars?",
+    "choices": [
+      "2",
+      "5",
+      "19",
+      "50"
+    ],
+    "answer": "19",
+    "note": "A messaging app for a very big check."
+  }
+}

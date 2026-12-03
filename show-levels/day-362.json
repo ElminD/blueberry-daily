@@ -1,0 +1,144 @@
+{
+  "day": 362,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Wonder Years, Ancient",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which of the Seven Wonders of the Ancient World is the only one still standing today?",
+          "choices": [
+            "Colossus of Rhodes",
+            "Lighthouse of Alexandria",
+            "Great Pyramid of Giza",
+            "Temple of Artemis"
+          ],
+          "answer": "Great Pyramid of Giza",
+          "note": "It's about 4,500 years old, and still a showstopper."
+        },
+        {
+          "value": 200,
+          "text": "The legendary Hanging Gardens of the Seven Wonders are associated with which city?",
+          "choices": [
+            "Persepolis",
+            "Thebes",
+            "Alexandria",
+            "Babylon"
+          ],
+          "answer": "Babylon",
+          "note": "A garden said to be planted for a homesick queen."
+        },
+        {
+          "value": 300,
+          "text": "The Mausoleum, one of the Seven Wonders of the Ancient World, stood in which city?",
+          "choices": [
+            "Halicarnassus",
+            "Ephesus",
+            "Olympia",
+            "Rhodes"
+          ],
+          "answer": "Halicarnassus",
+          "note": "The word mausoleum comes from this very tomb."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Coo Coo Clues",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which bird is traditionally shown with an olive branch as a symbol of peace?",
+          "choices": [
+            "Swan",
+            "Dove",
+            "Eagle",
+            "Raven"
+          ],
+          "answer": "Dove",
+          "note": "A white dove is a classic peace symbol."
+        },
+        {
+          "value": 200,
+          "text": "What is a young pigeon called?",
+          "choices": [
+            "Cygnet",
+            "Poult",
+            "Squab",
+            "Fledgling"
+          ],
+          "answer": "Squab",
+          "note": "A squab is a nestling pigeon."
+        },
+        {
+          "value": 300,
+          "text": "Both parent pigeons produce what nutritious secretion in the throat pouch to feed their young?",
+          "choices": [
+            "Royal jelly",
+            "Colostrum",
+            "Bile",
+            "Crop milk"
+          ],
+          "answer": "Crop milk",
+          "note": "Pigeons are among the few birds that make crop milk."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Birthstone Bingo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which gem is the birthstone for April?",
+          "choices": [
+            "Diamond",
+            "Emerald",
+            "Pearl",
+            "Opal"
+          ],
+          "answer": "Diamond",
+          "note": "Sparkly and strong."
+        },
+        {
+          "value": 200,
+          "text": "Which red gem is the birthstone for July?",
+          "choices": [
+            "Sapphire",
+            "Ruby",
+            "Garnet",
+            "Amethyst"
+          ],
+          "answer": "Ruby",
+          "note": "Rubies and cats: both red-carpet worthy."
+        },
+        {
+          "value": 300,
+          "text": "Which yellow-green gem is the birthstone for August?",
+          "choices": [
+            "Citrine",
+            "Topaz",
+            "Peridot",
+            "Aquamarine"
+          ],
+          "answer": "Peridot",
+          "note": "It's a fresh lime-green shade."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Shark Closet",
+    "text": "Shark Tank investor Daymond John founded which streetwear label?",
+    "choices": [
+      "Rocawear",
+      "Sean John",
+      "Phat Farm",
+      "FUBU"
+    ],
+    "answer": "FUBU",
+    "note": "FUBU stands for For Us, By Us."
+  }
+}

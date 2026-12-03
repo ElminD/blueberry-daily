@@ -1,0 +1,144 @@
+{
+  "day": 330,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Curtain Call Dramas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Black Swan (2010), which Tchaikovsky ballet is Nina's company staging?",
+          "choices": [
+            "Swan Lake",
+            "The Nutcracker",
+            "Giselle",
+            "Sleeping Beauty"
+          ],
+          "answer": "Swan Lake",
+          "note": "Natalie Portman won an Oscar for the role."
+        },
+        {
+          "value": 200,
+          "text": "Which duet from A Star Is Born (2018) won the Oscar for Best Original Song?",
+          "choices": [
+            "Always Remember Us This Way",
+            "I'll Never Love Again",
+            "Maybe It's Time",
+            "Shallow"
+          ],
+          "answer": "Shallow",
+          "note": "It won at the 91st Academy Awards."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Jackson's dog in A Star Is Born (2018), played by Bradley Cooper's own dog?",
+          "choices": [
+            "Max",
+            "Buddy",
+            "Charlie",
+            "Rocky"
+          ],
+          "answer": "Charlie",
+          "note": "A good boy."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Gangnam to Fox",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which South Korean artist performs 2012's 'Gangnam Style'?",
+          "choices": [
+            "BTS",
+            "Psy",
+            "G-Dragon",
+            "Rain"
+          ],
+          "answer": "Psy",
+          "note": "Oppa Gangnam Style!"
+        },
+        {
+          "value": 200,
+          "text": "The Gangnam district of 'Gangnam Style' is located in which city?",
+          "choices": [
+            "Seoul",
+            "Busan",
+            "Incheon",
+            "Daegu"
+          ],
+          "answer": "Seoul",
+          "note": "A wealthy district of the capital."
+        },
+        {
+          "value": 300,
+          "text": "The comedy duo Ylvis, behind 'The Fox (What Does the Fox Say?)' (2013), is from which country?",
+          "choices": [
+            "Sweden",
+            "Denmark",
+            "Finland",
+            "Norway"
+          ],
+          "answer": "Norway",
+          "note": "A song about animal noises."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SURver Book Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the title of Stassi Schroeder's bestselling first book?",
+          "choices": [
+            "Basic Bitch",
+            "Stassi Style",
+            "Next Level Basic",
+            "Cat Lady"
+          ],
+          "answer": "Next Level Basic",
+          "note": "A guide to being gloriously basic."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the cocktail book by Ariana Madix and Tom Sandoval?",
+          "choices": [
+            "Stir Crazy",
+            "Fancy AF Cocktails",
+            "Shaken Not Stirred",
+            "SUR Sips"
+          ],
+          "answer": "Fancy AF Cocktails",
+          "note": "A guide to fancy drinks."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Kristen Doute's 2020 book?",
+          "choices": [
+            "He's Making You Crazy",
+            "Doute It",
+            "Crazy Ex",
+            "Say Yes to Therapy"
+          ],
+          "answer": "He's Making You Crazy",
+          "note": "A relationship advice book."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "No Bladder Needed",
+    "text": "Which large oil-rich organ gives sharks buoyancy in place of a swim bladder?",
+    "choices": [
+      "Spleen",
+      "Liver",
+      "Stomach",
+      "Kidney"
+    ],
+    "answer": "Liver",
+    "note": "Cartilage plus oily liver equals float."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 321,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Circle Gets the Square",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Hollywood Squares is based on which pencil-and-paper game?",
+          "choices": [
+            "Hangman",
+            "Tic-tac-toe",
+            "Battleship",
+            "Connect Four"
+          ],
+          "answer": "Tic-tac-toe",
+          "note": "X and O with celebrity squares."
+        },
+        {
+          "value": 200,
+          "text": "Who hosted the original Hollywood Squares from 1966 to 1981?",
+          "choices": [
+            "Peter Marshall",
+            "Bob Barker",
+            "Monty Hall",
+            "Alex Trebek"
+          ],
+          "answer": "Peter Marshall",
+          "note": "The show was a showbiz party."
+        },
+        {
+          "value": 300,
+          "text": "Which comedian was famous as the long-running center square on the original Hollywood Squares?",
+          "choices": [
+            "Rip Taylor",
+            "Don Knotts",
+            "Charley Weaver",
+            "Paul Lynde"
+          ],
+          "answer": "Paul Lynde",
+          "note": "Funny and quick."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Flip Phone Slipper",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Sam Montgomery in A Cinderella Story (2004)?",
+          "choices": [
+            "Lindsay Lohan",
+            "Amanda Bynes",
+            "Hilary Duff",
+            "Mandy Moore"
+          ],
+          "answer": "Hilary Duff",
+          "note": "A modern fairy tale."
+        },
+        {
+          "value": 200,
+          "text": "In A Cinderella Story (2004), what does Sam drop at the dance instead of a glass slipper?",
+          "choices": [
+            "A tiara",
+            "A cell phone",
+            "A handbag",
+            "A necklace"
+          ],
+          "answer": "A cell phone",
+          "note": "Midnight, a flip phone and a love story."
+        },
+        {
+          "value": 300,
+          "text": "What is Austin Ames's online screen name in A Cinderella Story (2004)?",
+          "choices": [
+            "Nomad",
+            "Prince",
+            "Wildcat",
+            "Pioneer"
+          ],
+          "answer": "Nomad",
+          "note": "Messages in a chat room."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Thinking Inside the Box",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cats famously prefer the box a toy came in over the toy. What is that box usually made of?",
+          "choices": [
+            "Plastic",
+            "Foam",
+            "Wood",
+            "Cardboard"
+          ],
+          "answer": "Cardboard",
+          "note": "I live by this rule: if it fits, I sits."
+        },
+        {
+          "value": 200,
+          "text": "A 2014 Utrecht University study found hiding boxes lowered what in newly arrived shelter cats?",
+          "choices": [
+            "Weight",
+            "Meowing at night",
+            "Stress",
+            "Shedding"
+          ],
+          "answer": "Stress",
+          "note": "A box is a tiny apartment and a stress reliever."
+        },
+        {
+          "value": 300,
+          "text": "How many 'pillars' of a healthy feline environment are in the 2013 AAFP and ISFM guidelines?",
+          "choices": [
+            "Three",
+            "Five",
+            "Four",
+            "Seven"
+          ],
+          "answer": "Five",
+          "note": "Safe place, resources, play, human contact and scent."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Picture Day",
+    "text": "The Bad Luck Brian meme is based on what kind of photo?",
+    "choices": [
+      "A passport photo",
+      "A driver license photo",
+      "A yearbook photo",
+      "A wedding photo"
+    ],
+    "answer": "A yearbook photo",
+    "note": "Braces, plaid and a very unlucky caption."
+  }
+}

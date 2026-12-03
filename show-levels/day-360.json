@@ -1,0 +1,144 @@
+{
+  "day": 360,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Mind the Gap",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Gap launched which lower-priced sister brand in 1994?",
+          "choices": [
+            "Old Navy",
+            "Athleta",
+            "Janie and Jack",
+            "Intermix"
+          ],
+          "answer": "Old Navy",
+          "note": "Old Navy has lots of fans."
+        },
+        {
+          "value": 200,
+          "text": "Banana Republic's original stores and catalogs had which travel theme?",
+          "choices": [
+            "Nautical",
+            "Safari",
+            "Western",
+            "Arctic"
+          ],
+          "answer": "Safari",
+          "note": "Khaki and adventure."
+        },
+        {
+          "value": 300,
+          "text": "Gap's name, from its 1969 debut, refers to which two-word phrase?",
+          "choices": [
+            "Price gap",
+            "Wage gap",
+            "Generation gap",
+            "Gender gap"
+          ],
+          "answer": "Generation gap",
+          "note": "The first store sold jeans to the new generation."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Frozen Solid",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Frozen (2013), what is the name of the snowman who loves warm hugs?",
+          "choices": [
+            "Kristoff",
+            "Hans",
+            "Marshmallow",
+            "Olaf"
+          ],
+          "answer": "Olaf",
+          "note": "Some snowmen are born to love summer."
+        },
+        {
+          "value": 200,
+          "text": "In Frozen (2013), what is the name of Kristoff's reindeer?",
+          "choices": [
+            "Sven",
+            "Bruni",
+            "Pabbie",
+            "Marshmallow"
+          ],
+          "answer": "Sven",
+          "note": "A very good reindeer."
+        },
+        {
+          "value": 300,
+          "text": "In Frozen (2013), Prince Hans comes from which kingdom?",
+          "choices": [
+            "Arendelle",
+            "The Southern Isles",
+            "Weselton",
+            "Northuldra"
+          ],
+          "answer": "The Southern Isles",
+          "note": "The youngest of thirteen princes."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Hoof Hearted",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the tradesperson who trims horses' hooves and fits horseshoes called?",
+          "choices": [
+            "A saddler",
+            "A groom",
+            "A farrier",
+            "A jockey"
+          ],
+          "answer": "A farrier",
+          "note": "A farrier is a horse's best pedicurist."
+        },
+        {
+          "value": 200,
+          "text": "What is the common name for the distal phalanx, the bone inside a horse's hoof?",
+          "choices": [
+            "Cannon bone",
+            "Splint bone",
+            "Femur",
+            "Coffin bone"
+          ],
+          "answer": "Coffin bone",
+          "note": "Also called the pedal bone, and it's the bottom bone of the leg."
+        },
+        {
+          "value": 300,
+          "text": "What is the horny callus on the inner side of a horse's foreleg, above the knee, called?",
+          "choices": [
+            "Chestnut",
+            "Ergot",
+            "Frog",
+            "Poll"
+          ],
+          "answer": "Chestnut",
+          "note": "Chestnuts differ from horse to horse and can help identify one."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Family Tree-Climbers",
+    "text": "Which biological family includes all cats, wild and domestic?",
+    "choices": [
+      "Canidae",
+      "Felidae",
+      "Mustelidae",
+      "Ursidae"
+    ],
+    "answer": "Felidae",
+    "note": "Lions, tigers, lynxes and me, all in the same family."
+  }
+}
