@@ -1,0 +1,144 @@
+{
+  "day": 60,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Dye Hard",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Henna, the reddish dye used on hair and skin, comes from a...",
+          "choices": [
+            "Mineral",
+            "Seashell",
+            "Plant",
+            "Mushroom"
+          ],
+          "answer": "Plant",
+          "note": "The henna plant is Lawsonia inermis."
+        },
+        {
+          "value": 200,
+          "text": "Carmine, the red pigment in many lipsticks, is made from a type of...",
+          "choices": [
+            "Insect",
+            "Berry",
+            "Clay",
+            "Coral"
+          ],
+          "answer": "Insect",
+          "note": "The cochineal, a scale insect that lives on cactus."
+        },
+        {
+          "value": 300,
+          "text": "Tyrian purple, the royal dye of the ancient world, was extracted from which sea animal?",
+          "choices": [
+            "Cuttlefish",
+            "Sea urchin",
+            "Starfish",
+            "Sea snail"
+          ],
+          "answer": "Sea snail",
+          "note": "Murex snails. Cuttlefish gave the world sepia instead."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Scent Stations",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat rubs his face on the furniture, he marks it with scent glands in which part of his face?",
+          "choices": [
+            "Eyelids",
+            "Cheeks",
+            "Nose leather",
+            "Tongue"
+          ],
+          "answer": "Cheeks",
+          "note": "Translation: this couch is mine. So is that one."
+        },
+        {
+          "value": 200,
+          "text": "The scent glands between a cat's toes are called the...",
+          "choices": [
+            "Perioral glands",
+            "Temporal glands",
+            "Meibomian glands",
+            "Interdigital glands"
+          ],
+          "answer": "Interdigital glands",
+          "note": "So scratching a post leaves a signature as well as claw marks."
+        },
+        {
+          "value": 300,
+          "text": "The gland on the upper side of the base of a cat's tail is called the...",
+          "choices": [
+            "Supracaudal gland",
+            "Uropygial gland",
+            "Harderian gland",
+            "Parotid gland"
+          ],
+          "answer": "Supracaudal gland",
+          "note": "An overactive one causes 'stud tail'. The uropygial gland belongs to birds."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Bird Brainiacs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A flock of which black bird is called a 'murder'?",
+          "choices": [
+            "Starlings",
+            "Grackles",
+            "Crows",
+            "Blackbirds"
+          ],
+          "answer": "Crows",
+          "note": "Rude name for such clever birds. I only watch them through the window."
+        },
+        {
+          "value": 200,
+          "text": "A group of ravens is traditionally called...",
+          "choices": [
+            "A parliament",
+            "An unkindness",
+            "An exaltation",
+            "A charm"
+          ],
+          "answer": "An unkindness",
+          "note": "A parliament is owls, an exaltation is larks and a charm is finches."
+        },
+        {
+          "value": 300,
+          "text": "A woodpecker's long tongue is supported by which bone apparatus that wraps around the skull?",
+          "choices": [
+            "Furcula",
+            "Keel",
+            "Pygostyle",
+            "Hyoid"
+          ],
+          "answer": "Hyoid",
+          "note": "The furcula is the wishbone, and the pygostyle holds the tail feathers."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Fridge Goals",
+    "text": "On RHOBH, Yolanda Hadid (then Foster) famously showed off a glass-door fridge and a love of which fruit?",
+    "choices": [
+      "Limes",
+      "Oranges",
+      "Lemons",
+      "Green apples"
+    ],
+    "answer": "Lemons",
+    "note": "Lemon approves. The tortoiseshell one, that is."
+  }
+}

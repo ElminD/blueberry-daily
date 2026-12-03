@@ -1,0 +1,144 @@
+{
+  "day": 63,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Cat Got Your Idiom",
+      "clues": [
+        {
+          "value": 100,
+          "text": "If you 'let the cat out of the bag', you have...",
+          "choices": [
+            "Started an argument",
+            "Revealed a secret",
+            "Made a mess",
+            "Wasted money"
+          ],
+          "answer": "Revealed a secret",
+          "note": "For the record, I get into bags. I never want out."
+        },
+        {
+          "value": 200,
+          "text": "'The cat's pajamas' and 'the cat's meow' are American slang from which decade?",
+          "choices": [
+            "The 1890s",
+            "The 1950s",
+            "The 1920s",
+            "The 1970s"
+          ],
+          "answer": "The 1920s",
+          "note": "I own red pajamas, so I am the cat's pajamas twice over."
+        },
+        {
+          "value": 300,
+          "text": "From a fable about a monkey and a cat, a 'cat's-paw' is a person who is...",
+          "choices": [
+            "Used as a tool by someone else",
+            "Light on their feet",
+            "Quick to steal a snack",
+            "Always landing safely"
+          ],
+          "answer": "Used as a tool by someone else",
+          "note": "The monkey talks the cat into pulling chestnuts out of the fire. Rude."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Alfa Bravo Charlie",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the NATO phonetic alphabet, which word stands for the letter B?",
+          "choices": [
+            "Beta",
+            "Bingo",
+            "Boston",
+            "Bravo"
+          ],
+          "answer": "Bravo",
+          "note": "Bravo. Maggie may have heard of the channel."
+        },
+        {
+          "value": 200,
+          "text": "In the NATO phonetic alphabet, which word stands for the letter F?",
+          "choices": [
+            "Foxtrot",
+            "Falcon",
+            "Fiesta",
+            "Flamingo"
+          ],
+          "answer": "Foxtrot",
+          "note": "Also a dance. Somebody call Dancing with the Stars."
+        },
+        {
+          "value": 300,
+          "text": "In the NATO phonetic alphabet, which word stands for the letter Q?",
+          "choices": [
+            "Quartz",
+            "Quota",
+            "Quebec",
+            "Quill"
+          ],
+          "answer": "Quebec",
+          "note": "The only code word named for a Canadian province."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Chief Stew Crew",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the chief stew on Below Deck from season 2 through season 7?",
+          "choices": [
+            "Daisy Kelliher",
+            "Kate Chastain",
+            "Aesha Scott",
+            "Francesca Rubi"
+          ],
+          "answer": "Kate Chastain",
+          "note": "Queen of the towel art and the one-liner."
+        },
+        {
+          "value": 200,
+          "text": "Which Australian was Below Deck Mediterranean's original chief stew, starting in season 1?",
+          "choices": [
+            "Katie Flood",
+            "Natasha Webb",
+            "Tumi Mhlongo",
+            "Hannah Ferrier"
+          ],
+          "answer": "Hannah Ferrier",
+          "note": "She is from Sydney."
+        },
+        {
+          "value": 300,
+          "text": "Who was the chief stew on the very first season of Below Deck?",
+          "choices": [
+            "Adrienne Gang",
+            "Kat Held",
+            "Samantha Orme",
+            "Amy Johnson"
+          ],
+          "answer": "Adrienne Gang",
+          "note": "Season 1 sailed in 2013 on a yacht the show called Honor."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Oxford Says So",
+    "text": "Which two-word term was the Oxford Word of the Year for 2024?",
+    "choices": [
+      "Goblin mode",
+      "Rage bait",
+      "Brain rot",
+      "Climate emergency"
+    ],
+    "answer": "Brain rot",
+    "note": "Goblin mode won in 2022. Honestly, also me."
+  }
+}
