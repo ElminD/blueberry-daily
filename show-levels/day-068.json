@@ -1,0 +1,144 @@
+{
+  "day": 68,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Points Taken",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On a colorpoint cat like a Siamese, the darker face, ears, paws and tail are called the...",
+          "choices": [
+            "Tips",
+            "Socks",
+            "Shadows",
+            "Points"
+          ],
+          "answer": "Points",
+          "note": "Ten points to you. Zero points for me, I am a tabby."
+        },
+        {
+          "value": 200,
+          "text": "Every true colorpoint cat, like the Siamese, has eyes of which color?",
+          "choices": [
+            "Green",
+            "Blue",
+            "Gold",
+            "Copper"
+          ],
+          "answer": "Blue",
+          "note": "The same gene that makes the points makes the blue eyes."
+        },
+        {
+          "value": 300,
+          "text": "Colorpoint coloring is a temperature-sensitive, partial form of which pigment condition?",
+          "choices": [
+            "Albinism",
+            "Vitiligo",
+            "Melanism",
+            "Leucism"
+          ],
+          "answer": "Albinism",
+          "note": "The pigment enzyme only works on the cooler parts of the body."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Roamin' Holiday",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Colosseum stands in which city?",
+          "choices": [
+            "Athens",
+            "Istanbul",
+            "Rome",
+            "Naples"
+          ],
+          "answer": "Rome",
+          "note": "Rome is famous for its street cats. My kind of town."
+        },
+        {
+          "value": 200,
+          "text": "At which Baroque fountain in Rome do visitors traditionally toss a coin over the shoulder?",
+          "choices": [
+            "Trevi Fountain",
+            "Fountain of the Four Rivers",
+            "Triton Fountain",
+            "Barcaccia Fountain"
+          ],
+          "answer": "Trevi Fountain",
+          "note": "Legend says the coin means you will return to Rome."
+        },
+        {
+          "value": 300,
+          "text": "The Colosseum's formal name honors the dynasty of emperors who built it. It was the...",
+          "choices": [
+            "Julian Amphitheatre",
+            "Antonine Amphitheatre",
+            "Severan Amphitheatre",
+            "Flavian Amphitheatre"
+          ],
+          "answer": "Flavian Amphitheatre",
+          "note": "Begun under Vespasian and opened under his son Titus."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Casita Chronicles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Disney's Encanto, the Madrigal family lives in which country?",
+          "choices": [
+            "Mexico",
+            "Colombia",
+            "Brazil",
+            "Peru"
+          ],
+          "answer": "Colombia",
+          "note": "A house that hands you things. I already have humans for that."
+        },
+        {
+          "value": 200,
+          "text": "In Encanto, who is Mirabel's super-strong older sister?",
+          "choices": [
+            "Isabela",
+            "Dolores",
+            "Luisa",
+            "Julieta"
+          ],
+          "answer": "Luisa",
+          "note": "She carries a whole armful of donkeys at once."
+        },
+        {
+          "value": 300,
+          "text": "In Encanto, what is Abuela Madrigal's first name?",
+          "choices": [
+            "Alma",
+            "Pepa",
+            "Rosa",
+            "Carmen"
+          ],
+          "answer": "Alma",
+          "note": "Alma means 'soul' in Spanish."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "First Past the Post",
+    "text": "In 1919, which horse became the first to win all three US Triple Crown races?",
+    "choices": [
+      "Gallant Fox",
+      "Man o' War",
+      "War Admiral",
+      "Sir Barton"
+    ],
+    "answer": "Sir Barton",
+    "note": "Nobody called it the Triple Crown yet. He just won them all."
+  }
+}

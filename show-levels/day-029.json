@@ -1,0 +1,144 @@
+{
+  "day": 29,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Big Apple Basics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the opening credits of The Real Housewives of New York City, each Housewife holds which fruit?",
+          "choices": [
+            "Orange",
+            "Peach",
+            "Pear",
+            "Apple"
+          ],
+          "answer": "Apple",
+          "note": "The Big Apple, naturally. I would have held a Cheez-It."
+        },
+        {
+          "value": 200,
+          "text": "The Real Housewives of New York City premiered on Bravo in which year?",
+          "choices": [
+            "2006",
+            "2008",
+            "2010",
+            "2012"
+          ],
+          "answer": "2008",
+          "note": "It was the second city to join the franchise, after Orange County."
+        },
+        {
+          "value": 300,
+          "text": "Before it joined the Housewives brand, The Real Housewives of New York City was developed under which title?",
+          "choices": [
+            "Manhattan Moms",
+            "Park Avenue Wives",
+            "Uptown Girls",
+            "Ladies Who Lunch"
+          ],
+          "answer": "Manhattan Moms",
+          "note": "Bravo renamed it before the premiere. Good call."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Love Fern Lessons",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In How to Lose a Guy in 10 Days (2003), who plays columnist Andie Anderson?",
+          "choices": [
+            "Reese Witherspoon",
+            "Jennifer Garner",
+            "Kate Hudson",
+            "Drew Barrymore"
+          ],
+          "answer": "Kate Hudson",
+          "note": "Opposite Matthew McConaughey as Ben Barry. Do not let the love fern die."
+        },
+        {
+          "value": 200,
+          "text": "In How to Lose a Guy in 10 Days (2003), Andie writes her how-to column for which magazine?",
+          "choices": [
+            "Poise",
+            "Runway",
+            "Composure",
+            "Scarlet"
+          ],
+          "answer": "Composure",
+          "note": "Poise is from 13 Going on 30, and Runway belongs to Miranda Priestly."
+        },
+        {
+          "value": 300,
+          "text": "In How to Lose a Guy in 10 Days (2003), what does Andie name the Chinese crested dog she surprises Ben with?",
+          "choices": [
+            "Krull",
+            "Conan",
+            "Thor",
+            "Zeus"
+          ],
+          "answer": "Krull",
+          "note": "A very big name for a very small, mostly hairless dog."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Famous Fidos",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Wizard of Oz (1939), Toto was played by a dog of which breed?",
+          "choices": [
+            "Scottish Terrier",
+            "Cairn Terrier",
+            "Yorkshire Terrier",
+            "West Highland White Terrier"
+          ],
+          "answer": "Cairn Terrier",
+          "note": "Toto was played by a female Cairn named Terry."
+        },
+        {
+          "value": 200,
+          "text": "Lassie, the heroic dog of film and TV, is which breed?",
+          "choices": [
+            "Border Collie",
+            "Shetland Sheepdog",
+            "Australian Shepherd",
+            "Rough Collie"
+          ],
+          "answer": "Rough Collie",
+          "note": "The first screen Lassie was played by a male collie named Pal."
+        },
+        {
+          "value": 300,
+          "text": "Hachiko, the famously loyal dog honored with a statue at Tokyo's Shibuya Station, was which breed?",
+          "choices": [
+            "Akita",
+            "Shiba Inu",
+            "Hokkaido",
+            "Kai Ken"
+          ],
+          "answer": "Akita",
+          "note": "His statue is one of Tokyo's favorite meeting spots."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Dior's Hometown",
+    "text": "Christian Dior was born in which Normandy seaside town, where his childhood home is now a museum?",
+    "choices": [
+      "Deauville",
+      "Honfleur",
+      "Trouville",
+      "Granville"
+    ],
+    "answer": "Granville",
+    "note": "The pink villa on the cliff is called Les Rhumbs."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 59,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Loop It Again",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2011 Nyan Cat video, what trails behind the cat as it flies through space?",
+          "choices": [
+            "A comet tail",
+            "A rainbow",
+            "A string of yarn",
+            "Bubbles"
+          ],
+          "answer": "A rainbow",
+          "note": "His body is a Pop-Tart. I would have eaten myself by now."
+        },
+        {
+          "value": 200,
+          "text": "The 2013 Harlem Shake video craze used a track by which producer?",
+          "choices": [
+            "Skrillex",
+            "Diplo",
+            "Avicii",
+            "Baauer"
+          ],
+          "answer": "Baauer",
+          "note": "One person dances alone, then everybody goes wild. So, a cat at 3 a.m."
+        },
+        {
+          "value": 300,
+          "text": "Which company produced the 2011 viral song and video 'Friday'?",
+          "choices": [
+            "ARK Music Factory",
+            "Maker Studios",
+            "Vevo",
+            "Fullscreen"
+          ],
+          "answer": "ARK Music Factory",
+          "note": "Rebecca Black sang it. It is still stuck in everyone's head."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Theme Night Fever",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Dancing with the Stars theme night features songs from animated classics like The Lion King?",
+          "choices": [
+            "Broadway Night",
+            "Latin Night",
+            "Disney Night",
+            "Halloween Night"
+          ],
+          "answer": "Disney Night",
+          "note": "The Lion King is my favorite documentary."
+        },
+        {
+          "value": 200,
+          "text": "On which Dancing with the Stars theme night does each star dance to a song from a key year of their life?",
+          "choices": [
+            "Most Memorable Year",
+            "Guilty Pleasures Night",
+            "Icons Night",
+            "Prom Night"
+          ],
+          "answer": "Most Memorable Year",
+          "note": "Bring tissues. Everyone cries on this one."
+        },
+        {
+          "value": 300,
+          "text": "Season 26 of Dancing with the Stars, in 2018, ran just four weeks and every contestant was...",
+          "choices": [
+            "A reality star",
+            "An athlete",
+            "A musician",
+            "A comedian"
+          ],
+          "answer": "An athlete",
+          "note": "Figure skater Adam Rippon took home the Mirrorball."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Shows Within Shows",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Disney Channel's Shake It Up, Rocky and CeCe dance on which local TV show?",
+          "choices": [
+            "Chicago Dance Party",
+            "Windy City Bandstand",
+            "Dance It Out, Chicago!",
+            "Shake It Up, Chicago!"
+          ],
+          "answer": "Shake It Up, Chicago!",
+          "note": "Bella Thorne and Zendaya played CeCe and Rocky."
+        },
+        {
+          "value": 200,
+          "text": "On Sonny with a Chance, Sonny Munroe joins the cast of which sketch comedy show?",
+          "choices": [
+            "All That",
+            "So Random!",
+            "The Amanda Show",
+            "MADtv"
+          ],
+          "answer": "So Random!",
+          "note": "So Random! later became a real Disney Channel series of its own."
+        },
+        {
+          "value": 300,
+          "text": "On Sonny with a Chance, Chad Dylan Cooper stars in which rival teen drama?",
+          "choices": [
+            "Mystic Falls",
+            "Sunset Valley",
+            "Mackenzie Falls",
+            "Crystal Cove"
+          ],
+          "answer": "Mackenzie Falls",
+          "note": "Mystic Falls is the town in The Vampire Diaries."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Living Room Leopard",
+    "text": "Which spotted cat breed was founded by California breeder Jean Mill?",
+    "choices": [
+      "Bengal",
+      "Ocicat",
+      "Egyptian Mau",
+      "Savannah"
+    ],
+    "answer": "Bengal",
+    "note": "She crossed domestic cats with the Asian leopard cat."
+  }
+}

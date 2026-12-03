@@ -1,0 +1,144 @@
+{
+  "day": 70,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Harry's Housecat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Harry Styles album won the Grammy for Album of the Year in 2023?",
+          "choices": [
+            "Fine Line",
+            "Harry's House",
+            "Harry Styles",
+            "Midnight Memories"
+          ],
+          "answer": "Harry's House",
+          "note": "Midnight Memories was a One Direction album."
+        },
+        {
+          "value": 200,
+          "text": "What was Harry Styles's debut solo single, released in 2017?",
+          "choices": [
+            "Two Ghosts",
+            "Kiwi",
+            "Sign of the Times",
+            "Sweet Creature"
+          ],
+          "answer": "Sign of the Times",
+          "note": "Sweet Creature is about me, I assume."
+        },
+        {
+          "value": 300,
+          "text": "What was the name of Harry Styles's concert tour that ran from 2021 to 2023?",
+          "choices": [
+            "Love On Tour",
+            "Fine Line Live",
+            "As It Was Tour",
+            "Treat People with Kindness Tour"
+          ],
+          "answer": "Love On Tour",
+          "note": "Feather boas everywhere. I would have destroyed every one."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Name on the Tag",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which rapper co-founded Rocawear with Damon Dash in 1999?",
+          "choices": [
+            "Diddy",
+            "50 Cent",
+            "Pharrell Williams",
+            "Jay-Z"
+          ],
+          "answer": "Jay-Z",
+          "note": "Diddy had Sean John, and 50 Cent had G-Unit Clothing."
+        },
+        {
+          "value": 200,
+          "text": "Which rapper founded the women's denim line Apple Bottoms in 2003?",
+          "choices": [
+            "Nelly",
+            "Ludacris",
+            "Ja Rule",
+            "Chingy"
+          ],
+          "answer": "Nelly",
+          "note": "Apple Bottom jeans, boots with the fur. You are singing it now."
+        },
+        {
+          "value": 300,
+          "text": "Which reality star founded the fashion label House of Harlow 1960 in 2008?",
+          "choices": [
+            "Paris Hilton",
+            "Lauren Conrad",
+            "Nicole Richie",
+            "Whitney Port"
+          ],
+          "answer": "Nicole Richie",
+          "note": "It began as a jewelry line."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Orange County Abroad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In season 11 of RHOC, the cast traveled to which European country?",
+          "choices": [
+            "Scotland",
+            "Ireland",
+            "Portugal",
+            "Greece"
+          ],
+          "answer": "Ireland",
+          "note": "The Emerald Isle met the Orange County."
+        },
+        {
+          "value": 200,
+          "text": "In season 12 of RHOC, the cast visited which Nordic country?",
+          "choices": [
+            "Norway",
+            "Finland",
+            "Denmark",
+            "Iceland"
+          ],
+          "answer": "Iceland",
+          "note": "Oranges on ice."
+        },
+        {
+          "value": 300,
+          "text": "In season 9 of RHOC, the cast traveled to which Indonesian island?",
+          "choices": [
+            "Bali",
+            "Java",
+            "Lombok",
+            "Sumatra"
+          ],
+          "answer": "Bali",
+          "note": "Whoop it up, island style."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Boat Meets Bank",
+    "text": "In March 2021, the container ship Ever Given was stuck in the Suez Canal for how many days?",
+    "choices": [
+      "3",
+      "10",
+      "6",
+      "14"
+    ],
+    "answer": "6",
+    "note": "Stuck sideways, blocking everyone. I do that in hallways."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 49,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Cat on the Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2018 meme that made it famous, Bongo Cat taps its paws on which instrument?",
+          "choices": [
+            "A piano",
+            "A triangle",
+            "A tambourine",
+            "Bongos"
+          ],
+          "answer": "Bongos",
+          "note": "I play the food bowl. Same rhythm, more urgency."
+        },
+        {
+          "value": 200,
+          "text": "In 2021, a lawyer went viral saying 'I'm not a cat' when he couldn't turn off a kitten filter on which app?",
+          "choices": [
+            "Skype",
+            "Zoom",
+            "FaceTime",
+            "Microsoft Teams"
+          ],
+          "answer": "Zoom",
+          "note": "I'm here live. I am, in fact, a cat."
+        },
+        {
+          "value": 300,
+          "text": "The 'I'm not a cat' kitten-filter clip came from a virtual court hearing in which US state?",
+          "choices": [
+            "Texas",
+            "Florida",
+            "Ohio",
+            "California"
+          ],
+          "answer": "Texas",
+          "note": "The judge himself shared the clip."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Disco Fever",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Saturday Night Fever (1977), John Travolta's three-piece disco suit is which color?",
+          "choices": [
+            "Black",
+            "Red",
+            "White",
+            "Powder blue"
+          ],
+          "answer": "White",
+          "note": "With a black shirt and one finger pointed at the ceiling."
+        },
+        {
+          "value": 200,
+          "text": "At her birthday party at Studio 54, Bianca Jagger was famously photographed sitting on a...",
+          "choices": [
+            "Baby elephant",
+            "Zebra",
+            "White horse",
+            "Camel"
+          ],
+          "answer": "White horse",
+          "note": "Now that is an entrance."
+        },
+        {
+          "value": 300,
+          "text": "Studio 54, the Manhattan nightclub, opened in which year?",
+          "choices": [
+            "1977",
+            "1974",
+            "1979",
+            "1981"
+          ],
+          "answer": "1977",
+          "note": "It opened in a former CBS television studio on West 54th Street."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Blerg!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Liz Lemon on 30 Rock?",
+          "choices": [
+            "Amy Poehler",
+            "Tina Fey",
+            "Kristen Wiig",
+            "Julia Louis-Dreyfus"
+          ],
+          "answer": "Tina Fey",
+          "note": "A heroine named Lemon. Our Lemon approves."
+        },
+        {
+          "value": 200,
+          "text": "On 30 Rock, Kenneth Parcell starts the series working at NBC as a...",
+          "choices": [
+            "Security guard",
+            "Cameraman",
+            "Makeup artist",
+            "Page"
+          ],
+          "answer": "Page",
+          "note": "He just loves television so much."
+        },
+        {
+          "value": 300,
+          "text": "On 30 Rock, Liz's sketch show had which title before it became TGS with Tracy Jordan?",
+          "choices": [
+            "The Girlie Show",
+            "The Jenna Maroney Hour",
+            "Ladies Night Live",
+            "Six Sketch Sisters"
+          ],
+          "answer": "The Girlie Show",
+          "note": "TGS still stands for The Girlie Show."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Bachelor Number One",
+    "text": "Who was the very first Bachelor, in season 1 in 2002?",
+    "choices": [
+      "Aaron Buerge",
+      "Andrew Firestone",
+      "Bob Guiney",
+      "Alex Michel"
+    ],
+    "answer": "Alex Michel",
+    "note": "The others were Bachelors two, three and four."
+  }
+}

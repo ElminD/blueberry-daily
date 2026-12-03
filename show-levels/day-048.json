@@ -1,0 +1,144 @@
+{
+  "day": 48,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Salt Lake Side Gigs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Real Housewives of Salt Lake City's Meredith Marks designs and sells which luxury goods?",
+          "choices": [
+            "Handbags",
+            "Ski wear",
+            "Jewelry",
+            "Perfume"
+          ],
+          "answer": "Jewelry",
+          "note": "I am disengaging. To nap."
+        },
+        {
+          "value": 200,
+          "text": "The Real Housewives of Salt Lake City's Heather Gay co-owns a med spa called...",
+          "choices": [
+            "Beauty Lab + Laser",
+            "Wasatch Skin Studio",
+            "Park City Glow Bar",
+            "Snowflake Aesthetics"
+          ],
+          "answer": "Beauty Lab + Laser",
+          "note": "She runs it with a business partner."
+        },
+        {
+          "value": 300,
+          "text": "The Real Housewives of Salt Lake City's Angie Katsanevas owns which hair salon business?",
+          "choices": [
+            "Drybar",
+            "Hair Cuttery",
+            "Supercuts",
+            "Lunatic Fringe"
+          ],
+          "answer": "Lunatic Fringe",
+          "note": "A fringe is what the British call bangs."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Arachnid Academy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A scorpion carries its venomous stinger at the tip of its...",
+          "choices": [
+            "Claws",
+            "Tail",
+            "Tongue",
+            "Front legs"
+          ],
+          "answer": "Tail",
+          "note": "The claws are for grabbing. The tail does the stinging."
+        },
+        {
+          "value": 200,
+          "text": "Ticks and mites share which class with spiders?",
+          "choices": [
+            "Insecta",
+            "Arachnida",
+            "Malacostraca",
+            "Chilopoda"
+          ],
+          "answer": "Arachnida",
+          "note": "Eight legs as adults, same as spiders."
+        },
+        {
+          "value": 300,
+          "text": "Which barbed mouthpart anchors a feeding tick in the skin?",
+          "choices": [
+            "Pedipalp",
+            "Spinneret",
+            "Proboscis",
+            "Hypostome"
+          ],
+          "answer": "Hypostome",
+          "note": "Backward-pointing barbs make it hard to pull out."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Noteworthy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many strings does a violin have?",
+          "choices": [
+            "4",
+            "3",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "note": "Tuned G, D, A and E."
+        },
+        {
+          "value": 200,
+          "text": "The Italian dynamic marking 'forte' tells a musician to play...",
+          "choices": [
+            "Soft",
+            "Fast",
+            "Loud",
+            "Slow"
+          ],
+          "answer": "Loud",
+          "note": "My 5 a.m. breakfast song is marked fortissimo."
+        },
+        {
+          "value": 300,
+          "text": "The saxophone belongs to which instrument family?",
+          "choices": [
+            "Brass",
+            "Percussion",
+            "String",
+            "Woodwind"
+          ],
+          "answer": "Woodwind",
+          "note": "It is made of brass, but it plays with a single reed."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Bard on Bondi",
+    "text": "The 2023 rom-com Anyone but You is loosely based on which Shakespeare comedy?",
+    "choices": [
+      "Twelfth Night",
+      "The Taming of the Shrew",
+      "Much Ado About Nothing",
+      "As You Like It"
+    ],
+    "answer": "Much Ado About Nothing",
+    "note": "Its sparring leads are Bea and Ben, after Beatrice and Benedick."
+  }
+}
