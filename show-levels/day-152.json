@@ -1,0 +1,144 @@
+{
+  "day": 152,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Back to the Beach",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Laguna Beach: The Real Orange County originally aired on which network?",
+          "choices": [
+            "MTV",
+            "E!",
+            "The CW",
+            "Fox"
+          ],
+          "answer": "MTV",
+          "note": "California teenagers and a lot of sunsets."
+        },
+        {
+          "value": 200,
+          "text": "Which cast member narrated season 1 of Laguna Beach?",
+          "choices": [
+            "Kristin Cavallari",
+            "Lauren Conrad",
+            "Stephen Colletti",
+            "Talan Torriero"
+          ],
+          "answer": "Lauren Conrad",
+          "note": "She narrated like a star. Beach vibes."
+        },
+        {
+          "value": 300,
+          "text": "In Laguna Beach season 1, which Mexican resort city did the cast visit for spring break?",
+          "choices": [
+            "Cancun",
+            "Acapulco",
+            "Cabo San Lucas",
+            "Puerto Vallarta"
+          ],
+          "answer": "Cabo San Lucas",
+          "note": "What happens in Cabo stays in Cabo. Except on TV."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Central Perk Refill",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Friends, what is the name of Ross and Rachel's daughter, born in the season 8 finale?",
+          "choices": [
+            "Ella",
+            "Emily",
+            "Erica",
+            "Emma"
+          ],
+          "answer": "Emma",
+          "note": "A baby on a big couch. I know that feeling."
+        },
+        {
+          "value": 200,
+          "text": "Which actor plays Mike Hannigan, whom Phoebe marries in season 10 of Friends?",
+          "choices": [
+            "Paul Rudd",
+            "Bradley Cooper",
+            "Tom Selleck",
+            "Hank Azaria"
+          ],
+          "answer": "Paul Rudd",
+          "note": "A very nice guy and a very nice smile."
+        },
+        {
+          "value": 300,
+          "text": "On Friends, Joey auditions to host which confusing game show?",
+          "choices": [
+            "Fumbled",
+            "Bamboozled",
+            "Mixed Up",
+            "Dizzy"
+          ],
+          "answer": "Bamboozled",
+          "note": "A game show host in the making. I would rather be the one choosing."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Mondays, Ugh",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Garfield comic strip, what is the name of Garfield's owner?",
+          "choices": [
+            "Jon Davis",
+            "Jim Arbuckle",
+            "Jon Arbuckle",
+            "Lyman Kessel"
+          ],
+          "answer": "Jon Arbuckle",
+          "note": "He never feeds Garfield enough. Poor Jon."
+        },
+        {
+          "value": 200,
+          "text": "Which cartoonist created Garfield?",
+          "choices": [
+            "Charles Schulz",
+            "Bill Watterson",
+            "Gary Larson",
+            "Jim Davis"
+          ],
+          "answer": "Jim Davis",
+          "note": "An orange cat who loves lasagna. I relate to the appetite."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Garfield debut in newspapers?",
+          "choices": [
+            "1978",
+            "1968",
+            "1988",
+            "1998"
+          ],
+          "answer": "1978",
+          "note": "Lasagna, naps, and Mondays. That is the whole cat code."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Moon Moods",
+    "text": "Which Moon phase occurs when the side of the Moon facing Earth is not sunlit?",
+    "choices": [
+      "Full moon",
+      "New moon",
+      "Waning crescent",
+      "First quarter"
+    ],
+    "answer": "New moon",
+    "note": "A dark night for a cat. Midnight zoomies time."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 166,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Winning the Villa",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What cash prize, in dollars, does the winning couple on Love Island USA receive?",
+          "choices": [
+            "$50,000",
+            "$250,000",
+            "$100,000",
+            "$1,000,000"
+          ],
+          "answer": "$100,000",
+          "note": "A whole lot of cat treats."
+        },
+        {
+          "value": 200,
+          "text": "Who won Love Island USA season 6 (2024) alongside Serena Page?",
+          "choices": [
+            "Miguel Harichi",
+            "Caleb Corprew",
+            "Rob Rausch",
+            "Kordell Beckham"
+          ],
+          "answer": "Kordell Beckham",
+          "note": "A sunny villa and a big win."
+        },
+        {
+          "value": 300,
+          "text": "Which Islander won both Love Island USA season 2 (2020) and Love Island Games season 1 (2023)?",
+          "choices": [
+            "Justine Ndiba",
+            "Cely Vazquez",
+            "Olivia Kaiser",
+            "Kaylor Martin"
+          ],
+          "answer": "Justine Ndiba",
+          "note": "Two wins, two winners' trophies."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Polly Wants a Clue",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Pet parrots are famous for imitating what?",
+          "choices": [
+            "Dog barks",
+            "Human speech",
+            "Piano music",
+            "Sirens"
+          ],
+          "answer": "Human speech",
+          "note": "A parrot can say hello. I just give you a look."
+        },
+        {
+          "value": 200,
+          "text": "Which flightless, nocturnal green parrot lives in New Zealand?",
+          "choices": [
+            "Kea",
+            "Kaka",
+            "Kakapo",
+            "Tui"
+          ],
+          "answer": "Kakapo",
+          "note": "A big green parrot that cannot fly."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for a parrot's foot, with two toes pointing forward and two back?",
+          "choices": [
+            "Anisodactyl",
+            "Heterodactyl",
+            "Pamprodactyl",
+            "Zygodactyl"
+          ],
+          "answer": "Zygodactyl",
+          "note": "Zygodactyl feet are great for gripping branches."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Suit Yourself",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A three-piece suit includes the jacket, the trousers, and what third piece?",
+          "choices": [
+            "A waistcoat",
+            "A cummerbund",
+            "A cravat",
+            "A cape"
+          ],
+          "answer": "A waistcoat",
+          "note": "Also called a vest. I just wear a tie."
+        },
+        {
+          "value": 200,
+          "text": "A cummerbund is a black-tie sash that wraps around which part of the body?",
+          "choices": [
+            "The neck",
+            "The waist",
+            "The wrist",
+            "The shoulder"
+          ],
+          "answer": "The waist",
+          "note": "It sits at the waist. I like my tie at the neck."
+        },
+        {
+          "value": 300,
+          "text": "A boutonnière is a flower worn on which part of a jacket?",
+          "choices": [
+            "The pocket",
+            "The sleeve",
+            "The lapel",
+            "The collar"
+          ],
+          "answer": "The lapel",
+          "note": "A small flower on a lapel. I wear a navy striped tie."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "The Smoke That Thunders",
+    "text": "Which country shares Victoria Falls with Zambia?",
+    "choices": [
+      "Botswana",
+      "Namibia",
+      "Tanzania",
+      "Zimbabwe"
+    ],
+    "answer": "Zimbabwe",
+    "note": "A huge waterfall that is known locally as the smoke that thunders. A very loud cat bath."
+  }
+}

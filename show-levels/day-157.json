@@ -1,0 +1,144 @@
+{
+  "day": 157,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Odd-Eyed and Proud",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the colored ring around the pupil of a cat's eye?",
+          "choices": [
+            "Cornea",
+            "Iris",
+            "Retina",
+            "Sclera"
+          ],
+          "answer": "Iris",
+          "note": "Green, gold or blue. Mine are the color of mischief."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for a cat having two eyes of different colors?",
+          "choices": [
+            "Albinism",
+            "Strabismus",
+            "Heterochromia",
+            "Anisocoria"
+          ],
+          "answer": "Heterochromia",
+          "note": "One blue eye, one gold eye. Odd-eyed and proud!"
+        },
+        {
+          "value": 300,
+          "text": "White fur and blue eyes can be linked to a lack of which pigment-making cells?",
+          "choices": [
+            "Hepatocytes",
+            "Neurons",
+            "Keratinocytes",
+            "Melanocytes"
+          ],
+          "answer": "Melanocytes",
+          "note": "No melanocytes in the fur, no color there. Vets, take note."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Talk to Me, Pup",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does Bunny the 'talking' dog on TikTok press with her paw to make words?",
+          "choices": [
+            "Sound buttons",
+            "Piano keys",
+            "Light switches",
+            "Remote buttons"
+          ],
+          "answer": "Sound buttons",
+          "note": "Press a button, get a treat. I understand."
+        },
+        {
+          "value": 200,
+          "text": "In Noodle the pug's TikTok forecasts, what does Noodle do on a 'Bones Day'?",
+          "choices": [
+            "Flops back down",
+            "Stays upright when lifted",
+            "Does a spin",
+            "Hides under a blanket"
+          ],
+          "answer": "Stays upright when lifted",
+          "note": "If Noodle flops, it is a no bones day. I flop daily."
+        },
+        {
+          "value": 300,
+          "text": "Bunny the 'talking' dog on TikTok is which breed?",
+          "choices": [
+            "Labradoodle",
+            "Goldendoodle",
+            "Sheepadoodle",
+            "Bernedoodle"
+          ],
+          "answer": "Sheepadoodle",
+          "note": "A big fluffy dog. Not as fluffy as a cat, though."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Paradise Paws",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country was Bachelor in Paradise filmed for its first nine seasons?",
+          "choices": [
+            "Costa Rica",
+            "Jamaica",
+            "Bahamas",
+            "Mexico"
+          ],
+          "answer": "Mexico",
+          "note": "Sun, sand and drama. I prefer a sunny window."
+        },
+        {
+          "value": 200,
+          "text": "Which Bachelorette alum became the Bachelor in Paradise bartender in season 4 (2017)?",
+          "choices": [
+            "Wells Adams",
+            "Jorge Moreno",
+            "Chris Harrison",
+            "Nick Viall"
+          ],
+          "answer": "Wells Adams",
+          "note": "He listens to everyone's problems. A good bartender and a good cat-listener."
+        },
+        {
+          "value": 300,
+          "text": "Bachelor in Paradise seasons 2 through 9 were filmed in which beach town?",
+          "choices": [
+            "Cabo San Lucas",
+            "Sayulita",
+            "Tulum",
+            "Cancun"
+          ],
+          "answer": "Sayulita",
+          "note": "Season 1 was filmed in Tulum."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Rainbow Wedge",
+    "text": "For which Hollywood star did Salvatore Ferragamo create the 1938 Rainbow platform sandal?",
+    "choices": [
+      "Marilyn Monroe",
+      "Audrey Hepburn",
+      "Judy Garland",
+      "Rita Hayworth"
+    ],
+    "answer": "Judy Garland",
+    "note": "A colorful sandal for a colorful star. Over the rainbow, indeed."
+  }
+}

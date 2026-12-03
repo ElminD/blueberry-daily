@@ -1,0 +1,144 @@
+{
+  "day": 156,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Balenciaga Basics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cristóbal Balenciaga, founder of the fashion house, was from which country?",
+          "choices": [
+            "Spain",
+            "France",
+            "Italy",
+            "Portugal"
+          ],
+          "answer": "Spain",
+          "note": "He moved to Paris and became a legend."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Balenciaga's chunky stacked-sole sneaker launched in 2017?",
+          "choices": [
+            "Speed Trainer",
+            "Triple S",
+            "Track",
+            "Three Stripes"
+          ],
+          "answer": "Triple S",
+          "note": "Thick soles, like a cat's pads, only more expensive."
+        },
+        {
+          "value": 300,
+          "text": "In which Basque fishing town was Cristóbal Balenciaga born, now home to a museum about him?",
+          "choices": [
+            "San Sebastián",
+            "Bilbao",
+            "Getaria",
+            "Pamplona"
+          ],
+          "answer": "Getaria",
+          "note": "A small seaside town with a very big fashion legend."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Hollaback Hits",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Gwen Stefani fronted which band before going solo in 2004?",
+          "choices": [
+            "Garbage",
+            "Hole",
+            "Blondie",
+            "No Doubt"
+          ],
+          "answer": "No Doubt",
+          "note": "No doubt about it. That is how Blueberry answers everything."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Fergie's 2006 debut solo album?",
+          "choices": [
+            "The Dutchess",
+            "Glamorous",
+            "London Bridge",
+            "Fergalicious"
+          ],
+          "answer": "The Dutchess",
+          "note": "A hit machine from beginning to end."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Nelly Furtado's 2000 debut album?",
+          "choices": [
+            "Loose",
+            "Whoa, Nelly!",
+            "Folklore",
+            "Mi Plan"
+          ],
+          "answer": "Whoa, Nelly!",
+          "note": "Whoa, Blueberry, he stole the cookie cake. Wait, I did."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Canine Canines",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many canine ('fang') teeth does a normal adult dog have?",
+          "choices": [
+            "2",
+            "6",
+            "4",
+            "8"
+          ],
+          "answer": "4",
+          "note": "Two on top, two on the bottom."
+        },
+        {
+          "value": 200,
+          "text": "How many permanent teeth does a normal adult dog have?",
+          "choices": [
+            "28",
+            "30",
+            "32",
+            "42"
+          ],
+          "answer": "42",
+          "note": "Humans have 32. Cats have 30."
+        },
+        {
+          "value": 300,
+          "text": "How many deciduous (baby) teeth does a puppy have?",
+          "choices": [
+            "28",
+            "32",
+            "42",
+            "20"
+          ],
+          "answer": "28",
+          "note": "They begin to fall out around three to four months old."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Back in the Kitchen",
+    "text": "What is the title of the Top Chef web series in which eliminated chefs cook for a chance to return?",
+    "choices": [
+      "Second Helping",
+      "Last Chance Kitchen",
+      "Redemption Kitchen",
+      "Comeback Cookoff"
+    ],
+    "answer": "Last Chance Kitchen",
+    "note": "A second chance in the kitchen. I would take a second helping of tuna."
+  }
+}

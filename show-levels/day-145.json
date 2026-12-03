@@ -1,0 +1,144 @@
+{
+  "day": 145,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "No Strings Attached",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A CAPTCHA test is meant to prove you are not a what?",
+          "choices": [
+            "A vampire",
+            "A robot",
+            "A spammer's pet",
+            "A time traveler"
+          ],
+          "answer": "A robot",
+          "note": "I once failed one by sitting on the keyboard."
+        },
+        {
+          "value": 200,
+          "text": "The letters QR in 'QR code' stand for what?",
+          "choices": [
+            "Quality Reader",
+            "Quick Reply",
+            "Quick Response",
+            "Quiet Run"
+          ],
+          "answer": "Quick Response",
+          "note": "Point your phone and the code answers fast."
+        },
+        {
+          "value": 300,
+          "text": "The wireless technology Bluetooth is named after which 10th-century Scandinavian king?",
+          "choices": [
+            "Erik the Red",
+            "Ragnar Lothbrok",
+            "Leif Erikson",
+            "Harald Bluetooth"
+          ],
+          "answer": "Harald Bluetooth",
+          "note": "A Viking king whose nickname became a symbol on every phone."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Myth-ter Whiskers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Great Sphinx of Giza has the body of which big cat?",
+          "choices": [
+            "A lion",
+            "A leopard",
+            "A tiger",
+            "A cheetah"
+          ],
+          "answer": "A lion",
+          "note": "A statue of a very large cat. I approve."
+        },
+        {
+          "value": 200,
+          "text": "In ancient Egypt, which cat-headed goddess protected the home?",
+          "choices": [
+            "Isis",
+            "Bastet",
+            "Hathor",
+            "Anubis"
+          ],
+          "answer": "Bastet",
+          "note": "She is my idea of a good deity. Cats really were VIPs."
+        },
+        {
+          "value": 300,
+          "text": "In Norse mythology, which goddess rides in a chariot pulled by two cats?",
+          "choices": [
+            "Frigg",
+            "Hel",
+            "Freyja",
+            "Sif"
+          ],
+          "answer": "Freyja",
+          "note": "Two cats pulling a chariot. They would never agree on a direction."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Bard Behavior",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Shakespeare's Romeo and Juliet is set in which Italian city?",
+          "choices": [
+            "Venice",
+            "Florence",
+            "Rome",
+            "Verona"
+          ],
+          "answer": "Verona",
+          "note": "Two households alike in dignity. Verona."
+        },
+        {
+          "value": 200,
+          "text": "Which Prince of Denmark gives the 'To be, or not to be' speech?",
+          "choices": [
+            "Hamlet",
+            "Macbeth",
+            "Othello",
+            "Horatio"
+          ],
+          "answer": "Hamlet",
+          "note": "To nap or not to nap. That is no question."
+        },
+        {
+          "value": 300,
+          "text": "In A Midsummer Night's Dream, which weaver has his head turned into a donkey's?",
+          "choices": [
+            "Peter Quince",
+            "Nick Bottom",
+            "Francis Flute",
+            "Snug"
+          ],
+          "answer": "Nick Bottom",
+          "note": "A donkey's head and a lot of confidence."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Lisa on MTV",
+    "text": "RHOBH: in 1982, a young Lisa Vanderpump appeared in the music video for the band ABC's song...",
+    "choices": [
+      "Come On Eileen",
+      "Don't You Want Me",
+      "Poison Arrow",
+      "Mickey"
+    ],
+    "answer": "Poison Arrow",
+    "note": "A music video before the rosé. Lisa has always had a star's glow."
+  }
+}

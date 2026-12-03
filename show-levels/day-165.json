@@ -1,0 +1,144 @@
+{
+  "day": 165,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Agouti Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which tabby pattern has stripes broken up into spots?",
+          "choices": [
+            "Classic tabby",
+            "Spotted tabby",
+            "Mackerel tabby",
+            "Ticked tabby"
+          ],
+          "answer": "Spotted tabby",
+          "note": "Mackerel tabbies have thin stripes, like fish bones."
+        },
+        {
+          "value": 200,
+          "text": "Which tabby pattern has banded hairs and almost no body stripes?",
+          "choices": [
+            "Spotted tabby",
+            "Classic tabby",
+            "Ticked tabby",
+            "Mackerel tabby"
+          ],
+          "answer": "Ticked tabby",
+          "note": "The Abyssinian is a famous ticked cat."
+        },
+        {
+          "value": 300,
+          "text": "Which gene bands each hair light and dark, letting the tabby pattern show?",
+          "choices": [
+            "Dilute",
+            "Tortoiseshell",
+            "Piebald",
+            "Agouti"
+          ],
+          "answer": "Agouti",
+          "note": "Banded hairs, banded dreams."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "When in Rome, Count",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Roman numerals, what is the value of C?",
+          "choices": [
+            "100",
+            "50",
+            "500",
+            "1,000"
+          ],
+          "answer": "100",
+          "note": "C is for century."
+        },
+        {
+          "value": 200,
+          "text": "In Roman numerals, what is the value of M?",
+          "choices": [
+            "100",
+            "1,000",
+            "500",
+            "10,000"
+          ],
+          "answer": "1,000",
+          "note": "M is for mille, the Latin for a thousand."
+        },
+        {
+          "value": 300,
+          "text": "In Roman numerals, what is the value of L?",
+          "choices": [
+            "5",
+            "500",
+            "50",
+            "100"
+          ],
+          "answer": "50",
+          "note": "Not the same as a lick. L is for fifty."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Girl Group Roll Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Fifth Harmony member went solo and had a 2017 hit with 'Havana'?",
+          "choices": [
+            "Normani",
+            "Ally Brooke",
+            "Dinah Jane",
+            "Camila Cabello"
+          ],
+          "answer": "Camila Cabello",
+          "note": "A big hit from a big talent."
+        },
+        {
+          "value": 200,
+          "text": "Who was the lead singer of The Pussycat Dolls?",
+          "choices": [
+            "Nicole Scherzinger",
+            "Melody Thornton",
+            "Kimberly Wyatt",
+            "Ashley Roberts"
+          ],
+          "answer": "Nicole Scherzinger",
+          "note": "A group with a very big lead voice."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Little Mix's 2012 debut album?",
+          "choices": [
+            "Salute",
+            "DNA",
+            "Glory Days",
+            "Get Weird"
+          ],
+          "answer": "DNA",
+          "note": "Little Mix won The X Factor UK in 2011."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Think Pink Metal",
+    "text": "Which metal is alloyed with gold to give rose gold its pink color?",
+    "choices": [
+      "Silver",
+      "Platinum",
+      "Copper",
+      "Zinc"
+    ],
+    "answer": "Copper",
+    "note": "More copper means a deeper pink glow. Pink metal: great look."
+  }
+}

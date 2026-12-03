@@ -1,0 +1,144 @@
+{
+  "day": 147,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Chip Thief",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Blueberry steals SunChips. What is the surface of a SunChip like: flat or wavy?",
+          "choices": [
+            "Flat",
+            "Spiky",
+            "Round",
+            "Wavy"
+          ],
+          "answer": "Wavy",
+          "note": "Wavy and crunchy. A very good crumb situation."
+        },
+        {
+          "value": 200,
+          "text": "SunChips are made by which snack company?",
+          "choices": [
+            "Frito-Lay",
+            "Kellogg's",
+            "General Mills",
+            "Nabisco"
+          ],
+          "answer": "Frito-Lay",
+          "note": "Same family as Cheetos and Doritos."
+        },
+        {
+          "value": 300,
+          "text": "In which year did SunChips launch in the United States?",
+          "choices": [
+            "1981",
+            "1991",
+            "1996",
+            "2001"
+          ],
+          "answer": "1991",
+          "note": "Older than most of the cats who now steal them."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Temple Tantrum",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Nickelodeon's Legends of the Hidden Temple, which giant talking stone head tells each legend?",
+          "choices": [
+            "Aztec",
+            "Mayan",
+            "Olmec",
+            "Zapotec"
+          ],
+          "answer": "Olmec",
+          "note": "A grumpy stone head. He would hate my 3 a.m. zoomies."
+        },
+        {
+          "value": 200,
+          "text": "On Legends of the Hidden Temple, the Purple team was named the Purple...?",
+          "choices": [
+            "Panthers",
+            "Penguins",
+            "Pandas",
+            "Parrots"
+          ],
+          "answer": "Parrots",
+          "note": "The other teams were the Red Jaguars and the Blue Barracudas."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted Legends of the Hidden Temple?",
+          "choices": [
+            "Kirk Fogg",
+            "Marc Summers",
+            "Phil Moore",
+            "Dave Coulier"
+          ],
+          "answer": "Kirk Fogg",
+          "note": "He brought a lot of 90s energy to a stone temple."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Dreamhouse Wardrobe",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Barbie (2023), Weird Barbie asks Barbie to choose between a pink high heel and which sandal brand?",
+          "choices": [
+            "Crocs",
+            "Birkenstock",
+            "Teva",
+            "Havaianas"
+          ],
+          "answer": "Birkenstock",
+          "note": "Real life, flat and comfy. A cat's choice."
+        },
+        {
+          "value": 200,
+          "text": "In Barbie (2023), what does Ken's tie-dye hoodie say at the end of the film?",
+          "choices": [
+            "I am Ken",
+            "Kenough Is Enough",
+            "I am Kenough",
+            "Just Ken"
+          ],
+          "answer": "I am Kenough",
+          "note": "A hoodie that says I am Kenough. I am Blueberry enough."
+        },
+        {
+          "value": 300,
+          "text": "Who is the costume designer of Barbie (2023)?",
+          "choices": [
+            "Sandy Powell",
+            "Colleen Atwood",
+            "Ruth E. Carter",
+            "Jacqueline Durran"
+          ],
+          "answer": "Jacqueline Durran",
+          "note": "She dressed an entire dollhouse. And pink was her palette."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Kimoji Era",
+    "text": "In which year was the mobile game Kim Kardashian: Hollywood released?",
+    "choices": [
+      "2014",
+      "2010",
+      "2012",
+      "2017"
+    ],
+    "answer": "2014",
+    "note": "A game about climbing the fame ladder. Cats start on top."
+  }
+}

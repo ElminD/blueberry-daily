@@ -1,0 +1,144 @@
+{
+  "day": 154,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Minion Mayhem",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor voices Gru in Despicable Me (2010)?",
+          "choices": [
+            "Jim Carrey",
+            "Will Ferrell",
+            "Steve Carell",
+            "Jack Black"
+          ],
+          "answer": "Steve Carell",
+          "note": "Gru is the villain with the best accent."
+        },
+        {
+          "value": 200,
+          "text": "In Despicable Me (2010), which youngest girl adores unicorns?",
+          "choices": [
+            "Edith",
+            "Margo",
+            "Lucy",
+            "Agnes"
+          ],
+          "answer": "Agnes",
+          "note": "Unicorns and fluffy things. A cat can relate."
+        },
+        {
+          "value": 300,
+          "text": "In Despicable Me (2010), what is the name of Gru's rival villain in the orange tracksuit?",
+          "choices": [
+            "Vector",
+            "Dr. Nefario",
+            "El Macho",
+            "Scarlet Overkill"
+          ],
+          "answer": "Vector",
+          "note": "He launched a shark gun. A cat respects ambition."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Lightning Round Bugs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Fireflies have which other common American name?",
+          "choices": [
+            "Glow flies",
+            "Lightning bugs",
+            "Thunder bugs",
+            "Spark beetles"
+          ],
+          "answer": "Lightning bugs",
+          "note": "A cat sits on a porch and watches the light show."
+        },
+        {
+          "value": 200,
+          "text": "Fireflies flash their species' pattern mainly to do what?",
+          "choices": [
+            "Scare birds",
+            "Find water",
+            "Attract mates",
+            "Keep warm"
+          ],
+          "answer": "Attract mates",
+          "note": "Each species flashes its own pattern, like a secret code."
+        },
+        {
+          "value": 300,
+          "text": "Which enzyme acts on luciferin to make light in fireflies?",
+          "choices": [
+            "Lipase",
+            "Amylase",
+            "Catalase",
+            "Luciferase"
+          ],
+          "answer": "Luciferase",
+          "note": "Luciferin and luciferase: the light show chemistry."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Something Borrowed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the bridal rhyme 'something old, something new, something borrowed,' what color is the fourth something?",
+          "choices": [
+            "Blue",
+            "Pink",
+            "White",
+            "Gold"
+          ],
+          "answer": "Blue",
+          "note": "Something blue. The ribbon on my tie is navy."
+        },
+        {
+          "value": 200,
+          "text": "Which British queen's 1840 wedding gown made white wedding dresses the fashion?",
+          "choices": [
+            "Queen Elizabeth I",
+            "Queen Victoria",
+            "Queen Mary",
+            "Queen Anne"
+          ],
+          "answer": "Queen Victoria",
+          "note": "She married Prince Albert in white lace. The trend lasted."
+        },
+        {
+          "value": 300,
+          "text": "In the full 'something old' bridal rhyme, which coin is placed in the bride's shoe?",
+          "choices": [
+            "A shilling",
+            "A florin",
+            "A sixpence",
+            "A crown"
+          ],
+          "answer": "A sixpence",
+          "note": "A silver sixpence in her shoe, for good luck."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Shake It Up",
+    "text": "What color was McDonald's Grimace Shake, which went viral in 2023?",
+    "choices": [
+      "Pink",
+      "Blue",
+      "Green",
+      "Purple"
+    ],
+    "answer": "Purple",
+    "note": "A purple shake for a purple pal. I would try the whipped cream."
+  }
+}
