@@ -1,0 +1,144 @@
+{
+  "day": 114,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Kitten Chompers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many teeth can you see in a newborn kitten's mouth?",
+          "choices": [
+            "Two",
+            "None",
+            "Four",
+            "Six"
+          ],
+          "answer": "None",
+          "note": "We are born toothless. The cuteness is a distraction while the fangs load."
+        },
+        {
+          "value": 200,
+          "text": "The proper term for a cat's baby teeth, or milk teeth, is...",
+          "choices": [
+            "Carnassial teeth",
+            "Deciduous teeth",
+            "Vestigial teeth",
+            "Supernumerary teeth"
+          ],
+          "answer": "Deciduous teeth",
+          "note": "Deciduous, like trees that drop their leaves. We drop teeth."
+        },
+        {
+          "value": 300,
+          "text": "How many baby teeth does a kitten have in total?",
+          "choices": [
+            "24",
+            "26",
+            "28",
+            "30"
+          ],
+          "answer": "26",
+          "note": "Adult cats have 30. The extra four are molars."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Go With the Flow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which river flows north through Egypt to the Mediterranean Sea?",
+          "choices": [
+            "Tigris",
+            "Congo",
+            "Jordan",
+            "Nile"
+          ],
+          "answer": "Nile",
+          "note": "Ancient Egypt adored cats. A very sensible civilization."
+        },
+        {
+          "value": 200,
+          "text": "Which river flows through Vienna, Budapest and Belgrade?",
+          "choices": [
+            "Rhine",
+            "Elbe",
+            "Danube",
+            "Vltava"
+          ],
+          "answer": "Danube",
+          "note": "It passes through ten countries on its way to the Black Sea."
+        },
+        {
+          "value": 300,
+          "text": "Which river flows through Florence, under the Ponte Vecchio?",
+          "choices": [
+            "Tiber",
+            "Po",
+            "Arno",
+            "Adige"
+          ],
+          "answer": "Arno",
+          "note": "The Tiber is Rome's river and the Adige is Verona's."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Comfy Cozy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Classic UGG boots are made of, and lined with, which material?",
+          "choices": [
+            "Cashmere",
+            "Sheepskin",
+            "Alpaca wool",
+            "Rabbit fur"
+          ],
+          "answer": "Sheepskin",
+          "note": "Fuzzy on the inside. I approve of the concept."
+        },
+        {
+          "value": 200,
+          "text": "The charms that snap into the holes of Crocs are called...",
+          "choices": [
+            "Jibbitz",
+            "Shoelies",
+            "Croclets",
+            "Pop-Ins"
+          ],
+          "answer": "Jibbitz",
+          "note": "Tiny things to bat off a shoe. Thoughtful."
+        },
+        {
+          "value": 300,
+          "text": "Birkenstock's classic two-strap sandal is named after which US state?",
+          "choices": [
+            "Nevada",
+            "Utah",
+            "Oregon",
+            "Arizona"
+          ],
+          "answer": "Arizona",
+          "note": "The Boston is the clog. The Arizona is the sandal."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Jaws, Formally",
+    "text": "Carcharodon carcharias is the scientific name of which shark?",
+    "choices": [
+      "Tiger shark",
+      "Bull shark",
+      "Shortfin mako",
+      "Great white shark"
+    ],
+    "answer": "Great white shark",
+    "note": "A very big fish. I would still try to steal it."
+  }
+}

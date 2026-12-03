@@ -1,0 +1,144 @@
+{
+  "day": 134,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Grumpy and Bub",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Internet-famous cat Lil Bub was known for which feature that always stuck out?",
+          "choices": [
+            "Her ears",
+            "Her fangs",
+            "Her whiskers",
+            "Her tongue"
+          ],
+          "answer": "Her tongue",
+          "note": "A permanent blep. An icon of the form."
+        },
+        {
+          "value": 200,
+          "text": "Grumpy Cat's photos first went viral in 2012 on which website?",
+          "choices": [
+            "Tumblr",
+            "Facebook",
+            "Instagram",
+            "Reddit"
+          ],
+          "answer": "Reddit",
+          "note": "Her real name was Tardar Sauce. She was not actually grumpy."
+        },
+        {
+          "value": 300,
+          "text": "Who voiced Grumpy Cat in the 2014 TV film Grumpy Cat's Worst Christmas Ever?",
+          "choices": [
+            "Kristen Schaal",
+            "Sarah Silverman",
+            "Aubrey Plaza",
+            "Jenny Slate"
+          ],
+          "answer": "Aubrey Plaza",
+          "note": "Perfectly deadpan casting."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Fluff of the North",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Siberian, a triple-coated forest cat, comes from which country?",
+          "choices": [
+            "Norway",
+            "Russia",
+            "Canada",
+            "Finland"
+          ],
+          "answer": "Russia",
+          "note": "Three coats. I managed with one and a pair of red pajamas."
+        },
+        {
+          "value": 200,
+          "text": "What is the Norwegian Forest Cat called in Norwegian?",
+          "choices": [
+            "Skogkatt",
+            "Fjordkatt",
+            "Snøkatt",
+            "Trollkatt"
+          ],
+          "answer": "Skogkatt",
+          "note": "Skog means forest. A cat of the woods."
+        },
+        {
+          "value": 300,
+          "text": "The colorpoint variety of the Siberian is named after a river in Saint Petersburg. It is the...",
+          "choices": [
+            "Neva Masquerade",
+            "Volga Masquerade",
+            "Don Masquerade",
+            "Moskva Masquerade"
+          ],
+          "answer": "Neva Masquerade",
+          "note": "Said to be for the mask on its face. Very glamorous."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "This Is Jeopardy!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jeopardy!, the second round, where the clue values double, is called...",
+          "choices": [
+            "Final Jeopardy!",
+            "Bonus Jeopardy!",
+            "Second Chance",
+            "Double Jeopardy!"
+          ],
+          "answer": "Double Jeopardy!",
+          "note": "On my show we have the Double Blueberry. Much tastier."
+        },
+        {
+          "value": 200,
+          "text": "Which announcer began opening the show with 'This is Jeopardy!' in 1984?",
+          "choices": [
+            "Johnny Olson",
+            "Rod Roddy",
+            "Johnny Gilbert",
+            "Gene Wood"
+          ],
+          "answer": "Johnny Gilbert",
+          "note": "I announce myself by yelling in the hallway."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted the original Jeopardy! when it premiered on NBC in 1964?",
+          "choices": [
+            "Bill Cullen",
+            "Art Fleming",
+            "Allen Ludden",
+            "Jack Barry"
+          ],
+          "answer": "Art Fleming",
+          "note": "He hosted until 1975, and again for a revival in 1978."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Sky Diver",
+    "text": "Which falcon is famed for a hunting dive, or stoop, at speeds well over 100 mph?",
+    "choices": [
+      "Gyrfalcon",
+      "Peregrine falcon",
+      "Merlin",
+      "American kestrel"
+    ],
+    "answer": "Peregrine falcon",
+    "note": "Often called the fastest animal on Earth. I topped out at hallway speed."
+  }
+}

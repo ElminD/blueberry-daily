@@ -1,0 +1,144 @@
+{
+  "day": 126,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Carpet Chameleons",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 2023 Met Gala, Jared Leto arrived in a full furry suit dressed as which animal?",
+          "choices": [
+            "Dog",
+            "Bear",
+            "Rabbit",
+            "Cat"
+          ],
+          "answer": "Cat",
+          "note": "He came as Choupette, Karl Lagerfeld's cat. Finally, proper representation."
+        },
+        {
+          "value": 200,
+          "text": "Who designed Zendaya's light-up Cinderella ball gown for the 2019 Met Gala?",
+          "choices": [
+            "Vera Wang",
+            "Marc Jacobs",
+            "Michael Kors",
+            "Tommy Hilfiger"
+          ],
+          "answer": "Tommy Hilfiger",
+          "note": "Her stylist Law Roach played the fairy godmother with a wand."
+        },
+        {
+          "value": 300,
+          "text": "Who designed Claire Danes's pale blue, glow-in-the-dark gown for the 2016 Met Gala?",
+          "choices": [
+            "Oscar de la Renta",
+            "Marchesa",
+            "Zac Posen",
+            "Christian Siriano"
+          ],
+          "answer": "Zac Posen",
+          "note": "A dress that glows in the dark. My eyes did that for free."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Upstairs at Downton",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Downton Abbey, which actress plays Violet, the Dowager Countess?",
+          "choices": [
+            "Judi Dench",
+            "Maggie Smith",
+            "Helen Mirren",
+            "Penelope Wilton"
+          ],
+          "answer": "Maggie Smith",
+          "note": "A Maggie! All the best people are called that."
+        },
+        {
+          "value": 200,
+          "text": "On Downton Abbey, what is the family surname of the Earl of Grantham?",
+          "choices": [
+            "Crawley",
+            "Grantham",
+            "Bellamy",
+            "Carson"
+          ],
+          "answer": "Crawley",
+          "note": "Grantham is the title. Carson is the butler."
+        },
+        {
+          "value": 300,
+          "text": "Which real English castle stands in for Downton Abbey?",
+          "choices": [
+            "Highclere Castle",
+            "Leeds Castle",
+            "Warwick Castle",
+            "Arundel Castle"
+          ],
+          "answer": "Highclere Castle",
+          "note": "So many rooms. So many beds to shed on."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "The Richards Sisters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which original RHOBH Housewife is Kyle Richards's sister and a fellow former child actor?",
+          "choices": [
+            "Camille Grammer",
+            "Taylor Armstrong",
+            "Adrienne Maloof",
+            "Kim Richards"
+          ],
+          "answer": "Kim Richards",
+          "note": "All four were original Beverly Hills Housewives in 2010."
+        },
+        {
+          "value": 200,
+          "text": "Kyle Richards's sister and fellow original Housewife starred as a child in which 1975 Disney film?",
+          "choices": [
+            "Freaky Friday",
+            "Pete's Dragon",
+            "Escape to Witch Mountain",
+            "The Apple Dumpling Gang"
+          ],
+          "answer": "Escape to Witch Mountain",
+          "note": "She played Tia, a girl with mysterious powers."
+        },
+        {
+          "value": 300,
+          "text": "As a child, Kyle Richards played Alicia Sanderson Edwards on which 1970s TV series?",
+          "choices": [
+            "The Waltons",
+            "Little House on the Prairie",
+            "Eight Is Enough",
+            "The Brady Bunch"
+          ],
+          "answer": "Little House on the Prairie",
+          "note": "A little house on a prairie. Think of all the mice."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Bronze Hero",
+    "text": "A bronze statue of the sled dog Balto has stood since 1925 in which New York City park?",
+    "choices": [
+      "Prospect Park",
+      "Central Park",
+      "Bryant Park",
+      "Battery Park"
+    ],
+    "answer": "Central Park",
+    "note": "Children love to climb on him, which keeps the bronze shiny."
+  }
+}

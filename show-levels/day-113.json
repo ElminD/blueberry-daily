@@ -1,0 +1,144 @@
+{
+  "day": 113,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Garden State Basics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHONJ's Teresa Giudice called her first cookbook 'Skinny...' what?",
+          "choices": [
+            "Jersey",
+            "Sicilian",
+            "Italian",
+            "Tuscan"
+          ],
+          "answer": "Italian",
+          "note": "Skinny Italian came out in 2010. I prefer my pasta stolen off a plate."
+        },
+        {
+          "value": 200,
+          "text": "The Real Housewives of New Jersey premiered on Bravo in which year?",
+          "choices": [
+            "2008",
+            "2009",
+            "2010",
+            "2011"
+          ],
+          "answer": "2009",
+          "note": "It was the fourth Housewives city to join the family."
+        },
+        {
+          "value": 300,
+          "text": "On RHONJ, the Manzo family's catering hall in Paterson is called...",
+          "choices": [
+            "The Brownstone",
+            "The Manor",
+            "The Venetian",
+            "The Grove"
+          ],
+          "answer": "The Brownstone",
+          "note": "Home of many a Jersey party. I would attend for the buffet."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Mars Mission",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bruno Mars was born and raised in which US state?",
+          "choices": [
+            "Hawaii",
+            "California",
+            "Florida",
+            "Texas"
+          ],
+          "answer": "Hawaii",
+          "note": "Honolulu, to be exact. Sunbeams all year round."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Bruno Mars's 2010 debut album?",
+          "choices": [
+            "Unorthodox Jukebox",
+            "24K Magic",
+            "The Romantic",
+            "Doo-Wops & Hooligans"
+          ],
+          "answer": "Doo-Wops & Hooligans",
+          "note": "It gave us Just the Way You Are and Grenade."
+        },
+        {
+          "value": 300,
+          "text": "Bruno Mars and Anderson .Paak perform together as which duo?",
+          "choices": [
+            "Silk City",
+            "The Smeezingtons",
+            "Silk Sonic",
+            "NxWorries"
+          ],
+          "answer": "Silk Sonic",
+          "note": "Smooth as silk. I respect anything that soft."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Sheep Thrills",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The fiber sheared from a sheep's coat is called...",
+          "choices": [
+            "Silk",
+            "Wool",
+            "Linen",
+            "Down"
+          ],
+          "answer": "Wool",
+          "note": "Excellent for sweaters. Even better for napping on."
+        },
+        {
+          "value": 200,
+          "text": "Merino sheep, famous for their fine wool, originated in which country?",
+          "choices": [
+            "Australia",
+            "Spain",
+            "New Zealand",
+            "Scotland"
+          ],
+          "answer": "Spain",
+          "note": "Australia made them famous, but Spain had them first."
+        },
+        {
+          "value": 300,
+          "text": "A castrated male sheep or goat is called a...",
+          "choices": [
+            "Wether",
+            "Gelding",
+            "Steer",
+            "Barrow"
+          ],
+          "answer": "Wether",
+          "note": "A gelding is a horse, a steer is cattle and a barrow is a pig."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Before the Bags",
+    "text": "Before founding her handbag brand in 1993, Kate Spade was an accessories editor at which magazine?",
+    "choices": [
+      "Glamour",
+      "Vogue",
+      "Harper's Bazaar",
+      "Mademoiselle"
+    ],
+    "answer": "Mademoiselle",
+    "note": "She wanted a simple, stylish bag, so she made one."
+  }
+}

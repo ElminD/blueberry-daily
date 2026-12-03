@@ -1,0 +1,144 @@
+{
+  "day": 133,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Live From Hollywood",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted the US Dancing with the Stars from season 1 through season 28?",
+          "choices": [
+            "Tom Bergeron",
+            "Ryan Seacrest",
+            "Carson Daly",
+            "Chris Harrison"
+          ],
+          "answer": "Tom Bergeron",
+          "note": "A fellow veteran host. Respect."
+        },
+        {
+          "value": 200,
+          "text": "Which sportscaster co-hosted Dancing with the Stars from season 18 through season 28?",
+          "choices": [
+            "Charissa Thompson",
+            "Michelle Beadle",
+            "Hannah Storm",
+            "Erin Andrews"
+          ],
+          "answer": "Erin Andrews",
+          "note": "She competed first, finishing third in season 10."
+        },
+        {
+          "value": 300,
+          "text": "Who co-hosted Dancing with the Stars from season 2 through season 9?",
+          "choices": [
+            "Nancy O'Dell",
+            "Maria Menounos",
+            "Samantha Harris",
+            "Giuliana Rancic"
+          ],
+          "answer": "Samantha Harris",
+          "note": "Live from Hollywood. I preferred live from the couch."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Spiny Situation",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which ball-shaped sea creature is covered in sharp, movable spines?",
+          "choices": [
+            "Sea cucumber",
+            "Sea anemone",
+            "Sea urchin",
+            "Jellyfish"
+          ],
+          "answer": "Sea urchin",
+          "note": "Do not pat. I learned that about cacti."
+        },
+        {
+          "value": 200,
+          "text": "Sea stars and sea cucumbers belong to which phylum, whose name means 'spiny skin'?",
+          "choices": [
+            "Cnidaria",
+            "Echinodermata",
+            "Mollusca",
+            "Porifera"
+          ],
+          "answer": "Echinodermata",
+          "note": "Most adults have five-part symmetry."
+        },
+        {
+          "value": 300,
+          "text": "A sea urchin's five-toothed chewing apparatus is called the lantern of which Greek philosopher?",
+          "choices": [
+            "Aristotle",
+            "Plato",
+            "Socrates",
+            "Epicurus"
+          ],
+          "answer": "Aristotle",
+          "note": "Aristotle's lantern. He described it more than 2,000 years ago."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Vogue 101",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which month's issue of Vogue is traditionally the biggest and most important of the year?",
+          "choices": [
+            "March",
+            "December",
+            "January",
+            "September"
+          ],
+          "answer": "September",
+          "note": "Thick enough to nap on. I checked."
+        },
+        {
+          "value": 200,
+          "text": "Which flame-haired creative director steals the 2009 documentary about making Vogue's biggest issue?",
+          "choices": [
+            "Tonne Goodman",
+            "Diana Vreeland",
+            "Carine Roitfeld",
+            "Grace Coddington"
+          ],
+          "answer": "Grace Coddington",
+          "note": "She is a devoted cat lady who draws her cats. Obviously the star."
+        },
+        {
+          "value": 300,
+          "text": "American Vogue was founded in which year?",
+          "choices": [
+            "1867",
+            "1892",
+            "1909",
+            "1916"
+          ],
+          "answer": "1892",
+          "note": "Harper's Bazaar is older, from 1867."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Laguna Sound",
+    "text": "The theme song of MTV's Laguna Beach was Come Clean, sung by...",
+    "choices": [
+      "Natasha Bedingfield",
+      "Hilary Duff",
+      "Ashlee Simpson",
+      "Michelle Branch"
+    ],
+    "answer": "Hilary Duff",
+    "note": "Natasha Bedingfield's Unwritten was the theme of The Hills."
+  }
+}

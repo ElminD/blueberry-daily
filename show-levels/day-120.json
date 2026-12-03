@@ -1,0 +1,144 @@
+{
+  "day": 120,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Dropout Game Night",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Dimension 20, the comedians mainly play which tabletop role-playing game?",
+          "choices": [
+            "Pathfinder",
+            "Call of Cthulhu",
+            "Dungeons & Dragons",
+            "Warhammer 40,000"
+          ],
+          "answer": "Dungeons & Dragons",
+          "note": "I would play a rogue. Stealing snacks is a class feature."
+        },
+        {
+          "value": 200,
+          "text": "The comedy streaming service Dropout launched in 2018 as a product of which humor website?",
+          "choices": [
+            "Funny or Die",
+            "Cracked",
+            "CollegeHumor",
+            "Smosh"
+          ],
+          "answer": "CollegeHumor",
+          "note": "The streaming service outgrew the old name."
+        },
+        {
+          "value": 300,
+          "text": "Who hosts Game Changer, the game show where the game changes every episode?",
+          "choices": [
+            "Brennan Lee Mulligan",
+            "Sam Reich",
+            "Zac Oyama",
+            "Grant O'Brien"
+          ],
+          "answer": "Sam Reich",
+          "note": "A host who has been here the whole time. I know the feeling."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Spin-Off Sampler",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Bachelor Presents: Listen to Your Heart (2020), all the contestants were...",
+          "choices": [
+            "Musicians",
+            "Chefs",
+            "Dancers",
+            "Actors"
+          ],
+          "answer": "Musicians",
+          "note": "Dating and duets. I sing at 5 a.m. for free."
+        },
+        {
+          "value": 200,
+          "text": "What was the grand prize on Bachelor Pad (2010 to 2012)?",
+          "choices": [
+            "$100,000",
+            "$500,000",
+            "$1,000,000",
+            "$250,000"
+          ],
+          "answer": "$250,000",
+          "note": "The Bachelor shows usually play for love. This one played for cash."
+        },
+        {
+          "value": 300,
+          "text": "The Bachelor Winter Games (2018) was filmed in which US state?",
+          "choices": [
+            "Colorado",
+            "Utah",
+            "New Hampshire",
+            "Vermont"
+          ],
+          "answer": "Vermont",
+          "note": "Snow, skates and roses. I would stay by the fireplace."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Best of Both Worlds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Hannah Montana, which country singer plays Miley's dad, Robby Ray?",
+          "choices": [
+            "Tim McGraw",
+            "Garth Brooks",
+            "Billy Ray Cyrus",
+            "Brad Paisley"
+          ],
+          "answer": "Billy Ray Cyrus",
+          "note": "Her real dad played her TV dad. Efficient casting."
+        },
+        {
+          "value": 200,
+          "text": "On Hannah Montana, which alias does Lilly use when she goes out with Hannah?",
+          "choices": [
+            "Luann Stewart",
+            "Lola Luftnagle",
+            "Mikayla Marshall",
+            "Roxy Roker"
+          ],
+          "answer": "Lola Luftnagle",
+          "note": "One wig and nobody knows you. Humans are easy to fool."
+        },
+        {
+          "value": 300,
+          "text": "In Hannah Montana: The Movie (2009), Miley returns to which Tennessee hometown?",
+          "choices": [
+            "Crowley Corners",
+            "Pigeon Forge",
+            "Lynchburg",
+            "Cedar Cove"
+          ],
+          "answer": "Crowley Corners",
+          "note": "Home of the hoedown throwdown."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Open Wide",
+    "text": "Before it switched to nail polish, OPI supplied products to which profession?",
+    "choices": [
+      "Dentists",
+      "Opticians",
+      "Pharmacists",
+      "Florists"
+    ],
+    "answer": "Dentists",
+    "note": "OPI stands for Odontorium Products Inc."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 118,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Buzz Words",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many wings does a dragonfly have?",
+          "choices": [
+            "Two",
+            "Six",
+            "Eight",
+            "Four"
+          ],
+          "answer": "Four",
+          "note": "Four wings and very hard to catch. I have tried through the window."
+        },
+        {
+          "value": 200,
+          "text": "Periodical cicada broods emerge on cycles of which two lengths?",
+          "choices": [
+            "7 and 11 years",
+            "5 and 15 years",
+            "10 and 20 years",
+            "13 and 17 years"
+          ],
+          "answer": "13 and 17 years",
+          "note": "Both are prime numbers."
+        },
+        {
+          "value": 300,
+          "text": "Dragonflies and damselflies belong to which insect order?",
+          "choices": [
+            "Diptera",
+            "Hemiptera",
+            "Odonata",
+            "Neuroptera"
+          ],
+          "answer": "Odonata",
+          "note": "The name comes from the Greek for tooth."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Mystic Falls Memo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Vampire Diaries, what is the first name of Stefan Salvatore's older brother?",
+          "choices": [
+            "Klaus",
+            "Damon",
+            "Elijah",
+            "Tyler"
+          ],
+          "answer": "Damon",
+          "note": "Brooding, sharp teeth, naps all day. Vampires are basically cats."
+        },
+        {
+          "value": 200,
+          "text": "On The Vampire Diaries, the town of Mystic Falls is in which state?",
+          "choices": [
+            "Virginia",
+            "Georgia",
+            "Louisiana",
+            "Maine"
+          ],
+          "answer": "Virginia",
+          "note": "Set in Virginia, but mostly filmed in Georgia."
+        },
+        {
+          "value": 300,
+          "text": "On The Vampire Diaries, which herb weakens vampires and blocks their compulsion?",
+          "choices": [
+            "Vervain",
+            "Wolfsbane",
+            "Nightshade",
+            "Hemlock"
+          ],
+          "answer": "Vervain",
+          "note": "Wolfsbane is the one for werewolves."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "King Street Nights",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 2022 Southern Charm spin-off followed the staff of Leva Bonaparte's Charleston nightspot?",
+          "choices": [
+            "Southern Charm Savannah",
+            "Southern Charm New Orleans",
+            "Southern Belles: Louisville",
+            "Southern Hospitality"
+          ],
+          "answer": "Southern Hospitality",
+          "note": "Think Vanderpump Rules with more sweet tea."
+        },
+        {
+          "value": 200,
+          "text": "In season 1 of Southern Hospitality, the staff worked at which King Street venue owned by Leva Bonaparte?",
+          "choices": [
+            "Halls Chophouse",
+            "The Darling Oyster Bar",
+            "Republic Garden & Lounge",
+            "Prohibition"
+          ],
+          "answer": "Republic Garden & Lounge",
+          "note": "Bottle service, sparklers and drama. I would watch from a high shelf."
+        },
+        {
+          "value": 300,
+          "text": "Southern Charm's Leva Bonaparte opened a King Street lounge with whiskey and champagne rooms called...",
+          "choices": [
+            "Whiskey N' Pearls",
+            "Bourbon N' Bubbles",
+            "Bubbles & Rye",
+            "Champagne Charlie's"
+          ],
+          "answer": "Bourbon N' Bubbles",
+          "note": "Bubbles are fun to bat at. The bourbon I leave alone."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Monkey Business Shrine",
+    "text": "On Legends of the Hidden Temple, teams famously struggled to assemble a three-piece statue in which room?",
+    "choices": [
+      "Shrine of the Golden Monkey",
+      "Shrine of the Silver Monkey",
+      "Shrine of the Jade Monkey",
+      "Shrine of the Stone Monkey"
+    ],
+    "answer": "Shrine of the Silver Monkey",
+    "note": "Three pieces. Base, middle, head. I could do it with one paw."
+  }
+}

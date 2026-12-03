@@ -1,0 +1,144 @@
+{
+  "day": 129,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "X Marks the Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many X chromosomes does a typical female cat have?",
+          "choices": [
+            "One",
+            "Three",
+            "Two",
+            "None"
+          ],
+          "answer": "Two",
+          "note": "And a typical male like me has one X and one Y."
+        },
+        {
+          "value": 200,
+          "text": "Most male calico cats have which sex-chromosome makeup?",
+          "choices": [
+            "XYY",
+            "XXY",
+            "XXX",
+            "XO"
+          ],
+          "answer": "XXY",
+          "note": "It takes two X chromosomes to wear both orange and black."
+        },
+        {
+          "value": 300,
+          "text": "Tortoiseshell patches appear because one X chromosome is switched off in each cell. This is called...",
+          "choices": [
+            "X-inactivation",
+            "Crossing over",
+            "Nondisjunction",
+            "Genomic imprinting"
+          ],
+          "answer": "X-inactivation",
+          "note": "Also called lyonization, after geneticist Mary Lyon. Lemon is a walking lesson."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Bridges and Sails",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Golden Gate Bridge's southern end is in which California city?",
+          "choices": [
+            "San Francisco",
+            "Oakland",
+            "Sausalito",
+            "San Jose"
+          ],
+          "answer": "San Francisco",
+          "note": "The north end lands in Marin County, near Sausalito."
+        },
+        {
+          "value": 200,
+          "text": "The official name of the Golden Gate Bridge's paint color is...",
+          "choices": [
+            "Pacific Red",
+            "California Poppy",
+            "Sunset Vermilion",
+            "International Orange"
+          ],
+          "answer": "International Orange",
+          "note": "So it is not golden at all. The name comes from the strait."
+        },
+        {
+          "value": 300,
+          "text": "Which Danish architect designed the Sydney Opera House?",
+          "choices": [
+            "Arne Jacobsen",
+            "Bjarke Ingels",
+            "Jørn Utzon",
+            "Henning Larsen"
+          ],
+          "answer": "Jørn Utzon",
+          "note": "Those roof shells look like sails. Or very large cat ears."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Pixar Pals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Finding Nemo (2003), Nemo is which kind of fish?",
+          "choices": [
+            "Blue tang",
+            "Clownfish",
+            "Goldfish",
+            "Pufferfish"
+          ],
+          "answer": "Clownfish",
+          "note": "Dory is the blue tang. I would like to meet them both."
+        },
+        {
+          "value": 200,
+          "text": "In Monsters, Inc. (2001), what nickname does Sulley give the little girl?",
+          "choices": [
+            "Kitty",
+            "Boo",
+            "Bug",
+            "Peanut"
+          ],
+          "answer": "Boo",
+          "note": "And she calls him Kitty. The highest compliment."
+        },
+        {
+          "value": 300,
+          "text": "In Ratatouille (2007), Remy cooks at which Paris restaurant?",
+          "choices": [
+            "Gusteau's",
+            "Chez Colette",
+            "Le Jules Verne",
+            "Maxim's"
+          ],
+          "answer": "Gusteau's",
+          "note": "A rat in the kitchen and nobody called a cat. Unprofessional."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Chonk Champion",
+    "text": "Which Katmai bear won the first Fat Bear contest in 2014 and four titles in all?",
+    "choices": [
+      "747",
+      "435 Holly",
+      "128 Grazer",
+      "480 Otis"
+    ],
+    "answer": "480 Otis",
+    "note": "He won in 2014, 2016, 2017 and 2021. A legend of lunch."
+  }
+}
