@@ -1,0 +1,144 @@
+{
+  "day": 365,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Race Lingo",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Amazing Race (US), what is the task called that is a choice between two options?",
+          "choices": [
+            "Yield",
+            "Detour",
+            "Fast Forward",
+            "Intersection"
+          ],
+          "answer": "Detour",
+          "note": "Pick your poison."
+        },
+        {
+          "value": 200,
+          "text": "On The Amazing Race (US), what is the task called that only one team member may perform?",
+          "choices": [
+            "Speed Bump",
+            "Fast Forward",
+            "Roadblock",
+            "Express Pass"
+          ],
+          "answer": "Roadblock",
+          "note": "Only one of the pair gets to do it."
+        },
+        {
+          "value": 300,
+          "text": "On The Amazing Race (US), which twist makes a chosen team go back and do the earlier two-task choice it passed on?",
+          "choices": [
+            "Yield",
+            "Express Pass",
+            "Fast Forward",
+            "U-Turn"
+          ],
+          "answer": "U-Turn",
+          "note": "A U-Turn forces a team to redo a Detour."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Really Good Looking",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Zoolander (2001), what is Derek Zoolander's profession?",
+          "choices": [
+            "Male model",
+            "Hair stylist",
+            "Actor",
+            "Fashion photographer"
+          ],
+          "answer": "Male model",
+          "note": "Derek is really, really, ridiculously good-looking."
+        },
+        {
+          "value": 200,
+          "text": "In Zoolander (2001), what is the name of Derek's famous signature look?",
+          "choices": [
+            "Le Tigre",
+            "Blue Steel",
+            "Ferrari",
+            "Ice Cold"
+          ],
+          "answer": "Blue Steel",
+          "note": "Blue Steel, the look that launched a thousand cat portraits."
+        },
+        {
+          "value": 300,
+          "text": "In Zoolander (2001), which look does Derek finally unveil in the climax?",
+          "choices": [
+            "Blue Steel",
+            "Le Tigre",
+            "Magnum",
+            "Ferrari"
+          ],
+          "answer": "Magnum",
+          "note": "A brand-new look, at last."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Fashion HQ",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The CFDA is the Council of Fashion Designers of what?",
+          "choices": [
+            "Asia",
+            "Australia",
+            "Argentina",
+            "America"
+          ],
+          "answer": "America",
+          "note": "The CFDA hosts the biggest fashion awards in the US."
+        },
+        {
+          "value": 200,
+          "text": "From 1993 to 2010, New York Fashion Week's famous tents stood in which Midtown park?",
+          "choices": [
+            "Bryant Park",
+            "Central Park",
+            "Madison Square Park",
+            "Washington Square Park"
+          ],
+          "answer": "Bryant Park",
+          "note": "Runway tents next to the library."
+        },
+        {
+          "value": 300,
+          "text": "Which publicist founded the CFDA in 1962?",
+          "choices": [
+            "Diana Vreeland",
+            "Eleanor Lambert",
+            "Carmel Snow",
+            "Edna Woolman Chase"
+          ],
+          "answer": "Eleanor Lambert",
+          "note": "She was also a big champion of American designers."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Connect the Dots",
+    "text": "How many dot positions are in one standard braille cell?",
+    "choices": [
+      "4",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": "6",
+    "note": "That's a wrap on the whole year. Thank you for playing with me, Maggie. I loved every day."
+  }
+}

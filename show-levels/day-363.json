@@ -1,0 +1,144 @@
+{
+  "day": 363,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Potomac Pals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOP, Gizelle Bryant and Robyn Dixon's duo nickname is 'the ___-Eyed Bandits.' Which color?",
+          "choices": [
+            "Blue",
+            "Hazel",
+            "Brown",
+            "Green"
+          ],
+          "answer": "Green",
+          "note": "A matching duo, and matching energy."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the podcast Gizelle Bryant and Robyn Dixon launched together in 2021?",
+          "choices": [
+            "Reasonably Shady",
+            "Totally Shady",
+            "Just Shady Enough",
+            "Shady Ladies"
+          ],
+          "answer": "Reasonably Shady",
+          "note": "Reasonably Shady takes on the RHOP drama."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the makeup line Gizelle Bryant launched in 2017?",
+          "choices": [
+            "Hue Glow",
+            "EveryHue Beauty",
+            "ColorBlind Beauty",
+            "Beauty Hue"
+          ],
+          "answer": "EveryHue Beauty",
+          "note": "It was a makeup line for every skin tone."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Dubai Chocolate Bar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2024 viral Dubai chocolate bar is filled with a cream made from which green nut?",
+          "choices": [
+            "Hazelnut",
+            "Almond",
+            "Pistachio",
+            "Walnut"
+          ],
+          "answer": "Pistachio",
+          "note": "Crunchy, creamy and green."
+        },
+        {
+          "value": 200,
+          "text": "The Dubai chocolate bar's filling also has which shredded crispy pastry?",
+          "choices": [
+            "Puff pastry",
+            "Choux",
+            "Brioche",
+            "Kataifi"
+          ],
+          "answer": "Kataifi",
+          "note": "Also spelled kadayif."
+        },
+        {
+          "value": 300,
+          "text": "Which Dubai company created the original Dubai chocolate bar?",
+          "choices": [
+            "Fix Dessert Chocolatier",
+            "Godiva",
+            "Lindt Dubai",
+            "Ghirardelli"
+          ],
+          "answer": "Fix Dessert Chocolatier",
+          "note": "A bar so crunchy that you can hear the video."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Billie's Bedroom Pop",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which brother of Billie Eilish co-writes and produces her music?",
+          "choices": [
+            "Jonas",
+            "Finneas",
+            "Carter",
+            "Shawn"
+          ],
+          "answer": "Finneas",
+          "note": "A family band, in a bedroom studio."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Billie Eilish's 2019 debut album?",
+          "choices": [
+            "Happier Than Ever",
+            "Hit Me Hard and Soft",
+            "When We All Fall Asleep, Where Do We Go?",
+            "Don't Smile at Me"
+          ],
+          "answer": "When We All Fall Asleep, Where Do We Go?",
+          "note": "It won the Album of the Year Grammy."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of the debut single Billie Eilish first posted on SoundCloud in 2015?",
+          "choices": [
+            "Bad Guy",
+            "Lovely",
+            "Bellyache",
+            "Ocean Eyes"
+          ],
+          "answer": "Ocean Eyes",
+          "note": "Her very first release."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Quant's Inspiration",
+    "text": "Mary Quant said her miniskirt was named after which British car?",
+    "choices": [
+      "The Mini",
+      "The Land Rover",
+      "The Jaguar",
+      "The Rolls-Royce"
+    ],
+    "answer": "The Mini",
+    "note": "A tiny car for a tiny skirt, and a huge fashion moment."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 359,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Closing the Deal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Selling Sunset debuted in 2019 on which streaming service?",
+          "choices": [
+            "Hulu",
+            "Peacock",
+            "Prime Video",
+            "Netflix"
+          ],
+          "answer": "Netflix",
+          "note": "Real estate drama with a big pool."
+        },
+        {
+          "value": 200,
+          "text": "On Selling Sunset, what do agents ring in the office to celebrate closing a deal?",
+          "choices": [
+            "A bell",
+            "A gong",
+            "A horn",
+            "A whistle"
+          ],
+          "answer": "A bell",
+          "note": "Ring-a-ding-ding."
+        },
+        {
+          "value": 300,
+          "text": "The Oppenheim Group's Sunset Boulevard office on Selling Sunset is in which city?",
+          "choices": [
+            "Beverly Hills",
+            "West Hollywood",
+            "Burbank",
+            "Malibu"
+          ],
+          "answer": "West Hollywood",
+          "note": "Right on the Sunset Strip."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Smarty Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Adult cats aim most of their meows at whom?",
+          "choices": [
+            "Other cats",
+            "Mice",
+            "Humans",
+            "Birds"
+          ],
+          "answer": "Humans",
+          "note": "Adult cats mostly meow at people, not each other."
+        },
+        {
+          "value": 200,
+          "text": "A 2019 study in Scientific Reports showed that cats can pick out their own names. In which country was it done?",
+          "choices": [
+            "Germany",
+            "Canada",
+            "Brazil",
+            "Japan"
+          ],
+          "answer": "Japan",
+          "note": "Cats know their names. They just don't always answer."
+        },
+        {
+          "value": 300,
+          "text": "B. F. Skinner's term for learning from consequences, which clicker training builds on, is what?",
+          "choices": [
+            "Operant conditioning",
+            "Imprinting",
+            "Habituation",
+            "Hypnosis"
+          ],
+          "answer": "Operant conditioning",
+          "note": "Click, treat, repeat."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Game Show Classics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Gong Show, which instrument does a judge strike to stop a bad act?",
+          "choices": [
+            "A cymbal",
+            "A gong",
+            "A drum",
+            "A triangle"
+          ],
+          "answer": "A gong",
+          "note": "Strike the gong and call it a night."
+        },
+        {
+          "value": 200,
+          "text": "Who was the longtime host of The Newlywed Game, starting in 1966?",
+          "choices": [
+            "Monty Hall",
+            "Wink Martindale",
+            "Bob Eubanks",
+            "Bob Barker"
+          ],
+          "answer": "Bob Eubanks",
+          "note": "A game where newlyweds learn a lot about each other."
+        },
+        {
+          "value": 300,
+          "text": "Who was the original host of The Dating Game, starting in 1965?",
+          "choices": [
+            "Chuck Barris",
+            "Peter Marshall",
+            "Dick Clark",
+            "Jim Lange"
+          ],
+          "answer": "Jim Lange",
+          "note": "Bachelor number one, bachelor number two, bachelor number three."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Superwoman Stays Up",
+    "text": "Lilly Singh hosted an NBC late-night show from 2019 to 2021. What was its full title?",
+    "choices": [
+      "A Little Late with Lilly Singh",
+      "Late Night with Lilly Singh",
+      "Lilly After Dark",
+      "The Lilly Singh Show"
+    ],
+    "answer": "A Little Late with Lilly Singh",
+    "note": "A late-night show for a creator who never lost her sparkle."
+  }
+}

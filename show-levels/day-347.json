@@ -1,0 +1,144 @@
+{
+  "day": 347,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "The Iron Lady of Paris",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Eiffel Tower stands in which city?",
+          "choices": [
+            "Lyon",
+            "Marseille",
+            "Brussels",
+            "Paris"
+          ],
+          "answer": "Paris",
+          "note": "Iron lace in the heart of France."
+        },
+        {
+          "value": 200,
+          "text": "What was the first name of the engineer Eiffel, whose company built the Eiffel Tower?",
+          "choices": [
+            "Gustave",
+            "Auguste",
+            "Louis",
+            "Henri"
+          ],
+          "answer": "Gustave",
+          "note": "Gustave's firm built it, and it took about two years."
+        },
+        {
+          "value": 300,
+          "text": "In which year did the Eiffel Tower open, for that year's World's Fair?",
+          "choices": [
+            "1869",
+            "1889",
+            "1900",
+            "1925"
+          ],
+          "answer": "1889",
+          "note": "It was meant to be temporary, but it stayed."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Hi Barbie!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Stereotypical Barbie in the 2023 film Barbie?",
+          "choices": [
+            "Emma Stone",
+            "Anne Hathaway",
+            "Margot Robbie",
+            "Reese Witherspoon"
+          ],
+          "answer": "Margot Robbie",
+          "note": "Pink on a movie screen, everywhere."
+        },
+        {
+          "value": 200,
+          "text": "Who directed the 2023 film Barbie?",
+          "choices": [
+            "Sofia Coppola",
+            "Nora Ephron",
+            "Nancy Meyers",
+            "Greta Gerwig"
+          ],
+          "answer": "Greta Gerwig",
+          "note": "Everything is wearable in a Barbie Dreamhouse."
+        },
+        {
+          "value": 300,
+          "text": "In the 2023 film Barbie, which actor plays Allan, Ken's buddy?",
+          "choices": [
+            "Michael Cera",
+            "Simu Liu",
+            "Ncuti Gatwa",
+            "Kingsley Ben-Adir"
+          ],
+          "answer": "Michael Cera",
+          "note": "Allan, the one doll who stands out from the Kens."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Insta-Famous Pups",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tucker Budzyn, a social media dog star, was which breed?",
+          "choices": [
+            "Labrador Retriever",
+            "Golden Retriever",
+            "Samoyed",
+            "Siberian Husky"
+          ],
+          "answer": "Golden Retriever",
+          "note": "A golden smile shared with millions."
+        },
+        {
+          "value": 200,
+          "text": "Marnie the Dog, known for her tilted head and lolling tongue, was which breed?",
+          "choices": [
+            "Pug",
+            "Maltese",
+            "Shih Tzu",
+            "Pomeranian"
+          ],
+          "answer": "Shih Tzu",
+          "note": "A famous face, tongue and all."
+        },
+        {
+          "value": 300,
+          "text": "Tuna, the dog behind Tuna Melts My Heart, is famous for an overbite. Which two-breed mix is he?",
+          "choices": [
+            "Pug-Chihuahua",
+            "Poodle-Dachshund",
+            "Beagle-Corgi",
+            "Chihuahua-Dachshund"
+          ],
+          "answer": "Chihuahua-Dachshund",
+          "note": "A Chiweenie with a world-famous overbite."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Clog Country",
+    "text": "Crocs, the foam clog company, was founded in 2002 in which US state?",
+    "choices": [
+      "Colorado",
+      "California",
+      "Florida",
+      "Oregon"
+    ],
+    "answer": "Colorado",
+    "note": "Comfy shoes and charms, a soft landing for every foot."
+  }
+}

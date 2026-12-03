@@ -1,0 +1,144 @@
+{
+  "day": 337,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Season Two Schemers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Season 2 winner Chris 'CT' Tamburello of The Traitors (US) is best known from which MTV competition franchise?",
+          "choices": [
+            "Jersey Shore",
+            "The Challenge",
+            "Laguna Beach",
+            "Teen Mom"
+          ],
+          "answer": "The Challenge",
+          "note": "Backstabbing is a hobby for them. I just steal Cheez-Its in plain sight."
+        },
+        {
+          "value": 200,
+          "text": "Which Big Brother 10 winner was one of the original Traitors in The Traitors (US) season 2?",
+          "choices": [
+            "Will Kirby",
+            "Derrick Levasseur",
+            "Dan Gheesling",
+            "Cody Calafiore"
+          ],
+          "answer": "Dan Gheesling",
+          "note": "A Traitor in a cozy castle. I prefer a cozy windowsill."
+        },
+        {
+          "value": 300,
+          "text": "Which Faithful won The Traitors (US) season 2 alongside Chris 'CT' Tamburello?",
+          "choices": [
+            "Mercedes 'MJ' Javid",
+            "Parvati Shallow",
+            "Kate Chastain",
+            "Trishelle Cannatella"
+          ],
+          "answer": "Trishelle Cannatella",
+          "note": "Two Faithfuls took the whole pot. Loyalty pays."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Envelope, Please",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 1999 Oscars, Celine Dion wore a white Dior suit with the jacket worn how?",
+          "choices": [
+            "Backwards",
+            "Inside out",
+            "Upside down",
+            "Off one shoulder"
+          ],
+          "answer": "Backwards",
+          "note": "Fashion forward by going backward."
+        },
+        {
+          "value": 200,
+          "text": "The vintage black-and-white gown Julia Roberts wore to win her 2001 Oscar came from which Italian house?",
+          "choices": [
+            "Versace",
+            "Valentino",
+            "Armani",
+            "Dolce & Gabbana"
+          ],
+          "answer": "Valentino",
+          "note": "A vintage Valentino, and a golden night."
+        },
+        {
+          "value": 300,
+          "text": "Hilary Swank's backless navy gown at the 2005 Oscars came from which French house?",
+          "choices": [
+            "Givenchy",
+            "Balmain",
+            "Guy Laroche",
+            "Lanvin"
+          ],
+          "answer": "Guy Laroche",
+          "note": "Midnight blue looks great on a red carpet."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Sk8er Girl Studies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Pop-punk star Avril Lavigne comes from which country?",
+          "choices": [
+            "Australia",
+            "United States",
+            "United Kingdom",
+            "Canada"
+          ],
+          "answer": "Canada",
+          "note": "Sk8er cat, anyone? I would wear the tie."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Avril Lavigne's 2002 debut single?",
+          "choices": [
+            "Complicated",
+            "Sk8er Boi",
+            "Girlfriend",
+            "Mobile"
+          ],
+          "answer": "Complicated",
+          "note": "It topped charts, and no cat ever found it complicated."
+        },
+        {
+          "value": 300,
+          "text": "Avril Lavigne grew up in which small Ontario town?",
+          "choices": [
+            "Kingston",
+            "Napanee",
+            "Peterborough",
+            "Orillia"
+          ],
+          "answer": "Napanee",
+          "note": "A small town with a big voice."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Half Cat, Half Magic",
+    "text": "In Harry Potter, Hermione's cat Crookshanks is part cat and part which magical creature?",
+    "choices": [
+      "Niffler",
+      "Bowtruckle",
+      "Kneazle",
+      "Hippogriff"
+    ],
+    "answer": "Kneazle",
+    "note": "Kneazles are clever, cat-like and good judges of character. Like me."
+  }
+}

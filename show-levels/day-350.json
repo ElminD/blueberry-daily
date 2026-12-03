@@ -1,0 +1,144 @@
+{
+  "day": 350,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Hamptons House Rules",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Summer House, in which city do the housemates live and work during the week?",
+          "choices": [
+            "Boston",
+            "Philadelphia",
+            "New York City",
+            "Los Angeles"
+          ],
+          "answer": "New York City",
+          "note": "City by day, beach house by weekend."
+        },
+        {
+          "value": 200,
+          "text": "In Summer House season 1 (2017), in which Hamptons hamlet was the house?",
+          "choices": [
+            "Southampton",
+            "Sag Harbor",
+            "Bridgehampton",
+            "Montauk"
+          ],
+          "answer": "Montauk",
+          "note": "A beachy hamlet at the end of Long Island."
+        },
+        {
+          "value": 300,
+          "text": "What is the surname of the twin sisters Lauren and Ashley in the season 1 cast of Summer House?",
+          "choices": [
+            "Wirkus",
+            "Cooke",
+            "Batula",
+            "Radke"
+          ],
+          "answer": "Wirkus",
+          "note": "Twins can be hard to tell apart. Cats can, though."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Tube to TV Hosts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lilly Singh, the creator once known as Superwoman, was born in which country?",
+          "choices": [
+            "United States",
+            "Canada",
+            "India",
+            "United Kingdom"
+          ],
+          "answer": "Canada",
+          "note": "A Canadian creator who made the late-night leap."
+        },
+        {
+          "value": 200,
+          "text": "Liza Koshy hosted the 2018 revival of which Nickelodeon game show?",
+          "choices": [
+            "Guts",
+            "Legends of the Hidden Temple",
+            "Double Dare",
+            "Figure It Out"
+          ],
+          "answer": "Double Dare",
+          "note": "Slime, obstacle courses and big laughs."
+        },
+        {
+          "value": 300,
+          "text": "Tyler Oakley competed in 2016 with his friend Korey Kuhl on which CBS show?",
+          "choices": [
+            "Survivor",
+            "Big Brother",
+            "Fear Factor",
+            "The Amazing Race"
+          ],
+          "answer": "The Amazing Race",
+          "note": "A creator on the road around the world."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Garden Variety",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does a slug lack that a garden snail carries on its back?",
+          "choices": [
+            "A shell",
+            "A mouth",
+            "A foot",
+            "Tentacles"
+          ],
+          "answer": "A shell",
+          "note": "A snail with no house to speak of."
+        },
+        {
+          "value": 200,
+          "text": "Snails and slugs belong to a class whose name means 'stomach foot.' What is it?",
+          "choices": [
+            "Cephalopoda",
+            "Gastropoda",
+            "Bivalvia",
+            "Scaphopoda"
+          ],
+          "answer": "Gastropoda",
+          "note": "They glide along on a muscular foot, under the stomach."
+        },
+        {
+          "value": 300,
+          "text": "On an earthworm, what is the thick band near the head that makes the egg cocoon called?",
+          "choices": [
+            "Setae",
+            "Prostomium",
+            "Clitellum",
+            "Gizzard"
+          ],
+          "answer": "Clitellum",
+          "note": "A band of glands that makes the cocoon."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Whammy Math",
+    "text": "On Press Your Luck, how many Whammies knock a contestant out of the game?",
+    "choices": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "4",
+    "note": "No money, no money, no money, no Whammies!"
+  }
+}
