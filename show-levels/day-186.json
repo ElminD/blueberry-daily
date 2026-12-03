@@ -1,0 +1,144 @@
+{
+  "day": 186,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Suburban Secrets",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Desperate Housewives, Eva Longoria plays which housewife?",
+          "choices": [
+            "Bree Van de Kamp",
+            "Lynette Scavo",
+            "Gabrielle Solis",
+            "Susan Mayer"
+          ],
+          "answer": "Gabrielle Solis",
+          "note": "Gaby had the best outfits."
+        },
+        {
+          "value": 200,
+          "text": "Which character narrates Desperate Housewives?",
+          "choices": [
+            "Edie Britt",
+            "Katherine Mayfair",
+            "Renee Perry",
+            "Mary Alice Young"
+          ],
+          "answer": "Mary Alice Young",
+          "note": "Narration from beyond the pilot."
+        },
+        {
+          "value": 300,
+          "text": "In which fictional town do the Desperate Housewives live?",
+          "choices": [
+            "Fairview",
+            "Stepford",
+            "Bayside",
+            "Pleasantville"
+          ],
+          "answer": "Fairview",
+          "note": "Wisteria Lane is a street in it."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Later, Gator",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which US state is the only one where wild American alligators and crocodiles both live?",
+          "choices": [
+            "Louisiana",
+            "Florida",
+            "Texas",
+            "Georgia"
+          ],
+          "answer": "Florida",
+          "note": "South Florida hosts both."
+        },
+        {
+          "value": 200,
+          "text": "Compared with a crocodile's narrower V, an alligator's snout is what shape?",
+          "choices": [
+            "Long and thin",
+            "Short and pointed",
+            "Broad and U-shaped",
+            "Flat and square"
+          ],
+          "answer": "Broad and U-shaped",
+          "note": "A handy ID trick."
+        },
+        {
+          "value": 300,
+          "text": "What nest factor determines whether alligator hatchlings are male or female?",
+          "choices": [
+            "Humidity",
+            "Egg size",
+            "Moon phase",
+            "Incubation temperature"
+          ],
+          "answer": "Incubation temperature",
+          "note": "Warm vs cool nests."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Nick at Game Time",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the final event of Nickelodeon GUTS, contestants climb which fabricated mountain?",
+          "choices": [
+            "The Aggro Crag",
+            "Rocky Ridge",
+            "Slime Summit",
+            "Splat Peak"
+          ],
+          "answer": "The Aggro Crag",
+          "note": "Climb, climb, climb!"
+        },
+        {
+          "value": 200,
+          "text": "Which Olympic swimmer was the original host of Figure It Out (Nickelodeon, 1997)?",
+          "choices": [
+            "Dana Vollmer",
+            "Summer Sanders",
+            "Amy Van Dyken",
+            "Janet Evans"
+          ],
+          "answer": "Summer Sanders",
+          "note": "A medal and a mic."
+        },
+        {
+          "value": 300,
+          "text": "Which British referee of Nickelodeon GUTS was known as 'Mo'?",
+          "choices": [
+            "Molly Shannon",
+            "Maureen Daly",
+            "Moira Quirk",
+            "Mary Mack"
+          ],
+          "answer": "Moira Quirk",
+          "note": "Whistles and accents."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Devon Sent",
+    "text": "The Devon Rex breed began with a curly kitten found in Devon, England, named what?",
+    "choices": [
+      "Kirby",
+      "Curly",
+      "Cornelius",
+      "Kirlee"
+    ],
+    "answer": "Kirlee",
+    "note": "Pixie ears and curls."
+  }
+}

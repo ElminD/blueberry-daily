@@ -1,0 +1,144 @@
+{
+  "day": 177,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Ciao Bella Brands",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Salvatore Ferragamo became famous for making what for Hollywood stars?",
+          "choices": [
+            "Hats",
+            "Shoes",
+            "Gowns",
+            "Handbags"
+          ],
+          "answer": "Shoes",
+          "note": "Shoemaker to the stars."
+        },
+        {
+          "value": 200,
+          "text": "Domenico Dolce of Dolce & Gabbana was born on which Italian island?",
+          "choices": [
+            "Sardinia",
+            "Capri",
+            "Sicily",
+            "Elba"
+          ],
+          "answer": "Sicily",
+          "note": "Sicilian style runs through the brand."
+        },
+        {
+          "value": 300,
+          "text": "From 2013 to 2023, which American designer was Moschino's creative director?",
+          "choices": [
+            "Marc Jacobs",
+            "Alexander Wang",
+            "Rick Owens",
+            "Jeremy Scott"
+          ],
+          "answer": "Jeremy Scott",
+          "note": "Playful fashion with a wink."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "I Made It Nice",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHONY's Dorinda Medley: 'I cooked, I decorated, I made it...' what?",
+          "choices": [
+            "Nice",
+            "Perfect",
+            "Pretty",
+            "Special"
+          ],
+          "answer": "Nice",
+          "note": "Pour a drink, make it nice."
+        },
+        {
+          "value": 200,
+          "text": "Dorinda Medley's Berkshires estate is called what?",
+          "choices": [
+            "Grey Gardens",
+            "Blue Stone Manor",
+            "Rosewood Hall",
+            "Willow Manor"
+          ],
+          "answer": "Blue Stone Manor",
+          "note": "The party house of New York Housewives."
+        },
+        {
+          "value": 300,
+          "text": "In which Massachusetts town is Dorinda's Blue Stone Manor?",
+          "choices": [
+            "Lenox",
+            "Stockbridge",
+            "Great Barrington",
+            "Williamstown"
+          ],
+          "answer": "Great Barrington",
+          "note": "Lovely Berkshires scenery."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Top Dogs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which racing dog breed is known as the fastest dog?",
+          "choices": [
+            "Whippet",
+            "Saluki",
+            "Borzoi",
+            "Greyhound"
+          ],
+          "answer": "Greyhound",
+          "note": "Built like a speed machine."
+        },
+        {
+          "value": 200,
+          "text": "The AKC calls which breed the tallest of all its breeds?",
+          "choices": [
+            "Irish Wolfhound",
+            "Greyhound",
+            "Borzoi",
+            "Scottish Deerhound"
+          ],
+          "answer": "Irish Wolfhound",
+          "note": "Gentle giants."
+        },
+        {
+          "value": 300,
+          "text": "The six-toed Norwegian Lundehund was bred to hunt which seabird on cliffs?",
+          "choices": [
+            "Penguin",
+            "Puffin",
+            "Seagull",
+            "Gannet"
+          ],
+          "answer": "Puffin",
+          "note": "Flexible joints help it climb."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Viva Las Britney",
+    "text": "What was the name of Britney Spears' Las Vegas residency show, which ran from 2013 to 2017?",
+    "choices": [
+      "Britney: Glitter Nights",
+      "Britney: Vegas Baby",
+      "Britney: Piece of Me",
+      "Britney: Femme Fatale Live"
+    ],
+    "answer": "Britney: Piece of Me",
+    "note": "A show with dozens of costumes."
+  }
+}

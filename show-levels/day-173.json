@@ -1,0 +1,144 @@
+{
+  "day": 173,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "The Fang Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The four long pointed teeth at the front corners of a cat's mouth are called what?",
+          "choices": [
+            "Incisors",
+            "Canines",
+            "Molars",
+            "Premolars"
+          ],
+          "answer": "Canines",
+          "note": "Perfect for grabbing a SunChip."
+        },
+        {
+          "value": 200,
+          "text": "The tiny front teeth between a cat's fangs are called what?",
+          "choices": [
+            "Canines",
+            "Molars",
+            "Incisors",
+            "Carnassials"
+          ],
+          "answer": "Incisors",
+          "note": "Great for grooming and nibbling."
+        },
+        {
+          "value": 300,
+          "text": "How many incisors does an adult cat have, top and bottom together?",
+          "choices": [
+            "16",
+            "8",
+            "6",
+            "12"
+          ],
+          "answer": "12",
+          "note": "Six on top and six on the bottom."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Lost City Lost and Found",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country does the Inca citadel Machu Picchu stand?",
+          "choices": [
+            "Peru",
+            "Chile",
+            "Bolivia",
+            "Ecuador"
+          ],
+          "answer": "Peru",
+          "note": "High in the Andes."
+        },
+        {
+          "value": 200,
+          "text": "In which country does the temple complex Angkor Wat stand?",
+          "choices": [
+            "Thailand",
+            "Cambodia",
+            "Vietnam",
+            "Laos"
+          ],
+          "answer": "Cambodia",
+          "note": "The largest religious monument in the world."
+        },
+        {
+          "value": 300,
+          "text": "In which country does the rock-cut ancient city of Petra stand?",
+          "choices": [
+            "Egypt",
+            "Syria",
+            "Jordan",
+            "Israel"
+          ],
+          "answer": "Jordan",
+          "note": "Nicknamed the Rose City."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Little Miss Meme",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2022 Little Miss memes, what color is Little Miss Sunshine in the books?",
+          "choices": [
+            "Pink",
+            "Blue",
+            "Orange",
+            "Yellow"
+          ],
+          "answer": "Yellow",
+          "note": "Sunshine is exactly the right color."
+        },
+        {
+          "value": 200,
+          "text": "The Little Miss books have which companion series about male characters?",
+          "choices": [
+            "Mr. Men",
+            "The Gentlemen",
+            "Little Misters",
+            "Big Boys"
+          ],
+          "answer": "Mr. Men",
+          "note": "The two series are a pair."
+        },
+        {
+          "value": 300,
+          "text": "Which British author created the original Little Miss and companion books?",
+          "choices": [
+            "Roald Dahl",
+            "Roger Hargreaves",
+            "Beatrix Potter",
+            "A. A. Milne"
+          ],
+          "answer": "Roger Hargreaves",
+          "note": "He started with Mr. Tickle in 1971."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Off the Hook",
+    "text": "Ancylostoma caninum is a common intestinal worm of dogs known as what?",
+    "choices": [
+      "Whipworm",
+      "Roundworm",
+      "Hookworm",
+      "Tapeworm"
+    ],
+    "answer": "Hookworm",
+    "note": "Vets know it by its hooked mouthparts."
+  }
+}

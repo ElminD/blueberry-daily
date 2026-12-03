@@ -1,0 +1,144 @@
+{
+  "day": 187,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Citation Needed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Wikipedia calls itself 'The Free ...' what?",
+          "choices": [
+            "Dictionary",
+            "Newspaper",
+            "Atlas",
+            "Encyclopedia"
+          ],
+          "answer": "Encyclopedia",
+          "note": "Free for everyone."
+        },
+        {
+          "value": 200,
+          "text": "What does the Hawaiian word 'wiki' mean?",
+          "choices": [
+            "Quick",
+            "Shared",
+            "Open",
+            "Wise"
+          ],
+          "answer": "Quick",
+          "note": "Wiki wiki."
+        },
+        {
+          "value": 300,
+          "text": "Wikipedia grew out of which expert-written online encyclopedia project?",
+          "choices": [
+            "Encarta",
+            "Nupedia",
+            "Britannica Online",
+            "Wikinews"
+          ],
+          "answer": "Nupedia",
+          "note": "Edited by volunteers."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Sitting Pretty Stones",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A solitaire ring has how many stones?",
+          "choices": [
+            "Two",
+            "Three",
+            "One",
+            "Five"
+          ],
+          "answer": "One",
+          "note": "Just one star."
+        },
+        {
+          "value": 200,
+          "text": "The French word 'pave' in a pave setting means what?",
+          "choices": [
+            "Pearl",
+            "Polished",
+            "Pinched",
+            "Paved"
+          ],
+          "answer": "Paved",
+          "note": "Tiny stones paved close."
+        },
+        {
+          "value": 300,
+          "text": "In which setting does a rim of metal fully surround the stone instead of prongs?",
+          "choices": [
+            "Bezel setting",
+            "Prong setting",
+            "Channel setting",
+            "Pave setting"
+          ],
+          "answer": "Bezel setting",
+          "note": "Smooth and secure."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Thick as Thieves",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHONJ, the Manzo family says they are 'as thick as ___'.",
+          "choices": [
+            "Thorns",
+            "Thieves",
+            "Thread",
+            "Thunder"
+          ],
+          "answer": "Thieves",
+          "note": "A very close-knit family."
+        },
+        {
+          "value": 200,
+          "text": "What is Caroline Manzo's Bravo spin-off series called?",
+          "choices": [
+            "Manzo Mania",
+            "Caroline & Co.",
+            "Manzo'd with Children",
+            "The Manzo Show"
+          ],
+          "answer": "Manzo'd with Children",
+          "note": "A family affair."
+        },
+        {
+          "value": 300,
+          "text": "Which black-colored bottled water brand was tied to the Manzo family on RHONJ?",
+          "choices": [
+            "Onyx",
+            "Noir",
+            "Ink",
+            "BLK"
+          ],
+          "answer": "BLK",
+          "note": "Black water."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Egyptian Shortcut",
+    "text": "The Suez Canal links the Mediterranean Sea with which sea?",
+    "choices": [
+      "Red Sea",
+      "Black Sea",
+      "Caspian Sea",
+      "Dead Sea"
+    ],
+    "answer": "Red Sea",
+    "note": "A canal worth the trip."
+  }
+}
