@@ -1,0 +1,144 @@
+{
+  "day": 199,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Eyeliner Era",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Green Day released a 2004 rock opera album with which title?",
+          "choices": [
+            "Dookie",
+            "Nimrod",
+            "Warning",
+            "American Idiot"
+          ],
+          "answer": "American Idiot",
+          "note": "Guyliner and guitars."
+        },
+        {
+          "value": 200,
+          "text": "Panic! at the Disco formed in which Nevada city?",
+          "choices": [
+            "Reno",
+            "Henderson",
+            "Las Vegas",
+            "Carson City"
+          ],
+          "answer": "Las Vegas",
+          "note": "What a night."
+        },
+        {
+          "value": 300,
+          "text": "Yellowcard's Sean Mackin plays which unusual instrument for a pop-punk band?",
+          "choices": [
+            "Cello",
+            "Violin",
+            "Trumpet",
+            "Banjo"
+          ],
+          "answer": "Violin",
+          "note": "A bow for the band."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "In Their Prime",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the next prime number after 7?",
+          "choices": [
+            "9",
+            "11",
+            "10",
+            "13"
+          ],
+          "answer": "11",
+          "note": "Primes only divide by one and themselves. Cats do the same with chores."
+        },
+        {
+          "value": 200,
+          "text": "What is the only even prime number?",
+          "choices": [
+            "2",
+            "4",
+            "0",
+            "6"
+          ],
+          "answer": "2",
+          "note": "The odd one out of the primes, which is even."
+        },
+        {
+          "value": 300,
+          "text": "How many prime numbers are smaller than 20?",
+          "choices": [
+            "6",
+            "7",
+            "9",
+            "8"
+          ],
+          "answer": "8",
+          "note": "2, 3, 5, 7, 11, 13, 17, 19."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Much Doge",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Doge meme dog was photographed in which country?",
+          "choices": [
+            "Korea",
+            "China",
+            "Australia",
+            "Japan"
+          ],
+          "answer": "Japan",
+          "note": "Such wow."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the Shiba Inu in the famous 2010 Doge photo?",
+          "choices": [
+            "Mochi",
+            "Hachi",
+            "Kabosu",
+            "Cheems"
+          ],
+          "answer": "Kabosu",
+          "note": "Very fame."
+        },
+        {
+          "value": 300,
+          "text": "The Cheems meme features a Shiba Inu named Balltze from which city?",
+          "choices": [
+            "Tokyo",
+            "Hong Kong",
+            "Singapore",
+            "Seoul"
+          ],
+          "answer": "Hong Kong",
+          "note": "Bonk-worthy cuteness."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Crown Handed Back",
+    "text": "Lisa Vanderpump left The Real Housewives of Beverly Hills after which season?",
+    "choices": [
+      "Season 5",
+      "Season 9",
+      "Season 7",
+      "Season 11"
+    ],
+    "answer": "Season 9",
+    "note": "Pump rules, then a new chapter."
+  }
+}
