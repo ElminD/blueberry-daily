@@ -1,0 +1,144 @@
+{
+  "day": 230,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Fab Five Alive",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Netflix's 'Queer Eye', what is the name of Tan France's signature half shirt tuck?",
+          "choices": [
+            "Italian tuck",
+            "Half hitch",
+            "French tuck",
+            "Front fold"
+          ],
+          "answer": "French tuck",
+          "note": "Fashion advice, one tuck at a time."
+        },
+        {
+          "value": 200,
+          "text": "On the 2018 Netflix reboot of 'Queer Eye', who is the food and wine expert?",
+          "choices": [
+            "Bobby Berk",
+            "Jonathan Van Ness",
+            "Karamo Brown",
+            "Antoni Porowski"
+          ],
+          "answer": "Antoni Porowski",
+          "note": "He cooks and he avocados."
+        },
+        {
+          "value": 300,
+          "text": "On the original 2003 'Queer Eye for the Straight Guy' on Bravo, who was the fashion expert?",
+          "choices": [
+            "Carson Kressley",
+            "Ted Allen",
+            "Kyan Douglas",
+            "Thom Filicia"
+          ],
+          "answer": "Carson Kressley",
+          "note": "The original Fab Five were stars too."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Red Envelope Days",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In its early years, Netflix mailed customers what in red envelopes?",
+          "choices": [
+            "VHS tapes",
+            "DVDs",
+            "Books",
+            "Video games"
+          ],
+          "answer": "DVDs",
+          "note": "Streaming came later. I prefer a sunny windowsill."
+        },
+        {
+          "value": 200,
+          "text": "In which year did the Disney+ streaming service launch?",
+          "choices": [
+            "2017",
+            "2020",
+            "2019",
+            "2021"
+          ],
+          "answer": "2019",
+          "note": "Magic on demand."
+        },
+        {
+          "value": 300,
+          "text": "In which year was Netflix founded?",
+          "choices": [
+            "1995",
+            "2000",
+            "2007",
+            "1997"
+          ],
+          "answer": "1997",
+          "note": "DVDs first, shows later."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Dolphin Download",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Dolphins belong to which class of animal?",
+          "choices": [
+            "Mammal",
+            "Fish",
+            "Reptile",
+            "Amphibian"
+          ],
+          "answer": "Mammal",
+          "note": "They breathe air and nurse their calves."
+        },
+        {
+          "value": 200,
+          "text": "Dolphins focus their echolocation clicks with a fatty organ in the forehead. What is it called?",
+          "choices": [
+            "Blubber cap",
+            "Melon",
+            "Rostrum",
+            "Fluke"
+          ],
+          "answer": "Melon",
+          "note": "A built-in sound lens."
+        },
+        {
+          "value": 300,
+          "text": "Echoes returning to a dolphin are mostly picked up through which bone?",
+          "choices": [
+            "Skull crest",
+            "Ribs",
+            "Lower jaw",
+            "Flipper"
+          ],
+          "answer": "Lower jaw",
+          "note": "Fat in the lower jaw carries sound to the ear."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Cat City",
+    "text": "The Malay word for cat is 'kucing', and a Malaysian city with a Cat Museum has a similar name. Which city?",
+    "choices": [
+      "Penang",
+      "Malacca",
+      "Ipoh",
+      "Kuching"
+    ],
+    "answer": "Kuching",
+    "note": "A whole city that loves cats. Take me there."
+  }
+}

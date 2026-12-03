@@ -1,0 +1,144 @@
+{
+  "day": 233,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Peach Passports",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOA season 4, the cast traveled to which African country?",
+          "choices": [
+            "Kenya",
+            "South Africa",
+            "Egypt",
+            "Morocco"
+          ],
+          "answer": "South Africa",
+          "note": "Cape Town drama."
+        },
+        {
+          "value": 200,
+          "text": "On RHOA season 10, the cast traveled to which Spanish city?",
+          "choices": [
+            "Madrid",
+            "Seville",
+            "Barcelona",
+            "Valencia"
+          ],
+          "answer": "Barcelona",
+          "note": "Spain, season 10."
+        },
+        {
+          "value": 300,
+          "text": "On RHOA season 7, the cast traveled to which Southeast Asian country?",
+          "choices": [
+            "Thailand",
+            "Vietnam",
+            "Indonesia",
+            "Philippines"
+          ],
+          "answer": "Philippines",
+          "note": "A long flight for a long season."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Gait Keepers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a horse's fastest natural gait?",
+          "choices": [
+            "Gallop",
+            "Trot",
+            "Canter",
+            "Walk"
+          ],
+          "answer": "Gallop",
+          "note": "Hooves go thundering."
+        },
+        {
+          "value": 200,
+          "text": "In which horse gait do diagonal pairs of legs move together in two beats?",
+          "choices": [
+            "Walk",
+            "Trot",
+            "Canter",
+            "Pace"
+          ],
+          "answer": "Trot",
+          "note": "Left front and right hind, then the other pair."
+        },
+        {
+          "value": 300,
+          "text": "How many beats does a horse's canter stride have?",
+          "choices": [
+            "Two",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": "Three",
+          "note": "One, two, three, then a moment of suspension."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Polo Grounds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Ralph Lauren logo shows a rider playing which sport?",
+          "choices": [
+            "Rodeo",
+            "Fox hunting",
+            "Show jumping",
+            "Polo"
+          ],
+          "answer": "Polo",
+          "note": "A very recognizable pony."
+        },
+        {
+          "value": 200,
+          "text": "Ralph Lauren began his business in 1967 selling which accessory?",
+          "choices": [
+            "Neckties",
+            "Handbags",
+            "Belts",
+            "Cufflinks"
+          ],
+          "answer": "Neckties",
+          "note": "I wear a navy striped tie. I get it."
+        },
+        {
+          "value": 300,
+          "text": "What surname was Ralph Lauren born with?",
+          "choices": [
+            "Lauren",
+            "Lifshitz",
+            "Rosen",
+            "Lipschitz"
+          ],
+          "answer": "Lifshitz",
+          "note": "A stage name before the brand."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Euphoric",
+    "text": "In the HBO series 'Euphoria', Zendaya plays which character?",
+    "choices": [
+      "Maddy Perez",
+      "Cassie Howard",
+      "Rue Bennett",
+      "Lexi Howard"
+    ],
+    "answer": "Rue Bennett",
+    "note": "Big TV, big costumes."
+  }
+}

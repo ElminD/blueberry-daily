@@ -1,0 +1,144 @@
+{
+  "day": 243,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Counter Intelligence",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Clinique's classic skin care system has Facial Soap, Clarifying Lotion and which third product?",
+          "choices": [
+            "Night Serum",
+            "Eye Cream",
+            "Sunscreen",
+            "Moisturizing Lotion"
+          ],
+          "answer": "Moisturizing Lotion",
+          "note": "Classic three-step, still going strong."
+        },
+        {
+          "value": 200,
+          "text": "Estee Lauder's night serum, first sold in 1982 as Night Repair, is now named what?",
+          "choices": [
+            "Advanced Night Repair",
+            "Night Renewal",
+            "Super Night Repair",
+            "Ultimate Repair"
+          ],
+          "answer": "Advanced Night Repair",
+          "note": "A little brown bottle, a big icon."
+        },
+        {
+          "value": 300,
+          "text": "Clinique's cult 'Black Honey' Almost Lipstick is which kind of color?",
+          "choices": [
+            "Bright red",
+            "Sheer berry",
+            "Pale nude",
+            "Orange coral"
+          ],
+          "answer": "Sheer berry",
+          "note": "One shade that flatters everyone."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Podcast Queens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosts the podcast 'Call Her Daddy'?",
+          "choices": [
+            "Alix Earle",
+            "Emma Chamberlain",
+            "Alex Cooper",
+            "Kylie Kelce"
+          ],
+          "answer": "Alex Cooper",
+          "note": "A podcast phenomenon."
+        },
+        {
+          "value": 200,
+          "text": "Which name did Alix Earle give the podcast she launched in 2023?",
+          "choices": [
+            "Real Girl",
+            "Alix Unfiltered",
+            "Cool Girl",
+            "Hot Mess"
+          ],
+          "answer": "Hot Mess",
+          "note": "Real and relatable."
+        },
+        {
+          "value": 300,
+          "text": "In which year did 'Call Her Daddy' launch?",
+          "choices": [
+            "2018",
+            "2016",
+            "2020",
+            "2022"
+          ],
+          "answer": "2018",
+          "note": "Many episodes ago."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Dust Bunnies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Chinchillas bathe in what instead of water?",
+          "choices": [
+            "Sand",
+            "Dust",
+            "Mud",
+            "Snow"
+          ],
+          "answer": "Dust",
+          "note": "Dust baths keep their coats fluffy."
+        },
+        {
+          "value": 200,
+          "text": "Chinchillas come from which South American mountain range?",
+          "choices": [
+            "The Rockies",
+            "The Alps",
+            "The Andes",
+            "The Himalayas"
+          ],
+          "answer": "The Andes",
+          "note": "A very high-altitude pet."
+        },
+        {
+          "value": 300,
+          "text": "What is it called when a chinchilla releases a patch of fur when grabbed or frightened?",
+          "choices": [
+            "Hair snap",
+            "Molt",
+            "Fur drop",
+            "Fur slip"
+          ],
+          "answer": "Fur slip",
+          "note": "A defense mechanism."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Born Blank",
+    "text": "Colorpoint kittens, like Siamese, are born which color before their points develop?",
+    "choices": [
+      "White",
+      "Black",
+      "Cream",
+      "Gray"
+    ],
+    "answer": "White",
+    "note": "Born pale, then the points arrive."
+  }
+}
