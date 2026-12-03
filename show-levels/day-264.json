@@ -1,0 +1,144 @@
+{
+  "day": 264,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Sheer Genius",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A ballet tutu is built from stiff layers of which netting?",
+          "choices": [
+            "Tulle",
+            "Velvet",
+            "Denim",
+            "Corduroy"
+          ],
+          "answer": "Tulle",
+          "note": "Tulle makes it twirl."
+        },
+        {
+          "value": 200,
+          "text": "Organza, a crisp sheer fabric, was traditionally woven from which natural fiber?",
+          "choices": [
+            "Cotton",
+            "Silk",
+            "Wool",
+            "Linen"
+          ],
+          "answer": "Silk",
+          "note": "Now often made from synthetics too."
+        },
+        {
+          "value": 300,
+          "text": "The fabric chiffon is named from a French word that humbly means what?",
+          "choices": [
+            "Cloud",
+            "Whisper",
+            "Rag",
+            "Feather"
+          ],
+          "answer": "Rag",
+          "note": "A light fabric with a humble name."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Judge Tamra Presiding",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOC, what is the Spanish nickname for the trio of Vicki, Tamra and Shannon?",
+          "choices": [
+            "Los Tres Mosqueteros",
+            "Las Chicas",
+            "Tres Hermanas",
+            "Tres Amigas"
+          ],
+          "answer": "Tres Amigas",
+          "note": "Three friends, one nickname."
+        },
+        {
+          "value": 200,
+          "text": "What was the name of the gym Tamra Judge ran with her husband Eddie?",
+          "choices": [
+            "CUT Fitness",
+            "Cut Loose Gym",
+            "Judge Fitness",
+            "Tamra's Tone"
+          ],
+          "answer": "CUT Fitness",
+          "note": "A gym that opened in 2013."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Tamra's 2013 three-part Bravo spin-off?",
+          "choices": [
+            "Tamra Says I Do",
+            "Tamra's OC Wedding",
+            "Tamra Ties the Knot",
+            "Judge and Jury Wedding"
+          ],
+          "answer": "Tamra's OC Wedding",
+          "note": "A wedding in three episodes."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Hippo Hooray",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Greek name 'hippopotamus' means what?",
+          "choices": [
+            "River pig",
+            "Water cow",
+            "River horse",
+            "Swamp ox"
+          ],
+          "answer": "River horse",
+          "note": "Though they are not horses at all."
+        },
+        {
+          "value": 200,
+          "text": "A hippo's reddish skin secretion is nicknamed what?",
+          "choices": [
+            "Red mud",
+            "Blood tears",
+            "Rose oil",
+            "Blood sweat"
+          ],
+          "answer": "Blood sweat",
+          "note": "It protects the skin from sun and germs."
+        },
+        {
+          "value": 300,
+          "text": "Hippos spend the day in water but come out at night mainly to graze on what?",
+          "choices": [
+            "Grass",
+            "Fish",
+            "Water lilies",
+            "Fruit"
+          ],
+          "answer": "Grass",
+          "note": "A big herbivore with big appetites."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "High Five Plus",
+    "text": "Is polydactyly, the extra-toes trait in cats, inherited as a dominant or a recessive trait?",
+    "choices": [
+      "Recessive",
+      "Dominant",
+      "Sex-linked",
+      "Not inherited"
+    ],
+    "answer": "Dominant",
+    "note": "A dominant trait. More toe beans for everyone."
+  }
+}

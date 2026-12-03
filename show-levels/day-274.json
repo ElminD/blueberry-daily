@@ -1,0 +1,144 @@
+{
+  "day": 274,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Play Button Shelf",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many subscribers earn a Gold Play Button from YouTube?",
+          "choices": [
+            "500,000",
+            "10 million",
+            "1 million",
+            "100,000"
+          ],
+          "answer": "1 million",
+          "note": "Seven figures of subscribers."
+        },
+        {
+          "value": 200,
+          "text": "How many subscribers earn a Silver Play Button from YouTube?",
+          "choices": [
+            "1 million",
+            "10,000",
+            "50,000",
+            "100,000"
+          ],
+          "answer": "100,000",
+          "note": "The first big milestone."
+        },
+        {
+          "value": 300,
+          "text": "How many subscribers earn a Diamond Play Button from YouTube?",
+          "choices": [
+            "10 million",
+            "100 million",
+            "1 million",
+            "50 million"
+          ],
+          "answer": "10 million",
+          "note": "Eight digits of subscribers."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SURver Side Gigs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lala Kent's beauty brand and 2021 book title is 'Give Them ...' what?",
+          "choices": [
+            "Kent",
+            "Lala",
+            "Vanderpump",
+            "Sur"
+          ],
+          "answer": "Lala",
+          "note": "Give Them Lala, the brand."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Scheana Shay's podcast?",
+          "choices": [
+            "Scheana Talks",
+            "Shay Day",
+            "Scheananigans",
+            "Pump Up"
+          ],
+          "answer": "Scheananigans",
+          "note": "Scheana plus shenanigans."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Kristen Doute's T-shirt line?",
+          "choices": [
+            "Doute Couture",
+            "Kristen Kloset",
+            "Mae Day",
+            "James Mae"
+          ],
+          "answer": "James Mae",
+          "note": "A tee line from a SUR alum."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Bending the Rules",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Avatar: The Last Airbender, what is the name of Aang's flying bison?",
+          "choices": [
+            "Appa",
+            "Momo",
+            "Naga",
+            "Pabu"
+          ],
+          "answer": "Appa",
+          "note": "A flying six-legged friend."
+        },
+        {
+          "value": 200,
+          "text": "In Avatar: The Last Airbender, which nation does Prince Zuko come from?",
+          "choices": [
+            "Earth Kingdom",
+            "Fire Nation",
+            "Water Tribe",
+            "Air Nomads"
+          ],
+          "answer": "Fire Nation",
+          "note": "His journey is a redemption story."
+        },
+        {
+          "value": 300,
+          "text": "In Avatar: The Last Airbender, what is the name of Uncle Iroh's tea shop in Ba Sing Se?",
+          "choices": [
+            "The Lotus Leaf",
+            "The Jade Dragon",
+            "The Jasmine Dragon",
+            "The Teapot"
+          ],
+          "answer": "The Jasmine Dragon",
+          "note": "Tea and wisdom."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Wakanda Wardrobe",
+    "text": "Which costume designer won an Oscar for Black Panther (2018)?",
+    "choices": [
+      "Sharen Davis",
+      "Colleen Atwood",
+      "Edith Head",
+      "Ruth E. Carter"
+    ],
+    "answer": "Ruth E. Carter",
+    "note": "The Oscar went to her for the film."
+  }
+}
