@@ -1,0 +1,144 @@
+{
+  "day": 295,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Cell Service",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the process by which green plants make food using sunlight?",
+          "choices": [
+            "Respiration",
+            "Digestion",
+            "Fermentation",
+            "Photosynthesis"
+          ],
+          "answer": "Photosynthesis",
+          "note": "Sunbathing for the plants."
+        },
+        {
+          "value": 200,
+          "text": "Which cell structure is nicknamed the powerhouse of the cell?",
+          "choices": [
+            "Nucleus",
+            "Mitochondrion",
+            "Ribosome",
+            "Golgi body"
+          ],
+          "answer": "Mitochondrion",
+          "note": "The energy factory."
+        },
+        {
+          "value": 300,
+          "text": "What does the abbreviation DNA stand for?",
+          "choices": [
+            "Dioxyribonucleic acid",
+            "Dinitrogen acid",
+            "Deoxyribose nitrate",
+            "Deoxyribonucleic acid"
+          ],
+          "answer": "Deoxyribonucleic acid",
+          "note": "The blueprint of every cat."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Shep and Friends",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Southern Charm, Shep Rose named his puppy 'Lil Craig' after which castmate?",
+          "choices": [
+            "Austen Kroll",
+            "Whitney Sudler-Smith",
+            "Craig Conover",
+            "Patricia Altschul"
+          ],
+          "answer": "Craig Conover",
+          "note": "A very funny dog name."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Southern Charm premiere on Bravo?",
+          "choices": [
+            "2014",
+            "2011",
+            "2016",
+            "2018"
+          ],
+          "answer": "2014",
+          "note": "Sweet tea and drama since the start."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Shep Rose's 2021 book?",
+          "choices": [
+            "Southern Gentleman",
+            "Good Enough",
+            "Average Expectations",
+            "Lowcountry Life"
+          ],
+          "answer": "Average Expectations",
+          "note": "A book about lowering the bar."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Aristocat Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Aristocats (1970), in which city do Duchess and her kittens live?",
+          "choices": [
+            "London",
+            "Paris",
+            "Rome",
+            "New York"
+          ],
+          "answer": "Paris",
+          "note": "A fancy home, a fancy cat."
+        },
+        {
+          "value": 200,
+          "text": "In The Aristocats, which alley cat helps the family get home?",
+          "choices": [
+            "Figaro",
+            "Tom",
+            "Sylvester",
+            "Thomas O'Malley"
+          ],
+          "answer": "Thomas O'Malley",
+          "note": "The cat with the big heart."
+        },
+        {
+          "value": 300,
+          "text": "In The Aristocats, which kitten plays the piano?",
+          "choices": [
+            "Toulouse",
+            "Berlioz",
+            "Marie",
+            "Edgar"
+          ],
+          "answer": "Berlioz",
+          "note": "Toulouse paints, Marie sings."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "One Pair of Jeans",
+    "text": "In The Sisterhood of the Traveling Pants (2005), in which country does Lena spend her summer?",
+    "choices": [
+      "Italy",
+      "Spain",
+      "Greece",
+      "Mexico"
+    ],
+    "answer": "Greece",
+    "note": "Magic pants and a lot of sun."
+  }
+}

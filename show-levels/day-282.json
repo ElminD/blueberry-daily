@@ -1,0 +1,144 @@
+{
+  "day": 282,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Seeing Red",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which color is the fashion house Valentino most famous for?",
+          "choices": [
+            "Blue",
+            "Black",
+            "Red",
+            "Gold"
+          ],
+          "answer": "Red",
+          "note": "A very fancy red. Cat approved if it comes with a box."
+        },
+        {
+          "value": 200,
+          "text": "Valentino's pyramid-studded shoe and bag line, launched in 2010, is called what?",
+          "choices": [
+            "Rockstud",
+            "Pyramid",
+            "Spikestud",
+            "Edge"
+          ],
+          "answer": "Rockstud",
+          "note": "Pointy but pretty."
+        },
+        {
+          "value": 300,
+          "text": "What is the surname of the founder of Valentino?",
+          "choices": [
+            "Giammetti",
+            "Armani",
+            "Garavani",
+            "Versace"
+          ],
+          "answer": "Garavani",
+          "note": "Valentino Garavani, born in Voghera, Italy."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Leave a Message",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat scratches a post, he sheds the old outer layers of which body parts?",
+          "choices": [
+            "Whiskers",
+            "Claws",
+            "Ear tips",
+            "Tail"
+          ],
+          "answer": "Claws",
+          "note": "Those little crescents on the carpet are old claw sheaths."
+        },
+        {
+          "value": 200,
+          "text": "Scratching also leaves a scent message from glands in which body part?",
+          "choices": [
+            "Whiskers",
+            "Ears",
+            "Belly",
+            "Paws"
+          ],
+          "answer": "Paws",
+          "note": "Scratch marks are visual and smelly. Very efficient."
+        },
+        {
+          "value": 300,
+          "text": "Feliway Classic copies a cat's facial pheromone, known by which fraction name?",
+          "choices": [
+            "F6",
+            "F3",
+            "F9",
+            "F12"
+          ],
+          "answer": "F3",
+          "note": "It helps many cats feel calmer at home."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Not for Fido",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which rich, round nut, widely grown in Hawaii, is toxic to dogs?",
+          "choices": [
+            "Macadamia",
+            "Almond",
+            "Cashew",
+            "Pecan"
+          ],
+          "answer": "Macadamia",
+          "note": "Weakness, tremors, vomiting: keep them out of the dog's reach."
+        },
+        {
+          "value": 200,
+          "text": "Grapes and raisins can damage which organ in dogs?",
+          "choices": [
+            "Heart",
+            "Lungs",
+            "Kidneys",
+            "Skin"
+          ],
+          "answer": "Kidneys",
+          "note": "Even a small amount can be a vet emergency."
+        },
+        {
+          "value": 300,
+          "text": "Xylitol makes a dog's body rapidly release which hormone, dropping blood sugar?",
+          "choices": [
+            "Insulin",
+            "Adrenaline",
+            "Cortisol",
+            "Thyroxine"
+          ],
+          "answer": "Insulin",
+          "note": "Sugar-free gum belongs far from dogs."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Skins Deep",
+    "text": "Skins, the UK teen drama that began in 2007, is set in which English city?",
+    "choices": [
+      "Manchester",
+      "Bristol",
+      "Leeds",
+      "Brighton"
+    ],
+    "answer": "Bristol",
+    "note": "Written by teenagers about teenagers, near the Severn Estuary."
+  }
+}

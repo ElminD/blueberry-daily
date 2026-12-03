@@ -1,0 +1,144 @@
+{
+  "day": 305,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Zoo Stream Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 2017, millions watched April the giraffe's live stream waiting for what?",
+          "choices": [
+            "Her birthday",
+            "The birth of her calf",
+            "Her nap",
+            "Her first snow"
+          ],
+          "answer": "The birth of her calf",
+          "note": "A very long wait."
+        },
+        {
+          "value": 200,
+          "text": "Fiona the hippo, born in 2017, became famous at which zoo?",
+          "choices": [
+            "San Diego Zoo",
+            "Bronx Zoo",
+            "Toledo Zoo",
+            "Cincinnati Zoo"
+          ],
+          "answer": "Cincinnati Zoo",
+          "note": "A very famous baby."
+        },
+        {
+          "value": 300,
+          "text": "Fiona the hippo was born how many weeks premature in January 2017?",
+          "choices": [
+            "2",
+            "6",
+            "10",
+            "12"
+          ],
+          "answer": "6",
+          "note": "A tiny miracle with a big fan club."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "After the Pods",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Is Blind US season 1, in which country did the engaged couples take their first trip?",
+          "choices": [
+            "Mexico",
+            "Jamaica",
+            "Costa Rica",
+            "The Bahamas"
+          ],
+          "answer": "Mexico",
+          "note": "Love and sunshine."
+        },
+        {
+          "value": 200,
+          "text": "On Love Is Blind US season 3, the post-pod trip took place in which California beach city?",
+          "choices": [
+            "Santa Monica",
+            "San Diego",
+            "Malibu",
+            "Santa Barbara"
+          ],
+          "answer": "Malibu",
+          "note": "Pods, then Pacific views."
+        },
+        {
+          "value": 300,
+          "text": "On Love Is Blind US season 6, in which Caribbean country did the couples take their post-pod trip?",
+          "choices": [
+            "Dominican Republic",
+            "Jamaica",
+            "Aruba",
+            "Bahamas"
+          ],
+          "answer": "Dominican Republic",
+          "note": "Sun, sand and big decisions."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Fish Tales",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Fish oil is prized for which family of fatty acids, including EPA and DHA?",
+          "choices": [
+            "Omega-6",
+            "Omega-9",
+            "Linoleic",
+            "Omega-3"
+          ],
+          "answer": "Omega-3",
+          "note": "Good for shiny coats."
+        },
+        {
+          "value": 200,
+          "text": "Which Japanese company makes the lickable tube treat Churu?",
+          "choices": [
+            "Purina",
+            "Inaba",
+            "Hill's",
+            "Friskies"
+          ],
+          "answer": "Inaba",
+          "note": "Treats worth begging for."
+        },
+        {
+          "value": 300,
+          "text": "Raw fish can contain thiaminase, an enzyme that destroys which vitamin?",
+          "choices": [
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin K",
+            "Thiamine (vitamin B1)"
+          ],
+          "answer": "Thiamine (vitamin B1)",
+          "note": "A raw fish diet can leave cats low on B1."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Texas Tailor",
+    "text": "Designer Tom Ford was born in which Texas city?",
+    "choices": [
+      "Austin",
+      "Houston",
+      "Dallas",
+      "San Antonio"
+    ],
+    "answer": "Austin",
+    "note": "A Texan with a Gucci past."
+  }
+}

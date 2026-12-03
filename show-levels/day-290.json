@@ -1,0 +1,144 @@
+{
+  "day": 290,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Trucker Hat Era",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which style of mesh-backed cap made Von Dutch a 2000s craze?",
+          "choices": [
+            "Bucket hat",
+            "Beanie",
+            "Trucker hat",
+            "Visor"
+          ],
+          "answer": "Trucker hat",
+          "note": "Everyone wore one."
+        },
+        {
+          "value": 200,
+          "text": "Don Ed Hardy, whose art the Ed Hardy brand uses, is famous for which art form?",
+          "choices": [
+            "Tattooing",
+            "Sculpture",
+            "Pottery",
+            "Photography"
+          ],
+          "answer": "Tattooing",
+          "note": "Big bold designs with hearts and tigers."
+        },
+        {
+          "value": 300,
+          "text": "True Religion jeans are known for which shape in the stitching on the back pockets?",
+          "choices": [
+            "Star",
+            "Heart",
+            "Horseshoe",
+            "Lightning bolt"
+          ],
+          "answer": "Horseshoe",
+          "note": "Lucky and expensive."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat Calendar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "International Cat Day is celebrated in which month?",
+          "choices": [
+            "January",
+            "August",
+            "May",
+            "December"
+          ],
+          "answer": "August",
+          "note": "August 8, mark your calendar."
+        },
+        {
+          "value": 200,
+          "text": "In the United States, National Cat Day falls on which date each year?",
+          "choices": [
+            "June 4",
+            "August 8",
+            "December 1",
+            "October 29"
+          ],
+          "answer": "October 29",
+          "note": "A day for me, every year."
+        },
+        {
+          "value": 300,
+          "text": "Cat Day in Japan, picked because the numbers sound like 'nyan nyan nyan', falls on which date?",
+          "choices": [
+            "March 3",
+            "February 22",
+            "May 5",
+            "August 8"
+          ],
+          "answer": "February 22",
+          "note": "2-2-2, nyan nyan nyan!"
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Town With a Game Name",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which US state is home to the town named after the game show Truth or Consequences?",
+          "choices": [
+            "New Mexico",
+            "Arizona",
+            "Nevada",
+            "Texas"
+          ],
+          "answer": "New Mexico",
+          "note": "A town renamed itself for a radio show."
+        },
+        {
+          "value": 200,
+          "text": "Which future Price Is Right host began hosting Truth or Consequences in 1956?",
+          "choices": [
+            "Monty Hall",
+            "Drew Carey",
+            "Bob Barker",
+            "Bill Cullen"
+          ],
+          "answer": "Bob Barker",
+          "note": "Before he told us to spay and neuter."
+        },
+        {
+          "value": 300,
+          "text": "Before it renamed itself in 1950, what was the town of Truth or Consequences called?",
+          "choices": [
+            "Hot Springs",
+            "Silver City",
+            "Carlsbad",
+            "Mesilla"
+          ],
+          "answer": "Hot Springs",
+          "note": "Natural hot springs, new name."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Two Albums in One",
+    "text": "Which Outkast double album won the 2004 Grammy for Album of the Year?",
+    "choices": [
+      "Stankonia",
+      "Speakerboxxx/The Love Below",
+      "Aquemini",
+      "ATLiens"
+    ],
+    "answer": "Speakerboxxx/The Love Below",
+    "note": "Two albums in one, and both were hits."
+  }
+}

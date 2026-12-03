@@ -1,0 +1,144 @@
+{
+  "day": 301,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Premiere Purr-fection",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Elizabeth Hurley's black Versace dress at the 1994 Four Weddings premiere was held together by oversized gold what?",
+          "choices": [
+            "Buckles",
+            "Safety pins",
+            "Chains",
+            "Zippers"
+          ],
+          "answer": "Safety pins",
+          "note": "The dress that made her a household name."
+        },
+        {
+          "value": 200,
+          "text": "Stylist Law Roach calls himself an '...' rather than a stylist. What is the title?",
+          "choices": [
+            "Fashion director",
+            "Style guru",
+            "Look builder",
+            "Image architect"
+          ],
+          "answer": "Image architect",
+          "note": "He built many iconic looks."
+        },
+        {
+          "value": 300,
+          "text": "For the 2024 Dune: Part Two London premiere, Zendaya wore an archival 1995 robot suit from which house?",
+          "choices": [
+            "Dior",
+            "Mugler",
+            "Chanel",
+            "Givenchy"
+          ],
+          "answer": "Mugler",
+          "note": "A very futuristic look."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Winging It",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Orville and Wilbur made the first powered airplane flight. What was their surname?",
+          "choices": [
+            "Wright",
+            "Lindbergh",
+            "Earhart",
+            "Cessna"
+          ],
+          "answer": "Wright",
+          "note": "They flew at Kitty Hawk."
+        },
+        {
+          "value": 200,
+          "text": "In which year did the Wright brothers make their first powered flight at Kitty Hawk?",
+          "choices": [
+            "1888",
+            "1925",
+            "1903",
+            "1917"
+          ],
+          "answer": "1903",
+          "note": "A very short first flight."
+        },
+        {
+          "value": 300,
+          "text": "What was the name of the plane Charles Lindbergh flew solo from New York to Paris in 1927?",
+          "choices": [
+            "Spirit of St. Louis",
+            "Winged Victory",
+            "Eagle One",
+            "Silver Arrow"
+          ],
+          "answer": "Spirit of St. Louis",
+          "note": "Named for his sponsors' hometown."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Thar She Blows",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Herman Melville's 1851 novel is about a white sperm whale with what name?",
+          "choices": [
+            "Free Willy",
+            "Jaws",
+            "Shamu",
+            "Moby-Dick"
+          ],
+          "answer": "Moby-Dick",
+          "note": "Call me Blueberry."
+        },
+        {
+          "value": 200,
+          "text": "Which waxy substance from the intestines of sperm whales was once prized by perfume makers?",
+          "choices": [
+            "Spermaceti",
+            "Ambergris",
+            "Blubber",
+            "Baleen"
+          ],
+          "answer": "Ambergris",
+          "note": "It was once used for scent."
+        },
+        {
+          "value": 300,
+          "text": "Which waxy oil in the organ in a sperm whale's head was once used for candles?",
+          "choices": [
+            "Ambergris",
+            "Blubber",
+            "Baleen",
+            "Spermaceti"
+          ],
+          "answer": "Spermaceti",
+          "note": "Think of it as whale wax."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Capital Pods",
+    "text": "Love Is Blind US season 7, in 2024, drew its cast from which city?",
+    "choices": [
+      "Washington, D.C.",
+      "Atlanta",
+      "Dallas",
+      "Seattle"
+    ],
+    "answer": "Washington, D.C.",
+    "note": "The first capital city of the pods."
+  }
+}

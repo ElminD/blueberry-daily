@@ -1,0 +1,144 @@
+{
+  "day": 291,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Glam Postcodes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Beauty creator Bretman Rock calls which island US state home?",
+          "choices": [
+            "Alaska",
+            "Florida",
+            "California",
+            "Hawaii"
+          ],
+          "answer": "Hawaii",
+          "note": "Aloha, and glam."
+        },
+        {
+          "value": 200,
+          "text": "The Power of Makeup, a famous beauty video, was made by which Dutch creator?",
+          "choices": [
+            "Michelle Phan",
+            "Nikkie de Jager",
+            "Jackie Aina",
+            "Patrick Starrr"
+          ],
+          "answer": "Nikkie de Jager",
+          "note": "You may know her as NikkieTutorials."
+        },
+        {
+          "value": 300,
+          "text": "Huda Kattan founded Huda Beauty in 2013 in which city?",
+          "choices": [
+            "Paris",
+            "London",
+            "Los Angeles",
+            "Dubai"
+          ],
+          "answer": "Dubai",
+          "note": "Lashes started it all."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "DCOM Marathon",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Halloweentown (1998), what does Marnie learn she is on her 13th Halloween?",
+          "choices": [
+            "A vampire",
+            "A ghost",
+            "A witch",
+            "A fairy"
+          ],
+          "answer": "A witch",
+          "note": "Magic runs in the family."
+        },
+        {
+          "value": 200,
+          "text": "In Zenon: Girl of the 21st Century (1999), Zenon adores which fictional band?",
+          "choices": [
+            "Microbe",
+            "Proto Zoa",
+            "Atomic Rain",
+            "Star Pulse"
+          ],
+          "answer": "Microbe",
+          "note": "She is a space-station teen with big dreams."
+        },
+        {
+          "value": 300,
+          "text": "In Cadet Kelly (2002), which actress plays Kelly's rival, Cadet Captain Jennifer Stone?",
+          "choices": [
+            "Hilary Duff",
+            "Raven-Symone",
+            "Christy Carlson Romano",
+            "Lindsay Lohan"
+          ],
+          "answer": "Christy Carlson Romano",
+          "note": "A Disney Channel favorite."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "The World Is Waiting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosts The Amazing Race (US), greeting teams at the end of each leg?",
+          "choices": [
+            "Jeff Probst",
+            "Phil Keoghan",
+            "Ryan Seacrest",
+            "Tom Bergeron"
+          ],
+          "answer": "Phil Keoghan",
+          "note": "A friendly host at every finish line."
+        },
+        {
+          "value": 200,
+          "text": "On The Amazing Race (US), what must teams step onto to check in at a Pit Stop?",
+          "choices": [
+            "The rug",
+            "The pad",
+            "The box",
+            "The mat"
+          ],
+          "answer": "The mat",
+          "note": "Step on it before the clock gets you."
+        },
+        {
+          "value": 300,
+          "text": "The longtime host of The Amazing Race (US) comes from which country?",
+          "choices": [
+            "Australia",
+            "New Zealand",
+            "Ireland",
+            "South Africa"
+          ],
+          "answer": "New Zealand",
+          "note": "Kia ora."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Chukka Chukka",
+    "text": "The chukka boot shares its name with a period of play in which sport?",
+    "choices": [
+      "Cricket",
+      "Tennis",
+      "Polo",
+      "Hockey"
+    ],
+    "answer": "Polo",
+    "note": "A boot that stays out of the stable."
+  }
+}
