@@ -49,7 +49,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "The phrase 'long in the tooth' originally let a buyer estimate what from a horse's teeth?",
+          "text": "The phrase 'long in the tooth' comes from judging what about a horse by its teeth?",
           "choices": [
             "Weight",
             "Breed",
@@ -57,7 +57,7 @@
             "Age"
           ],
           "answer": "Age",
-          "note": "Horse teeth keep growing; their length hints at age."
+          "note": "Older horses' teeth look longer."
         },
         {
           "value": 200,
@@ -73,7 +73,7 @@
         },
         {
           "value": 300,
-          "text": "What are the small vestigial first premolars in horses, often removed, called?",
+          "text": "What are the small vestigial first premolars in horses, sometimes removed, called?",
           "choices": [
             "Fang teeth",
             "Wolf teeth",
@@ -111,7 +111,7 @@
             "The Cheesecake Factory"
           ],
           "answer": "The Cheesecake Factory",
-          "note": "Cheesecake is a very good cat snack, in theory."
+          "note": "Penny serves cheesecake. Cats should not eat it."
         },
         {
           "value": 300,

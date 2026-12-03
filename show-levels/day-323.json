@@ -31,7 +31,7 @@
         },
         {
           "value": 300,
-          "text": "Who designed the gown Carrie wears as a bride in the 2008 Sex and the City movie?",
+          "text": "Who designed the gown Carrie wears for her wedding to Mr. Big in the 2008 Sex and the City movie?",
           "choices": [
             "Vera Wang",
             "Vivienne Westwood",
@@ -45,7 +45,7 @@
     },
     {
       "category": "blueberry",
-      "title": "Tom and Molly",
+      "title": "Tom and Queen",
       "clues": [
         {
           "value": 100,
@@ -57,19 +57,19 @@
             "Stud"
           ],
           "answer": "Tom",
-          "note": "A tomcat is intact, but the name stuck."
+          "note": "A tom is an intact male cat."
         },
         {
           "value": 200,
-          "text": "What is the traditional name for a female cat?",
+          "text": "What is the term for an intact female cat used for breeding?",
           "choices": [
-            "Queen",
-            "Vixen",
-            "Dame",
-            "Molly"
+            "Jenny",
+            "Sow",
+            "Hen",
+            "Queen"
           ],
-          "answer": "Molly",
-          "note": "A queen is a female breeding cat."
+          "answer": "Queen",
+          "note": "A queen is an intact female cat."
         },
         {
           "value": 300,
@@ -131,7 +131,7 @@
   "final": {
     "category": "reality-tv",
     "title": "Butler Service",
-    "text": "Which cocktail is Patricia Altschul's butler on Southern Charm known for bringing her?",
+    "text": "Which cocktail was Patricia Altschul's longtime Southern Charm butler, Michael, famous for making her?",
     "choices": [
       "A martini",
       "A margarita",
@@ -139,6 +139,6 @@
       "A mojito"
     ],
     "answer": "A martini",
-    "note": "Shaken, not stirred."
+    "note": "His gin martini was a fan favorite."
   }
 }

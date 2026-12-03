@@ -91,14 +91,14 @@
       "clues": [
         {
           "value": 100,
-          "text": "Cats famously prefer playing in what to the toy that came inside it?",
+          "text": "Cats famously prefer the box a toy came in over the toy. What is that box usually made of?",
           "choices": [
-            "The packing tape",
-            "The bubble wrap",
-            "The shipping label",
-            "The cardboard box"
+            "Plastic",
+            "Foam",
+            "Wood",
+            "Cardboard"
           ],
-          "answer": "The cardboard box",
+          "answer": "Cardboard",
           "note": "I live by this rule: if it fits, I sits."
         },
         {

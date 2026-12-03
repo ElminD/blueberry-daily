@@ -31,7 +31,7 @@
         },
         {
           "value": 300,
-          "text": "In Wizards of Waverly Place, the Russo kids attend which wizard school?",
+          "text": "Which wizard boarding school in Wizards of Waverly Place ends up with Justin as headmaster?",
           "choices": [
             "Hex Hall",
             "Sorcery Prep",
@@ -61,7 +61,7 @@
         },
         {
           "value": 200,
-          "text": "On Survivor, when a player is voted out, Jeff Probst snuffs out the player's...",
+          "text": "On Survivor, when a player is voted out, the host snuffs out the player's...",
           "choices": [
             "Buff",
             "Torch",

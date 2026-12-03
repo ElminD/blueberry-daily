@@ -19,7 +19,7 @@
         },
         {
           "value": 200,
-          "text": "What does the Japanese name Maneki-neko mean in English?",
+          "text": "What is the literal English translation of the Japanese name Maneki-neko?",
           "choices": [
             "Lucky cat",
             "Beckoning cat",
@@ -31,7 +31,7 @@
         },
         {
           "value": 300,
-          "text": "Which Tokyo temple, lined with thousands of Maneki-neko, is linked to the legend of its origin?",
+          "text": "Which Tokyo temple, filled with Maneki-neko offerings, is linked to the legend of its origin?",
           "choices": [
             "Gotokuji",
             "Senso-ji",
@@ -99,7 +99,7 @@
             "Kurt Loder"
           ],
           "answer": "Carson Daly",
-          "note": "Screaming fans in Times Square."
+          "note": "Screaming fans and a countdown of videos."
         },
         {
           "value": 200,

@@ -57,7 +57,7 @@
             "100"
           ],
           "answer": "32",
-          "note": "Cool, as in a cat in the fridge."
+          "note": "Water turns to ice."
         },
         {
           "value": 200,
@@ -111,7 +111,7 @@
             "Foal"
           ],
           "answer": "Calf",
-          "note": "Born standing and falls about six feet."
+          "note": "A calf drops about five feet at birth."
         },
         {
           "value": 300,
@@ -139,6 +139,6 @@
       "Welsh Longhair"
     ],
     "answer": "Cymric",
-    "note": "The tailless cat from the Isle of Man, but fluffier."
+    "note": "The mostly tailless cat from the Isle of Man, but fluffier."
   }
 }

@@ -19,7 +19,7 @@
         },
         {
           "value": 200,
-          "text": "What is the first name of Patricia Altschul's longtime butler on Southern Charm?",
+          "text": "What was the first name of Patricia Altschul's longtime butler on Southern Charm?",
           "choices": [
             "Charles",
             "Michael",
@@ -73,7 +73,7 @@
         },
         {
           "value": 300,
-          "text": "Guinea pigs lack which enzyme, the reason they need dietary vitamin C?",
+          "text": "Guinea pigs, like humans, lack a working gene for which enzyme needed to make a key vitamin?",
           "choices": [
             "Lipase",
             "L-gulonolactone oxidase",

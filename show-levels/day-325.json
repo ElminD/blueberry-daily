@@ -19,7 +19,7 @@
         },
         {
           "value": 200,
-          "text": "Who famously staff Sonja Morgan's townhouse on The Real Housewives of New York?",
+          "text": "Who famously helped out at Sonja Morgan's townhouse on The Real Housewives of New York?",
           "choices": [
             "Interns",
             "Butlers",
@@ -115,7 +115,7 @@
         },
         {
           "value": 300,
-          "text": "Mark Rober worked for years at NASA's Jet Propulsion Laboratory on which Mars rover?",
+          "text": "Mark Rober spent years as an engineer on which Mars rover?",
           "choices": [
             "Spirit",
             "Curiosity",

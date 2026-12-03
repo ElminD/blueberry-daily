@@ -7,7 +7,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "Which letter-turner has appeared on US Wheel of Fortune alongside Pat Sajak since 1982?",
+          "text": "Which letter-turner has been on US Wheel of Fortune since 1982?",
           "choices": [
             "Vanna White",
             "Carol Merrill",
@@ -91,7 +91,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "The Bachelorette season 15 lead Hannah Brown had been crowned Miss USA of which state?",
+          "text": "Bachelorette season 15 lead Hannah Brown held the title Miss ___ USA 2018. Which state?",
           "choices": [
             "Florida",
             "Texas",

@@ -7,7 +7,7 @@
       "clues": [
         {
           "value": 100,
-          "text": "Which 2008 Best Picture winner is about a contestant on the Indian version of Who Wants to Be a Millionaire?",
+          "text": "Which 2008 film, Best Picture winner at the 2009 Oscars, is about a contestant on the Indian Millionaire?",
           "choices": [
             "The Hurt Locker",
             "Avatar",
@@ -57,7 +57,7 @@
             "A pod"
           ],
           "answer": "A pod",
-          "note": "Pods stay together for life."
+          "note": "Resident pods are led by a matriarch."
         },
         {
           "value": 200,

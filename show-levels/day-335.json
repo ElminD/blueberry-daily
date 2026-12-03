@@ -73,15 +73,15 @@
         },
         {
           "value": 300,
-          "text": "Which boutique's fashion shows became a recurring drama setting on RHONJ?",
+          "text": "Margaret Josephs's brand began in 1999 with which kind of decorated items?",
           "choices": [
-            "Chic",
-            "Lux",
-            "Posche",
-            "Glam"
+            "Hand-knit scarves",
+            "Leather handbags",
+            "Decoupage metal buckets",
+            "Scented candles"
           ],
-          "answer": "Posche",
-          "note": "A boutique with a runway."
+          "answer": "Decoupage metal buckets",
+          "note": "It grew into a full lifestyle brand."
         }
       ]
     },
