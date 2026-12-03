@@ -1,0 +1,144 @@
+{
+  "day": 153,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "BRB, Napping",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In internet slang, what does BRB stand for?",
+          "choices": [
+            "Big red button",
+            "Be right back",
+            "Bring romantic breakfast",
+            "Back real bad"
+          ],
+          "answer": "Be right back",
+          "note": "I say it after every nap. I am never back."
+        },
+        {
+          "value": 200,
+          "text": "In internet slang, what does GOAT stand for?",
+          "choices": [
+            "Good on all tracks",
+            "Grand old action trick",
+            "Greatest of all time",
+            "Giant of any task"
+          ],
+          "answer": "Greatest of all time",
+          "note": "A cat can be the goat. I am, mostly because of the cookie cake."
+        },
+        {
+          "value": 300,
+          "text": "In internet slang, what does AFK stand for?",
+          "choices": [
+            "All for kittens",
+            "Always fun, kitten",
+            "After fresh kibble",
+            "Away from keyboard"
+          ],
+          "answer": "Away from keyboard",
+          "note": "Away from keyboard. Unless I am sitting on it."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "See You Next Tuesday",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vanderpump Rules airs on which network?",
+          "choices": [
+            "Bravo",
+            "E!",
+            "MTV",
+            "Hulu"
+          ],
+          "answer": "Bravo",
+          "note": "Nothing better than a good SUR evening."
+        },
+        {
+          "value": 200,
+          "text": "On Vanderpump Rules, what is James Kennedy's music job?",
+          "choices": [
+            "Bartender",
+            "DJ",
+            "Drummer",
+            "Radio host"
+          ],
+          "answer": "DJ",
+          "note": "He spins records. I spin on the carpet."
+        },
+        {
+          "value": 300,
+          "text": "Lisa Vanderpump's SUR restaurant is on which West Hollywood street?",
+          "choices": [
+            "La Cienega Boulevard",
+            "Sunset Boulevard",
+            "Robertson Boulevard",
+            "Santa Monica Boulevard"
+          ],
+          "answer": "Robertson Boulevard",
+          "note": "It is at the corner of Robertson and Melrose."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "It's a Gas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which lighter-than-air gas fills floating party balloons?",
+          "choices": [
+            "Oxygen",
+            "Hydrogen",
+            "Neon",
+            "Helium"
+          ],
+          "answer": "Helium",
+          "note": "A helium balloon is a cat's dream: it floats and it pops."
+        },
+        {
+          "value": 200,
+          "text": "What is the most abundant gas in Earth's atmosphere?",
+          "choices": [
+            "Nitrogen",
+            "Oxygen",
+            "Carbon dioxide",
+            "Argon"
+          ],
+          "answer": "Nitrogen",
+          "note": "About 78 percent of the air."
+        },
+        {
+          "value": 300,
+          "text": "Which noble gas, atomic number 18, is the third most abundant gas in dry air?",
+          "choices": [
+            "Neon",
+            "Argon",
+            "Helium",
+            "Krypton"
+          ],
+          "answer": "Argon",
+          "note": "It is also used to fill light bulbs."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Gotham's Cat Burglar",
+    "text": "In Batman comics, what is the name of Catwoman's alter ego?",
+    "choices": [
+      "Barbara Gordon",
+      "Pamela Isley",
+      "Selina Kyle",
+      "Harleen Quinzel"
+    ],
+    "answer": "Selina Kyle",
+    "note": "A cat burglar with style. I steal cookie cake, which is basically the same."
+  }
+}

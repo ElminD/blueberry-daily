@@ -1,0 +1,144 @@
+{
+  "day": 155,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Flat-Faced Fancy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Persian cat is named for a country once called Persia. What is that country called today?",
+          "choices": [
+            "Iraq",
+            "Turkey",
+            "Egypt",
+            "Iran"
+          ],
+          "answer": "Iran",
+          "note": "A fluffy cat with royal roots. I am more of a street-tabby prince."
+        },
+        {
+          "value": 200,
+          "text": "The Himalayan cat was created by crossing the Persian with which pointed breed?",
+          "choices": [
+            "Siamese",
+            "Burmese",
+            "Ragdoll",
+            "Birman"
+          ],
+          "answer": "Siamese",
+          "note": "That is where the blue eyes and dark points come from."
+        },
+        {
+          "value": 300,
+          "text": "What is the technical term for the Persian's short, flat skull shape?",
+          "choices": [
+            "Dolichocephalic",
+            "Brachycephalic",
+            "Mesocephalic",
+            "Macrocephalic"
+          ],
+          "answer": "Brachycephalic",
+          "note": "Brachycephalic cats can have breathing and tear duct issues. Vets know this one."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "The Voice of Price",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Price Is Right, what three-word call does the announcer shout to bring a contestant out of the audience?",
+          "choices": [
+            "Step right up!",
+            "You're the next!",
+            "Come on down!",
+            "Pick a seat!"
+          ],
+          "answer": "Come on down!",
+          "note": "Come on down and meet the bowl. Come on down!"
+        },
+        {
+          "value": 200,
+          "text": "Which announcer, known for his bright sparkly jackets, called The Price Is Right from 1986 to 2003?",
+          "choices": [
+            "Johnny Olson",
+            "Gene Wood",
+            "Don Pardo",
+            "Rod Roddy"
+          ],
+          "answer": "Rod Roddy",
+          "note": "A voice that could fill a studio. Mine fills the kitchen at 5 a.m."
+        },
+        {
+          "value": 300,
+          "text": "Which announcer joined The Price Is Right in 2011?",
+          "choices": [
+            "George Gray",
+            "Burt Convy",
+            "Rich Fields",
+            "Dennis James"
+          ],
+          "answer": "George Gray",
+          "note": "He has the voice for the show. I have the whiskers for the audience."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Send It, Kyle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Summer House: what is Kyle Cooke's two-word party rallying cry?",
+          "choices": [
+            "Party up",
+            "Send it",
+            "Let's go",
+            "Cheers, folks"
+          ],
+          "answer": "Send it",
+          "note": "Send it, as in the stack of cookie crumbs I take off the plate."
+        },
+        {
+          "value": 200,
+          "text": "Summer House: Kyle Cooke co-founded which drink brand?",
+          "choices": [
+            "Heartbreaker",
+            "Sweetheart Spirits",
+            "Loverboy",
+            "Casanova Co"
+          ],
+          "answer": "Loverboy",
+          "note": "A drink for the house on the water. Tuna water is my drink."
+        },
+        {
+          "value": 300,
+          "text": "Summer House: housemate Danielle Olivera co-founded which fashion app?",
+          "choices": [
+            "Chic",
+            "Vestis",
+            "Dolce",
+            "Donne"
+          ],
+          "answer": "Donne",
+          "note": "An app for picking outfits. I always wear the same tie."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Angels on the Radio",
+    "text": "Destiny's Child's hit 'Independent Women Part I' came from the soundtrack to which 2000 film?",
+    "choices": [
+      "Charlie's Angels",
+      "Bring It On",
+      "Miss Congeniality",
+      "Coyote Ugly"
+    ],
+    "answer": "Charlie's Angels",
+    "note": "Three angels on screen and three on the radio. A lot of angels."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 164,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Coach Class",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which city was the leather-goods company Coach founded in 1941?",
+          "choices": [
+            "New York City",
+            "Paris",
+            "Milan",
+            "London"
+          ],
+          "answer": "New York City",
+          "note": "A New York story with a very good bag."
+        },
+        {
+          "value": 200,
+          "text": "Supple leather from which piece of sports equipment inspired Coach's early bags?",
+          "choices": [
+            "A football",
+            "A baseball glove",
+            "A boxing glove",
+            "A saddle"
+          ],
+          "answer": "A baseball glove",
+          "note": "Soft glove leather inspired early Coach bags. I would nap on it."
+        },
+        {
+          "value": 300,
+          "text": "Which sportswear pioneer, hired by Coach in 1961, led the brand's design until 1974?",
+          "choices": [
+            "Calvin Klein",
+            "Diane von Furstenberg",
+            "Bonnie Cashin",
+            "Vera Neumann"
+          ],
+          "answer": "Bonnie Cashin",
+          "note": "She added side pockets and brighter colors to the bags."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "MomTok 101",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Secret Lives of Mormon Wives, which app did the cast's MomTok group use to build its following?",
+          "choices": [
+            "Instagram",
+            "Snapchat",
+            "YouTube",
+            "TikTok"
+          ],
+          "answer": "TikTok",
+          "note": "The name gave it away. A clue in the title."
+        },
+        {
+          "value": 200,
+          "text": "On which streaming service did The Secret Lives of Mormon Wives premiere in 2024?",
+          "choices": [
+            "Hulu",
+            "Netflix",
+            "Peacock",
+            "Max"
+          ],
+          "answer": "Hulu",
+          "note": "A sofa and a screen. A great night."
+        },
+        {
+          "value": 300,
+          "text": "On The Secret Lives of Mormon Wives, what is the nickname for the cast's husbands' social media group?",
+          "choices": [
+            "HubbyTok",
+            "DadTok",
+            "ManTok",
+            "PapaTok"
+          ],
+          "answer": "DadTok",
+          "note": "It started as a joke on TikTok. Now it has its own fans."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Kermit Unfiltered",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2014 Kermit meme, what drink does Kermit sip while minding his own business?",
+          "choices": [
+            "Coffee",
+            "Lemonade",
+            "Tea",
+            "Juice"
+          ],
+          "answer": "Tea",
+          "note": "A frog sipping tea. Fancy."
+        },
+        {
+          "value": 200,
+          "text": "The Kermit sipping meme's caption goes, 'But that's none of my ___.'",
+          "choices": [
+            "Concern",
+            "Problem",
+            "Affair",
+            "Business"
+          ],
+          "answer": "Business",
+          "note": "That is none of my business. Unless it is food."
+        },
+        {
+          "value": 300,
+          "text": "The 2016 Evil Kermit meme uses a screenshot from which Muppets film?",
+          "choices": [
+            "Muppets Most Wanted",
+            "The Muppets",
+            "Muppets from Space",
+            "The Muppet Movie"
+          ],
+          "answer": "Muppets Most Wanted",
+          "note": "In the film, that is actually Constantine, not Kermit."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Lazy Luxury",
+    "text": "Which short-coated cat breed is nicknamed 'the lazy man's Persian'?",
+    "choices": [
+      "British Shorthair",
+      "Exotic Shorthair",
+      "American Shorthair",
+      "Scottish Fold"
+    ],
+    "answer": "Exotic Shorthair",
+    "note": "A Persian face with an easy-care coat. A very relaxed cat."
+  }
+}

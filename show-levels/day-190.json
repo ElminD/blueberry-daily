@@ -1,0 +1,144 @@
+{
+  "day": 190,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Miley High Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which country music legend is Miley Cyrus's godmother?",
+          "choices": [
+            "Reba McEntire",
+            "Loretta Lynn",
+            "Dolly Parton",
+            "Shania Twain"
+          ],
+          "answer": "Dolly Parton",
+          "note": "Godmother to a superstar."
+        },
+        {
+          "value": 200,
+          "text": "Which 2013 Miley Cyrus album includes Wrecking Ball?",
+          "choices": [
+            "Plastic Hearts",
+            "Younger Now",
+            "Endless Summer Vacation",
+            "Bangerz"
+          ],
+          "answer": "Bangerz",
+          "note": "A big pop moment."
+        },
+        {
+          "value": 300,
+          "text": "What two-word name was Miley Cyrus given at birth, before Miley?",
+          "choices": [
+            "Destiny Hope",
+            "Hannah Rose",
+            "Destiny Joy",
+            "Hope Nicole"
+          ],
+          "answer": "Destiny Hope",
+          "note": "Her nickname was Smiley."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Suddenly Famous",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Pizza Rat (2015) was filmed on the subway stairs of which city?",
+          "choices": [
+            "Chicago",
+            "New York City",
+            "Boston",
+            "Philadelphia"
+          ],
+          "answer": "New York City",
+          "note": "A rat with a slice of pizza."
+        },
+        {
+          "value": 200,
+          "text": "Chewbacca Mom's 2016 laughing mask video was streamed live on which platform?",
+          "choices": [
+            "Periscope",
+            "Snapchat",
+            "Facebook",
+            "Twitter"
+          ],
+          "answer": "Facebook",
+          "note": "Pure joy goes viral."
+        },
+        {
+          "value": 300,
+          "text": "Chewbacca Mom had just bought her mask at which department store?",
+          "choices": [
+            "Target",
+            "Walmart",
+            "Macy's",
+            "Kohl's"
+          ],
+          "answer": "Kohl's",
+          "note": "A mask and a laugh."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Roll the SUR Credits",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vanderpump Rules was spun off in 2013 from which Real Housewives series?",
+          "choices": [
+            "The Real Housewives of Beverly Hills",
+            "The Real Housewives of Atlanta",
+            "The Real Housewives of New York City",
+            "The Real Housewives of Orange County"
+          ],
+          "answer": "The Real Housewives of Beverly Hills",
+          "note": "It started with Lisa's restaurants."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the Vanderpump Rules theme song?",
+          "choices": [
+            "Cheers to You",
+            "Raise Your Glass",
+            "Pour It Up",
+            "Drink Up"
+          ],
+          "answer": "Raise Your Glass",
+          "note": "Not the Pink song."
+        },
+        {
+          "value": 300,
+          "text": "Which band is behind the Vanderpump Rules theme song, with Dena Deadly on lead vocals?",
+          "choices": [
+            "Haim",
+            "Paramore",
+            "Memoir",
+            "Fitz and the Tantrums"
+          ],
+          "answer": "Memoir",
+          "note": "Memoir, with Dena Deadly singing."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Page to Prada",
+    "text": "Who wrote the 2003 novel The Devil Wears Prada?",
+    "choices": [
+      "Candace Bushnell",
+      "Plum Sykes",
+      "Sophie Kinsella",
+      "Lauren Weisberger"
+    ],
+    "answer": "Lauren Weisberger",
+    "note": "Written by a former Vogue assistant."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 169,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Llama Drama",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Llamas and alpacas are native to which continent?",
+          "choices": [
+            "Africa",
+            "South America",
+            "Asia",
+            "Australia"
+          ],
+          "answer": "South America",
+          "note": "Cousins of camels, minus the humps."
+        },
+        {
+          "value": 200,
+          "text": "What is a baby llama or alpaca called?",
+          "choices": [
+            "Kit",
+            "Pup",
+            "Cria",
+            "Foal"
+          ],
+          "answer": "Cria",
+          "note": "Cute name, cuter face."
+        },
+        {
+          "value": 300,
+          "text": "Alpacas have two fleece types, Huacaya and which one with long, silky locks?",
+          "choices": [
+            "Merino",
+            "Angora",
+            "Cashmere",
+            "Suri"
+          ],
+          "answer": "Suri",
+          "note": "Suri fleece hangs in long locks. A fancy cat wishes."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Crowns and Tunes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOP, which Housewife was crowned Miss United States 2013?",
+          "choices": [
+            "Candiace Dillard Bassett",
+            "Gizelle Bryant",
+            "Karen Huger",
+            "Robyn Dixon"
+          ],
+          "answer": "Candiace Dillard Bassett",
+          "note": "A real crown. I only own a tie."
+        },
+        {
+          "value": 200,
+          "text": "RHOP's Ashley Darby won a 2011 pageant title as Miss what?",
+          "choices": [
+            "Maryland",
+            "District of Columbia",
+            "Virginia",
+            "America"
+          ],
+          "answer": "District of Columbia",
+          "note": "A fitting crown for a DC-area Housewife."
+        },
+        {
+          "value": 300,
+          "text": "Candiace Dillard Bassett released a 2021 debut album titled what?",
+          "choices": [
+            "Blue Moon",
+            "Star Power",
+            "Deep Space",
+            "Night Sky"
+          ],
+          "answer": "Deep Space",
+          "note": "Out of this world, and the album is too."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Crown Jewels",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Netflix's The Crown, who plays Queen Elizabeth II in seasons 1 and 2?",
+          "choices": [
+            "Olivia Colman",
+            "Imelda Staunton",
+            "Emma Corrin",
+            "Claire Foy"
+          ],
+          "answer": "Claire Foy",
+          "note": "Cats fit for a queen: all of them."
+        },
+        {
+          "value": 200,
+          "text": "In The Crown, who plays Queen Elizabeth II in seasons 3 and 4?",
+          "choices": [
+            "Olivia Colman",
+            "Claire Foy",
+            "Helen Mirren",
+            "Lesley Manville"
+          ],
+          "answer": "Olivia Colman",
+          "note": "The crown passes, the corgis stay."
+        },
+        {
+          "value": 300,
+          "text": "In The Crown seasons 1 and 2, who plays Princess Margaret?",
+          "choices": [
+            "Helena Bonham Carter",
+            "Vanessa Kirby",
+            "Emma Corrin",
+            "Lesley Manville"
+          ],
+          "answer": "Vanessa Kirby",
+          "note": "She sparkled in the first two seasons."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Here Comes Jackie",
+    "text": "Jacqueline Bouvier's 1953 wedding dress was designed by which woman?",
+    "choices": [
+      "Coco Chanel",
+      "Hubert de Givenchy",
+      "Ann Lowe",
+      "Oleg Cassini"
+    ],
+    "answer": "Ann Lowe",
+    "note": "Ann Lowe's work deserves its own spotlight."
+  }
+}

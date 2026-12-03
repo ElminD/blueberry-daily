@@ -1,0 +1,144 @@
+{
+  "day": 161,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Seal of Approval",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which visible feature do sea lions have that true seals lack?",
+          "choices": [
+            "Whiskers",
+            "External ear flaps",
+            "Flippers",
+            "A tail"
+          ],
+          "answer": "External ear flaps",
+          "note": "Sea lions have little ear flaps. True seals only have holes."
+        },
+        {
+          "value": 200,
+          "text": "Seals, sea lions and walruses belong to a group whose name means 'fin-footed.' What is it called?",
+          "choices": [
+            "Cetaceans",
+            "Sirenians",
+            "Pinnipeds",
+            "Mustelids"
+          ],
+          "answer": "Pinnipeds",
+          "note": "Fin-footed, like a cat in sandals."
+        },
+        {
+          "value": 300,
+          "text": "True seals belong to which scientific family?",
+          "choices": [
+            "Otariidae",
+            "Odobenidae",
+            "Ursidae",
+            "Phocidae"
+          ],
+          "answer": "Phocidae",
+          "note": "Otariidae is the sea lion family."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Steps of the Met",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At the 2019 Met Gala, Katy Perry arrived dressed as which light fixture?",
+          "choices": [
+            "A chandelier",
+            "A lamp",
+            "A candle",
+            "A disco ball"
+          ],
+          "answer": "A chandelier",
+          "note": "A look so bright. Even I would flip the switch."
+        },
+        {
+          "value": 200,
+          "text": "Which Chinese couturier made Rihanna's enormous yellow fur-trimmed cape gown for the 2015 Met Gala?",
+          "choices": [
+            "Vera Wang",
+            "Guo Pei",
+            "Zuhair Murad",
+            "Jason Wu"
+          ],
+          "answer": "Guo Pei",
+          "note": "It was more of a throne than a dress."
+        },
+        {
+          "value": 300,
+          "text": "Which designer made Kim Kardashian's dripping 'wet look' dress at the 2019 Met Gala?",
+          "choices": [
+            "Alexander McQueen",
+            "Jean Paul Gaultier",
+            "Thierry Mugler",
+            "Azzedine Alaia"
+          ],
+          "answer": "Thierry Mugler",
+          "note": "A dress that looked wet. No cat approved of the idea."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Island Twists",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Survivor US season 22 had voted-out players duel to re-enter the game. What was that twist location, also the subtitle?",
+          "choices": [
+            "Exile Island",
+            "Ghost Island",
+            "Island of the Idols",
+            "Redemption Island"
+          ],
+          "answer": "Redemption Island",
+          "note": "Second chances aren't just for cats."
+        },
+        {
+          "value": 200,
+          "text": "Survivor US season 38: what twist island, also the subtitle, let voted-out players wait for a chance to return?",
+          "choices": [
+            "Edge of Extinction",
+            "Ghost Island",
+            "Exile Island",
+            "Island of the Idols"
+          ],
+          "answer": "Edge of Extinction",
+          "note": "Waiting on an edge is also my style, on the shelf."
+        },
+        {
+          "value": 300,
+          "text": "Survivor US season 35 introduced the forced fire-making challenge at the final four. What was its subtitle?",
+          "choices": [
+            "Heroes vs. Villains",
+            "Heroes vs. Healers vs. Hustlers",
+            "Cambodia",
+            "Kaoh Rong"
+          ],
+          "answer": "Heroes vs. Healers vs. Hustlers",
+          "note": "Three tribes and a lot of fire. I am happy with a sunny window."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Britney's Road Trip",
+    "text": "Which future Grey's Anatomy creator wrote the screenplay for Crossroads (2002)?",
+    "choices": [
+      "Ryan Murphy",
+      "Tina Fey",
+      "Shonda Rhimes",
+      "Mindy Kaling"
+    ],
+    "answer": "Shonda Rhimes",
+    "note": "A road trip movie with three friends. I prefer a ride in a carrier."
+  }
+}

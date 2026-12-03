@@ -1,0 +1,144 @@
+{
+  "day": 159,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Gone With the Twirl",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOA, which signature spin is Kenya Moore famous for?",
+          "choices": [
+            "The cartwheel",
+            "The curtsy",
+            "The bow",
+            "The twirl"
+          ],
+          "answer": "The twirl",
+          "note": "A twirl worth a standing ovation."
+        },
+        {
+          "value": 200,
+          "text": "On RHOA, what is the name of Sheree Whitfield's fashion line?",
+          "choices": [
+            "She by Sheree",
+            "Sheree Chic",
+            "Whitfield Couture",
+            "Sheree Style"
+          ],
+          "answer": "She by Sheree",
+          "note": "She wore it well."
+        },
+        {
+          "value": 300,
+          "text": "On RHOA season 3, which castmate did Cynthia Bailey ask to sign a 'friend contract'?",
+          "choices": [
+            "Kandi Burruss",
+            "NeNe Leakes",
+            "Phaedra Parks",
+            "Kim Zolciak"
+          ],
+          "answer": "NeNe Leakes",
+          "note": "Paws on the dotted line. No cats were required."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Bravo Recap Pods",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The podcast Watch What Crappens recaps reality shows from which TV network?",
+          "choices": [
+            "MTV",
+            "Netflix",
+            "Bravo",
+            "E!"
+          ],
+          "answer": "Bravo",
+          "note": "A Bravo recap for people who love Bravo."
+        },
+        {
+          "value": 200,
+          "text": "Which Happy Endings actress co-hosts the Bitch Sesh Housewives podcast with Danielle Schneider?",
+          "choices": [
+            "Kristen Wiig",
+            "Aubrey Plaza",
+            "Amy Poehler",
+            "Casey Wilson"
+          ],
+          "answer": "Casey Wilson",
+          "note": "Two funny women, a lot of Housewives opinions."
+        },
+        {
+          "value": 300,
+          "text": "Which podcaster hosts the pop-culture show Not Skinny But Not Fat?",
+          "choices": [
+            "Amanda Hirsch",
+            "Chelsea Handler",
+            "Whitney Cummings",
+            "Emma Chamberlain"
+          ],
+          "answer": "Amanda Hirsch",
+          "note": "A pop culture podcast that began on Instagram."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Closet Atlas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The teardrop paisley pattern is named after a town in which country?",
+          "choices": [
+            "India",
+            "Scotland",
+            "Ireland",
+            "France"
+          ],
+          "answer": "Scotland",
+          "note": "The pattern came from India, but the town of Paisley is in Scotland."
+        },
+        {
+          "value": 200,
+          "text": "In which country are Panama hats actually woven?",
+          "choices": [
+            "Panama",
+            "Brazil",
+            "Ecuador",
+            "Peru"
+          ],
+          "answer": "Ecuador",
+          "note": "A hat named after the place it shipped from."
+        },
+        {
+          "value": 300,
+          "text": "The woven fabric damask is named after which Middle Eastern city?",
+          "choices": [
+            "Baghdad",
+            "Beirut",
+            "Tehran",
+            "Damascus"
+          ],
+          "answer": "Damascus",
+          "note": "A rich woven pattern with a long history."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "King of the Gong",
+    "text": "Which producer of The Dating Game also hosted The Gong Show?",
+    "choices": [
+      "Chuck Barris",
+      "Chuck Woolery",
+      "Monty Hall",
+      "Merv Griffin"
+    ],
+    "answer": "Chuck Barris",
+    "note": "Gong! A sound I know well. It means I knocked something off the shelf."
+  }
+}

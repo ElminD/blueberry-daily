@@ -1,0 +1,144 @@
+{
+  "day": 149,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Udderly Famous Breeds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which black-and-white cattle breed dominates US milk production?",
+          "choices": [
+            "Jersey",
+            "Holstein",
+            "Hereford",
+            "Angus"
+          ],
+          "answer": "Holstein",
+          "note": "Black and white and read all over. Also the milk comes from them."
+        },
+        {
+          "value": 200,
+          "text": "The Angus beef cattle breed comes from which country?",
+          "choices": [
+            "Ireland",
+            "France",
+            "Scotland",
+            "Argentina"
+          ],
+          "answer": "Scotland",
+          "note": "Aberdeen-Angus came from northeast Scotland."
+        },
+        {
+          "value": 300,
+          "text": "Humped cattle such as the Brahman belong to which species?",
+          "choices": [
+            "Bos taurus",
+            "Bison bison",
+            "Bubalus bubalis",
+            "Bos indicus"
+          ],
+          "answer": "Bos indicus",
+          "note": "Brahmans are well suited to hot weather."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Jump Around",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Michael Jordan played for which NBA team when the Air Jordan line launched?",
+          "choices": [
+            "Chicago Bulls",
+            "Los Angeles Lakers",
+            "Boston Celtics",
+            "New York Knicks"
+          ],
+          "answer": "Chicago Bulls",
+          "note": "Red and black shoes for a red and black team."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the leaping-silhouette logo on Air Jordan shoes?",
+          "choices": [
+            "Flightman",
+            "Jumpman",
+            "Airwalker",
+            "Slam Dunk"
+          ],
+          "answer": "Jumpman",
+          "note": "I have a Jumpman logo of my own. It is me, jumping onto the counter."
+        },
+        {
+          "value": 300,
+          "text": "Which Nike designer created the Air Jordan III?",
+          "choices": [
+            "Peter Moore",
+            "Bruce Kilgore",
+            "Tinker Hatfield",
+            "Mark Parker"
+          ],
+          "answer": "Tinker Hatfield",
+          "note": "He also gave us the elephant print."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "A Tail of Balance",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a cat walks along a narrow ledge, which body part does it swing as a counterweight?",
+          "choices": [
+            "The whiskers",
+            "The ears",
+            "The back legs",
+            "The tail"
+          ],
+          "answer": "The tail",
+          "note": "Tail up, steady steps. Nine lives are for extra safety."
+        },
+        {
+          "value": 200,
+          "text": "What is the anatomical name for the vertebrae of a cat's tail?",
+          "choices": [
+            "Caudal vertebrae",
+            "Lumbar vertebrae",
+            "Sacral vertebrae",
+            "Thoracic vertebrae"
+          ],
+          "answer": "Caudal vertebrae",
+          "note": "The tail is a long extension of the spine. Very good for swishing."
+        },
+        {
+          "value": 300,
+          "text": "How many lumbar (lower back) vertebrae does a cat have?",
+          "choices": [
+            "5",
+            "7",
+            "13",
+            "3"
+          ],
+          "answer": "7",
+          "note": "Seven lumbar vertebrae help give that famous flexible spine."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Potomac Mom Brand",
+    "text": "RHOP: Monique Samuels co-hosted a parenting podcast and lifestyle brand called what?",
+    "choices": [
+      "Mom Hacks",
+      "The Mama Show",
+      "Not for Lazy Moms",
+      "Potomac Parents"
+    ],
+    "answer": "Not for Lazy Moms",
+    "note": "A parenting podcast name for a busy household. I do not parent, I supervise."
+  }
+}
