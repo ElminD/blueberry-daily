@@ -1,0 +1,144 @@
+{
+  "day": 314,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Shop Till You Solve",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which letter-turner has appeared on US Wheel of Fortune alongside Pat Sajak since 1982?",
+          "choices": [
+            "Vanna White",
+            "Carol Merrill",
+            "Johnny Gilbert",
+            "Janice Pennington"
+          ],
+          "answer": "Vanna White",
+          "note": "She has turned a lot of letters."
+        },
+        {
+          "value": 200,
+          "text": "On the 1970s US Wheel of Fortune, winners used their round winnings to do what right on stage?",
+          "choices": [
+            "Buy a car",
+            "Pick a mystery box",
+            "Place a bid",
+            "Shop for prizes"
+          ],
+          "answer": "Shop for prizes",
+          "note": "Hello, mink coats and ceramic pets."
+        },
+        {
+          "value": 300,
+          "text": "On the shopping-era US Wheel of Fortune, which breed of ceramic dog was a famous prize?",
+          "choices": [
+            "Poodle",
+            "Beagle",
+            "Dalmatian",
+            "Great Dane"
+          ],
+          "answer": "Dalmatian",
+          "note": "Spots for the win."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Toon Reactions",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Surprised Pikachu reaction image comes from which franchise?",
+          "choices": [
+            "Digimon",
+            "Pokemon",
+            "Yu-Gi-Oh!",
+            "Sonic"
+          ],
+          "answer": "Pokemon",
+          "note": "The gasp heard around the internet."
+        },
+        {
+          "value": 200,
+          "text": "In the Arthur's Fist meme, Arthur Read is which kind of animal?",
+          "choices": [
+            "An aardvark",
+            "A bear",
+            "A rabbit",
+            "A beaver"
+          ],
+          "answer": "An aardvark",
+          "note": "A clenched fist and a lot of feelings."
+        },
+        {
+          "value": 300,
+          "text": "The 'Mocking SpongeBob' meme shows SpongeBob acting like which animal?",
+          "choices": [
+            "A dog",
+            "A cat",
+            "A frog",
+            "A chicken"
+          ],
+          "answer": "A chicken",
+          "note": "Alternating caps have never been the same."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Bachelorette Bios",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Bachelorette season 15 lead Hannah Brown had been crowned Miss USA of which state?",
+          "choices": [
+            "Florida",
+            "Texas",
+            "Alabama",
+            "Georgia"
+          ],
+          "answer": "Alabama",
+          "note": "Sweet home Alabama."
+        },
+        {
+          "value": 200,
+          "text": "What was the profession of Rachel Lindsay, lead of The Bachelorette season 13?",
+          "choices": [
+            "Nurse",
+            "Attorney",
+            "Teacher",
+            "Dentist"
+          ],
+          "answer": "Attorney",
+          "note": "She was the first Black lead of The Bachelorette."
+        },
+        {
+          "value": 300,
+          "text": "In The Bachelorette season 7 (2011), lead Ashley Hebert was studying which field in graduate school?",
+          "choices": [
+            "Dentistry",
+            "Law",
+            "Medicine",
+            "Nursing"
+          ],
+          "answer": "Dentistry",
+          "note": "Open wide and fall in love."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Kennel Club",
+    "text": "The 'kennel cough vaccine' for dogs targets a bacterium of which genus?",
+    "choices": [
+      "Brucella",
+      "Bordetella",
+      "Borrelia",
+      "Bartonella"
+    ],
+    "answer": "Bordetella",
+    "note": "It is one of the main causes of canine infectious respiratory disease."
+  }
+}

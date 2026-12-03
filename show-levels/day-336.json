@@ -1,0 +1,144 @@
+{
+  "day": 336,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Millionaire Abroad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 2008 Best Picture winner is about a contestant on the Indian version of Who Wants to Be a Millionaire?",
+          "choices": [
+            "The Hurt Locker",
+            "Avatar",
+            "Slumdog Millionaire",
+            "Up"
+          ],
+          "answer": "Slumdog Millionaire",
+          "note": "Jai Ho!"
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host of Who Wants to Be a Millionaire? in the UK in 1998?",
+          "choices": [
+            "Jeremy Clarkson",
+            "Chris Tarrant",
+            "Michael Parkinson",
+            "Bruce Forsyth"
+          ],
+          "answer": "Chris Tarrant",
+          "note": "Is that your final answer?"
+        },
+        {
+          "value": 300,
+          "text": "Who was the first contestant to win the top prize on UK Who Wants to Be a Millionaire?, in 2000?",
+          "choices": [
+            "Judith Keppel",
+            "Charles Ingram",
+            "Pat Gibson",
+            "Robert Brydges"
+          ],
+          "answer": "Judith Keppel",
+          "note": "A million pounds."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Orca Chestra",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a family group of orcas that travels together called?",
+          "choices": [
+            "A herd",
+            "A flock",
+            "A school",
+            "A pod"
+          ],
+          "answer": "A pod",
+          "note": "Pods stay together for life."
+        },
+        {
+          "value": 200,
+          "text": "In everyday words, the orca is the largest member of which animal family?",
+          "choices": [
+            "Whales",
+            "Seals",
+            "Dolphins",
+            "Porpoises"
+          ],
+          "answer": "Dolphins",
+          "note": "Orcas are oceanic dolphins."
+        },
+        {
+          "value": 300,
+          "text": "What is the orca's two-word scientific name?",
+          "choices": [
+            "Delphinus orca",
+            "Orcinus orca",
+            "Balaena orca",
+            "Tursiops orca"
+          ],
+          "answer": "Orcinus orca",
+          "note": "Sometimes called the killer whale."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Far East Felines",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Japanese Bobtail's short tail is compared to the fluffy pom-pom tail of which animal?",
+          "choices": [
+            "A rabbit",
+            "A fox",
+            "A squirrel",
+            "A pony"
+          ],
+          "answer": "A rabbit",
+          "note": "Fluffy."
+        },
+        {
+          "value": 200,
+          "text": "The Khao Manee, a breed from Thailand, comes in which coat color?",
+          "choices": [
+            "Black",
+            "Gray",
+            "Orange",
+            "White"
+          ],
+          "answer": "White",
+          "note": "Called the diamond eye cat."
+        },
+        {
+          "value": 300,
+          "text": "What is the Japanese name for the lucky tricolor (calico) pattern on a Japanese Bobtail?",
+          "choices": [
+            "Tora",
+            "Kuro",
+            "Mi-ke",
+            "Shiro"
+          ],
+          "answer": "Mi-ke",
+          "note": "Mi-ke means three-fur."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Winners at War",
+    "text": "What was the grand prize of Survivor: Winners at War (US season 40), double the usual amount?",
+    "choices": [
+      "$1 million",
+      "$3 million",
+      "$5 million",
+      "$2 million"
+    ],
+    "answer": "$2 million",
+    "note": "Twenty returning winners fought for it."
+  }
+}

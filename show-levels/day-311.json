@@ -1,0 +1,144 @@
+{
+  "day": 311,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Reindeer Games",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which reindeer is famous for a glowing red nose?",
+          "choices": [
+            "Dasher",
+            "Blitzen",
+            "Comet",
+            "Rudolph"
+          ],
+          "answer": "Rudolph",
+          "note": "He saved Christmas with a shiny nose."
+        },
+        {
+          "value": 200,
+          "text": "In the 1823 poem 'A Visit from St. Nicholas', how many reindeer pull the sleigh?",
+          "choices": [
+            "Six",
+            "Ten",
+            "Eight",
+            "Twelve"
+          ],
+          "answer": "Eight",
+          "note": "Rudolph joined the team much later."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Rudolph first appear, in a Montgomery Ward store booklet?",
+          "choices": [
+            "1919",
+            "1939",
+            "1949",
+            "1959"
+          ],
+          "answer": "1939",
+          "note": "He started as a department store giveaway and became a legend."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "One Way or Another",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the nickname of One Direction fans?",
+          "choices": [
+            "Directioners",
+            "Harmonizers",
+            "Belibers",
+            "Swifties"
+          ],
+          "answer": "Directioners",
+          "note": "Loud, loyal and very good at streaming."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of One Direction's 2011 debut album?",
+          "choices": [
+            "Take Me Home",
+            "Midnight Memories",
+            "Four",
+            "Up All Night"
+          ],
+          "answer": "Up All Night",
+          "note": "The cats in this house are also up all night."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of One Direction's fifth album, released in November 2015?",
+          "choices": [
+            "Four",
+            "Midnight Memories",
+            "Made in the A.M.",
+            "Take Me Home"
+          ],
+          "answer": "Made in the A.M.",
+          "note": "It came out right before their hiatus."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Who Said It, SURver?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Vanderpump Rules cast member's catchphrase is 'It's all happening'?",
+          "choices": [
+            "Katie Maloney",
+            "Scheana Shay",
+            "Stassi Schroeder",
+            "Lala Kent"
+          ],
+          "answer": "Scheana Shay",
+          "note": "Scheana keeps it sparkly."
+        },
+        {
+          "value": 200,
+          "text": "Which Vanderpump Rules cast member declared 'I'm the number one guy in this group'?",
+          "choices": [
+            "Jax Taylor",
+            "Tom Sandoval",
+            "Tom Schwartz",
+            "Brock Davies"
+          ],
+          "answer": "Jax Taylor",
+          "note": "Big confidence from SUR."
+        },
+        {
+          "value": 300,
+          "text": "Which Vanderpump Rules cast member shouted 'It's not about the pasta!'?",
+          "choices": [
+            "Jax Taylor",
+            "Tom Schwartz",
+            "Peter Madrigal",
+            "James Kennedy"
+          ],
+          "answer": "James Kennedy",
+          "note": "Pasta drama is the best drama."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Six Appeal",
+    "text": "In Tiffany & Co.'s 1886 Tiffany Setting, how many prongs lift the diamond above the band?",
+    "choices": [
+      "Six",
+      "Four",
+      "Five",
+      "Eight"
+    ],
+    "answer": "Six",
+    "note": "Raising the diamond lets in more light. Sparkle science."
+  }
+}

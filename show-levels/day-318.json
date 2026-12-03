@@ -1,0 +1,144 @@
+{
+  "day": 318,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Buzzer Beaters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What color is the buzzer that sends an America's Got Talent act straight to the live shows?",
+          "choices": [
+            "Golden",
+            "Silver",
+            "Red",
+            "Blue"
+          ],
+          "answer": "Golden",
+          "note": "One press and it is confetti time."
+        },
+        {
+          "value": 200,
+          "text": "Which 12-year-old ukulele-playing singer-songwriter won America's Got Talent season 11 (2016)?",
+          "choices": [
+            "Angelica Hale",
+            "Darci Lynne",
+            "Kodi Lee",
+            "Grace VanderWaal"
+          ],
+          "answer": "Grace VanderWaal",
+          "note": "A tiny uke and a huge voice."
+        },
+        {
+          "value": 300,
+          "text": "Which TV legend hosted the first season of America's Got Talent in 2006?",
+          "choices": [
+            "Jerry Springer",
+            "Howie Mandel",
+            "Regis Philbin",
+            "Terry Crews"
+          ],
+          "answer": "Regis Philbin",
+          "note": "Regis started the show before the hosting merry-go-round."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Jellicle Ball",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who composed the stage musical Cats?",
+          "choices": [
+            "Stephen Sondheim",
+            "Andrew Lloyd Webber",
+            "Lin-Manuel Miranda",
+            "Alan Menken"
+          ],
+          "answer": "Andrew Lloyd Webber",
+          "note": "Now and forever, cats on stage."
+        },
+        {
+          "value": 200,
+          "text": "Which Cats character sings the big ballad 'Memory'?",
+          "choices": [
+            "Grizabella",
+            "Rum Tum Tugger",
+            "Mr. Mistoffelees",
+            "Macavity"
+          ],
+          "answer": "Grizabella",
+          "note": "The glamour cat."
+        },
+        {
+          "value": 300,
+          "text": "Cats is based on which 1939 poetry book by T. S. Eliot?",
+          "choices": [
+            "The Naming of Cats",
+            "The Waste Land",
+            "Macavity the Mystery Cat",
+            "Old Possum's Book of Practical Cats"
+          ],
+          "answer": "Old Possum's Book of Practical Cats",
+          "note": "Eliot wrote the cat poems for his godchildren."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Fendi Bender",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which Italian city was Fendi founded in 1925?",
+          "choices": [
+            "Milan",
+            "Florence",
+            "Rome",
+            "Venice"
+          ],
+          "answer": "Rome",
+          "note": "Home of the Colosseum and the bag."
+        },
+        {
+          "value": 200,
+          "text": "Which Fendi bag is named after a baby's hiding game?",
+          "choices": [
+            "Baguette",
+            "Peekaboo",
+            "Kelly",
+            "Birkin"
+          ],
+          "answer": "Peekaboo",
+          "note": "Peekaboo and a sneak peek inside."
+        },
+        {
+          "value": 300,
+          "text": "What do the two Fs of Fendi's logo stand for?",
+          "choices": [
+            "Fun Fur",
+            "Fine Fashion",
+            "Fancy Fendi",
+            "Fresh Fabric"
+          ],
+          "answer": "Fun Fur",
+          "note": "Karl Lagerfeld designed the FF logo in 1965."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Lazy Sunday Matinee",
+    "text": "In the 2005 SNL digital short 'Lazy Sunday', which film do the guys go to see?",
+    "choices": [
+      "Harry Potter",
+      "The Chronicles of Narnia",
+      "King Kong",
+      "Star Wars"
+    ],
+    "answer": "The Chronicles of Narnia",
+    "note": "Cupcakes and Narnia: a perfect Sunday."
+  }
+}

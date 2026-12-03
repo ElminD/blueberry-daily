@@ -1,0 +1,144 @@
+{
+  "day": 332,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Mush and Orbit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Laika, the dog launched into orbit in 1957, was sent by which country?",
+          "choices": [
+            "The United States",
+            "China",
+            "The Soviet Union",
+            "France"
+          ],
+          "answer": "The Soviet Union",
+          "note": "A space-age pup."
+        },
+        {
+          "value": 200,
+          "text": "The 1925 serum run with sled dogs raced medicine to which Alaskan town?",
+          "choices": [
+            "Fairbanks",
+            "Nome",
+            "Juneau",
+            "Anchorage"
+          ],
+          "answer": "Nome",
+          "note": "Teams relayed it through a blizzard."
+        },
+        {
+          "value": 300,
+          "text": "Which of Leonhard Seppala's dogs led the longest stretch of the 1925 serum run?",
+          "choices": [
+            "Togo",
+            "Balto",
+            "Fritz",
+            "Scotty"
+          ],
+          "answer": "Togo",
+          "note": "Seppala's lead dog and the unsung hero."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Kaiser Karl",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Karl Lagerfeld was creative director of which French house from 1983?",
+          "choices": [
+            "Dior",
+            "Givenchy",
+            "Balmain",
+            "Chanel"
+          ],
+          "answer": "Chanel",
+          "note": "He loved cats, especially Choupette."
+        },
+        {
+          "value": 200,
+          "text": "Before Chanel, Karl Lagerfeld designed for which house, founded by Gaby Aghion?",
+          "choices": [
+            "Celine",
+            "Lanvin",
+            "Chloe",
+            "Hermes"
+          ],
+          "answer": "Chloe",
+          "note": "A soft, romantic style."
+        },
+        {
+          "value": 300,
+          "text": "In which German city was Karl Lagerfeld born?",
+          "choices": [
+            "Berlin",
+            "Hamburg",
+            "Munich",
+            "Cologne"
+          ],
+          "answer": "Hamburg",
+          "note": "He later lived in Paris."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Scrub In",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which city is Grey's Anatomy set?",
+          "choices": [
+            "Seattle",
+            "Boston",
+            "Chicago",
+            "Los Angeles"
+          ],
+          "answer": "Seattle",
+          "note": "Seattle Grace."
+        },
+        {
+          "value": 200,
+          "text": "What nickname is given to plastic surgeon Dr. Mark Sloan on Grey's Anatomy?",
+          "choices": [
+            "McDreamy",
+            "McHottie",
+            "McSurgeon",
+            "McSteamy"
+          ],
+          "answer": "McSteamy",
+          "note": "A doctor with a nickname."
+        },
+        {
+          "value": 300,
+          "text": "What is the surgical specialty of Dr. Callie Torres on Grey's Anatomy?",
+          "choices": [
+            "Cardiothoracic",
+            "Neurosurgery",
+            "Orthopedic surgery",
+            "Pediatrics"
+          ],
+          "answer": "Orthopedic surgery",
+          "note": "Bones and fixes."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "The Power of Makeup",
+    "text": "In NikkieTutorials' 2015 viral video 'The Power of Makeup', how much of her face did she make up?",
+    "choices": [
+      "A quarter",
+      "Two thirds",
+      "All",
+      "Half"
+    ],
+    "answer": "Half",
+    "note": "A split-screen transformation."
+  }
+}

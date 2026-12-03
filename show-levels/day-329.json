@@ -1,0 +1,144 @@
+{
+  "day": 329,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "I'll Take SNL for 800",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who played Alex Trebek in Saturday Night Live's Celebrity Jeopardy! sketches?",
+          "choices": [
+            "Jimmy Fallon",
+            "Will Ferrell",
+            "Bill Hader",
+            "Kenan Thompson"
+          ],
+          "answer": "Will Ferrell",
+          "note": "The sketch pokes lovingly at the quiz show."
+        },
+        {
+          "value": 200,
+          "text": "Who played Sean Connery in SNL's Celebrity Jeopardy! sketches?",
+          "choices": [
+            "Darrell Hammond",
+            "Phil Hartman",
+            "Dana Carvey",
+            "Fred Armisen"
+          ],
+          "answer": "Darrell Hammond",
+          "note": "He had the accent down."
+        },
+        {
+          "value": 300,
+          "text": "Who played Burt Reynolds in SNL's Celebrity Jeopardy! sketches?",
+          "choices": [
+            "Chris Farley",
+            "Will Forte",
+            "Jimmy Fallon",
+            "Norm Macdonald"
+          ],
+          "answer": "Norm Macdonald",
+          "note": "A deadpan favorite."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Hive Mind",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What shape is each wax cell of a honeycomb?",
+          "choices": [
+            "A circle",
+            "A square",
+            "A hexagon",
+            "A triangle"
+          ],
+          "answer": "A hexagon",
+          "note": "Nature's most efficient tile."
+        },
+        {
+          "value": 200,
+          "text": "What substance is fed to larvae chosen to become queen honeybees?",
+          "choices": [
+            "Honey",
+            "Royal jelly",
+            "Pollen",
+            "Propolis"
+          ],
+          "answer": "Royal jelly",
+          "note": "Fit for a queen."
+        },
+        {
+          "value": 300,
+          "text": "Which Austrian scientist decoded the honeybee dance language and won a 1973 Nobel Prize?",
+          "choices": [
+            "Karl von Frisch",
+            "Konrad Lorenz",
+            "Niko Tinbergen",
+            "Ivan Pavlov"
+          ],
+          "answer": "Karl von Frisch",
+          "note": "He shared the prize with two colleagues."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Lady Di Style",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which animal is knitted all over Princess Diana's red 'black sheep' sweater, first worn in 1981?",
+          "choices": [
+            "Cat",
+            "Dog",
+            "Cow",
+            "Sheep"
+          ],
+          "answer": "Sheep",
+          "note": "A cozy sweater that became famous."
+        },
+        {
+          "value": 200,
+          "text": "At a 1985 White House dinner, Diana danced in a midnight-blue velvet gown with which actor?",
+          "choices": [
+            "Richard Gere",
+            "Tom Cruise",
+            "John Travolta",
+            "Patrick Swayze"
+          ],
+          "answer": "John Travolta",
+          "note": "It was a famous dance."
+        },
+        {
+          "value": 300,
+          "text": "Who designed Diana's midnight-blue velvet gown from her 1985 White House dance?",
+          "choices": [
+            "Bruce Oldfield",
+            "Victor Edelstein",
+            "Catherine Walker",
+            "David Emanuel"
+          ],
+          "answer": "Victor Edelstein",
+          "note": "Rich velvet in a deep blue."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Poultry in Motion",
+    "text": "On The Bachelor season 20, Tiara Soleim's on-screen job title was a '___ Enthusiast'. Which bird?",
+    "choices": [
+      "Duck",
+      "Turkey",
+      "Chicken",
+      "Goose"
+    ],
+    "answer": "Chicken",
+    "note": "A very famous job description."
+  }
+}

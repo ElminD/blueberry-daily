@@ -1,0 +1,144 @@
+{
+  "day": 335,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "In 5, 4, 3, 2...",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of Carly's best friend and web show co-host in the original iCarly (2007)?",
+          "choices": [
+            "Gibby Gibson",
+            "Freddie Benson",
+            "Spencer Shay",
+            "Sam Puckett"
+          ],
+          "answer": "Sam Puckett",
+          "note": "Sam and her butter sock."
+        },
+        {
+          "value": 200,
+          "text": "In which city does Carly live in the original iCarly?",
+          "choices": [
+            "Portland",
+            "San Diego",
+            "Seattle",
+            "Denver"
+          ],
+          "answer": "Seattle",
+          "note": "Home to a web show."
+        },
+        {
+          "value": 300,
+          "text": "In the original iCarly, what is the name of the smoothie shop where the gang hangs out?",
+          "choices": [
+            "Smoothie King",
+            "Groovy Smoothie",
+            "Juice Jungle",
+            "Blender Bar"
+          ],
+          "answer": "Groovy Smoothie",
+          "note": "Where the gang gets snacks."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Marge in Charge",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which signature hairstyle did Margaret Josephs wear when she joined The Real Housewives of New Jersey?",
+          "choices": [
+            "Pigtails",
+            "A bob",
+            "A beehive",
+            "A bun"
+          ],
+          "answer": "Pigtails",
+          "note": "Hair that is easy to recognize."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Margaret Josephs's lifestyle brand?",
+          "choices": [
+            "Margaret Collection",
+            "Josephs Home",
+            "MJ Style",
+            "Macbeth Collection"
+          ],
+          "answer": "Macbeth Collection",
+          "note": "Home and fashion."
+        },
+        {
+          "value": 300,
+          "text": "Which boutique's fashion shows became a recurring drama setting on RHONJ?",
+          "choices": [
+            "Chic",
+            "Lux",
+            "Posche",
+            "Glam"
+          ],
+          "answer": "Posche",
+          "note": "A boutique with a runway."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Spell It Out, Web",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do the letters WWW stand for?",
+          "choices": [
+            "World Web Wire",
+            "World Wide Web",
+            "Wide World Web",
+            "Web World Wire"
+          ],
+          "answer": "World Wide Web",
+          "note": "The web is not the same as the internet."
+        },
+        {
+          "value": 200,
+          "text": "Which British scientist invented the World Wide Web in 1989?",
+          "choices": [
+            "Tim Berners-Lee",
+            "Alan Turing",
+            "Bill Gates",
+            "Steve Jobs"
+          ],
+          "answer": "Tim Berners-Lee",
+          "note": "He proposed it at CERN."
+        },
+        {
+          "value": 300,
+          "text": "What do the letters URL stand for?",
+          "choices": [
+            "Universal Resource Link",
+            "Unified Reference Locator",
+            "Uniform Reference Link",
+            "Uniform Resource Locator"
+          ],
+          "answer": "Uniform Resource Locator",
+          "note": "The address of a web page."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Named for a Line",
+    "text": "Which South American country's name is Spanish for 'equator'?",
+    "choices": [
+      "Ecuador",
+      "Peru",
+      "Chile",
+      "Colombia"
+    ],
+    "answer": "Ecuador",
+    "note": "The equator runs through it."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 310,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Mix and Meow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A liger is the offspring of which two big cats?",
+          "choices": [
+            "A lion and a tiger",
+            "A lion and a leopard",
+            "A tiger and a leopard",
+            "A lion and a jaguar"
+          ],
+          "answer": "A lion and a tiger",
+          "note": "Bigger than either parent, but still just a big cat who likes naps."
+        },
+        {
+          "value": 200,
+          "text": "A liger has a lion for a father. What is its mother?",
+          "choices": [
+            "A lioness",
+            "A leopardess",
+            "A jaguar",
+            "A tigress"
+          ],
+          "answer": "A tigress",
+          "note": "Male lion plus female tiger makes a liger."
+        },
+        {
+          "value": 300,
+          "text": "The cub of a male tiger and a lioness is called a...",
+          "choices": [
+            "Liger",
+            "Leopon",
+            "Tigon",
+            "Jaglion"
+          ],
+          "answer": "Tigon",
+          "note": "Flip the parents and you flip the name."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Egg-cellent Questions",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the yellow part of a chicken egg called?",
+          "choices": [
+            "Albumen",
+            "Yolk",
+            "Shell membrane",
+            "Germ"
+          ],
+          "answer": "Yolk",
+          "note": "The best part, according to every cat near a frying pan."
+        },
+        {
+          "value": 200,
+          "text": "How many days does a fertile chicken egg take to hatch?",
+          "choices": [
+            "21",
+            "14",
+            "28",
+            "35"
+          ],
+          "answer": "21",
+          "note": "Three weeks of warm waiting."
+        },
+        {
+          "value": 300,
+          "text": "What are the twisted white strands that anchor the yolk in the middle of the egg?",
+          "choices": [
+            "Albumen",
+            "Vitelline",
+            "Allantois",
+            "Chalazae"
+          ],
+          "answer": "Chalazae",
+          "note": "Chalazae are the reason you see stringy bits in a cracked egg."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Jean Pool",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The classic logo patch on Guess jeans is what shape?",
+          "choices": [
+            "A circle",
+            "A square",
+            "A triangle",
+            "A star"
+          ],
+          "answer": "A triangle",
+          "note": "A red triangle on the back pocket."
+        },
+        {
+          "value": 200,
+          "text": "Whose head is the logo of Jordache jeans?",
+          "choices": [
+            "A lion",
+            "A horse",
+            "A swan",
+            "A deer"
+          ],
+          "answer": "A horse",
+          "note": "It is a horse of a different color: designer denim."
+        },
+        {
+          "value": 300,
+          "text": "Which bird is embroidered on the back pocket of Gloria Vanderbilt jeans?",
+          "choices": [
+            "A swan",
+            "A heron",
+            "A dove",
+            "A peacock"
+          ],
+          "answer": "A swan",
+          "note": "Elegant on the pocket and in the pond."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Beyond the Reef",
+    "text": "In Disney's Moana (2016), what is the name of Moana's home island?",
+    "choices": [
+      "Te Fiti",
+      "Motunui",
+      "Lalotai",
+      "Tahiti"
+    ],
+    "answer": "Motunui",
+    "note": "The ocean chose her. I, too, was chosen by a snack drawer."
+  }
+}

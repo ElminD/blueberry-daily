@@ -1,0 +1,144 @@
+{
+  "day": 334,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Tweed Indeed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tweed is traditionally woven from which natural fiber?",
+          "choices": [
+            "Wool",
+            "Cotton",
+            "Silk",
+            "Linen"
+          ],
+          "answer": "Wool",
+          "note": "Warm and sturdy."
+        },
+        {
+          "value": 200,
+          "text": "By law, Harris Tweed must be handwoven in which Scottish island chain?",
+          "choices": [
+            "The Orkney Islands",
+            "The Shetland Islands",
+            "The Isle of Skye",
+            "The Outer Hebrides"
+          ],
+          "answer": "The Outer Hebrides",
+          "note": "Woven in homes."
+        },
+        {
+          "value": 300,
+          "text": "Which certification mark is stamped on every genuine length of Harris Tweed?",
+          "choices": [
+            "The Crown",
+            "The Thistle",
+            "The Orb",
+            "The Stag"
+          ],
+          "answer": "The Orb",
+          "note": "A small mark of authenticity."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Degrees of Cool",
+      "clues": [
+        {
+          "value": 100,
+          "text": "At standard pressure, water freezes at how many degrees Fahrenheit?",
+          "choices": [
+            "0",
+            "32",
+            "12",
+            "100"
+          ],
+          "answer": "32",
+          "note": "Cool, as in a cat in the fridge."
+        },
+        {
+          "value": 200,
+          "text": "Absolute zero is how many degrees Celsius?",
+          "choices": [
+            "-273.15",
+            "-100",
+            "-173.15",
+            "-373.15"
+          ],
+          "answer": "-273.15",
+          "note": "The coldest possible temperature."
+        },
+        {
+          "value": 300,
+          "text": "At which temperature do the Celsius and Fahrenheit scales show the same number?",
+          "choices": [
+            "0",
+            "-32",
+            "-273",
+            "-40"
+          ],
+          "answer": "-40",
+          "note": "The scales cross at -40."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Neck and Neck",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On which continent do giraffes live in the wild?",
+          "choices": [
+            "Asia",
+            "South America",
+            "Africa",
+            "Australia"
+          ],
+          "answer": "Africa",
+          "note": "Tall mammals on the savanna."
+        },
+        {
+          "value": 200,
+          "text": "What is a baby giraffe called?",
+          "choices": [
+            "Kid",
+            "Calf",
+            "Cub",
+            "Foal"
+          ],
+          "answer": "Calf",
+          "note": "Born standing and falls about six feet."
+        },
+        {
+          "value": 300,
+          "text": "What are the skin-covered, horn-like bony knobs on a giraffe's head called?",
+          "choices": [
+            "Ossicones",
+            "Antlers",
+            "Horns",
+            "Pedicles"
+          ],
+          "answer": "Ossicones",
+          "note": "Both sexes have them."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Long Hair, Don't Care",
+    "text": "The Manx cat has a long-haired version often given which Welsh-inspired name?",
+    "choices": [
+      "Manxie",
+      "Cymric",
+      "Celtic",
+      "Welsh Longhair"
+    ],
+    "answer": "Cymric",
+    "note": "The tailless cat from the Isle of Man, but fluffier."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 326,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Big Screen Showtunes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which real-life showman does Hugh Jackman play in The Greatest Showman (2017)?",
+          "choices": [
+            "P.T. Barnum",
+            "Harry Houdini",
+            "Buffalo Bill",
+            "Ringo Starr"
+          ],
+          "answer": "P.T. Barnum",
+          "note": "It is a circus of a movie."
+        },
+        {
+          "value": 200,
+          "text": "In Hairspray (2007), which TV dance show does Tracy Turnblad dream of joining?",
+          "choices": [
+            "American Bandstand",
+            "Soul Train",
+            "The Mickey Mouse Club",
+            "The Corny Collins Show"
+          ],
+          "answer": "The Corny Collins Show",
+          "note": "Big hair and big dreams."
+        },
+        {
+          "value": 300,
+          "text": "Which newcomer plays Tracy Turnblad in the 2007 film Hairspray?",
+          "choices": [
+            "Amanda Bynes",
+            "Zac Efron",
+            "Nikki Blonsky",
+            "Queen Latifah"
+          ],
+          "answer": "Nikki Blonsky",
+          "note": "Her first film role."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Earn Your Stripes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which striped wild cat is the largest living cat species?",
+          "choices": [
+            "Lion",
+            "Tiger",
+            "Jaguar",
+            "Leopard"
+          ],
+          "answer": "Tiger",
+          "note": "My relatives are fierce, but I am a tabby."
+        },
+        {
+          "value": 200,
+          "text": "Which of these is a collective noun for a group of tigers?",
+          "choices": [
+            "An ambush",
+            "A pride",
+            "A parliament",
+            "A pack"
+          ],
+          "answer": "An ambush",
+          "note": "A streak is another."
+        },
+        {
+          "value": 300,
+          "text": "What are the white eye-like spots on the backs of a tiger's ears called?",
+          "choices": [
+            "Rosettes",
+            "Tufts",
+            "Pinnae",
+            "Ocelli"
+          ],
+          "answer": "Ocelli",
+          "note": "False eyes that may confuse followers."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Paws at the Museum",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who painted the Mona Lisa?",
+          "choices": [
+            "Michelangelo",
+            "Raphael",
+            "Leonardo da Vinci",
+            "Botticelli"
+          ],
+          "answer": "Leonardo da Vinci",
+          "note": "She hangs in the Louvre."
+        },
+        {
+          "value": 200,
+          "text": "Who painted 'The Starry Night' in 1889?",
+          "choices": [
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Paul Cezanne",
+            "Edvard Munch"
+          ],
+          "answer": "Vincent van Gogh",
+          "note": "A swirl of stars."
+        },
+        {
+          "value": 300,
+          "text": "Who painted the melting clocks in 'The Persistence of Memory' (1931)?",
+          "choices": [
+            "Salvador Dali",
+            "Rene Magritte",
+            "Joan Miro",
+            "Pablo Picasso"
+          ],
+          "answer": "Salvador Dali",
+          "note": "A dream-like scene."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Antlers for All",
+    "text": "Which deer species is the only one in which females also regularly grow antlers?",
+    "choices": [
+      "Red deer",
+      "Reindeer",
+      "Moose",
+      "White-tailed deer"
+    ],
+    "answer": "Reindeer",
+    "note": "Also called caribou in North America."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 309,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Wand-erful Russos",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Alex Russo on Wizards of Waverly Place?",
+          "choices": [
+            "Demi Lovato",
+            "Selena Gomez",
+            "Miley Cyrus",
+            "Vanessa Hudgens"
+          ],
+          "answer": "Selena Gomez",
+          "note": "Alex had spells, sass and a sandwich shop."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Alex Russo's quirky best friend on Wizards of Waverly Place?",
+          "choices": [
+            "Harper Finkle",
+            "Gigi Hollingsworth",
+            "Lizzie McGuire",
+            "Zoey Brooks"
+          ],
+          "answer": "Harper Finkle",
+          "note": "Harper never knew about the magic for a surprisingly long time."
+        },
+        {
+          "value": 300,
+          "text": "In Wizards of Waverly Place, the Russo kids attend which wizard school?",
+          "choices": [
+            "Hex Hall",
+            "Sorcery Prep",
+            "Magic Academy",
+            "WizTech"
+          ],
+          "answer": "WizTech",
+          "note": "The wizards and the cats of the world agree: school is better with spells."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Torch Talk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who has hosted the US version of Survivor since season 1?",
+          "choices": [
+            "Phil Keoghan",
+            "Ryan Seacrest",
+            "Jeff Probst",
+            "Chris Harrison"
+          ],
+          "answer": "Jeff Probst",
+          "note": "He has been on the island for decades. No cat has that stamina."
+        },
+        {
+          "value": 200,
+          "text": "On Survivor, when a player is voted out, Jeff Probst snuffs out the player's...",
+          "choices": [
+            "Buff",
+            "Torch",
+            "Idol",
+            "Flag"
+          ],
+          "answer": "Torch",
+          "note": "The tribe has spoken. Time to go."
+        },
+        {
+          "value": 300,
+          "text": "In Survivor: Borneo, which two animals did juror Sue Hawk name in her final Tribal Council speech?",
+          "choices": [
+            "Snake and rat",
+            "Wolf and fox",
+            "Shark and crab",
+            "Eagle and vulture"
+          ],
+          "answer": "Snake and rat",
+          "note": "A famous speech from the very first season."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Diamond of the Season",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Bridgerton's Empire-waist gowns set off which 2021 fashion trend, named for the Regency era?",
+          "choices": [
+            "Cottagecore",
+            "Gorpcore",
+            "Barbiecore",
+            "Regencycore"
+          ],
+          "answer": "Regencycore",
+          "note": "Corsets, gloves and pearls came back in a big way."
+        },
+        {
+          "value": 200,
+          "text": "Which Bridgerton family dresses in loud citrus yellows, greens and oranges?",
+          "choices": [
+            "The Danburys",
+            "The Bridgertons",
+            "The Featheringtons",
+            "The Sheffields"
+          ],
+          "answer": "The Featheringtons",
+          "note": "Lemon yellow would make Lemon proud."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer for Bridgerton's first season?",
+          "choices": [
+            "Sandy Powell",
+            "Ellen Mirojnick",
+            "Colleen Atwood",
+            "Jenny Beavan"
+          ],
+          "answer": "Ellen Mirojnick",
+          "note": "She dressed a whole ballroom in color."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Club Rules",
+    "text": "The International Cat Association (TICA) was founded in which year?",
+    "choices": [
+      "1906",
+      "1955",
+      "1979",
+      "1991"
+    ],
+    "answer": "1979",
+    "note": "Cat fanciers have been organizing for a long time. I approve of any club that has treats."
+  }
+}

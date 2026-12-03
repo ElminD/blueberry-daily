@@ -1,0 +1,144 @@
+{
+  "day": 312,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Charleston Grande Dame",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Southern Charm cast member is the show's longtime grande dame, famous for her Charleston parties?",
+          "choices": [
+            "Cameran Eubanks",
+            "Naomie Olindo",
+            "Patricia Altschul",
+            "Madison LeCroy"
+          ],
+          "answer": "Patricia Altschul",
+          "note": "Bless her and her pearls."
+        },
+        {
+          "value": 200,
+          "text": "What is the first name of Patricia Altschul's longtime butler on Southern Charm?",
+          "choices": [
+            "Charles",
+            "Michael",
+            "Henry",
+            "Winston"
+          ],
+          "answer": "Michael",
+          "note": "Always at the ready with a tray."
+        },
+        {
+          "value": 300,
+          "text": "Southern Charm's Whitney Sudler-Smith made a 2010 documentary about which fashion designer?",
+          "choices": [
+            "Halston",
+            "Oscar de la Renta",
+            "Calvin Klein",
+            "Bill Blass"
+          ],
+          "answer": "Halston",
+          "note": "The film is called Ultrasuede: In Search of Halston."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Wheek Wheek",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What kind of animal is a guinea pig, despite its name?",
+          "choices": [
+            "A pig",
+            "A rabbit",
+            "A marsupial",
+            "A rodent"
+          ],
+          "answer": "A rodent",
+          "note": "No pig and no Guinea. Just a very vocal rodent."
+        },
+        {
+          "value": 200,
+          "text": "Guinea pigs cannot make their own supply of which vitamin and need it in their food?",
+          "choices": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "answer": "Vitamin C",
+          "note": "Fresh veggies like bell peppers help."
+        },
+        {
+          "value": 300,
+          "text": "Guinea pigs lack which enzyme, the reason they need dietary vitamin C?",
+          "choices": [
+            "Lipase",
+            "L-gulonolactone oxidase",
+            "Amylase",
+            "Catalase"
+          ],
+          "answer": "L-gulonolactone oxidase",
+          "note": "A broken gene in their ancestors means no vitamin C factory."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Keeping It BeReal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which company launched Threads in July 2023?",
+          "choices": [
+            "Meta",
+            "X Corp",
+            "Snap",
+            "ByteDance"
+          ],
+          "answer": "Meta",
+          "note": "It rolled out as an Instagram companion."
+        },
+        {
+          "value": 200,
+          "text": "How many minutes did BeReal give users to post after the daily notification?",
+          "choices": [
+            "Five",
+            "Ten",
+            "Sixty",
+            "Two"
+          ],
+          "answer": "Two",
+          "note": "Two minutes and no filters."
+        },
+        {
+          "value": 300,
+          "text": "BeReal was created in 2020 in which country?",
+          "choices": [
+            "Canada",
+            "Sweden",
+            "France",
+            "Brazil"
+          ],
+          "answer": "France",
+          "note": "Photos from the front and back cameras at once."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Featuring Who?",
+    "text": "Which New Zealand singer is featured on Gotye's 2011 hit 'Somebody That I Used to Know'?",
+    "choices": [
+      "Lorde",
+      "Sia",
+      "Florence Welch",
+      "Kimbra"
+    ],
+    "answer": "Kimbra",
+    "note": "A duet that defined the early 2010s."
+  }
+}

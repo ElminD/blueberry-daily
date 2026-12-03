@@ -1,0 +1,144 @@
+{
+  "day": 320,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Down Under Wonders",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which spinning Looney Tunes character is based on the Tasmanian devil?",
+          "choices": [
+            "Tweety",
+            "Pepe Le Pew",
+            "Taz",
+            "Foghorn Leghorn"
+          ],
+          "answer": "Taz",
+          "note": "A real devil is much smaller and less spinny."
+        },
+        {
+          "value": 200,
+          "text": "Which small 'smiling' marsupial lives on Rottnest Island?",
+          "choices": [
+            "Numbat",
+            "Quokka",
+            "Quoll",
+            "Bilby"
+          ],
+          "answer": "Quokka",
+          "note": "The happiest selfie subject."
+        },
+        {
+          "value": 300,
+          "text": "What is the proper name of the extinct striped marsupial nicknamed the Tasmanian tiger?",
+          "choices": [
+            "Thylacine",
+            "Thylamine",
+            "Dasyure",
+            "Wombat"
+          ],
+          "answer": "Thylacine",
+          "note": "It was neither a tiger nor a cat."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Neck and Neckline",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The curved top edge of a sweetheart neckline resembles the top of which shape?",
+          "choices": [
+            "A star",
+            "A wave",
+            "A diamond",
+            "A heart"
+          ],
+          "answer": "A heart",
+          "note": "Romantic, rather than cat-themed."
+        },
+        {
+          "value": 200,
+          "text": "What do the British call a turtleneck?",
+          "choices": [
+            "A boat neck",
+            "A cowl",
+            "A polo neck",
+            "A crew neck"
+          ],
+          "answer": "A polo neck",
+          "note": "Same sweater, different word."
+        },
+        {
+          "value": 300,
+          "text": "What does the French word 'bateau', as in bateau neckline, mean?",
+          "choices": [
+            "Bow",
+            "Boat",
+            "Bay",
+            "Band"
+          ],
+          "answer": "Boat",
+          "note": "A wide, shallow neckline that runs shoulder to shoulder."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Housewife Hustles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which real estate brokerage, co-founded by Mauricio Umansky, is seen in Buying Beverly Hills?",
+          "choices": [
+            "The Agency",
+            "Compass",
+            "Douglas Elliman",
+            "The Oppenheim Group"
+          ],
+          "answer": "The Agency",
+          "note": "Mauricio is married to Kyle Richards."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Dorit Kemsley's swimwear line?",
+          "choices": [
+            "Malibu Waves",
+            "Rodeo Resort",
+            "Palm Springs Pool",
+            "Beverly Beach"
+          ],
+          "answer": "Beverly Beach",
+          "note": "Sun and sand."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Crystal Kung Minkoff's coconut products company?",
+          "choices": [
+            "Coco Crystal",
+            "Kung Coconut",
+            "Real Coco",
+            "Minkoff Nut"
+          ],
+          "answer": "Real Coco",
+          "note": "Coconut Fig might appreciate it."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Sassy Pants",
+    "text": "Which actress voices Sassy the cat in Homeward Bound: The Incredible Journey (1993)?",
+    "choices": [
+      "Meryl Streep",
+      "Goldie Hawn",
+      "Diane Keaton",
+      "Sally Field"
+    ],
+    "answer": "Sally Field",
+    "note": "A Himalayan cat in a movie about getting home. Cozy."
+  }
+}

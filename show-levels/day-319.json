@@ -1,0 +1,144 @@
+{
+  "day": 319,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Hello, It's Adele",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do the numbers in Adele's album titles 19, 21, 25 and 30 refer to?",
+          "choices": [
+            "The year she recorded",
+            "The track count",
+            "The week they topped the charts",
+            "Her age"
+          ],
+          "answer": "Her age",
+          "note": "A simple, smart naming plan."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the James Bond theme Adele released in 2012?",
+          "choices": [
+            "Spectre",
+            "Quantum",
+            "Skyfall",
+            "Goldfinger"
+          ],
+          "answer": "Skyfall",
+          "note": "It won an Oscar."
+        },
+        {
+          "value": 300,
+          "text": "Adele graduated in 2006 from which London performing arts school?",
+          "choices": [
+            "Royal Academy",
+            "The BRIT School",
+            "Guildhall",
+            "Italia Conti"
+          ],
+          "answer": "The BRIT School",
+          "note": "Other stars went there too."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Count on Me",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many items make one dozen?",
+          "choices": [
+            "12",
+            "10",
+            "11",
+            "14"
+          ],
+          "answer": "12",
+          "note": "A dozen cookies would be a good start for a cat."
+        },
+        {
+          "value": 200,
+          "text": "How many items make a gross?",
+          "choices": [
+            "100",
+            "120",
+            "288",
+            "144"
+          ],
+          "answer": "144",
+          "note": "A dozen dozen."
+        },
+        {
+          "value": 300,
+          "text": "What is the next number in the Fibonacci sequence 1, 1, 2, 3, 5, 8?",
+          "choices": [
+            "11",
+            "12",
+            "13",
+            "16"
+          ],
+          "answer": "13",
+          "note": "Add the last two numbers: 5 plus 8."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Sul Sul!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the made-up language the characters speak in The Sims?",
+          "choices": [
+            "Sim-Speak",
+            "Simlish",
+            "Plumbese",
+            "Sulish"
+          ],
+          "answer": "Simlish",
+          "note": "Sul sul means hello."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the green diamond that floats above the Sim you control?",
+          "choices": [
+            "Plumbob",
+            "Greenstone",
+            "Emerald",
+            "Plumbline"
+          ],
+          "answer": "Plumbob",
+          "note": "It turns red when your Sim is in trouble."
+        },
+        {
+          "value": 300,
+          "text": "Which game designer created the original 2000 game The Sims?",
+          "choices": [
+            "Sid Meier",
+            "Shigeru Miyamoto",
+            "Hideo Kojima",
+            "Will Wright"
+          ],
+          "answer": "Will Wright",
+          "note": "He also made SimCity."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Inaugural Ball Gown",
+    "text": "Which young designer made Michelle Obama's white one-shoulder 2009 inaugural ball gown?",
+    "choices": [
+      "Jason Wu",
+      "Vera Wang",
+      "Zac Posen",
+      "Narciso Rodriguez"
+    ],
+    "answer": "Jason Wu",
+    "note": "A chiffon moment."
+  }
+}
