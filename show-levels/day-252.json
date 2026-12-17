@@ -1,0 +1,144 @@
+{
+  "day": 252,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Twelve Days of Quizmas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the carol 'The Twelve Days of Christmas', what is the gift on the first day?",
+          "choices": [
+            "A partridge in a pear tree",
+            "Two turtle doves",
+            "Three French hens",
+            "Four calling birds"
+          ],
+          "answer": "A partridge in a pear tree",
+          "note": "The most famous gift."
+        },
+        {
+          "value": 200,
+          "text": "In the carol 'The Twelve Days of Christmas', what is the gift on the fifth day?",
+          "choices": [
+            "Five golden eggs",
+            "Five gold rings",
+            "Five silver bells",
+            "Five turtle doves"
+          ],
+          "answer": "Five gold rings",
+          "note": "Gold rings, gold sparkle, gold star."
+        },
+        {
+          "value": 300,
+          "text": "In the standard 1909 version of 'The Twelve Days of Christmas', what are the twelve doing on the twelfth day?",
+          "choices": [
+            "Pipers piping",
+            "Lords a-leaping",
+            "Drummers drumming",
+            "Ladies dancing"
+          ],
+          "answer": "Drummers drumming",
+          "note": "Drums for the last day."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Clowning Around",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Wild clownfish live in which warm-water habitat built by tiny animals?",
+          "choices": [
+            "Kelp forest",
+            "Mangrove swamp",
+            "Open ocean",
+            "Coral reef"
+          ],
+          "answer": "Coral reef",
+          "note": "Finding Nemo's home."
+        },
+        {
+          "value": 200,
+          "text": "Clownfish shelter among which stinging animal?",
+          "choices": [
+            "Sea anemone",
+            "Jellyfish",
+            "Sea urchin",
+            "Starfish"
+          ],
+          "answer": "Sea anemone",
+          "note": "A stinging friend."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for starting life male and later changing to female, as clownfish do?",
+          "choices": [
+            "Parthenogenesis",
+            "Protandry",
+            "Metamorphosis",
+            "Protogyny"
+          ],
+          "answer": "Protandry",
+          "note": "A vet-level word."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Small but Fierce",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Fishing cats are named for catching which prey?",
+          "choices": [
+            "Birds",
+            "Mice",
+            "Fish",
+            "Frogs"
+          ],
+          "answer": "Fish",
+          "note": "A cat who loves water."
+        },
+        {
+          "value": 200,
+          "text": "Black-footed cats, tiny spotted hunters, live wild on which continent?",
+          "choices": [
+            "Asia",
+            "South America",
+            "Australia",
+            "Africa"
+          ],
+          "answer": "Africa",
+          "note": "Tiny but fierce."
+        },
+        {
+          "value": 300,
+          "text": "Besides India and Nepal, rusty-spotted cats live on which island nation?",
+          "choices": [
+            "Sri Lanka",
+            "Madagascar",
+            "Indonesia",
+            "Cyprus"
+          ],
+          "answer": "Sri Lanka",
+          "note": "One of the smallest wild cats."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "June Bride Showdown",
+    "text": "In 'Bride Wars' (2009), both brides dream of marrying at which New York hotel?",
+    "choices": [
+      "The Ritz",
+      "The Plaza",
+      "The Waldorf",
+      "The St. Regis"
+    ],
+    "answer": "The Plaza",
+    "note": "Two brides, one date."
+  }
+}

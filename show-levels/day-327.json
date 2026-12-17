@@ -1,0 +1,144 @@
+{
+  "day": 327,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Hard Rock Scale",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which gem sits at the top of the Mohs scale with a hardness of 10?",
+          "choices": [
+            "Ruby",
+            "Emerald",
+            "Topaz",
+            "Diamond"
+          ],
+          "answer": "Diamond",
+          "note": "A girl's best friend is also the hardest."
+        },
+        {
+          "value": 200,
+          "text": "Which soft mineral anchors the bottom of the Mohs scale at 1?",
+          "choices": [
+            "Gypsum",
+            "Calcite",
+            "Talc",
+            "Quartz"
+          ],
+          "answer": "Talc",
+          "note": "Baby powder, essentially."
+        },
+        {
+          "value": 300,
+          "text": "Ruby and sapphire share which Mohs hardness value?",
+          "choices": [
+            "7",
+            "9",
+            "8",
+            "10"
+          ],
+          "answer": "9",
+          "note": "Both are corundum."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Fancy Footwork",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Dancing with the Stars, which ballroom dance shares its name with the NATO alphabet word for F?",
+          "choices": [
+            "Foxtrot",
+            "Tango",
+            "Waltz",
+            "Rumba"
+          ],
+          "answer": "Foxtrot",
+          "note": "Smooth and elegant."
+        },
+        {
+          "value": 200,
+          "text": "Which dramatic Spanish dance on Dancing with the Stars is modeled on a bullfight?",
+          "choices": [
+            "Samba",
+            "Salsa",
+            "Cha-cha",
+            "Paso doble"
+          ],
+          "answer": "Paso doble",
+          "note": "Capes and stomping."
+        },
+        {
+          "value": 300,
+          "text": "Which Fresh Prince of Bel-Air actor won season 19 of Dancing with the Stars with Witney Carson?",
+          "choices": [
+            "Carlton Banks",
+            "Tatyana Ali",
+            "Alfonso Ribeiro",
+            "Will Smith"
+          ],
+          "answer": "Alfonso Ribeiro",
+          "note": "Some of his moves included the Carlton."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Light as a Feather",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What are the soft, fluffy insulating feathers under a bird's outer feathers called?",
+          "choices": [
+            "Quill",
+            "Down",
+            "Vane",
+            "Barb"
+          ],
+          "answer": "Down",
+          "note": "The fluff in cozy jackets."
+        },
+        {
+          "value": 200,
+          "text": "What is the ridge on a bird's breastbone where the flight muscles attach?",
+          "choices": [
+            "Keel",
+            "Crest",
+            "Spine",
+            "Crop"
+          ],
+          "answer": "Keel",
+          "note": "Most flying birds have a deep one."
+        },
+        {
+          "value": 300,
+          "text": "What is the formal name of the preen gland at the base of a bird's tail?",
+          "choices": [
+            "Syrinx",
+            "Cloaca",
+            "Proventriculus",
+            "Uropygial gland"
+          ],
+          "answer": "Uropygial gland",
+          "note": "Birds spread oil from it with their beaks."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Sacred Sacrum",
+    "text": "A cat's sacrum is made of how many fused vertebrae?",
+    "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "Seven"
+    ],
+    "answer": "Three",
+    "note": "Cats have seven cervical vertebrae, like giraffes."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 346,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Coat Science",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A black cat with a white chest and white paws gets which formalwear nickname?",
+          "choices": [
+            "Calico",
+            "Tortie",
+            "Tuxedo",
+            "Pointed"
+          ],
+          "answer": "Tuxedo",
+          "note": "Dressy and ready for dinner, just like my navy striped tie."
+        },
+        {
+          "value": 200,
+          "text": "A single small white spot on a cat's chest has what jewelry-inspired name?",
+          "choices": [
+            "Blaze",
+            "Mitten",
+            "Stockings",
+            "Locket"
+          ],
+          "answer": "Locket",
+          "note": "A tiny white locket, hand-painted by genetics."
+        },
+        {
+          "value": 300,
+          "text": "Which gene is responsible for white spotting in cats?",
+          "choices": [
+            "KIT",
+            "ASIP",
+            "TYR",
+            "MC1R"
+          ],
+          "answer": "KIT",
+          "note": "A gene with a big job, and a very small name."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Blue Jean Baby",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the number of the original Levi's button-fly jean?",
+          "choices": [
+            "301",
+            "501",
+            "511",
+            "550"
+          ],
+          "answer": "501",
+          "note": "Five-oh-one, a number that never goes out of style."
+        },
+        {
+          "value": 200,
+          "text": "Levi Strauss & Co. was founded and is headquartered in which city?",
+          "choices": [
+            "Los Angeles",
+            "New York",
+            "San Francisco",
+            "Oakland"
+          ],
+          "answer": "San Francisco",
+          "note": "A Gold Rush city for the original work pants."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the double-arc stitching on the back pockets of Levi's jeans?",
+          "choices": [
+            "Selvedge",
+            "Rivet",
+            "Tab",
+            "Arcuate"
+          ],
+          "answer": "Arcuate",
+          "note": "A little flourish that has been on Levi's pockets for a very long time."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Into the Tank",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Shark Tank, what are the investors who hear the pitches called?",
+          "choices": [
+            "Sharks",
+            "Whales",
+            "Dolphins",
+            "Barracudas"
+          ],
+          "answer": "Sharks",
+          "note": "Hungry for a deal, much like me at dinner time."
+        },
+        {
+          "value": 200,
+          "text": "Which Shark goes by the nickname Mr. Wonderful?",
+          "choices": [
+            "Mark Cuban",
+            "Kevin O'Leary",
+            "Daymond John",
+            "Robert Herjavec"
+          ],
+          "answer": "Kevin O'Leary",
+          "note": "Wonderful, but not as wonderful as a warm sunbeam."
+        },
+        {
+          "value": 300,
+          "text": "Shark Tank's format is known by which title in the UK and Canada?",
+          "choices": [
+            "Lions' Lair",
+            "Tigers' Cave",
+            "Dragons' Den",
+            "Wolves' Pack"
+          ],
+          "answer": "Dragons' Den",
+          "note": "Different beasts, same dealmaking."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Bonjour, Emily",
+    "text": "In Emily in Paris season 1, Emily joins a Paris marketing firm with which name?",
+    "choices": [
+      "Maison Lumiere",
+      "Atelier Rouge",
+      "Agence Belle",
+      "Savoir"
+    ],
+    "answer": "Savoir",
+    "note": "Savoir means 'to know.' I know where the treats are."
+  }
+}

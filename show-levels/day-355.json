@@ -1,0 +1,144 @@
+{
+  "day": 355,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Sole Survivors",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the first Survivor (US) player to win twice, in Pearl Islands and Heroes vs. Villains?",
+          "choices": [
+            "Parvati Shallow",
+            "Rob Mariano",
+            "Natalie Anderson",
+            "Sandra Diaz-Twine"
+          ],
+          "answer": "Sandra Diaz-Twine",
+          "note": "Sandra is a legend in the game."
+        },
+        {
+          "value": 200,
+          "text": "Who won Survivor: Winners at War (season 40), after first winning Cagayan?",
+          "choices": [
+            "Tony Vlachos",
+            "Natalie Anderson",
+            "Sarah Lacina",
+            "Ben Driebergen"
+          ],
+          "answer": "Tony Vlachos",
+          "note": "A two-time winner, with a famous spy shack."
+        },
+        {
+          "value": 300,
+          "text": "Who won Survivor: The Australian Outback, season 2 of the US show?",
+          "choices": [
+            "Colby Donaldson",
+            "Tina Wesson",
+            "Jerri Manthey",
+            "Keith Famie"
+          ],
+          "answer": "Tina Wesson",
+          "note": "Outback winner, outwit, outlast."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Egg-cellent Mammals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which duck-billed, egg-laying mammal lives in eastern Australia?",
+          "choices": [
+            "Wombat",
+            "Quokka",
+            "Platypus",
+            "Numbat"
+          ],
+          "answer": "Platypus",
+          "note": "A mammal with a bill, a tail like a beaver and a very odd family tree."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the zoological order of egg-laying mammals?",
+          "choices": [
+            "Marsupials",
+            "Placentals",
+            "Cetaceans",
+            "Monotremes"
+          ],
+          "answer": "Monotremes",
+          "note": "Only the platypus and the echidnas still lay eggs."
+        },
+        {
+          "value": 300,
+          "text": "A male platypus delivers venom with which body part?",
+          "choices": [
+            "A spur on the hind leg",
+            "A fang",
+            "A tail barb",
+            "A stinger"
+          ],
+          "answer": "A spur on the hind leg",
+          "note": "Males have the spur and the venom."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Silhouette Says",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A flared A-line skirt, narrow at the top and wide at the hem, resembles which capital letter?",
+          "choices": [
+            "V",
+            "A",
+            "H",
+            "X"
+          ],
+          "answer": "A",
+          "note": "Simple shape, simple name."
+        },
+        {
+          "value": 200,
+          "text": "Where on the body does the raised waistline of an empire waist sit?",
+          "choices": [
+            "At the natural waist",
+            "At the hip",
+            "Just below the bust",
+            "Above the bust"
+          ],
+          "answer": "Just below the bust",
+          "note": "A style popular in the early 1800s and still loved."
+        },
+        {
+          "value": 300,
+          "text": "Fabric cut on the bias is cut at what angle, in degrees, to the grain?",
+          "choices": [
+            "30 degrees",
+            "60 degrees",
+            "90 degrees",
+            "45 degrees"
+          ],
+          "answer": "45 degrees",
+          "note": "A cut that drapes like water."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Serval Service",
+    "text": "A Savannah kitten with a serval as one parent is labeled with which two-character code?",
+    "choices": [
+      "F1",
+      "F2",
+      "F4",
+      "SBT"
+    ],
+    "answer": "F1",
+    "note": "F1 kittens are the closest to the wild side."
+  }
+}

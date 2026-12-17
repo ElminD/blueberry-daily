@@ -1,0 +1,144 @@
+{
+  "day": 272,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Dares and Double Agents",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted the original run of Fear Factor on NBC from 2001 to 2006?",
+          "choices": [
+            "Joe Rogan",
+            "Ryan Seacrest",
+            "Mario Lopez",
+            "Ludacris"
+          ],
+          "answer": "Joe Rogan",
+          "note": "Nobody ate a bug on my watch."
+        },
+        {
+          "value": 200,
+          "text": "Who has hosted MTV's The Challenge since The Gauntlet 2?",
+          "choices": [
+            "Jonny Moseley",
+            "T.J. Lavin",
+            "Dave Mirra",
+            "Mark Long"
+          ],
+          "answer": "T.J. Lavin",
+          "note": "A long-running host for a long-running show."
+        },
+        {
+          "value": 300,
+          "text": "Which future news anchor hosted the first two seasons of The Mole?",
+          "choices": [
+            "Ahmad Rashad",
+            "Jon Kelley",
+            "Anderson Cooper",
+            "Alex Wagner"
+          ],
+          "answer": "Anderson Cooper",
+          "note": "Before the news, there was a game."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Madison Avenue",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor plays Don Draper in Mad Men?",
+          "choices": [
+            "John Slattery",
+            "Vincent Kartheiser",
+            "Bryan Cranston",
+            "Jon Hamm"
+          ],
+          "answer": "Jon Hamm",
+          "note": "He was the face of the 60s."
+        },
+        {
+          "value": 200,
+          "text": "At which ad agency does Don Draper work when Mad Men begins?",
+          "choices": [
+            "Sterling Cooper",
+            "McCann Erickson",
+            "Young and Rubicam",
+            "Pryce and Co"
+          ],
+          "answer": "Sterling Cooper",
+          "note": "A Madison Avenue powerhouse."
+        },
+        {
+          "value": 300,
+          "text": "What name was Don Draper born with?",
+          "choices": [
+            "Don Francis",
+            "Dick Whitman",
+            "Archie Whitman",
+            "Adam Whitman"
+          ],
+          "answer": "Dick Whitman",
+          "note": "A new name for a new life."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Think Pink Panther",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Pink Panther films, which bumbling French inspector is on the case?",
+          "choices": [
+            "Inspector Gadget",
+            "Inspector Dreyfus",
+            "Inspector Clouseau",
+            "Hercule Poirot"
+          ],
+          "answer": "Inspector Clouseau",
+          "note": "A clumsy detective with a big mustache."
+        },
+        {
+          "value": 200,
+          "text": "Who composed the slinky theme for The Pink Panther (1963)?",
+          "choices": [
+            "Quincy Jones",
+            "Burt Bacharach",
+            "Nelson Riddle",
+            "Henry Mancini"
+          ],
+          "answer": "Henry Mancini",
+          "note": "The theme sounds like a cat sneaking around."
+        },
+        {
+          "value": 300,
+          "text": "Which animation studio created the cartoon panther for the opening titles of The Pink Panther (1963)?",
+          "choices": [
+            "DePatie-Freleng",
+            "Hanna-Barbera",
+            "Pixar",
+            "Disney"
+          ],
+          "answer": "DePatie-Freleng",
+          "note": "The pink cat became a star of his own."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Sky-High Address",
+    "text": "The Burj Khalifa skyscraper stands in which city?",
+    "choices": [
+      "Abu Dhabi",
+      "Dubai",
+      "Doha",
+      "Riyadh"
+    ],
+    "answer": "Dubai",
+    "note": "The tallest building in the world."
+  }
+}

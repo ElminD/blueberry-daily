@@ -1,0 +1,144 @@
+{
+  "day": 171,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Virtual Pet Shop",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Neopets' main in-game currency is called what?",
+          "choices": [
+            "Petcoins",
+            "Kinzcash",
+            "Gold Bells",
+            "Neopoints"
+          ],
+          "answer": "Neopoints",
+          "note": "Spent on virtual treats, like a good cat."
+        },
+        {
+          "value": 200,
+          "text": "On Club Penguin, the small furry pets players adopted were called what?",
+          "choices": [
+            "Puffles",
+            "Fluffles",
+            "Snufflies",
+            "Wuzzles"
+          ],
+          "answer": "Puffles",
+          "note": "Puffles came in many colors."
+        },
+        {
+          "value": 300,
+          "text": "Webkinz plush pets, each with a secret code, were made by which company?",
+          "choices": [
+            "Hasbro",
+            "Ganz",
+            "Mattel",
+            "Build-A-Bear"
+          ],
+          "answer": "Ganz",
+          "note": "Each plush came with a code for the online world."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Pixar Feelings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Inside Out (2015), which cheerful yellow emotion is voiced by Amy Poehler?",
+          "choices": [
+            "Sadness",
+            "Anger",
+            "Joy",
+            "Disgust"
+          ],
+          "answer": "Joy",
+          "note": "Joy is a purr on legs."
+        },
+        {
+          "value": 200,
+          "text": "In Inside Out (2015), what is the name of Riley's imaginary friend?",
+          "choices": [
+            "Bong Bing",
+            "Bobo",
+            "Mr. Giggles",
+            "Bing Bong"
+          ],
+          "answer": "Bing Bong",
+          "note": "Part cat, part elephant, part cotton candy."
+        },
+        {
+          "value": 300,
+          "text": "In Coco, Miguel's companion Dante is which hairless dog breed?",
+          "choices": [
+            "Xoloitzcuintli",
+            "Chihuahua",
+            "Chinese Crested",
+            "Peruvian Inca Orchid"
+          ],
+          "answer": "Xoloitzcuintli",
+          "note": "A real breed from Mexico, often called Xolo."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Starter for Ten",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On the UK quiz show Mastermind, what color is the contestants' chair?",
+          "choices": [
+            "Red",
+            "Black",
+            "Blue",
+            "Green"
+          ],
+          "answer": "Black",
+          "note": "Spotlight, black chair, big nerves."
+        },
+        {
+          "value": 200,
+          "text": "Pointless co-host Richard Osman sat beside which host from 2009 to 2022?",
+          "choices": [
+            "Bradley Walsh",
+            "Ben Shephard",
+            "Alexander Armstrong",
+            "Jeremy Vine"
+          ],
+          "answer": "Alexander Armstrong",
+          "note": "The UK quiz show with the lowest score wins."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted the original run of University Challenge from 1962 to 1987?",
+          "choices": [
+            "Jeremy Paxman",
+            "Magnus Magnusson",
+            "Bob Holness",
+            "Bamber Gascoigne"
+          ],
+          "answer": "Bamber Gascoigne",
+          "note": "Starter for ten, no phone-a-friend."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Carb Confession",
+    "text": "On Vanderpump Rules season 8, newcomer Charli Burnett said she had never eaten which food?",
+    "choices": [
+      "Pasta",
+      "Pizza",
+      "Bread",
+      "Rice"
+    ],
+    "answer": "Pasta",
+    "note": "Cats would happily share a noodle."
+  }
+}

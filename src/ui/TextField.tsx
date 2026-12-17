@@ -8,6 +8,8 @@ type TextFieldProps = Omit<InputHTMLAttributes<HTMLInputElement>, 'type'> & {
   hideLabel?: boolean;
   /** Short help text under the field. */
   hint?: string;
+  /** Hide what is typed, for passwords. */
+  secret?: boolean;
 };
 
 /**
@@ -18,6 +20,7 @@ export function TextField({
   label,
   hideLabel = false,
   hint,
+  secret = false,
   id,
   className,
   enterKeyHint = 'done',
@@ -35,7 +38,7 @@ export function TextField({
       <span className="bb-frame bb-field__frame">
         <input
           id={inputId}
-          type="text"
+          type={secret ? 'password' : 'text'}
           className="bb-field__input"
           autoCapitalize="off"
           autoCorrect="off"

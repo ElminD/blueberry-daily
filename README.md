@@ -1,6 +1,6 @@
 # Blueberry Daily
 
-A small daily trivia game themed around a cat called Blueberry. It is a static web app, built to be added to a phone home screen.
+A small daily trivia game themed around a cat called Blueberry. It is a web app, built to be added to a phone home screen. A small server adds optional accounts and leaderboards; without it the app plays the same.
 
 ## Run it
 
@@ -15,6 +15,7 @@ npm run check
 ## Docs
 
 - `CONTEXT.md` defines the vocabulary used in the code and docs.
+- `docs/ACCOUNTS.md` covers accounts, leaderboards and the Railway setup.
 - `docs/adr/` holds the architecture decision records.
 - `docs/PLAN.md` describes the build plan.
 

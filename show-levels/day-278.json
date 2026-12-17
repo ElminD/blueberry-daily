@@ -1,0 +1,144 @@
+{
+  "day": 278,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Odd Job Titles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Bachelor season 20, the sisters Emily and Haley Ferguson had which one-word 'occupation' on screen?",
+          "choices": [
+            "Waitress",
+            "Cheerleader",
+            "Twin",
+            "Dancer"
+          ],
+          "answer": "Twin",
+          "note": "Two for the price of one."
+        },
+        {
+          "value": 200,
+          "text": "On The Bachelor season 21, Alexis Waters's job title was 'Aspiring ___ Trainer'. Which animal?",
+          "choices": [
+            "Seal",
+            "Penguin",
+            "Whale",
+            "Dolphin"
+          ],
+          "answer": "Dolphin",
+          "note": "A job title for the memory books."
+        },
+        {
+          "value": 300,
+          "text": "On The Bachelorette season 12, Daniel Maguire's on-screen occupation was which nationality?",
+          "choices": [
+            "Canadian",
+            "Hockey Player",
+            "Lumberjack",
+            "Moose Wrangler"
+          ],
+          "answer": "Canadian",
+          "note": "A very polite job title."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Cheek to Cheek",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Where does a hamster stuff food to carry it home?",
+          "choices": [
+            "Burrow",
+            "Cheek pouches",
+            "Tail",
+            "Fur"
+          ],
+          "answer": "Cheek pouches",
+          "note": "Hamster cheeks can hold plenty."
+        },
+        {
+          "value": 200,
+          "text": "The popular golden hamster is named for which country?",
+          "choices": [
+            "Turkey",
+            "Lebanon",
+            "Syria",
+            "Jordan"
+          ],
+          "answer": "Syria",
+          "note": "Also called the Syrian hamster."
+        },
+        {
+          "value": 300,
+          "text": "Where do Syrian hamsters' paired scent glands sit?",
+          "choices": [
+            "The chest",
+            "The ears",
+            "The tail base",
+            "The flanks"
+          ],
+          "answer": "The flanks",
+          "note": "Darker spots on the hips."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Drugstore Run",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Maybelline Great Lash mascara comes in a tube of which two colors?",
+          "choices": [
+            "Pink and green",
+            "Blue and yellow",
+            "Pink and purple",
+            "Black and gold"
+          ],
+          "answer": "Pink and green",
+          "note": "A drugstore classic."
+        },
+        {
+          "value": 200,
+          "text": "Maybelline's name blends the name Mabel with which petroleum jelly brand?",
+          "choices": [
+            "Chapstick",
+            "Vaseline",
+            "Blistex",
+            "Noxzema"
+          ],
+          "answer": "Vaseline",
+          "note": "Mabel plus Vaseline."
+        },
+        {
+          "value": 300,
+          "text": "In which US city was Maybelline founded in 1915?",
+          "choices": [
+            "New York",
+            "Los Angeles",
+            "Chicago",
+            "Detroit"
+          ],
+          "answer": "Chicago",
+          "note": "It started in the Windy City."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Rising Up",
+    "text": "Survivor's song 'Eye of the Tiger' was written for which 1982 film?",
+    "choices": [
+      "Rocky II",
+      "Rocky IV",
+      "First Blood",
+      "Rocky III"
+    ],
+    "answer": "Rocky III",
+    "note": "A song for the tiger in all of us."
+  }
+}

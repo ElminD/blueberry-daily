@@ -1,0 +1,144 @@
+{
+  "day": 269,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "McQueen of Hearts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which motif is on Alexander McQueen's famous silk scarves?",
+          "choices": [
+            "Roses",
+            "Skulls",
+            "Butterflies",
+            "Crowns"
+          ],
+          "answer": "Skulls",
+          "note": "A scarf with a bold look."
+        },
+        {
+          "value": 200,
+          "text": "At which French house was Alexander McQueen head designer from 1996 to 2001?",
+          "choices": [
+            "Dior",
+            "Chanel",
+            "Givenchy",
+            "Balmain"
+          ],
+          "answer": "Givenchy",
+          "note": "A British designer in Paris."
+        },
+        {
+          "value": 300,
+          "text": "The towering curved boots from McQueen's spring 2010 show are named after which animal?",
+          "choices": [
+            "Pangolin",
+            "Tortoise",
+            "Lobster",
+            "Armadillo"
+          ],
+          "answer": "Armadillo",
+          "note": "They were famously difficult to walk in."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Can You Hear Meow?",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which company bought WhatsApp in 2014?",
+          "choices": [
+            "Facebook",
+            "Google",
+            "Yahoo",
+            "Twitter"
+          ],
+          "answer": "Facebook",
+          "note": "A big messaging deal."
+        },
+        {
+          "value": 200,
+          "text": "Which company bought Skype in 2011?",
+          "choices": [
+            "Google",
+            "Microsoft",
+            "Apple",
+            "Cisco"
+          ],
+          "answer": "Microsoft",
+          "note": "Video calls got a new owner."
+        },
+        {
+          "value": 300,
+          "text": "Which online auction company bought Skype in 2005?",
+          "choices": [
+            "PayPal",
+            "Amazon",
+            "eBay",
+            "Yahoo"
+          ],
+          "answer": "eBay",
+          "note": "Skype changed owners more than once."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Claws for Applause",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cat claws are made of the same protein as human fingernails. What is it?",
+          "choices": [
+            "Collagen",
+            "Calcium",
+            "Chitin",
+            "Keratin"
+          ],
+          "answer": "Keratin",
+          "note": "Scratching posts keep the outer layer shed."
+        },
+        {
+          "value": 200,
+          "text": "On which paws does a typical cat have dewclaws?",
+          "choices": [
+            "Front paws",
+            "Back paws",
+            "All four paws",
+            "Hind legs only"
+          ],
+          "answer": "Front paws",
+          "note": "A little extra thumb-like claw."
+        },
+        {
+          "value": 300,
+          "text": "From which toe bone does a cat's claw grow?",
+          "choices": [
+            "The proximal phalanx",
+            "The distal phalanx",
+            "The metacarpal",
+            "The middle phalanx"
+          ],
+          "answer": "The distal phalanx",
+          "note": "The third phalanx, the last bone in the toe."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Motor Yacht Memory",
+    "text": "Which yacht was used in Below Deck seasons 4 and 5?",
+    "choices": [
+      "Honor",
+      "My Seanna",
+      "Valor",
+      "Eros"
+    ],
+    "answer": "Valor",
+    "note": "Valor sailed through several drama-filled seasons."
+  }
+}

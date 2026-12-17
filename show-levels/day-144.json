@@ -1,0 +1,144 @@
+{
+  "day": 144,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Laugh Track",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Timon, the wisecracking pal of Pumbaa the warthog, is what kind of animal?",
+          "choices": [
+            "A meerkat",
+            "A mongoose",
+            "A prairie dog",
+            "A lemur"
+          ],
+          "answer": "A meerkat",
+          "note": "Hakuna matata means no worries. I agree after a nap."
+        },
+        {
+          "value": 200,
+          "text": "In a spotted hyena clan, which sex is dominant and leads?",
+          "choices": [
+            "Males",
+            "Females",
+            "Neither, they take turns",
+            "The oldest male only"
+          ],
+          "answer": "Females",
+          "note": "Girl power. The queen rules."
+        },
+        {
+          "value": 300,
+          "text": "Which small member of the hyena family eats mainly termites?",
+          "choices": [
+            "Aardvark",
+            "Bat-eared fox",
+            "Aardwolf",
+            "Fossa"
+          ],
+          "answer": "Aardwolf",
+          "note": "It can eat thousands of termites in one night."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Dress Rehearsal",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name for a long dress that falls to the ankles or floor?",
+          "choices": [
+            "Mini dress",
+            "Midi dress",
+            "Sheath dress",
+            "Maxi dress"
+          ],
+          "answer": "Maxi dress",
+          "note": "A maxi dress is great for floor-length lounging."
+        },
+        {
+          "value": 200,
+          "text": "Which simple dress hangs straight from the shoulders, with no defined waist?",
+          "choices": [
+            "Shift dress",
+            "Wrap dress",
+            "Slip dress",
+            "Bodycon dress"
+          ],
+          "answer": "Shift dress",
+          "note": "Easy as a loaf on a sunny windowsill."
+        },
+        {
+          "value": 300,
+          "text": "What is the Mandarin name for the fitted, high-collared dress called a cheongsam?",
+          "choices": [
+            "Hanfu",
+            "Qipao",
+            "Kimono",
+            "Hanbok"
+          ],
+          "answer": "Qipao",
+          "note": "Cheongsam is the Cantonese name. Qipao is Mandarin."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Famous Family Trees",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHOBH: Teddi Mellencamp's father is which rock star?",
+          "choices": [
+            "Bruce Springsteen",
+            "Tom Petty",
+            "John Mellencamp",
+            "Billy Joel"
+          ],
+          "answer": "John Mellencamp",
+          "note": "He sang about small towns. She went big in Beverly Hills."
+        },
+        {
+          "value": 200,
+          "text": "RHOBH: Crystal Kung Minkoff's husband, Rob Minkoff, co-directed which 1994 Disney film?",
+          "choices": [
+            "Aladdin",
+            "Beauty and the Beast",
+            "Pocahontas",
+            "The Lion King"
+          ],
+          "answer": "The Lion King",
+          "note": "A lion cub who becomes king. Relatable for any cat."
+        },
+        {
+          "value": 300,
+          "text": "RHOBH: Lisa Rinna's husband, Harry Hamlin, played Perseus in which 1981 fantasy film?",
+          "choices": [
+            "Clash of the Titans",
+            "Excalibur",
+            "Conan the Barbarian",
+            "Krull"
+          ],
+          "answer": "Clash of the Titans",
+          "note": "A hero, a Medusa and a mechanical owl named Bubo."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Telenovela Twist",
+    "text": "On Jane the Virgin, what is the name of the Miami hotel where Jane works?",
+    "choices": [
+      "The Biltmore",
+      "The Marbella",
+      "The Fontainebleau",
+      "The Delano"
+    ],
+    "answer": "The Marbella",
+    "note": "A fancy hotel drama in the middle of the telenovela. I like the tuna tray."
+  }
+}

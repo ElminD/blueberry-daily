@@ -1,0 +1,144 @@
+{
+  "day": 303,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "All Latin to Me",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The abbreviation 'etc.' is short for which Latin phrase?",
+          "choices": [
+            "Et cetero",
+            "Etiam cetera",
+            "Et caeterum",
+            "Et cetera"
+          ],
+          "answer": "Et cetera",
+          "note": "And the rest."
+        },
+        {
+          "value": 200,
+          "text": "What does the Latin abbreviation 'e.g.' stand for?",
+          "choices": [
+            "Ex gratia",
+            "Exempli gratia",
+            "Et genus",
+            "Ego gratia"
+          ],
+          "answer": "Exempli gratia",
+          "note": "For the sake of example."
+        },
+        {
+          "value": 300,
+          "text": "What does the Latin abbreviation 'i.e.' stand for?",
+          "choices": [
+            "Ibidem est",
+            "In extremis",
+            "Ipse eadem",
+            "Id est"
+          ],
+          "answer": "Id est",
+          "note": "That is."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Judges' Table",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted Top Chef seasons 2 through 20?",
+          "choices": [
+            "Katie Lee",
+            "Gail Simmons",
+            "Padma Lakshmi",
+            "Kristen Kish"
+          ],
+          "answer": "Padma Lakshmi",
+          "note": "Please pack your knives and go."
+        },
+        {
+          "value": 200,
+          "text": "Who served as Top Chef's head judge starting in season 1?",
+          "choices": [
+            "Tom Colicchio",
+            "Gordon Ramsay",
+            "Bobby Flay",
+            "Wolfgang Puck"
+          ],
+          "answer": "Tom Colicchio",
+          "note": "The long-time head judge."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted season 1 of Top Chef in 2006?",
+          "choices": [
+            "Padma Lakshmi",
+            "Gail Simmons",
+            "Katie Lee",
+            "Ali Wentworth"
+          ],
+          "answer": "Katie Lee",
+          "note": "She was credited as Katie Lee Joel."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Written in the Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Western zodiac, which big cat represents the sign Leo?",
+          "choices": [
+            "Tiger",
+            "Lion",
+            "Panther",
+            "Cheetah"
+          ],
+          "answer": "Lion",
+          "note": "Leo season, roar."
+        },
+        {
+          "value": 200,
+          "text": "In the Vietnamese zodiac, the cat replaces which Chinese zodiac animal?",
+          "choices": [
+            "Rat",
+            "Ox",
+            "Tiger",
+            "Rabbit"
+          ],
+          "answer": "Rabbit",
+          "note": "Cats made the cut in Vietnam."
+        },
+        {
+          "value": 300,
+          "text": "Which 17th-century Polish astronomer created and named the constellation Lynx?",
+          "choices": [
+            "Nicolaus Copernicus",
+            "Johannes Hevelius",
+            "Tycho Brahe",
+            "Galileo Galilei"
+          ],
+          "answer": "Johannes Hevelius",
+          "note": "He named it for its faint stars."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Summer Reading",
+    "text": "Which author wrote The Summer I Turned Pretty novels and also created the series?",
+    "choices": [
+      "Sarah Dessen",
+      "Rainbow Rowell",
+      "Jenny Han",
+      "Taylor Jenkins Reid"
+    ],
+    "answer": "Jenny Han",
+    "note": "Beach reading with big feelings."
+  }
+}

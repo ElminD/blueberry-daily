@@ -1,0 +1,144 @@
+{
+  "day": 232,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "The Child Online",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Baby Yoda memes took over the internet in 2019 after the character debuted in which Disney+ series?",
+          "choices": [
+            "The Mandalorian",
+            "The Book of Boba Fett",
+            "Andor",
+            "Ahsoka"
+          ],
+          "answer": "The Mandalorian",
+          "note": "Tiny, green, and very snacky."
+        },
+        {
+          "value": 200,
+          "text": "What is Baby Yoda's real name, revealed in season 2 of 'The Mandalorian'?",
+          "choices": [
+            "Gorgu",
+            "Grogu",
+            "Yaddle",
+            "Kuiil"
+          ],
+          "answer": "Grogu",
+          "note": "Cute enough to steal my show."
+        },
+        {
+          "value": 300,
+          "text": "Which character tells Mando the Child's name in 'The Mandalorian' season 2?",
+          "choices": [
+            "Boba Fett",
+            "Cara Dune",
+            "Ahsoka Tano",
+            "Bo-Katan"
+          ],
+          "answer": "Ahsoka Tano",
+          "note": "A Jedi with a long history."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Fold Rush",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which body part of a Scottish Fold cat folds forward and down?",
+          "choices": [
+            "Tail",
+            "Whiskers",
+            "Paws",
+            "Ears"
+          ],
+          "answer": "Ears",
+          "note": "Folded ears make for a very round face."
+        },
+        {
+          "value": 200,
+          "text": "The Scottish Fold breed began with a white barn cat born in Scotland in 1961. What was her name?",
+          "choices": [
+            "Susie",
+            "Lulu",
+            "Misty",
+            "Daisy"
+          ],
+          "answer": "Susie",
+          "note": "One cat started a whole breed."
+        },
+        {
+          "value": 300,
+          "text": "What is the breed name for litter-mates whose ears stay upright?",
+          "choices": [
+            "Scottish Lop",
+            "Scottish Straight",
+            "Scottish Tall",
+            "Highland Cat"
+          ],
+          "answer": "Scottish Straight",
+          "note": "Same family, different ears."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Before Pat and Vanna",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which host retired in 2024 after more than 40 years at the wheel of 'Wheel of Fortune'?",
+          "choices": [
+            "Alex Trebek",
+            "Bob Barker",
+            "Pat Sajak",
+            "Art Fleming"
+          ],
+          "answer": "Pat Sajak",
+          "note": "Many solved puzzles later."
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host when 'Wheel of Fortune' premiered on NBC in 1975?",
+          "choices": [
+            "Pat Sajak",
+            "Bob Eubanks",
+            "Wink Martindale",
+            "Chuck Woolery"
+          ],
+          "answer": "Chuck Woolery",
+          "note": "Before the Pat era."
+        },
+        {
+          "value": 300,
+          "text": "Who was the original letter-turner before Vanna White took over in 1982?",
+          "choices": [
+            "Susan Stafford",
+            "Vicki Lawrence",
+            "Betty White",
+            "Charo"
+          ],
+          "answer": "Susan Stafford",
+          "note": "Turning letters for the early years."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Barnyard Barber",
+    "text": "In pigs, which word describes a male castrated before maturity?",
+    "choices": [
+      "Boar",
+      "Barrow",
+      "Gilt",
+      "Sow"
+    ],
+    "answer": "Barrow",
+    "note": "The right term at a vet school quiz."
+  }
+}

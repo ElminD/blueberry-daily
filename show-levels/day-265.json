@@ -1,0 +1,144 @@
+{
+  "day": 265,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Suite Dreams",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Suite Life of Zack & Cody, what is the name of the hotel where the twins live?",
+          "choices": [
+            "The Plaza",
+            "The Tipton Hotel",
+            "The Ritz",
+            "The Waldorf"
+          ],
+          "answer": "The Tipton Hotel",
+          "note": "Home of a famous candy counter."
+        },
+        {
+          "value": 200,
+          "text": "In The Suite Life of Zack & Cody, the Tipton Hotel stands in which city?",
+          "choices": [
+            "New York",
+            "Chicago",
+            "Boston",
+            "Miami"
+          ],
+          "answer": "Boston",
+          "note": "A Boston hotel, not a Los Angeles one."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of London Tipton's pampered Pomeranian in The Suite Life of Zack & Cody?",
+          "choices": [
+            "Fluffy",
+            "Princess",
+            "Muffin",
+            "Ivana"
+          ],
+          "answer": "Ivana",
+          "note": "A very pampered pup."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Mane Event",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the shaggy feature around the head and neck that only male lions grow?",
+          "choices": [
+            "Mane",
+            "Crest",
+            "Ruff",
+            "Plume"
+          ],
+          "answer": "Mane",
+          "note": "A lion's mane is his crown."
+        },
+        {
+          "value": 200,
+          "text": "Asiatic lions live wild in only one country, in and around Gir National Park. Which one?",
+          "choices": [
+            "Pakistan",
+            "India",
+            "Iran",
+            "Nepal"
+          ],
+          "answer": "India",
+          "note": "They live in Gujarat."
+        },
+        {
+          "value": 300,
+          "text": "What is the lion's two-word scientific name?",
+          "choices": [
+            "Felis leo",
+            "Panthera tigris",
+            "Panthera leo",
+            "Leo africanus"
+          ],
+          "answer": "Panthera leo",
+          "note": "A big cat in the same genus as tigers."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Once Upon a Bedtime",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which green grouch tries to steal Christmas from Whoville in a Dr. Seuss story?",
+          "choices": [
+            "The Lorax",
+            "Sam-I-Am",
+            "The Cat in the Hat",
+            "The Grinch"
+          ],
+          "answer": "The Grinch",
+          "note": "His heart grew three sizes."
+        },
+        {
+          "value": 200,
+          "text": "In Roald Dahl's Charlie and the Chocolate Factory, who is the factory's eccentric owner?",
+          "choices": [
+            "Willy Wonka",
+            "Augustus Gloop",
+            "Oompa Loompa",
+            "Slugworth"
+          ],
+          "answer": "Willy Wonka",
+          "note": "A golden ticket for a golden tour."
+        },
+        {
+          "value": 300,
+          "text": "What was Dr. Seuss's real surname?",
+          "choices": [
+            "Seuss",
+            "Geisel",
+            "Suess",
+            "Giesel"
+          ],
+          "answer": "Geisel",
+          "note": "His full name was Theodor Seuss Geisel."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Giddy Up",
+    "text": "In the 2012 video Gangnam Style, which animal does the signature dance pretend to ride?",
+    "choices": [
+      "Camel",
+      "Bull",
+      "Horse",
+      "Elephant"
+    ],
+    "answer": "Horse",
+    "note": "Yee-haw! No cats were ridden."
+  }
+}

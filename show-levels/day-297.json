@@ -1,0 +1,144 @@
+{
+  "day": 297,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Old Town Road Trip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which artist's TikTok-fueled hit was Old Town Road (2019)?",
+          "choices": [
+            "Post Malone",
+            "Lil Nas X",
+            "Doja Cat",
+            "Kane Brown"
+          ],
+          "answer": "Lil Nas X",
+          "note": "Yeehaw, TikTok style."
+        },
+        {
+          "value": 200,
+          "text": "Which country star was featured on the remix of Old Town Road?",
+          "choices": [
+            "Blake Shelton",
+            "Luke Bryan",
+            "Garth Brooks",
+            "Billy Ray Cyrus"
+          ],
+          "answer": "Billy Ray Cyrus",
+          "note": "Hannah Montana's dad."
+        },
+        {
+          "value": 300,
+          "text": "For how many weeks did Old Town Road stay at No. 1 on the Billboard Hot 100?",
+          "choices": [
+            "10",
+            "19",
+            "3",
+            "27"
+          ],
+          "answer": "19",
+          "note": "A very long run at the top."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Seeing Spots",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Ocicat, a spotted all-domestic breed, is named after which spotted wild cat?",
+          "choices": [
+            "Ocelot",
+            "Leopard",
+            "Cheetah",
+            "Serval"
+          ],
+          "answer": "Ocelot",
+          "note": "It looks wild, but it is all house cat."
+        },
+        {
+          "value": 200,
+          "text": "What did the word 'mau' mean in ancient Egyptian?",
+          "choices": [
+            "Sun",
+            "Spot",
+            "Cat",
+            "River"
+          ],
+          "answer": "Cat",
+          "note": "The name is a spot-on description."
+        },
+        {
+          "value": 300,
+          "text": "The Egyptian Mau has dark lines running from its eyes along the cheeks called what?",
+          "choices": [
+            "Mascara lines",
+            "Eyeliner",
+            "Tear tracks",
+            "Cheek bars"
+          ],
+          "answer": "Mascara lines",
+          "note": "Cat-eye makeup, no products needed."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Orange Box Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which color are Hermes' signature gift boxes?",
+          "choices": [
+            "Blue",
+            "Red",
+            "Green",
+            "Orange"
+          ],
+          "answer": "Orange",
+          "note": "A very famous orange."
+        },
+        {
+          "value": 200,
+          "text": "The Hermes logo shows a horse, a groom and which kind of vehicle?",
+          "choices": [
+            "A bicycle",
+            "A horse-drawn carriage",
+            "A steam train",
+            "A sled"
+          ],
+          "answer": "A horse-drawn carriage",
+          "note": "The house started as a harness maker."
+        },
+        {
+          "value": 300,
+          "text": "What is the French word for Hermes' 90 cm square silk scarf?",
+          "choices": [
+            "Foulard",
+            "Écharpe",
+            "Bandeau",
+            "Carré"
+          ],
+          "answer": "Carré",
+          "note": "A scarf with a story in each one."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "In Fashion, One Day",
+    "text": "On Project Runway, Heidi Klum says 'One day you're in, and the next day you're...' what?",
+    "choices": [
+      "Out",
+      "Done",
+      "Gone",
+      "Over"
+    ],
+    "answer": "Out",
+    "note": "Auf Wiedersehen, darling."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 284,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Gated Community",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Real Housewives of Orange County opening credits, what fruit do the women hold?",
+          "choices": [
+            "An orange",
+            "An apple",
+            "A peach",
+            "A lemon"
+          ],
+          "answer": "An orange",
+          "note": "Not a lemon. Orange County, get it?"
+        },
+        {
+          "value": 200,
+          "text": "Season 1 of RHOC was centered on which gated community?",
+          "choices": [
+            "Newport Coast",
+            "Laguna Beach",
+            "Coto de Caza",
+            "Mission Viejo"
+          ],
+          "answer": "Coto de Caza",
+          "note": "A real gated community in Orange County."
+        },
+        {
+          "value": 300,
+          "text": "What was the working title of RHOC before it became a Real Housewives series?",
+          "choices": [
+            "Behind the Gates",
+            "Orange Crush",
+            "Gated Wives",
+            "The OC Ladies"
+          ],
+          "answer": "Behind the Gates",
+          "note": "The first of the franchise."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Going Batty",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which position do most bats hang while they rest?",
+          "choices": [
+            "Sideways",
+            "Right side up",
+            "Curled in a ball",
+            "Upside down"
+          ],
+          "answer": "Upside down",
+          "note": "Roosting like tiny umbrellas."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for hunting by bouncing sound off objects, as bats do?",
+          "choices": [
+            "Sonar sense",
+            "Echolocation",
+            "Radar sense",
+            "Sound mapping"
+          ],
+          "answer": "Echolocation",
+          "note": "Squeak, listen, snack."
+        },
+        {
+          "value": 300,
+          "text": "Bats belong to which order, a name meaning hand wing?",
+          "choices": [
+            "Lepidoptera",
+            "Rodentia",
+            "Pterosauria",
+            "Chiroptera"
+          ],
+          "answer": "Chiroptera",
+          "note": "Their wings are basically hands."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Up My Sleeve",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A batwing sleeve, with a deep wide armhole, is named after which animal's wing?",
+          "choices": [
+            "Butterfly",
+            "Eagle",
+            "Bat",
+            "Bird"
+          ],
+          "answer": "Bat",
+          "note": "Raise your arms and you are Batman."
+        },
+        {
+          "value": 200,
+          "text": "On a raglan sleeve, the diagonal seam runs up to which spot, rather than to the shoulder?",
+          "choices": [
+            "The collar or neckline",
+            "The elbow",
+            "The waist",
+            "The cuff"
+          ],
+          "answer": "The collar or neckline",
+          "note": "A baseball tee has this seam."
+        },
+        {
+          "value": 300,
+          "text": "The gigot sleeve gets its English name from which cut of meat?",
+          "choices": [
+            "Rack of lamb",
+            "Pork shoulder",
+            "Leg of mutton",
+            "Chicken wing"
+          ],
+          "answer": "Leg of mutton",
+          "note": "Big on top, tight on the forearm."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Dear Old School",
+    "text": "In the 2024 film Wicked, Elphaba and Glinda meet at which university?",
+    "choices": [
+      "Oz Academy",
+      "Emerald College",
+      "Gale Force",
+      "Shiz University"
+    ],
+    "answer": "Shiz University",
+    "note": "Defying gravity starts in a dorm room."
+  }
+}

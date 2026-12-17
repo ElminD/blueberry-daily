@@ -1,0 +1,144 @@
+{
+  "day": 244,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Meow in Translation",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the Spanish word for cat?",
+          "choices": [
+            "Gato",
+            "Perro",
+            "Gata",
+            "Pato"
+          ],
+          "answer": "Gato",
+          "note": "Gato, a very good word."
+        },
+        {
+          "value": 200,
+          "text": "What is the Japanese word for cat?",
+          "choices": [
+            "Inu",
+            "Neko",
+            "Tako",
+            "Usagi"
+          ],
+          "answer": "Neko",
+          "note": "Neko cafes agree."
+        },
+        {
+          "value": 300,
+          "text": "What is the Mandarin Chinese word for cat, which sounds a lot like a meow?",
+          "choices": [
+            "Gou",
+            "Ma",
+            "Mao",
+            "Tu"
+          ],
+          "answer": "Mao",
+          "note": "Written in pinyin as mao."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Turn That Chair",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'The Voice' (US), what is the opening round called where coaches listen with their backs to the singer?",
+          "choices": [
+            "Dark Rounds",
+            "Back Stage",
+            "Silent Round",
+            "Blind Auditions"
+          ],
+          "answer": "Blind Auditions",
+          "note": "No peeking."
+        },
+        {
+          "value": 200,
+          "text": "On 'The Voice' (US), which three words light up on a coach's chair when it turns?",
+          "choices": [
+            "I Want You",
+            "You're In",
+            "Pick Me",
+            "Let's Go"
+          ],
+          "answer": "I Want You",
+          "note": "The words every singer hopes to see."
+        },
+        {
+          "value": 300,
+          "text": "Who won season 1 of 'The Voice' (US) in 2011?",
+          "choices": [
+            "Vicci Martinez",
+            "Javier Colon",
+            "Dia Frampton",
+            "Beverly McClellan"
+          ],
+          "answer": "Javier Colon",
+          "note": "The very first champion."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Son of a Nutcracker",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor plays Buddy in 'Elf' (2003)?",
+          "choices": [
+            "Jim Carrey",
+            "Adam Sandler",
+            "Will Ferrell",
+            "Steve Carell"
+          ],
+          "answer": "Will Ferrell",
+          "note": "A cheerful elf."
+        },
+        {
+          "value": 200,
+          "text": "In 'Elf' (2003), Buddy ends up working at which New York department store?",
+          "choices": [
+            "Macy's",
+            "Bloomingdale's",
+            "Saks",
+            "Gimbels"
+          ],
+          "answer": "Gimbels",
+          "note": "A very festive department store."
+        },
+        {
+          "value": 300,
+          "text": "Which actor plays Buddy's father, Walter Hobbs, in 'Elf'?",
+          "choices": [
+            "James Caan",
+            "Bob Newhart",
+            "Ed Asner",
+            "Peter Dinklage"
+          ],
+          "answer": "James Caan",
+          "note": "Grumpy, then happy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Pardon the Announcer",
+    "text": "Which announcer on the original 1964 NBC 'Jeopardy!' later became the voice of 'Saturday Night Live'?",
+    "choices": [
+      "Johnny Olson",
+      "Don Pardo",
+      "Gene Wood",
+      "Rod Roddy"
+    ],
+    "answer": "Don Pardo",
+    "note": "A voice you'd know anywhere."
+  }
+}

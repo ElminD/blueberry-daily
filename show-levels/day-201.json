@@ -1,0 +1,144 @@
+{
+  "day": 201,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Fill in the Blank",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On the game show Match Game, contestants and celebrity panelists try to match answers by filling in what?",
+          "choices": [
+            "A crossword",
+            "A blank",
+            "A bingo card",
+            "A map"
+          ],
+          "answer": "A blank",
+          "note": "Blank, blank, blank, the fun is real."
+        },
+        {
+          "value": 200,
+          "text": "Who hosted Match Game in the 1960s and 1970s?",
+          "choices": [
+            "Gene Rayburn",
+            "Bob Barker",
+            "Monty Hall",
+            "Richard Dawson"
+          ],
+          "answer": "Gene Rayburn",
+          "note": "Microphone in hand, always smiling."
+        },
+        {
+          "value": 300,
+          "text": "The famous CBS version of Match Game debuted with which year in its title?",
+          "choices": [
+            "'65",
+            "'79",
+            "'84",
+            "'73"
+          ],
+          "answer": "'73",
+          "note": "Match Game '73, a classic."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Famous Friends Pods",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor launched the Armchair Expert podcast in 2018?",
+          "choices": [
+            "Seth Rogen",
+            "Zach Braff",
+            "Jon Hamm",
+            "Dax Shepard"
+          ],
+          "answer": "Dax Shepard",
+          "note": "Chats from an armchair, like a good lap cat."
+        },
+        {
+          "value": 200,
+          "text": "Which Arrested Development star hosts SmartLess with Sean Hayes and Will Arnett?",
+          "choices": [
+            "Michael Cera",
+            "Jeffrey Tambor",
+            "Jason Bateman",
+            "David Cross"
+          ],
+          "answer": "Jason Bateman",
+          "note": "Three friends, one microphone."
+        },
+        {
+          "value": 300,
+          "text": "On Las Culturistas, what is the name of the one-minute rant segment?",
+          "choices": [
+            "Say It Louder",
+            "I Don't Think So, Honey!",
+            "Hot Take Hour",
+            "Girl Please"
+          ],
+          "answer": "I Don't Think So, Honey!",
+          "note": "A minute of pure sass."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Nip Trip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Catnip belongs to the same plant family as which herb?",
+          "choices": [
+            "Parsley",
+            "Peppermint",
+            "Cilantro",
+            "Dill"
+          ],
+          "answer": "Peppermint",
+          "note": "Nip is basically minty."
+        },
+        {
+          "value": 200,
+          "text": "What mostly decides whether a cat reacts to catnip?",
+          "choices": [
+            "Inherited genes",
+            "Coat color",
+            "Eye color",
+            "Diet"
+          ],
+          "answer": "Inherited genes",
+          "note": "Some cats just are not into it."
+        },
+        {
+          "value": 300,
+          "text": "What is the scientific name of catnip?",
+          "choices": [
+            "Felis catus",
+            "Mentha piperita",
+            "Lavandula cat",
+            "Nepeta cataria"
+          ],
+          "answer": "Nepeta cataria",
+          "note": "The cat in the name is not a coincidence."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Short Track Star",
+    "text": "The American Quarter Horse is named for its speed over which race distance?",
+    "choices": [
+      "A furlong",
+      "A mile",
+      "Half a mile",
+      "A quarter mile"
+    ],
+    "answer": "A quarter mile",
+    "note": "Zero to fast in a flash."
+  }
+}

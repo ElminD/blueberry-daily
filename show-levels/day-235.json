@@ -1,0 +1,144 @@
+{
+  "day": 235,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Tux Deluxe",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do penguins use their wings for instead of flying?",
+          "choices": [
+            "Gliding",
+            "Digging",
+            "Climbing",
+            "Swimming"
+          ],
+          "answer": "Swimming",
+          "note": "Tuxedo cats and penguins: both dressed up."
+        },
+        {
+          "value": 200,
+          "text": "Which is the largest living penguin species?",
+          "choices": [
+            "Emperor penguin",
+            "King penguin",
+            "Adelie penguin",
+            "Chinstrap penguin"
+          ],
+          "answer": "Emperor penguin",
+          "note": "The tallest tuxedo on the ice."
+        },
+        {
+          "value": 300,
+          "text": "Which is the only penguin species found north of the equator?",
+          "choices": [
+            "African penguin",
+            "Galapagos penguin",
+            "Humboldt penguin",
+            "Macaroni penguin"
+          ],
+          "answer": "Galapagos penguin",
+          "note": "A warm-weather penguin."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Castaway Coordinates",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The second US season of 'Survivor' was set in which country's Outback?",
+          "choices": [
+            "New Zealand",
+            "South Africa",
+            "Australia",
+            "Kenya"
+          ],
+          "answer": "Australia",
+          "note": "Season 2 had a big sky."
+        },
+        {
+          "value": 200,
+          "text": "Survivor (US) seasons 33 through 40 were all filmed in which country?",
+          "choices": [
+            "Samoa",
+            "Panama",
+            "Vanuatu",
+            "Fiji"
+          ],
+          "answer": "Fiji",
+          "note": "Island hopping."
+        },
+        {
+          "value": 300,
+          "text": "'Survivor: Africa' (US season 3) was filmed in which country?",
+          "choices": [
+            "Kenya",
+            "Tanzania",
+            "South Africa",
+            "Namibia"
+          ],
+          "answer": "Kenya",
+          "note": "Safari-style Survivor."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Mythical Mornings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Rhett and Link have hosted which daily YouTube show since 2012?",
+          "choices": [
+            "Good Morning Mythical",
+            "Good Mythical Morning",
+            "Mythical Mornings Daily",
+            "Rhett and Link Live"
+          ],
+          "answer": "Good Mythical Morning",
+          "note": "A cheerful way to start the day."
+        },
+        {
+          "value": 200,
+          "text": "Which spinning prop closes out an episode of Good Mythical Morning?",
+          "choices": [
+            "Wheel of Fortune",
+            "Wheel of Madness",
+            "Wheel of Mythicality",
+            "Wheel of Fun"
+          ],
+          "answer": "Wheel of Mythicality",
+          "note": "Spin the wheel, end the show."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Rhett and Link's conversational podcast, launched in 2013?",
+          "choices": [
+            "Mythical Chats",
+            "Link and Rhett",
+            "Wheel Talks",
+            "Ear Biscuits"
+          ],
+          "answer": "Ear Biscuits",
+          "note": "A treat for the ears."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Subway Breeze",
+    "text": "In which 1955 film does Marilyn Monroe's white halter dress billow over a subway grate?",
+    "choices": [
+      "The Seven Year Itch",
+      "Some Like It Hot",
+      "Gentlemen Prefer Blondes",
+      "The Misfits"
+    ],
+    "answer": "The Seven Year Itch",
+    "note": "The most famous breeze in film."
+  }
+}

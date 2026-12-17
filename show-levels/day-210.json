@@ -1,0 +1,144 @@
+{
+  "day": 210,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Walk This Way",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is an animal that walks on two legs called?",
+          "choices": [
+            "A quadruped",
+            "A tripod",
+            "A biped",
+            "A plantigrade"
+          ],
+          "answer": "A biped",
+          "note": "Humans do it. Cats do not need to."
+        },
+        {
+          "value": 200,
+          "text": "What is an animal that walks on four legs called?",
+          "choices": [
+            "A biped",
+            "A quadruped",
+            "An octopod",
+            "A tetrapod"
+          ],
+          "answer": "A quadruped",
+          "note": "Like me, mostly."
+        },
+        {
+          "value": 300,
+          "text": "An animal that walks on the tips of its toes, on hooves, such as a horse, is called what?",
+          "choices": [
+            "Unguligrade",
+            "Digitigrade",
+            "Plantigrade",
+            "Brachiator"
+          ],
+          "answer": "Unguligrade",
+          "note": "Horses walk on the tips of their toes."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Core Curriculum",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2023 'quiet luxury' trend was fueled by which HBO drama about the Roy family?",
+          "choices": [
+            "Succession",
+            "Euphoria",
+            "Industry",
+            "The White Lotus"
+          ],
+          "answer": "Succession",
+          "note": "Beige, cashmere and big money."
+        },
+        {
+          "value": 200,
+          "text": "The 2022 'coastal grandmother' look is tied to the films of which director?",
+          "choices": [
+            "Nora Ephron",
+            "Greta Gerwig",
+            "Sofia Coppola",
+            "Nancy Meyers"
+          ],
+          "answer": "Nancy Meyers",
+          "note": "Linen and cozy kitchens."
+        },
+        {
+          "value": 300,
+          "text": "Who designed the viral pink tulle 'strawberry dress' of the cottagecore trend?",
+          "choices": [
+            "Batsheva Hay",
+            "Molly Goddard",
+            "Lirika Matoshi",
+            "Selkie"
+          ],
+          "answer": "Lirika Matoshi",
+          "note": "A dress straight out of a fairy tale."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Live From Studio 8H",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Saturday Night Live cast member played city correspondent Stefon?",
+          "choices": [
+            "Andy Samberg",
+            "Kenan Thompson",
+            "Bill Hader",
+            "Fred Armisen"
+          ],
+          "answer": "Bill Hader",
+          "note": "New York's hottest club has everything."
+        },
+        {
+          "value": 200,
+          "text": "Which Saturday Night Live cast member played Debbie Downer?",
+          "choices": [
+            "Kristen Wiig",
+            "Rachel Dratch",
+            "Amy Poehler",
+            "Tina Fey"
+          ],
+          "answer": "Rachel Dratch",
+          "note": "Wah wah."
+        },
+        {
+          "value": 300,
+          "text": "Which rock band records in the 2000 SNL sketch 'More Cowbell'?",
+          "choices": [
+            "Blue Oyster Cult",
+            "Aerosmith",
+            "Kiss",
+            "Lynyrd Skynyrd"
+          ],
+          "answer": "Blue Oyster Cult",
+          "note": "The cowbell is the real star."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Don't Do It!",
+    "text": "The 2022 TikTok star Emmanuel, who pecked his owner's phone, is which kind of bird?",
+    "choices": [
+      "An emu",
+      "An ostrich",
+      "A rooster",
+      "A turkey"
+    ],
+    "answer": "An emu",
+    "note": "Peck, peck. Even I would not push that button."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 333,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Beauty Tube Brands",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which beauty subscription company did Michelle Phan co-found in 2011, known for its Glam Bag?",
+          "choices": [
+            "Birchbox",
+            "Ipsy",
+            "Boxycharm",
+            "FabFitFun"
+          ],
+          "answer": "Ipsy",
+          "note": "A monthly bag of samples."
+        },
+        {
+          "value": 200,
+          "text": "Which makeup brand did Patrick Starrr launch in 2020?",
+          "choices": [
+            "ONE/SIZE",
+            "Fenty Beauty",
+            "Rare Beauty",
+            "Haus Labs"
+          ],
+          "answer": "ONE/SIZE",
+          "note": "Sold at Sephora."
+        },
+        {
+          "value": 300,
+          "text": "Which candle and lifestyle brand did Jackie Aina launch in 2020?",
+          "choices": [
+            "Glow Lab",
+            "Mood Candle",
+            "Aina Home",
+            "FORVR Mood"
+          ],
+          "answer": "FORVR Mood",
+          "note": "Beauty creators with candles."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Bow on the Left Ear",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Hello Kitty always wears what accessory by her left ear?",
+          "choices": [
+            "A flower",
+            "A hat",
+            "A red bow",
+            "A clip"
+          ],
+          "answer": "A red bow",
+          "note": "The bow is her signature."
+        },
+        {
+          "value": 200,
+          "text": "Which Japanese company created Hello Kitty in 1974?",
+          "choices": [
+            "Nintendo",
+            "Sanrio",
+            "Sony",
+            "Bandai"
+          ],
+          "answer": "Sanrio",
+          "note": "Home of many cute characters."
+        },
+        {
+          "value": 300,
+          "text": "What is Hello Kitty's full official name, according to Sanrio?",
+          "choices": [
+            "Kitty White",
+            "Kitty Kat",
+            "Hello Smith",
+            "Kitty Sanrio"
+          ],
+          "answer": "Kitty White",
+          "note": "A little girl from London."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Rose Emcees",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which former Bachelor took over as host of The Bachelor starting with season 26 in 2022?",
+          "choices": [
+            "Chris Harrison",
+            "Wells Adams",
+            "Ben Higgins",
+            "Jesse Palmer"
+          ],
+          "answer": "Jesse Palmer",
+          "note": "Football star to rose ceremony host."
+        },
+        {
+          "value": 200,
+          "text": "Which two former Bachelorettes co-hosted The Bachelorette seasons 17 and 18 in 2021?",
+          "choices": [
+            "Hannah Brown and Becca Kufrin",
+            "Rachel Lindsay and Andi Dorfman",
+            "Tayshia Adams and Kaitlyn Bristowe",
+            "Clare Crawley and Katie Thurston"
+          ],
+          "answer": "Tayshia Adams and Kaitlyn Bristowe",
+          "note": "Two leads, one host job."
+        },
+        {
+          "value": 300,
+          "text": "Which comedian was the first of the rotating celebrity guest hosts of Bachelor in Paradise season 7 (2021)?",
+          "choices": [
+            "Chris Harrison",
+            "David Spade",
+            "Adam Sandler",
+            "Jimmy Fallon"
+          ],
+          "answer": "David Spade",
+          "note": "The beach, a comedian and roses."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Stuck on You",
+    "text": "Which plant's clinging burrs inspired George de Mestral to invent Velcro?",
+    "choices": [
+      "Thistle",
+      "Nettle",
+      "Burdock",
+      "Dandelion"
+    ],
+    "answer": "Burdock",
+    "note": "A walk with his dog gave him the idea."
+  }
+}

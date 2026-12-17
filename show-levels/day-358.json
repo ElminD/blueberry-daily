@@ -1,0 +1,144 @@
+{
+  "day": 358,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Creature Creators",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Dodo, the animal-rescue video brand, takes its name from which kind of animal?",
+          "choices": [
+            "A reptile",
+            "A mammal",
+            "A bird",
+            "A fish"
+          ],
+          "answer": "A bird",
+          "note": "The dodo was a flightless bird, but the videos are full of happy endings."
+        },
+        {
+          "value": 200,
+          "text": "Girl With The Dogs is a channel by which kind of pet-care professional, shown in her videos?",
+          "choices": [
+            "Dog walker",
+            "Veterinarian",
+            "Dog trainer",
+            "Dog groomer"
+          ],
+          "answer": "Dog groomer",
+          "note": "Grooming videos are the coziest thing on the internet."
+        },
+        {
+          "value": 300,
+          "text": "Which adventurer hosts the Brave Wilderness YouTube channel?",
+          "choices": [
+            "Coyote Peterson",
+            "Jeff Corwin",
+            "Steve Backshall",
+            "Forrest Galante"
+          ],
+          "answer": "Coyote Peterson",
+          "note": "He is known for his bold animal encounters."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Big Mistake. Huge.",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Pretty Woman (1990), Vivian goes on a shopping spree on which Beverly Hills street?",
+          "choices": [
+            "Melrose Avenue",
+            "Rodeo Drive",
+            "Sunset Boulevard",
+            "Wilshire Boulevard"
+          ],
+          "answer": "Rodeo Drive",
+          "note": "The shopping trip that launched a thousand makeovers."
+        },
+        {
+          "value": 200,
+          "text": "In Pretty Woman (1990), what color is the gown Vivian wears to the opera?",
+          "choices": [
+            "Emerald green",
+            "Black",
+            "Red",
+            "Gold"
+          ],
+          "answer": "Red",
+          "note": "A red gown, white gloves and a very big necklace."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer for Pretty Woman (1990)?",
+          "choices": [
+            "Edith Head",
+            "Patricia Field",
+            "Colleen Atwood",
+            "Marilyn Vance"
+          ],
+          "answer": "Marilyn Vance",
+          "note": "She also dressed Vivian in many more looks."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Family Business",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which surname belongs to the media family at the center of the HBO series Succession?",
+          "choices": [
+            "Roy",
+            "Pierce",
+            "Lannister",
+            "Sterling"
+          ],
+          "answer": "Roy",
+          "note": "A family full of power and drama."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the family's media conglomerate in Succession?",
+          "choices": [
+            "GoJo",
+            "Waystar Royco",
+            "Pierce Global Media",
+            "Vaulter"
+          ],
+          "answer": "Waystar Royco",
+          "note": "Waystar Royco is the family business, of sorts."
+        },
+        {
+          "value": 300,
+          "text": "In Succession, what is Cousin Greg's surname?",
+          "choices": [
+            "Wambsgans",
+            "Pierce",
+            "Hirsch",
+            "Menzies"
+          ],
+          "answer": "Hirsch",
+          "note": "Cousin Greg is the awkward cousin who never quite fits in."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Modern Villa Host",
+    "text": "Which Modern Family actress hosted Love Island USA in seasons 4 and 5?",
+    "choices": [
+      "Ariel Winter",
+      "Julie Bowen",
+      "Sofia Vergara",
+      "Sarah Hyland"
+    ],
+    "answer": "Sarah Hyland",
+    "note": "She hosted in 2022 and 2023, in style."
+  }
+}

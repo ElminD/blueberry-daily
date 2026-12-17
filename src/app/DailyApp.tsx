@@ -1,7 +1,11 @@
 // The real app: works out what today is, shows the right screen, and saves
 // progress on every change.
 import { Fragment, Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { dateForDay } from '../daily/calendar';
+import { AccountScreen, type SignInReason } from '../account/AccountScreen';
+import { LeaderboardScreen } from '../account/LeaderboardScreen';
+import type { AccountApi } from '../account/client';
+import { useAccount } from '../account/useAccount';
+import { dateForDay, dayNumberFor } from '../daily/calendar';
 import { loadLevels } from '../daily/levels';
 import {
   emptyProgress,
@@ -66,6 +70,8 @@ interface DailyAppProps {
   mapDays?: (day: number) => boolean;
   /** Which days have a Blueberry Show Level. Defaults to the bundled ones. */
   showDays?: (day: number) => boolean;
+  /** The account server. Left out, the app has no accounts, as in a rehearsal. */
+  accountApi?: AccountApi | null;
 }
 
 /** What shows on top of today's state. `home` is whatever today calls for. */
@@ -90,7 +96,10 @@ type View =
   /** The saved result of such a Game, or with `replay` a replay's own result while the saved one stays. */
   | { kind: 'saved-result'; game: SavedGameId; day: number; justSolved: boolean; replay: SavedResult | null }
   /** Lemon's Arcade: games that are not daily, opened from the home screen. */
-  | { kind: 'arcade' };
+  | { kind: 'arcade' }
+  /** Signing in, or the account once signed in. `then` is where to go after, `back` where she came from. */
+  | { kind: 'account'; reason?: SignInReason; back: View; then: View }
+  | { kind: 'leaderboard' };
 
 const HOME: View = { kind: 'home' };
 
@@ -105,6 +114,7 @@ export function DailyApp({
   wordDays = hasWordLevel,
   mapDays = hasMapLevel,
   showDays = hasShowLevel,
+  accountApi = null,
 }: DailyAppProps) {
   const levels = useMemo(() => levelsProp ?? loadLevels(), [levelsProp]);
   const sudokuLevels = useMemo(() => sudokuLevelsProp ?? loadSudokuLevels(), [sudokuLevelsProp]);
@@ -145,6 +155,15 @@ export function DailyApp({
   }, [now, levels, sudokuLevels, progress, storage, wordDays, mapDays, showDays, view]);
   useRefreshWhenTheDayChanges(today, clock, refresh);
 
+  // The Games' own part-played saves, for every day so far.
+  const clearStarted = useCallback(() => {
+    for (let day = dayNumberFor(clock()); day >= 1; day -= 1) {
+      for (const key of [wordSaveKey(day), mapSaveKey(day), showSaveKey(day)]) storage?.removeItem?.(key);
+    }
+  }, [clock, storage]);
+  const account = useAccount({ api: accountApi, storage, progress, progressRef, updateProgress, clearStarted });
+  const signedIn = account.status !== null && account.status.username !== null;
+
   const setView = useCallback((next: View) => {
     setViewState(next);
     // A new screen starts at the top, not where the long results list was scrolled to.
@@ -170,6 +189,9 @@ export function DailyApp({
   const [earlierGame, setEarlierGame] = useState<GameId>('rare-answers');
 
   const goHome = useCallback(() => setView(HOME), [setView]);
+  // Playing is open to everyone; sharing a score needs an account, on a site that has them.
+  const signInToShare =
+    account.status !== null && !signedIn ? () => setView({ kind: 'account', reason: 'share', back: view, then: view }) : undefined;
   const showEarlierDays = useCallback((game: GameId) => {
     setEarlierGame(game);
     setView({ kind: 'earlier-days', game });
@@ -325,6 +347,15 @@ export function DailyApp({
     );
   }
 
+  if (view.kind === 'account' && account.status !== null) {
+    const { reason, back, then } = view;
+    return (
+      <AccountScreen account={account} reason={reason} onBack={() => setView(back)} onSignedIn={() => setView(then)} />
+    );
+  }
+
+  if (view.kind === 'leaderboard' && accountApi && signedIn) return <LeaderboardScreen api={accountApi} onBack={goHome} />;
+
   // --- Every Game, in home screen order: its card today and its earlier days. ---
   const games: GameDescriptor[] = [
     {
@@ -382,7 +413,7 @@ export function DailyApp({
       let footer: ReactNode;
       if (replay) {
         footer = (
-          <ResultsFooter day={day} share={share}>
+          <ResultsFooter day={day} share={share} onSignIn={signInToShare}>
             <Text size="sm" muted center>
               {game.replayNote}.{saved && ` Your ${game.resultWord} for Day ${day} stays ${game.label(saved)}.`}
             </Text>
@@ -391,7 +422,7 @@ export function DailyApp({
         );
       } else {
         footer = (
-          <ResultsFooter day={day} share={share}>
+          <ResultsFooter day={day} share={share} onSignIn={signInToShare}>
             {isToday ? (
               <Text center>{WORDS.nextUnlock}</Text>
             ) : justSolved ? (
@@ -427,7 +458,7 @@ export function DailyApp({
         <LevelResults
           results={results}
           footer={
-            <ResultsFooter day={day} share={rareAnswersShare(day, results)}>
+            <ResultsFooter day={day} share={rareAnswersShare(day, results)} onSignIn={signInToShare}>
               {isToday ? (
                 <Text center>{WORDS.nextUnlock}</Text>
               ) : (
@@ -456,7 +487,7 @@ export function DailyApp({
       <LevelResults
         results={results}
         footer={
-          <ResultsFooter day={day} share={rareAnswersShare(day, results)}>
+          <ResultsFooter day={day} share={rareAnswersShare(day, results)} onSignIn={signInToShare}>
             {counted ? (
               <Text size="sm" muted center>
                 Saved as your score for Day {day}.
@@ -486,7 +517,7 @@ export function DailyApp({
           difficulty={result.difficulty}
           elapsedMs={result.elapsedMs}
           footer={
-            <ResultsFooter day={day} share={sudokuShare(day, result)}>
+            <ResultsFooter day={day} share={sudokuShare(day, result)} onSignIn={signInToShare}>
               {isToday ? (
                 <Text center>{WORDS.nextUnlock}</Text>
               ) : justSolved ? (
@@ -521,7 +552,7 @@ export function DailyApp({
         difficulty={difficulty}
         elapsedMs={elapsedMs}
         footer={
-          <ResultsFooter day={day} share={sudokuShare(day, { difficulty, elapsedMs })}>
+          <ResultsFooter day={day} share={sudokuShare(day, { difficulty, elapsedMs })} onSignIn={signInToShare}>
             <Text size="sm" muted center>
               {WORDS.sudokuReplayNote}.{saved && ` Your time for Day ${day} stays ${formatDuration(saved.elapsedMs)}.`}
             </Text>
@@ -545,6 +576,20 @@ export function DailyApp({
       games={games.map((game) => game.card)}
       onEarlierDays={earlierDays}
       onArcade={() => setView({ kind: 'arcade' })}
+      account={
+        account.status === null
+          ? undefined
+          : {
+              username: account.status.username,
+              onAccount: () => setView({ kind: 'account', back: HOME, then: HOME }),
+              onLeaderboard: () =>
+                setView(
+                  signedIn
+                    ? { kind: 'leaderboard' }
+                    : { kind: 'account', reason: 'leaderboard', back: HOME, then: { kind: 'leaderboard' } },
+                ),
+            }
+      }
     />
   );
 }
@@ -643,7 +688,7 @@ function sudokuRows(today: HomeToday): EarlierDayRow[] {
 }
 
 /** The day's Reward Photo (if there is one) and its name, above the actions under a results screen. */
-function ResultsFooter({ day, share, children }: { day: number; share: string; children: ReactNode }) {
+function ResultsFooter({ day, share, onSignIn, children }: { day: number; share: string; onSignIn?: () => void; children: ReactNode }) {
   const photo = rewardPhotoFor(day);
   return (
     <div className="daily-results-footer">
@@ -651,7 +696,7 @@ function ResultsFooter({ day, share, children }: { day: number; share: string; c
       <Text size="sm" muted center>
         Day {day}, {dayDateLabel(day)}
       </Text>
-      <ShareButton text={share} />
+      <ShareButton text={share} onSignIn={onSignIn} />
       {children}
     </div>
   );

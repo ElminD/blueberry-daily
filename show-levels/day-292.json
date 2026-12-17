@@ -1,0 +1,144 @@
+{
+  "day": 292,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Kentucky Muffin",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Brittany Cartwright, of Vanderpump Rules, comes from which state, the setting of a 2017 special?",
+          "choices": [
+            "Kentucky",
+            "Tennessee",
+            "Georgia",
+            "Ohio"
+          ],
+          "answer": "Kentucky",
+          "note": "Home sweet bluegrass."
+        },
+        {
+          "value": 200,
+          "text": "Which restaurant chain did Brittany Cartwright work for before Vanderpump Rules?",
+          "choices": [
+            "Applebee's",
+            "Chili's",
+            "Hooters",
+            "Waffle House"
+          ],
+          "answer": "Hooters",
+          "note": "She worked there in Kentucky."
+        },
+        {
+          "value": 300,
+          "text": "'Mamaw's ...' is a recipe from Brittany Cartwright's grandmother. What is it?",
+          "choices": [
+            "Beer cheese",
+            "Banana pudding",
+            "Sweet tea",
+            "Cornbread"
+          ],
+          "answer": "Beer cheese",
+          "note": "A Kentucky favorite dip."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Sssmarty Pants",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which body part does a snake flick out to pick up scent from the air?",
+          "choices": [
+            "Nose",
+            "Fangs",
+            "Eyes",
+            "Tongue"
+          ],
+          "answer": "Tongue",
+          "note": "Smelling with a forked tongue."
+        },
+        {
+          "value": 200,
+          "text": "The vomeronasal organ in the roof of a snake's mouth is also called what?",
+          "choices": [
+            "Pit organ",
+            "Jacobson's organ",
+            "Weber's organ",
+            "Meckel's organ"
+          ],
+          "answer": "Jacobson's organ",
+          "note": "Where the tongue delivers the scent."
+        },
+        {
+          "value": 300,
+          "text": "What is the technical term for a snake shedding its skin?",
+          "choices": [
+            "Brumation",
+            "Estivation",
+            "Aposematism",
+            "Ecdysis"
+          ],
+          "answer": "Ecdysis",
+          "note": "Out with the old, in with the new."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Grown, Not Mined",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Pearls are made by which kind of animal?",
+          "choices": [
+            "Crabs",
+            "Corals",
+            "Mollusks",
+            "Sponges"
+          ],
+          "answer": "Mollusks",
+          "note": "Oysters and mussels are mollusks."
+        },
+        {
+          "value": 200,
+          "text": "Amber is fossilized from which substance produced by ancient trees?",
+          "choices": [
+            "Resin",
+            "Wood",
+            "Bark",
+            "Leaf"
+          ],
+          "answer": "Resin",
+          "note": "Sometimes a bug gets stuck in it."
+        },
+        {
+          "value": 300,
+          "text": "What is the iridescent material also called mother-of-pearl?",
+          "choices": [
+            "Quartz",
+            "Mica",
+            "Nacre",
+            "Opal"
+          ],
+          "answer": "Nacre",
+          "note": "The shine on the inside of a shell."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Parlor Panther",
+    "text": "Which sleek all-black cat breed, nicknamed the parlor panther, is named after an Indian city?",
+    "choices": [
+      "Burmese",
+      "Siamese",
+      "Bengal",
+      "Bombay"
+    ],
+    "answer": "Bombay",
+    "note": "A black cat that purrs like a panther."
+  }
+}

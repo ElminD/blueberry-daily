@@ -1,0 +1,144 @@
+{
+  "day": 331,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Hamptons Day Jobs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What was Ciara Miller's profession when she joined Summer House in season 5?",
+          "choices": [
+            "Teacher",
+            "Lawyer",
+            "Chef",
+            "Nurse"
+          ],
+          "answer": "Nurse",
+          "note": "A caring day job."
+        },
+        {
+          "value": 200,
+          "text": "Which sport did Summer House's Hannah Berner play in college?",
+          "choices": [
+            "Soccer",
+            "Lacrosse",
+            "Tennis",
+            "Golf"
+          ],
+          "answer": "Tennis",
+          "note": "Game, set and match."
+        },
+        {
+          "value": 300,
+          "text": "Which women's media brand did Paige DeSorbo work for as a fashion writer?",
+          "choices": [
+            "Refinery29",
+            "Betches",
+            "Cosmopolitan",
+            "Elle"
+          ],
+          "answer": "Betches",
+          "note": "Her fashion sense is on point."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Sheathe Your Swords",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Claws that can be drawn back in when not in use are called what?",
+          "choices": [
+            "Retractable",
+            "Rigid",
+            "Flexible",
+            "Hidden"
+          ],
+          "answer": "Retractable",
+          "note": "Cats keep their claws sharp by sheathing them."
+        },
+        {
+          "value": 200,
+          "text": "When a cat scratches, what worn outer layer of the claw does it shed?",
+          "choices": [
+            "The pad",
+            "The nail bed",
+            "The cuticle",
+            "The sheath"
+          ],
+          "answer": "The sheath",
+          "note": "Sometimes you find them on the scratching post."
+        },
+        {
+          "value": 300,
+          "text": "Which tendon extends a cat's claw when its muscle contracts?",
+          "choices": [
+            "Achilles tendon",
+            "Patellar tendon",
+            "Deep digital flexor tendon",
+            "Biceps tendon"
+          ],
+          "answer": "Deep digital flexor tendon",
+          "note": "Stretch and out comes the claw."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Dry Spells, Tall Falls",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the world's largest hot desert, spanning North Africa?",
+          "choices": [
+            "Gobi",
+            "Sahara",
+            "Kalahari",
+            "Mojave"
+          ],
+          "answer": "Sahara",
+          "note": "Mostly sand and camels."
+        },
+        {
+          "value": 200,
+          "text": "Angel Falls, the world's tallest uninterrupted waterfall, is in which country?",
+          "choices": [
+            "Venezuela",
+            "Brazil",
+            "Peru",
+            "Argentina"
+          ],
+          "answer": "Venezuela",
+          "note": "It plunges nearly a kilometer."
+        },
+        {
+          "value": 300,
+          "text": "Which South American country contains most of the Atacama Desert?",
+          "choices": [
+            "Peru",
+            "Bolivia",
+            "Argentina",
+            "Chile"
+          ],
+          "answer": "Chile",
+          "note": "One of the driest places on Earth."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Cullen Family Tree",
+    "text": "What is the name of Bella and Edward's daughter in the Twilight Saga?",
+    "choices": [
+      "Renesmee",
+      "Esme",
+      "Carlie",
+      "Charlotte"
+    ],
+    "answer": "Renesmee",
+    "note": "Her name blends Renee and Esme."
+  }
+}

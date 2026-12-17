@@ -1,0 +1,144 @@
+{
+  "day": 222,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "A Cut Above Gems",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which fruit is the teardrop-shaped diamond cut named after?",
+          "choices": [
+            "Apple",
+            "Plum",
+            "Pear",
+            "Fig"
+          ],
+          "answer": "Pear",
+          "note": "A cut with a point."
+        },
+        {
+          "value": 200,
+          "text": "The princess cut diamond typically has which outline when seen from above?",
+          "choices": [
+            "Round",
+            "Square",
+            "Oval",
+            "Triangle"
+          ],
+          "answer": "Square",
+          "note": "Sharp corners, big sparkle."
+        },
+        {
+          "value": 300,
+          "text": "A gem polished into a smooth dome with no facets is called what?",
+          "choices": [
+            "Cabochon",
+            "Brilliant",
+            "Baguette",
+            "Marquise"
+          ],
+          "answer": "Cabochon",
+          "note": "Smooth as a cat's paw."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Mugged Off",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Love Island UK slang, what word completes 'my type on ___'?",
+          "choices": [
+            "Paper",
+            "Screen",
+            "Stage",
+            "Camera"
+          ],
+          "answer": "Paper",
+          "note": "Everyone has one."
+        },
+        {
+          "value": 200,
+          "text": "In Love Island UK slang, what two-word term describes a sudden feeling of being put off someone?",
+          "choices": [
+            "The blip",
+            "The nope",
+            "The meh",
+            "The ick"
+          ],
+          "answer": "The ick",
+          "note": "We have all felt it."
+        },
+        {
+          "value": 300,
+          "text": "In Love Island UK slang, which word means putting in hard work to win someone over?",
+          "choices": [
+            "Planting",
+            "Digging",
+            "Grafting",
+            "Rooting"
+          ],
+          "answer": "Grafting",
+          "note": "Effort counts."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Shell Game",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tortoises, unlike most turtles, live mainly where?",
+          "choices": [
+            "In the open ocean",
+            "On coral reefs",
+            "On land",
+            "In treetops"
+          ],
+          "answer": "On land",
+          "note": "They carry their house with them."
+        },
+        {
+          "value": 200,
+          "text": "What are the horny plates covering a turtle's shell called?",
+          "choices": [
+            "Scales",
+            "Scutes",
+            "Spurs",
+            "Plumes"
+          ],
+          "answer": "Scutes",
+          "note": "Made of keratin, like a cat's claws."
+        },
+        {
+          "value": 300,
+          "text": "What is the flat underside of a turtle's shell called?",
+          "choices": [
+            "The plastron",
+            "The carapace",
+            "The scute",
+            "The bridge"
+          ],
+          "answer": "The plastron",
+          "note": "The carapace is the top."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Great White Cover-Up",
+    "text": "In coat genetics, what is it called when one gene, like dominant white, masks the effects of other color genes?",
+    "choices": [
+      "Epistasis",
+      "Meiosis",
+      "Mitosis",
+      "Imprinting"
+    ],
+    "answer": "Epistasis",
+    "note": "A white cat can hide a whole palette."
+  }
+}

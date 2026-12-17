@@ -1,0 +1,144 @@
+{
+  "day": 170,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Going to Hollywood",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On American Idol, singers who pass an audition get which colored ticket?",
+          "choices": [
+            "Silver ticket",
+            "Platinum ticket",
+            "Golden ticket",
+            "Diamond ticket"
+          ],
+          "answer": "Golden ticket",
+          "note": "Just like a cat gets a golden treat."
+        },
+        {
+          "value": 200,
+          "text": "American Idol's original 2002 to 2016 run aired on which network?",
+          "choices": [
+            "NBC",
+            "ABC",
+            "CBS",
+            "Fox"
+          ],
+          "answer": "Fox",
+          "note": "The revival later moved to ABC."
+        },
+        {
+          "value": 300,
+          "text": "Who won American Idol season 2 in 2003, beating runner-up Clay Aiken?",
+          "choices": [
+            "Ruben Studdard",
+            "Kelly Clarkson",
+            "Fantasia Barrino",
+            "Carrie Underwood"
+          ],
+          "answer": "Ruben Studdard",
+          "note": "Kelly won season 1 and Fantasia won season 3."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Tokyo Threads",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Kenzo's famous sweatshirts are embroidered with which big cat?",
+          "choices": [
+            "Lion",
+            "Tiger",
+            "Panther",
+            "Leopard"
+          ],
+          "answer": "Tiger",
+          "note": "A big cat on a sweatshirt. I approve."
+        },
+        {
+          "value": 200,
+          "text": "Which Japanese designer founded Comme des Garcons?",
+          "choices": [
+            "Issey Miyake",
+            "Yohji Yamamoto",
+            "Rei Kawakubo",
+            "Kenzo Takada"
+          ],
+          "answer": "Rei Kawakubo",
+          "note": "Avant-garde and proud of it."
+        },
+        {
+          "value": 300,
+          "text": "Yohji Yamamoto's long-running Adidas collaboration is called what?",
+          "choices": [
+            "Y-1",
+            "Y-5",
+            "YY",
+            "Y-3"
+          ],
+          "answer": "Y-3",
+          "note": "Sporty and sharp."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "First Friends",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Wildcats first moved near early farming villages, drawn by grain-stealing pests like what?",
+          "choices": [
+            "Mice",
+            "Rabbits",
+            "Pigeons",
+            "Squirrels"
+          ],
+          "answer": "Mice",
+          "note": "Cats got a job and a house. Smart cats."
+        },
+        {
+          "value": 200,
+          "text": "Cats were first domesticated in the Near East's Fertile what?",
+          "choices": [
+            "Valley",
+            "Crescent",
+            "Delta",
+            "Plateau"
+          ],
+          "answer": "Crescent",
+          "note": "Humans fed us, we handled the mice."
+        },
+        {
+          "value": 300,
+          "text": "A 9,500-year-old burial of a person with a cat, reported in 2004, was on which island?",
+          "choices": [
+            "Crete",
+            "Sicily",
+            "Cyprus",
+            "Malta"
+          ],
+          "answer": "Cyprus",
+          "note": "Friends for a very long time."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Song of the Sea",
+    "text": "Which humpback whales mainly sing the long, complex songs?",
+    "choices": [
+      "Females",
+      "Calves",
+      "Mothers with calves",
+      "Males"
+    ],
+    "answer": "Males",
+    "note": "Whales are fancy singers. I prefer a purr."
+  }
+}

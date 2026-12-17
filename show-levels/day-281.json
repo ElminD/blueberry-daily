@@ -1,0 +1,144 @@
+{
+  "day": 281,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Y2K Flashback",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Early 2000s jeans that sat far below the waist were called what kind of '-rise' jeans?",
+          "choices": [
+            "High",
+            "Low",
+            "Mid",
+            "Ultra"
+          ],
+          "answer": "Low",
+          "note": "Baby, your waistband is showing. Y2K approved."
+        },
+        {
+          "value": 200,
+          "text": "Which sheepskin boot brand did celebrities pair with miniskirts and tracksuits in the early 2000s?",
+          "choices": [
+            "Timberland",
+            "Dr. Martens",
+            "Clarks",
+            "UGG"
+          ],
+          "answer": "UGG",
+          "note": "Cozy toes and cozy paws. I approve of sheepskin."
+        },
+        {
+          "value": 300,
+          "text": "Paris Hilton's 21st birthday dress in 2002 was a silver chainmail-style design by which Welsh designer?",
+          "choices": [
+            "Alexander McQueen",
+            "Julien Macdonald",
+            "Matthew Williamson",
+            "Stella McCartney"
+          ],
+          "answer": "Julien Macdonald",
+          "note": "Sparkly enough to chase across a room, like a laser dot."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Modern Clan",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Modern Family, which actress plays Gloria Pritchett?",
+          "choices": [
+            "Sofia Vergara",
+            "Eva Longoria",
+            "Salma Hayek",
+            "America Ferrera"
+          ],
+          "answer": "Sofia Vergara",
+          "note": "A big personality, like a cat with the zoomies."
+        },
+        {
+          "value": 200,
+          "text": "On Modern Family, what is Phil Dunphy's job?",
+          "choices": [
+            "Dentist",
+            "Car salesman",
+            "Real estate agent",
+            "Insurance agent"
+          ],
+          "answer": "Real estate agent",
+          "note": "He is a very enthusiastic realtor."
+        },
+        {
+          "value": 300,
+          "text": "On Modern Family, what is the name of Cameron's clown persona?",
+          "choices": [
+            "Fizbo",
+            "Bozo",
+            "Giggles",
+            "Pickles"
+          ],
+          "answer": "Fizbo",
+          "note": "Cats and clowns: a pairing nobody asked for."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Borneo Beginnings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Survivor: Borneo, the first US season, was filmed in which country?",
+          "choices": [
+            "Indonesia",
+            "Thailand",
+            "Philippines",
+            "Malaysia"
+          ],
+          "answer": "Malaysia",
+          "note": "Borneo is the island; the show filmed off Malaysia's coast."
+        },
+        {
+          "value": 200,
+          "text": "On Survivor: Borneo, which tribe started the game opposite Tagi?",
+          "choices": [
+            "Ometepe",
+            "Pagong",
+            "Rattana",
+            "Kucha"
+          ],
+          "answer": "Pagong",
+          "note": "Two tribes, one very long island."
+        },
+        {
+          "value": 300,
+          "text": "On Survivor: Borneo, what was the merged tribe called?",
+          "choices": [
+            "Tagi",
+            "Pagong",
+            "Balang",
+            "Rattana"
+          ],
+          "answer": "Rattana",
+          "note": "The merge, where everybody starts eyeing the pantry."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Count the Chromosomes",
+    "text": "Cat genetics: how many chromosomes are in a domestic cat's typical cell?",
+    "choices": [
+      "38",
+      "46",
+      "64",
+      "78"
+    ],
+    "answer": "38",
+    "note": "Cats have 19 pairs. Humans have 23. I have 9 lives, so it evens out."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 204,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Clear Eyes Full Hearts",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the TV series Friday Night Lights, the town of Dillon is located in which US state?",
+          "choices": [
+            "Texas",
+            "Oklahoma",
+            "Alabama",
+            "Louisiana"
+          ],
+          "answer": "Texas",
+          "note": "Everything is bigger in Dillon."
+        },
+        {
+          "value": 200,
+          "text": "Which actor plays Coach Eric Taylor in Friday Night Lights?",
+          "choices": [
+            "Jon Hamm",
+            "Matthew McConaughey",
+            "Josh Duhamel",
+            "Kyle Chandler"
+          ],
+          "answer": "Kyle Chandler",
+          "note": "Texas forever."
+        },
+        {
+          "value": 300,
+          "text": "In seasons 4 and 5 of Friday Night Lights, Coach Taylor leads which team?",
+          "choices": [
+            "Dillon Panthers",
+            "West Dillon Wolves",
+            "East Dillon Lions",
+            "East Dillon Tigers"
+          ],
+          "answer": "East Dillon Lions",
+          "note": "A big cat on the helmet."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Upvote This Cat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Reddit, what is one of its topic-based communities called?",
+          "choices": [
+            "A channel",
+            "A forum room",
+            "A subreddit",
+            "A hashtag"
+          ],
+          "answer": "A subreddit",
+          "note": "Plenty of them are full of cats."
+        },
+        {
+          "value": 200,
+          "text": "On Reddit, what do the letters AMA stand for?",
+          "choices": [
+            "All My Answers",
+            "Ask Me Anything",
+            "About My Account",
+            "Always Meme Along"
+          ],
+          "answer": "Ask Me Anything",
+          "note": "Questions welcome. Treats too."
+        },
+        {
+          "value": 300,
+          "text": "Reddit's founders met as roommates at which university?",
+          "choices": [
+            "University of Virginia",
+            "Harvard",
+            "Stanford",
+            "Yale"
+          ],
+          "answer": "University of Virginia",
+          "note": "The site launched in 2005."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Voices of the Villa",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Scottish comedian has narrated Love Island UK since its 2015 revival?",
+          "choices": [
+            "Iain Stirling",
+            "Frankie Boyle",
+            "Kevin Bridges",
+            "Rob Beckett"
+          ],
+          "answer": "Iain Stirling",
+          "note": "The voice of every villa drama."
+        },
+        {
+          "value": 200,
+          "text": "Maya Jama took over as host of Love Island UK with which series?",
+          "choices": [
+            "Series 5, in 2019",
+            "Series 6, in 2020",
+            "Series 8, in 2022",
+            "Series 9, in 2023"
+          ],
+          "answer": "Series 9, in 2023",
+          "note": "Another host, another sparkly villa."
+        },
+        {
+          "value": 300,
+          "text": "Which Irish presenter hosted Love Island UK series 6 through 8, from 2020 to 2022?",
+          "choices": [
+            "Maya Jama",
+            "Laura Carmichael",
+            "Laura Whitmore",
+            "Kate Garraway"
+          ],
+          "answer": "Laura Whitmore",
+          "note": "She kept the villa in line."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Phone a Parent",
+    "text": "On Who Wants to Be a Millionaire in 1999, John Carpenter phoned whom for his last question, just to say he was about to win?",
+    "choices": [
+      "His wife",
+      "His best friend",
+      "His father",
+      "His boss"
+    ],
+    "answer": "His father",
+    "note": "The sweetest lifeline ever used."
+  }
+}

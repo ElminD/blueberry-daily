@@ -1,0 +1,144 @@
+{
+  "day": 175,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Planet Purr-ade",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which planet is closest to the Sun?",
+          "choices": [
+            "Venus",
+            "Mars",
+            "Earth",
+            "Mercury"
+          ],
+          "answer": "Mercury",
+          "note": "Small and quick."
+        },
+        {
+          "value": 200,
+          "text": "Which is the hottest planet in our solar system?",
+          "choices": [
+            "Venus",
+            "Mercury",
+            "Mars",
+            "Jupiter"
+          ],
+          "answer": "Venus",
+          "note": "Its thick atmosphere traps heat."
+        },
+        {
+          "value": 300,
+          "text": "In which year did the IAU reclassify Pluto as a dwarf planet?",
+          "choices": [
+            "1996",
+            "2006",
+            "2010",
+            "2001"
+          ],
+          "answer": "2006",
+          "note": "Pluto remains beloved."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Aesthetic Overload",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which 2024 Zendaya tennis film set off the 'tenniscore' trend?",
+          "choices": [
+            "Bridgerton",
+            "Anyone But You",
+            "Challengers",
+            "Emily in Paris"
+          ],
+          "answer": "Challengers",
+          "note": "Pleated skirts everywhere."
+        },
+        {
+          "value": 200,
+          "text": "Which Italian house's all-pink fall 2022 collection fueled Barbiecore?",
+          "choices": [
+            "Fendi",
+            "Moschino",
+            "Versace",
+            "Valentino"
+          ],
+          "answer": "Valentino",
+          "note": "Pink is always in season."
+        },
+        {
+          "value": 300,
+          "text": "'Gorp' in gorpcore is slang for which hiking snack?",
+          "choices": [
+            "Trail mix",
+            "Granola bars",
+            "Jerky",
+            "Energy gel"
+          ],
+          "answer": "Trail mix",
+          "note": "Raisins and peanuts, plus a fleece."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Boots Made for Purring",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor voices Puss in Boots in the Shrek films?",
+          "choices": [
+            "Eddie Murphy",
+            "Antonio Banderas",
+            "Mike Myers",
+            "Cameron Diaz"
+          ],
+          "answer": "Antonio Banderas",
+          "note": "A cat with great hair and great boots."
+        },
+        {
+          "value": 200,
+          "text": "In which Shrek film does Puss in Boots first appear?",
+          "choices": [
+            "Shrek",
+            "Shrek the Third",
+            "Shrek 2",
+            "Shrek Forever After"
+          ],
+          "answer": "Shrek 2",
+          "note": "The big eyes are a famous weapon."
+        },
+        {
+          "value": 300,
+          "text": "Puss in Boots was published in 1697 by which French author?",
+          "choices": [
+            "Hans Christian Andersen",
+            "Lewis Carroll",
+            "Aesop",
+            "Charles Perrault"
+          ],
+          "answer": "Charles Perrault",
+          "note": "A cat in boots, a long career."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "No Joke Inbox",
+    "text": "Google announced Gmail in 2004 on which playful holiday?",
+    "choices": [
+      "April Fools' Day",
+      "Halloween",
+      "Valentine's Day",
+      "New Year's Day"
+    ],
+    "answer": "April Fools' Day",
+    "note": "Many thought it was a prank."
+  }
+}

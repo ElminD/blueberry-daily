@@ -1,0 +1,144 @@
+{
+  "day": 241,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Leg Day for Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the thigh bone in a cat's hind leg?",
+          "choices": [
+            "Tibia",
+            "Femur",
+            "Humerus",
+            "Fibula"
+          ],
+          "answer": "Femur",
+          "note": "The longest bone in a cat's hind leg is great for jumping."
+        },
+        {
+          "value": 200,
+          "text": "What is the veterinary name for the ankle joint on a cat's hind leg?",
+          "choices": [
+            "Stifle",
+            "Elbow",
+            "Hock",
+            "Carpus"
+          ],
+          "answer": "Hock",
+          "note": "That backward-looking bend is the hock, not the knee."
+        },
+        {
+          "value": 300,
+          "text": "What is the veterinary name for the Achilles tendon?",
+          "choices": [
+            "Patellar ligament",
+            "Cranial cruciate ligament",
+            "Plantar fascia",
+            "Common calcaneal tendon"
+          ],
+          "answer": "Common calcaneal tendon",
+          "note": "Every great leap needs one."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Villa Vocabulary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does Love Island call its contestants?",
+          "choices": [
+            "Islanders",
+            "Castaways",
+            "Residents",
+            "Villagers"
+          ],
+          "answer": "Islanders",
+          "note": "Everyone on the island is an Islander."
+        },
+        {
+          "value": 200,
+          "text": "On Love Island, what is a surprise new arrival sent in to shake up the couples called?",
+          "choices": [
+            "Newcomer",
+            "Bombshell",
+            "Twist",
+            "Visitor"
+          ],
+          "answer": "Bombshell",
+          "note": "Always makes for a dramatic entrance."
+        },
+        {
+          "value": 300,
+          "text": "In which year did the current Love Island UK format premiere on ITV2?",
+          "choices": [
+            "2012",
+            "2017",
+            "2015",
+            "2019"
+          ],
+          "answer": "2015",
+          "note": "A summer hit since its first series."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Orange Cat Energy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the viral 2021 workplace story, Jorts the cat has which fur color?",
+          "choices": [
+            "Black",
+            "Gray",
+            "White",
+            "Orange"
+          ],
+          "answer": "Orange",
+          "note": "Orange cats rule the internet."
+        },
+        {
+          "value": 200,
+          "text": "Colonel Meow was awarded which Guinness World Record?",
+          "choices": [
+            "Longest fur on a cat",
+            "Tallest cat",
+            "Heaviest cat",
+            "Loudest purr"
+          ],
+          "answer": "Longest fur on a cat",
+          "note": "A fluffy world record."
+        },
+        {
+          "value": 300,
+          "text": "In the Jorts story, what is the coat pattern of Jean, the clever office cat who helps him?",
+          "choices": [
+            "Tuxedo",
+            "Tortoiseshell",
+            "Tabby",
+            "Calico"
+          ],
+          "answer": "Tortoiseshell",
+          "note": "Tortoiseshell like Lemon!"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Count Batula",
+    "text": "How many living bat species feed on blood?",
+    "choices": [
+      "One",
+      "Seven",
+      "Three",
+      "Twelve"
+    ],
+    "answer": "Three",
+    "note": "Only three species are vampire bats."
+  }
+}

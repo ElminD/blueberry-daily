@@ -1,0 +1,144 @@
+{
+  "day": 322,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Gill Talk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Fish use which organs to take oxygen from the water?",
+          "choices": [
+            "Gills",
+            "Lungs",
+            "Scales",
+            "Fins"
+          ],
+          "answer": "Gills",
+          "note": "Little feathery organs."
+        },
+        {
+          "value": 200,
+          "text": "What is the gas-filled organ that helps bony fish control their buoyancy?",
+          "choices": [
+            "Gill raker",
+            "Air sac",
+            "Gizzard",
+            "Swim bladder"
+          ],
+          "answer": "Swim bladder",
+          "note": "Sharks do not have one."
+        },
+        {
+          "value": 300,
+          "text": "What is the sensory system along a fish's sides that detects water movement?",
+          "choices": [
+            "Dorsal line",
+            "Pectoral line",
+            "Lateral line",
+            "Ventral line"
+          ],
+          "answer": "Lateral line",
+          "note": "It lets fish feel nearby swimmers."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Secret Lives, Real Jobs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Secret Lives of Mormon Wives is set in which US state?",
+          "choices": [
+            "Idaho",
+            "Utah",
+            "Arizona",
+            "Nevada"
+          ],
+          "answer": "Utah",
+          "note": "Salt Lake City area."
+        },
+        {
+          "value": 200,
+          "text": "On which streaming service did The Secret Lives of Mormon Wives premiere?",
+          "choices": [
+            "Hulu",
+            "Netflix",
+            "Peacock",
+            "Prime Video"
+          ],
+          "answer": "Hulu",
+          "note": "It debuted in 2024."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the social media group at the center of The Secret Lives of Mormon Wives?",
+          "choices": [
+            "MormonTok",
+            "WifeTok",
+            "MamaTok",
+            "MomTok"
+          ],
+          "answer": "MomTok",
+          "note": "Built on TikTok videos."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "TikTok Dance Floor",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Savage dance challenge from 2020 is set to a song by which rapper?",
+          "choices": [
+            "Cardi B",
+            "Nicki Minaj",
+            "Megan Thee Stallion",
+            "Doja Cat"
+          ],
+          "answer": "Megan Thee Stallion",
+          "note": "Hot girl summer."
+        },
+        {
+          "value": 200,
+          "text": "The 2019 Renegade dance is set to which K Camp song?",
+          "choices": [
+            "Cut It",
+            "Lottery",
+            "Slide",
+            "Hotline"
+          ],
+          "answer": "Lottery",
+          "note": "It was everywhere in 2019."
+        },
+        {
+          "value": 300,
+          "text": "Which teenager choreographed the Renegade dance?",
+          "choices": [
+            "Jalaiah Harmon",
+            "Charli D'Amelio",
+            "Addison Rae",
+            "Keara Wilson"
+          ],
+          "answer": "Jalaiah Harmon",
+          "note": "She later received credit for the choreography."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "West Egg Gossip",
+    "text": "Who is the narrator of F. Scott Fitzgerald's 1925 novel The Great Gatsby?",
+    "choices": [
+      "Jay Gatsby",
+      "Nick Carraway",
+      "Tom Buchanan",
+      "George Wilson"
+    ],
+    "answer": "Nick Carraway",
+    "note": "He watches the green light across the bay."
+  }
+}

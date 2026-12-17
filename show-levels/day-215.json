@@ -1,0 +1,144 @@
+{
+  "day": 215,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Jersey Family Tree",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which RHONJ cast member is Teresa Giudice's brother?",
+          "choices": [
+            "Rich Wakile",
+            "Tre Manzo",
+            "Jim Marchese",
+            "Joe Gorga"
+          ],
+          "answer": "Joe Gorga",
+          "note": "Family is everything in New Jersey."
+        },
+        {
+          "value": 200,
+          "text": "How is RHONJ's Kathy Wakile related to Teresa Giudice?",
+          "choices": [
+            "Sister",
+            "Aunt",
+            "Cousin",
+            "Sister-in-law"
+          ],
+          "answer": "Cousin",
+          "note": "She joined in season 3."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Kathy Wakile's sister, who became a fan favorite on RHONJ?",
+          "choices": [
+            "Rosie Gorga",
+            "Rosie Pierri",
+            "Rosie Rizzo",
+            "Rosie Manzo"
+          ],
+          "answer": "Rosie Pierri",
+          "note": "Sweet and funny."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Coat Tales",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The trench coat gets its name from the trenches of which war?",
+          "choices": [
+            "World War II",
+            "World War I",
+            "The Civil War",
+            "The Korean War"
+          ],
+          "answer": "World War I",
+          "note": "A practical coat that became a classic."
+        },
+        {
+          "value": 200,
+          "text": "The short, double-breasted wool peacoat was traditionally worn by which servicemen?",
+          "choices": [
+            "Sailors",
+            "Pilots",
+            "Cavalry",
+            "Foot soldiers"
+          ],
+          "answer": "Sailors",
+          "note": "Warm on deck, cozy on land."
+        },
+        {
+          "value": 300,
+          "text": "The duffle coat is named for a town called Duffel in which country?",
+          "choices": [
+            "Netherlands",
+            "Germany",
+            "England",
+            "Belgium"
+          ],
+          "answer": "Belgium",
+          "note": "Toggles and a hood."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Cup Craze",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the Stanley craze of 2023 and 2024, fans lined up at stores for which kind of product?",
+          "choices": [
+            "Sneakers",
+            "Lunch boxes",
+            "Phone cases",
+            "Insulated tumblers"
+          ],
+          "answer": "Insulated tumblers",
+          "note": "They wanted a cup for their cold water."
+        },
+        {
+          "value": 200,
+          "text": "What was the model name of the viral 40-ounce Stanley cup?",
+          "choices": [
+            "Chugger",
+            "Sipper",
+            "Quencher",
+            "Thirster"
+          ],
+          "answer": "Quencher",
+          "note": "It comes in every color."
+        },
+        {
+          "value": 300,
+          "text": "Stanley's classic steel thermos is famous for which color?",
+          "choices": [
+            "Red",
+            "Green",
+            "Blue",
+            "Silver-white"
+          ],
+          "answer": "Green",
+          "note": "A tough, old-school favorite."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Star Signs",
+    "text": "Which zodiac sign has a set of scales as its symbol?",
+    "choices": [
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Gemini"
+    ],
+    "answer": "Libra",
+    "note": "Balanced like a cat on a fence."
+  }
+}

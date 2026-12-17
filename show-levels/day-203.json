@@ -1,0 +1,144 @@
+{
+  "day": 203,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Model Citizens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Supermodel Gisele Bundchen comes from which country?",
+          "choices": [
+            "Argentina",
+            "Portugal",
+            "Colombia",
+            "Brazil"
+          ],
+          "answer": "Brazil",
+          "note": "A runway queen from Rio Grande do Sul."
+        },
+        {
+          "value": 200,
+          "text": "Supermodel Iman was born in which East African country?",
+          "choices": [
+            "Kenya",
+            "Ethiopia",
+            "Somalia",
+            "Tanzania"
+          ],
+          "answer": "Somalia",
+          "note": "Born in Mogadishu."
+        },
+        {
+          "value": 300,
+          "text": "The 1960s model Twiggy was born with which name?",
+          "choices": [
+            "Lesley Lawson",
+            "Lesley Hornby",
+            "Jean Shrimpton",
+            "Penelope Tree"
+          ],
+          "answer": "Lesley Hornby",
+          "note": "Big eyes, small name."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "The Milk Bar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Gradually switching kittens from their mother's milk to solid food is called what?",
+          "choices": [
+            "Fostering",
+            "Weaning",
+            "Grooming",
+            "Kneading"
+          ],
+          "answer": "Weaning",
+          "note": "Little kittens grow up so fast."
+        },
+        {
+          "value": 200,
+          "text": "A mother cat's antibody-rich first milk is called what?",
+          "choices": [
+            "Colostrum",
+            "Whey",
+            "Casein",
+            "Lactose"
+          ],
+          "answer": "Colostrum",
+          "note": "Kitten's first superfood."
+        },
+        {
+          "value": 300,
+          "text": "How many teats does a queen (mother cat) typically have?",
+          "choices": [
+            "Four",
+            "Twelve",
+            "Sixteen",
+            "Eight"
+          ],
+          "answer": "Eight",
+          "note": "Four pairs. Plenty of dinner tables."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Olympus Name Swap",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Greek god of the sea carries a trident?",
+          "choices": [
+            "Zeus",
+            "Hades",
+            "Apollo",
+            "Poseidon"
+          ],
+          "answer": "Poseidon",
+          "note": "Not a fan of baths, but he rules the sea."
+        },
+        {
+          "value": 200,
+          "text": "Athena, goddess of wisdom, has which Roman name?",
+          "choices": [
+            "Juno",
+            "Venus",
+            "Minerva",
+            "Diana"
+          ],
+          "answer": "Minerva",
+          "note": "Wise like a cat."
+        },
+        {
+          "value": 300,
+          "text": "Hephaestus, god of fire and the forge, has which Roman name?",
+          "choices": [
+            "Mars",
+            "Vulcan",
+            "Mercury",
+            "Neptune"
+          ],
+          "answer": "Vulcan",
+          "note": "The blacksmith of the gods."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Waddle On",
+    "text": "Which company bought the penguin game Club Penguin in 2007?",
+    "choices": [
+      "Nickelodeon",
+      "Disney",
+      "Warner Bros.",
+      "Cartoon Network"
+    ],
+    "answer": "Disney",
+    "note": "Lots of igloos and puffles."
+  }
+}

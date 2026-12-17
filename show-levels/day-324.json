@@ -1,0 +1,144 @@
+{
+  "day": 324,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Blind Zip Codes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The cast of Love Is Blind US season 1 (2020) came from which city?",
+          "choices": [
+            "Chicago",
+            "Dallas",
+            "Atlanta",
+            "Seattle"
+          ],
+          "answer": "Atlanta",
+          "note": "Pods and peaches."
+        },
+        {
+          "value": 200,
+          "text": "The cast of Love Is Blind US season 3 (2022) came from which Texas city?",
+          "choices": [
+            "Houston",
+            "Dallas",
+            "Austin",
+            "San Antonio"
+          ],
+          "answer": "Dallas",
+          "note": "Big hair and big feelings."
+        },
+        {
+          "value": 300,
+          "text": "The cast of Love Is Blind US season 6 (2024) came from which city?",
+          "choices": [
+            "Charlotte",
+            "Houston",
+            "Nashville",
+            "Raleigh"
+          ],
+          "answer": "Charlotte",
+          "note": "The Queen City."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Long in the Tooth",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The phrase 'long in the tooth' comes from judging what about a horse by its teeth?",
+          "choices": [
+            "Weight",
+            "Breed",
+            "Speed",
+            "Age"
+          ],
+          "answer": "Age",
+          "note": "Older horses' teeth look longer."
+        },
+        {
+          "value": 200,
+          "text": "What is the term for filing down sharp enamel points on a horse's teeth?",
+          "choices": [
+            "Capping",
+            "Polishing",
+            "Floating",
+            "Realigning"
+          ],
+          "answer": "Floating",
+          "note": "A routine part of horse dental care."
+        },
+        {
+          "value": 300,
+          "text": "What are the small vestigial first premolars in horses, sometimes removed, called?",
+          "choices": [
+            "Fang teeth",
+            "Wolf teeth",
+            "Canine caps",
+            "Milk teeth"
+          ],
+          "answer": "Wolf teeth",
+          "note": "They can interfere with the bit."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Big Bang Basics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is Sheldon's one-word catchphrase after a joke on The Big Bang Theory?",
+          "choices": [
+            "Bazinga",
+            "Zowie",
+            "Eureka",
+            "Kazoo"
+          ],
+          "answer": "Bazinga",
+          "note": "He knows he got you."
+        },
+        {
+          "value": 200,
+          "text": "At which restaurant chain does Penny work as a waitress on The Big Bang Theory?",
+          "choices": [
+            "Olive Garden",
+            "Applebees",
+            "Chili's",
+            "The Cheesecake Factory"
+          ],
+          "answer": "The Cheesecake Factory",
+          "note": "Penny serves cheesecake. Cats should not eat it."
+        },
+        {
+          "value": 300,
+          "text": "Which band performs the theme song of The Big Bang Theory?",
+          "choices": [
+            "Fountains of Wayne",
+            "They Might Be Giants",
+            "Barenaked Ladies",
+            "Weezer"
+          ],
+          "answer": "Barenaked Ladies",
+          "note": "The history of everything, quickly."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Monogram Remix",
+    "text": "Which Japanese artist designed Louis Vuitton's 2003 Monogram Multicolore?",
+    "choices": [
+      "Yayoi Kusama",
+      "Hiroshi Fujiwara",
+      "Yoshitomo Nara",
+      "Takashi Murakami"
+    ],
+    "answer": "Takashi Murakami",
+    "note": "Color on the classic monogram."
+  }
+}

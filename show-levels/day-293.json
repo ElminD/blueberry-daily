@@ -1,0 +1,144 @@
+{
+  "day": 293,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Open Wide, Blueberry",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's hinge-like jaw barely allows which chewing motion?",
+          "choices": [
+            "Opening wide",
+            "Side-to-side grinding",
+            "Closing the mouth",
+            "Biting down"
+          ],
+          "answer": "Side-to-side grinding",
+          "note": "They shear, not grind."
+        },
+        {
+          "value": 200,
+          "text": "Which type of tooth is missing from a kitten's baby teeth?",
+          "choices": [
+            "Canines",
+            "Incisors",
+            "Premolars",
+            "Molars"
+          ],
+          "answer": "Molars",
+          "note": "Kittens have 26, adults 30."
+        },
+        {
+          "value": 300,
+          "text": "In the modified Triadan dental system, what number is a cat's upper right canine?",
+          "choices": [
+            "101",
+            "104",
+            "204",
+            "304"
+          ],
+          "answer": "104",
+          "note": "The canine always ends in 04; the first digit marks the quadrant."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Flying Colors",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which country's flag shows a red maple leaf?",
+          "choices": [
+            "Canada",
+            "Switzerland",
+            "Norway",
+            "Denmark"
+          ],
+          "answer": "Canada",
+          "note": "Maple syrup country."
+        },
+        {
+          "value": 200,
+          "text": "Which is the only national flag that is not a rectangle or square?",
+          "choices": [
+            "Bhutan",
+            "Tonga",
+            "Nepal",
+            "Palau"
+          ],
+          "answer": "Nepal",
+          "note": "Two stacked pennants."
+        },
+        {
+          "value": 300,
+          "text": "Which country's flag is a red disc on a green field?",
+          "choices": [
+            "Bangladesh",
+            "Japan",
+            "Libya",
+            "Palau"
+          ],
+          "answer": "Bangladesh",
+          "note": "A circle of red on a green background."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Going Gaga",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What was the title of Lady Gaga's 2008 debut album?",
+          "choices": [
+            "Born This Way",
+            "Joanne",
+            "Chromatica",
+            "The Fame"
+          ],
+          "answer": "The Fame",
+          "note": "Just dance."
+        },
+        {
+          "value": 200,
+          "text": "Lady Gaga recorded the 2014 jazz album Cheek to Cheek with which crooner?",
+          "choices": [
+            "Frank Sinatra",
+            "Tony Bennett",
+            "Michael Buble",
+            "Harry Connick Jr."
+          ],
+          "answer": "Tony Bennett",
+          "note": "A classy duet."
+        },
+        {
+          "value": 300,
+          "text": "Which Queen song inspired the stage name Lady Gaga?",
+          "choices": [
+            "Bohemian Rhapsody",
+            "Somebody to Love",
+            "Killer Queen",
+            "Radio Ga Ga"
+          ],
+          "answer": "Radio Ga Ga",
+          "note": "A very cool story."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Pug Life",
+    "text": "Doug the Pug, 'King of Pop Culture', lives in which US city?",
+    "choices": [
+      "Nashville",
+      "Austin",
+      "Atlanta",
+      "Memphis"
+    ],
+    "answer": "Nashville",
+    "note": "A very famous pug in a wig."
+  }
+}

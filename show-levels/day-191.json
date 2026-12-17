@@ -1,0 +1,144 @@
+{
+  "day": 191,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Fluff of the Steppe",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Sand cats are built for which kind of habitat?",
+          "choices": [
+            "Rainforest",
+            "Arctic tundra",
+            "Swamp",
+            "Desert"
+          ],
+          "answer": "Desert",
+          "note": "Furry paws help on hot sand."
+        },
+        {
+          "value": 200,
+          "text": "Pallas's cat is also commonly called by which name?",
+          "choices": [
+            "Manul",
+            "Margay",
+            "Serval",
+            "Caracal"
+          ],
+          "answer": "Manul",
+          "note": "Fluffy and grumpy."
+        },
+        {
+          "value": 300,
+          "text": "What shape do Pallas's cat's pupils contract to, unlike a house cat's slits?",
+          "choices": [
+            "Vertical slit",
+            "Round",
+            "Horizontal slit",
+            "Heart"
+          ],
+          "answer": "Round",
+          "note": "Round pupils, serious stare."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Mark Your Calendar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the date of Valentine's Day?",
+          "choices": [
+            "February 12",
+            "March 14",
+            "February 14",
+            "February 28"
+          ],
+          "answer": "February 14",
+          "note": "Chocolates, flowers and treats."
+        },
+        {
+          "value": 200,
+          "text": "On which date is Groundhog Day in the US?",
+          "choices": [
+            "January 20",
+            "March 1",
+            "February 14",
+            "February 2"
+          ],
+          "answer": "February 2",
+          "note": "Six more weeks of winter?"
+        },
+        {
+          "value": 300,
+          "text": "US Thanksgiving falls on which weekday and week of November?",
+          "choices": [
+            "Fourth Thursday",
+            "Third Thursday",
+            "Second Thursday",
+            "Fourth Friday"
+          ],
+          "answer": "Fourth Thursday",
+          "note": "Set by federal law since 1941."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Spots and Stripes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name for a tiger-like pattern of dark stripes on a lighter dog coat?",
+          "choices": [
+            "Merle",
+            "Brindle",
+            "Sable",
+            "Piebald"
+          ],
+          "answer": "Brindle",
+          "note": "Boxers and Greyhounds can wear it."
+        },
+        {
+          "value": 200,
+          "text": "What is the marbled, mottled pattern often seen in Australian Shepherds?",
+          "choices": [
+            "Brindle",
+            "Sable",
+            "Merle",
+            "Tricolor"
+          ],
+          "answer": "Merle",
+          "note": "Patches of diluted color."
+        },
+        {
+          "value": 300,
+          "text": "What does the Dachshund breed standard call the merle pattern?",
+          "choices": [
+            "Piebald",
+            "Ticked",
+            "Roan",
+            "Dapple"
+          ],
+          "answer": "Dapple",
+          "note": "Same pattern, different word."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Before Sayulita",
+    "text": "Bachelor in Paradise season 1 (2014) was filmed in which Mexican resort town?",
+    "choices": [
+      "Tulum",
+      "Sayulita",
+      "Cabo San Lucas",
+      "Puerto Vallarta"
+    ],
+    "answer": "Tulum",
+    "note": "Later seasons moved elsewhere."
+  }
+}

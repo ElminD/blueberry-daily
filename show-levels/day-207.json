@@ -1,0 +1,144 @@
+{
+  "day": 207,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Outwit, Outplay",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Survivor (US), what has been the traditional grand prize for the Sole Survivor?",
+          "choices": [
+            "$500,000",
+            "$250,000",
+            "$2 million",
+            "$1 million"
+          ],
+          "answer": "$1 million",
+          "note": "A lot of tuna."
+        },
+        {
+          "value": 200,
+          "text": "The Survivor motto is 'Outwit, Outplay, ...' what?",
+          "choices": [
+            "Outeat",
+            "Outwin",
+            "Outlast",
+            "Outrun"
+          ],
+          "answer": "Outlast",
+          "note": "Like waiting out the vacuum cleaner."
+        },
+        {
+          "value": 300,
+          "text": "How many days did the first season, Survivor: Borneo, last?",
+          "choices": [
+            "21 days",
+            "39 days",
+            "30 days",
+            "42 days"
+          ],
+          "answer": "39 days",
+          "note": "The first season set the 39-day standard."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Weasel Words",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is a baby ferret called?",
+          "choices": [
+            "A pup",
+            "A kit",
+            "A cub",
+            "A joey"
+          ],
+          "answer": "A kit",
+          "note": "Kits sleep a lot, like kittens."
+        },
+        {
+          "value": 200,
+          "text": "What is the collective noun for a group of ferrets?",
+          "choices": [
+            "A business",
+            "A pride",
+            "A pack",
+            "A swarm"
+          ],
+          "answer": "A business",
+          "note": "A ferret business means busy."
+        },
+        {
+          "value": 300,
+          "text": "What is an intact female ferret called?",
+          "choices": [
+            "A doe",
+            "A sow",
+            "A hob",
+            "A jill"
+          ],
+          "answer": "A jill",
+          "note": "Males are hobs."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Stock Photo Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Success Kid meme baby with the clenched fist was photographed where?",
+          "choices": [
+            "In a kitchen",
+            "At a park",
+            "In a car",
+            "At the beach"
+          ],
+          "answer": "At the beach",
+          "note": "Sandy, determined and adorable."
+        },
+        {
+          "value": 200,
+          "text": "In the Distracted Boyfriend meme, what color is the dress of the woman walking past?",
+          "choices": [
+            "Blue",
+            "Green",
+            "Red",
+            "Yellow"
+          ],
+          "answer": "Red",
+          "note": "All eyes on the red dress."
+        },
+        {
+          "value": 300,
+          "text": "Stock photo model Andras Arato, the face of Hide the Pain Harold, is from which country?",
+          "choices": [
+            "Poland",
+            "Hungary",
+            "Romania",
+            "Germany"
+          ],
+          "answer": "Hungary",
+          "note": "Smiling through everything."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Seed Money",
+    "text": "The gem unit carat gets its name from the seeds of which tree?",
+    "choices": [
+      "Cacao",
+      "Carob",
+      "Baobab",
+      "Cashew"
+    ],
+    "answer": "Carob",
+    "note": "Tiny seeds, big diamonds."
+  }
+}

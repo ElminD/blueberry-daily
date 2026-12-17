@@ -1,0 +1,144 @@
+{
+  "day": 195,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Bored at the Desk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Chrome's dinosaur game appears when what happens?",
+          "choices": [
+            "An update is ready",
+            "A download finishes",
+            "You go incognito",
+            "You are offline"
+          ],
+          "answer": "You are offline",
+          "note": "A game for no signal."
+        },
+        {
+          "value": 200,
+          "text": "Which kind of dinosaur do you play as in Chrome's dinosaur game?",
+          "choices": [
+            "Tyrannosaurus rex",
+            "Triceratops",
+            "Velociraptor",
+            "Stegosaurus"
+          ],
+          "answer": "Tyrannosaurus rex",
+          "note": "Jump over the cacti."
+        },
+        {
+          "value": 300,
+          "text": "Which version of solitaire does the classic Microsoft Solitaire play?",
+          "choices": [
+            "Spider",
+            "Klondike",
+            "FreeCell",
+            "Pyramid"
+          ],
+          "answer": "Klondike",
+          "note": "A desk-job classic."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Whisker Map",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Whiskers mainly serve which sense?",
+          "choices": [
+            "Taste",
+            "Smell",
+            "Touch",
+            "Hearing"
+          ],
+          "answer": "Touch",
+          "note": "Whiskers sense nearby objects."
+        },
+        {
+          "value": 200,
+          "text": "What is the proper anatomical name for whiskers?",
+          "choices": [
+            "Cilia",
+            "Papillae",
+            "Setae",
+            "Vibrissae"
+          ],
+          "answer": "Vibrissae",
+          "note": "Fancy word for whiskers."
+        },
+        {
+          "value": 300,
+          "text": "What is the name for the big whiskers on the muzzle beside the nose?",
+          "choices": [
+            "Mystacial whiskers",
+            "Genal whiskers",
+            "Carpal whiskers",
+            "Superciliary whiskers"
+          ],
+          "answer": "Mystacial whiskers",
+          "note": "The main ones on the muzzle."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Knope We Can",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which fictional Indiana town does Leslie Knope work on Parks and Recreation?",
+          "choices": [
+            "Eagleton",
+            "Pawnee",
+            "Springfield",
+            "Pleasantville"
+          ],
+          "answer": "Pawnee",
+          "note": "Waffles, parks, friends."
+        },
+        {
+          "value": 200,
+          "text": "What kind of animal is the beloved Li'l Sebastian on Parks and Recreation?",
+          "choices": [
+            "Pony",
+            "Goat",
+            "Miniature horse",
+            "Dog"
+          ],
+          "answer": "Miniature horse",
+          "note": "A tiny horse with a big heart."
+        },
+        {
+          "value": 300,
+          "text": "What stage name does Ron Swanson use as a jazz saxophonist?",
+          "choices": [
+            "Duke Smooth",
+            "Ron Jazz",
+            "Silver Fox",
+            "Duke Silver"
+          ],
+          "answer": "Duke Silver",
+          "note": "A secret identity."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Chromosome Count",
+    "text": "How many chromosomes are in a typical human body cell?",
+    "choices": [
+      "46",
+      "23",
+      "48",
+      "44"
+    ],
+    "answer": "46",
+    "note": "23 pairs."
+  }
+}

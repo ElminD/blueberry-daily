@@ -1,0 +1,144 @@
+{
+  "day": 255,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Whipped and Shantied",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Dalgona coffee, the 2020 trend, whips sugar and hot water with which kind of coffee?",
+          "choices": [
+            "Espresso",
+            "Cold brew",
+            "Drip coffee",
+            "Instant coffee"
+          ],
+          "answer": "Instant coffee",
+          "note": "Whip, whip, whip. Quarantine arm workout."
+        },
+        {
+          "value": 200,
+          "text": "Dalgona coffee is named after a honeycomb candy from which country?",
+          "choices": [
+            "South Korea",
+            "Japan",
+            "China",
+            "Macau"
+          ],
+          "answer": "South Korea",
+          "note": "The candy is the same one from a famous Korean show."
+        },
+        {
+          "value": 300,
+          "text": "The 2021 sea shanty TikTok hit 'Wellerman' comes from which country?",
+          "choices": [
+            "Scotland",
+            "New Zealand",
+            "Ireland",
+            "Australia"
+          ],
+          "answer": "New Zealand",
+          "note": "Sailors sang, TikTok joined the crew."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Woe Is Wednesday",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Wednesday Addams in the Netflix series Wednesday?",
+          "choices": [
+            "Emma Myers",
+            "Christina Ricci",
+            "Jenna Ortega",
+            "Millie Bobby Brown"
+          ],
+          "answer": "Jenna Ortega",
+          "note": "The viral dance gets a ten out of ten paws."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the boarding school Wednesday attends in the Netflix series?",
+          "choices": [
+            "Hogwarts",
+            "Ravenclaw Prep",
+            "Jericho High",
+            "Nevermore Academy"
+          ],
+          "answer": "Nevermore Academy",
+          "note": "A school for outcasts. Cats would fit right in."
+        },
+        {
+          "value": 300,
+          "text": "In the Netflix series Wednesday, what is the name of her colorful werewolf roommate?",
+          "choices": [
+            "Enid Sinclair",
+            "Bianca Barclay",
+            "Xavier Thorpe",
+            "Eugene Ottinger"
+          ],
+          "answer": "Enid Sinclair",
+          "note": "Sunshine and fur, a good combo."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Statehouse Rock",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the capital of California?",
+          "choices": [
+            "Los Angeles",
+            "Sacramento",
+            "San Francisco",
+            "San Diego"
+          ],
+          "answer": "Sacramento",
+          "note": "Not the big names. Sneaky!"
+        },
+        {
+          "value": 200,
+          "text": "What is the capital of New York State?",
+          "choices": [
+            "New York City",
+            "Buffalo",
+            "Albany",
+            "Syracuse"
+          ],
+          "answer": "Albany",
+          "note": "The state capital is far upstate."
+        },
+        {
+          "value": 300,
+          "text": "What is the capital of Illinois?",
+          "choices": [
+            "Chicago",
+            "Peoria",
+            "Decatur",
+            "Springfield"
+          ],
+          "answer": "Springfield",
+          "note": "Yes, there are many Springfields."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Hills Have Style",
+    "text": "Which cast member of The Hills launched a clothing line called Heidiwood in 2008?",
+    "choices": [
+      "Heidi Montag",
+      "Lauren Conrad",
+      "Whitney Port",
+      "Audrina Patridge"
+    ],
+    "answer": "Heidi Montag",
+    "note": "Heidi plus Hollywood. Cute name."
+  }
+}

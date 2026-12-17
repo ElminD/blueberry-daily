@@ -1,0 +1,144 @@
+{
+  "day": 313,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Aby Road",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Abyssinian cat is named for a country that is now called what?",
+          "choices": [
+            "Egypt",
+            "Ethiopia",
+            "Kenya",
+            "Somalia"
+          ],
+          "answer": "Ethiopia",
+          "note": "Abyssinia is the old name."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the Abyssinian's long-haired sister breed?",
+          "choices": [
+            "Somali",
+            "Balinese",
+            "Javanese",
+            "Cymric"
+          ],
+          "answer": "Somali",
+          "note": "Same ticked coat, fluffier tail."
+        },
+        {
+          "value": 300,
+          "text": "Abyssinians and Somalis can inherit an enzyme deficiency causing hemolytic anemia. Which enzyme is lacking?",
+          "choices": [
+            "Hexokinase",
+            "Lipoprotein lipase",
+            "Phosphofructokinase",
+            "Pyruvate kinase"
+          ],
+          "answer": "Pyruvate kinase",
+          "note": "A DNA test can screen breeding cats for it."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Wearing the Crown",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which symbol is Rolex's logo?",
+          "choices": [
+            "A star",
+            "A shield",
+            "A crown",
+            "A laurel wreath"
+          ],
+          "answer": "A crown",
+          "note": "Five points, very regal."
+        },
+        {
+          "value": 200,
+          "text": "In 1926, Rolex introduced the Oyster, a wristwatch case famous for being what?",
+          "choices": [
+            "Solar powered",
+            "Waterproof",
+            "Self-winding",
+            "Shockproof"
+          ],
+          "answer": "Waterproof",
+          "note": "Seal it up and you can wear it in the rain."
+        },
+        {
+          "value": 300,
+          "text": "The Rolex Daytona is named after a racing city in which US state?",
+          "choices": [
+            "Florida",
+            "Georgia",
+            "Ohio",
+            "Texas"
+          ],
+          "answer": "Florida",
+          "note": "Daytona Beach is famous for the track."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Always a Bridesmaid",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays perpetual bridesmaid Jane Nichols in '27 Dresses' (2008)?",
+          "choices": [
+            "Anne Hathaway",
+            "Kate Hudson",
+            "Jennifer Aniston",
+            "Katherine Heigl"
+          ],
+          "answer": "Katherine Heigl",
+          "note": "Twenty-seven weddings and no cat in the wedding party."
+        },
+        {
+          "value": 200,
+          "text": "In '27 Dresses', Jane and Kevin sing which Elton John song on top of a bar?",
+          "choices": [
+            "Tiny Dancer",
+            "Rocket Man",
+            "Bennie and the Jets",
+            "Your Song"
+          ],
+          "answer": "Bennie and the Jets",
+          "note": "A karaoke classic."
+        },
+        {
+          "value": 300,
+          "text": "In '27 Dresses', what pen name does Kevin Doyle use for his wedding column?",
+          "choices": [
+            "Marcus Doyle",
+            "Malcolm Doyle",
+            "Michael Doyle",
+            "Miles Doyle"
+          ],
+          "answer": "Malcolm Doyle",
+          "note": "He gets by on a cynical column."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Stassi's Dark Side",
+    "text": "Stassi Schroeder has borrowed the phrase 'dark passenger' from which TV drama?",
+    "choices": [
+      "Breaking Bad",
+      "The Sopranos",
+      "Dexter",
+      "Mad Men"
+    ],
+    "answer": "Dexter",
+    "note": "A phrase that goes straight to the SUR gossip."
+  }
+}

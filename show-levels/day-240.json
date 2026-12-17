@@ -1,0 +1,144 @@
+{
+  "day": 240,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Talking Turkey",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the word for an adult male turkey?",
+          "choices": [
+            "Tom",
+            "Jake",
+            "Hen",
+            "Cob"
+          ],
+          "answer": "Tom",
+          "note": "Not just a name."
+        },
+        {
+          "value": 200,
+          "text": "What is the fleshy flap that hangs over a male turkey's beak called?",
+          "choices": [
+            "Wattle",
+            "Snood",
+            "Comb",
+            "Crest"
+          ],
+          "answer": "Snood",
+          "note": "A funny word for a funny flap."
+        },
+        {
+          "value": 300,
+          "text": "What is a young turkey called?",
+          "choices": [
+            "Chick",
+            "Fledgling",
+            "Poult",
+            "Cygnet"
+          ],
+          "answer": "Poult",
+          "note": "A baby turkey, a poult."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Throwing Shade",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Ray-Ban Aviator was designed in the 1930s for which profession?",
+          "choices": [
+            "Sailors",
+            "Drivers",
+            "Photographers",
+            "Pilots"
+          ],
+          "answer": "Pilots",
+          "note": "Aviators: high style for a high job."
+        },
+        {
+          "value": 200,
+          "text": "Which American optics company created the Ray-Ban brand?",
+          "choices": [
+            "Bausch & Lomb",
+            "Oakley",
+            "Warby Parker",
+            "Foster Grant"
+          ],
+          "answer": "Bausch & Lomb",
+          "note": "Cool in the sun."
+        },
+        {
+          "value": 300,
+          "text": "Oakley sunglasses are named after the dog of founder Jim Jannard. Which kind of animal is Oakley?",
+          "choices": [
+            "Labrador",
+            "English Setter",
+            "Beagle",
+            "Poodle"
+          ],
+          "answer": "English Setter",
+          "note": "A good dog gets a brand."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "May the Odds",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Katniss Everdeen in 'The Hunger Games' (2012)?",
+          "choices": [
+            "Emma Stone",
+            "Shailene Woodley",
+            "Jennifer Lawrence",
+            "Kristen Stewart"
+          ],
+          "answer": "Jennifer Lawrence",
+          "note": "The girl on fire."
+        },
+        {
+          "value": 200,
+          "text": "Which flamboyant TV host is played by Stanley Tucci in 'The Hunger Games'?",
+          "choices": [
+            "Cinna",
+            "Effie Trinket",
+            "Haymitch",
+            "Caesar Flickerman"
+          ],
+          "answer": "Caesar Flickerman",
+          "note": "Always has a big smile."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Prim's cat in 'The Hunger Games'?",
+          "choices": [
+            "Buttercup",
+            "Primrose",
+            "Lady",
+            "Snowball"
+          ],
+          "answer": "Buttercup",
+          "note": "A grumpy cat. Relatable."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Fab Five's Best Friend",
+    "text": "On 'Queer Eye', Bruley, the dog of the Kansas City loft, was which breed?",
+    "choices": [
+      "Pug",
+      "French bulldog",
+      "Boston terrier",
+      "English bulldog"
+    ],
+    "answer": "French bulldog",
+    "note": "A real star of the loft."
+  }
+}

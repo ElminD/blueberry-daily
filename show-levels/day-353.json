@@ -1,0 +1,144 @@
+{
+  "day": 353,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Prada or Nada",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The fashion house Prada was founded in 1913 in which Italian city?",
+          "choices": [
+            "Florence",
+            "Milan",
+            "Rome",
+            "Turin"
+          ],
+          "answer": "Milan",
+          "note": "Where fashion week meets pasta."
+        },
+        {
+          "value": 200,
+          "text": "Miuccia Prada famously turned which humble fabric into luxury backpacks?",
+          "choices": [
+            "Leather",
+            "Silk",
+            "Nylon",
+            "Wool"
+          ],
+          "answer": "Nylon",
+          "note": "A tough fabric turned status symbol."
+        },
+        {
+          "value": 300,
+          "text": "Mario Prada opened the first Prada shop in which Milan shopping arcade?",
+          "choices": [
+            "Galleria Umberto I",
+            "Via Montenapoleone",
+            "Piazza del Duomo",
+            "Galleria Vittorio Emanuele II"
+          ],
+          "answer": "Galleria Vittorio Emanuele II",
+          "note": "A glass-roofed arcade that is an Italian landmark."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Top 8 Material",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Myspace, which profile feature ranked your best friends in a fixed list?",
+          "choices": [
+            "Top 8",
+            "Top 5",
+            "Top 10",
+            "Top 20"
+          ],
+          "answer": "Top 8",
+          "note": "Ranking friends: the original social media drama."
+        },
+        {
+          "value": 200,
+          "text": "Which media company bought Myspace's parent company in 2005?",
+          "choices": [
+            "Time Warner",
+            "News Corporation",
+            "Viacom",
+            "Microsoft"
+          ],
+          "answer": "News Corporation",
+          "note": "Myspace was a big deal before the next wave."
+        },
+        {
+          "value": 300,
+          "text": "Which pop star joined Specific Media in buying Myspace in 2011?",
+          "choices": [
+            "Usher",
+            "Ashton Kutcher",
+            "Justin Timberlake",
+            "will.i.am"
+          ],
+          "answer": "Justin Timberlake",
+          "note": "Bringing sexy back to social media, a little."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Kandi Shop",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Kandi Burruss, known from RHOA, is a member of which 1990s R&B girl group?",
+          "choices": [
+            "TLC",
+            "En Vogue",
+            "SWV",
+            "Xscape"
+          ],
+          "answer": "Xscape",
+          "note": "Xscape was a big 1990s act."
+        },
+        {
+          "value": 200,
+          "text": "Kandi Burruss named which Southern restaurant for her mom and aunts?",
+          "choices": [
+            "Old Lady Gang",
+            "Auntie's Table",
+            "Mama's Kitchen",
+            "Sunday Supper"
+          ],
+          "answer": "Old Lady Gang",
+          "note": "A restaurant named for the family's wise women."
+        },
+        {
+          "value": 300,
+          "text": "Kandi Burruss won The Masked Singer (US) season 3 in which costume?",
+          "choices": [
+            "Turtle",
+            "Night Angel",
+            "Rhino",
+            "White Tiger"
+          ],
+          "answer": "Night Angel",
+          "note": "She hid in plain sight, and the whole season guessed wrong."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Sequel on Ice",
+    "text": "What is the title of Elsa's big solo song in Frozen II, which was nominated for the Best Original Song Oscar?",
+    "choices": [
+      "Show Yourself",
+      "Lost in the Woods",
+      "Into the Unknown",
+      "The Next Right Thing"
+    ],
+    "answer": "Into the Unknown",
+    "note": "Idina Menzel hit the high notes."
+  }
+}

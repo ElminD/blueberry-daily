@@ -1,0 +1,144 @@
+{
+  "day": 150,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "You Get a Quiz!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Oprah Winfrey Show was taped in which city?",
+          "choices": [
+            "New York",
+            "Los Angeles",
+            "Chicago",
+            "Atlanta"
+          ],
+          "answer": "Chicago",
+          "note": "A talk show with a very big sofa. Respect."
+        },
+        {
+          "value": 200,
+          "text": "What production company, whose name is Oprah spelled backwards, produced the show?",
+          "choices": [
+            "Oprahs",
+            "Hapro",
+            "Orpha",
+            "Harpo"
+          ],
+          "answer": "Harpo",
+          "note": "Spell it backwards for a surprise. I spell my name backwards: Yrrebeulb."
+        },
+        {
+          "value": 300,
+          "text": "In a 2004 season premiere giveaway, each audience member received a car. Which model?",
+          "choices": [
+            "Pontiac G6",
+            "Chevrolet Malibu",
+            "Ford Focus",
+            "Toyota Camry"
+          ],
+          "answer": "Pontiac G6",
+          "note": "You get a car, you get a car! I would have taken the box it came in."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Oceans Eleven-ish",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the largest and deepest ocean on Earth?",
+          "choices": [
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+          ],
+          "answer": "Pacific Ocean",
+          "note": "It holds about half of the planet's ocean water."
+        },
+        {
+          "value": 200,
+          "text": "What is the smallest continent by land area?",
+          "choices": [
+            "Antarctica",
+            "Europe",
+            "Australia",
+            "South America"
+          ],
+          "answer": "Australia",
+          "note": "Small by land area, but still a big place for kangaroos."
+        },
+        {
+          "value": 300,
+          "text": "What is the smallest and shallowest of the world's oceans?",
+          "choices": [
+            "Southern Ocean",
+            "Indian Ocean",
+            "Atlantic Ocean",
+            "Arctic Ocean"
+          ],
+          "answer": "Arctic Ocean",
+          "note": "Cold and icy. Perfect nap weather, with a blanket."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Big D to Dubai",
+      "clues": [
+        {
+          "value": 100,
+          "text": "RHOD's Brandi Redmond was once a cheerleader for which NFL team?",
+          "choices": [
+            "Dallas Cowboys",
+            "Houston Texans",
+            "Dallas Mavericks",
+            "Philadelphia Eagles"
+          ],
+          "answer": "Dallas Cowboys",
+          "note": "Pom-poms are good for batting. Pom-poms: great toy."
+        },
+        {
+          "value": 200,
+          "text": "RHOD: what is the name of Kameron Westcott's pink dog food brand?",
+          "choices": [
+            "PinkPaws",
+            "SparkleDog",
+            "GlitterPup",
+            "DazzleDog"
+          ],
+          "answer": "SparkleDog",
+          "note": "Pink kibble hearts for dogs. A cat would ask for a tuna version."
+        },
+        {
+          "value": 300,
+          "text": "Which earlier Bravo series, set in England, starred Real Housewives of Dubai's Caroline Stanbury?",
+          "choices": [
+            "Made in Chelsea",
+            "Mayfair Ladies",
+            "Ladies of London",
+            "London Calling"
+          ],
+          "answer": "Ladies of London",
+          "note": "A London group on Bravo. Very proper."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "By Royal Appointment",
+    "text": "Who designed Princess Elizabeth's 1947 wedding dress?",
+    "choices": [
+      "Hardy Amies",
+      "Christian Dior",
+      "Victor Stiebel",
+      "Norman Hartnell"
+    ],
+    "answer": "Norman Hartnell",
+    "note": "A gown with thousands of pearls and crystals. Even a cat bows to that."
+  }
+}

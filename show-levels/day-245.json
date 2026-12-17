@@ -1,0 +1,144 @@
+{
+  "day": 245,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Spell It Out",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the acronym SCUBA, what does the U stand for?",
+          "choices": [
+            "Universal",
+            "Underwater",
+            "Ultra",
+            "Under"
+          ],
+          "answer": "Underwater",
+          "note": "Self-contained underwater breathing apparatus."
+        },
+        {
+          "value": 200,
+          "text": "RADAR stands for 'radio detection and' which word?",
+          "choices": [
+            "Reading",
+            "Recording",
+            "Ranging",
+            "Rating"
+          ],
+          "answer": "Ranging",
+          "note": "Detection and ranging."
+        },
+        {
+          "value": 300,
+          "text": "In the acronym LASER, what does the S stand for?",
+          "choices": [
+            "Solar",
+            "Sound",
+            "Spectral",
+            "Stimulated"
+          ],
+          "answer": "Stimulated",
+          "note": "Light amplification by stimulated emission of radiation."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Tooth Be Told",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the term for an animal that eats only plants?",
+          "choices": [
+            "Herbivore",
+            "Carnivore",
+            "Omnivore",
+            "Insectivore"
+          ],
+          "answer": "Herbivore",
+          "note": "Salad for them."
+        },
+        {
+          "value": 200,
+          "text": "What are the broad back teeth used for grinding called?",
+          "choices": [
+            "Incisors",
+            "Molars",
+            "Canines",
+            "Carnassials"
+          ],
+          "answer": "Molars",
+          "note": "Built for chewing."
+        },
+        {
+          "value": 300,
+          "text": "What is the term for having several differently shaped types of teeth?",
+          "choices": [
+            "Homodont",
+            "Polyphyodont",
+            "Heterodont",
+            "Monophyodont"
+          ],
+          "answer": "Heterodont",
+          "note": "Cats are heterodont, too."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Twenty-Tens Trends",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The 2010s trend of wearing gym clothes all day has what name?",
+          "choices": [
+            "Sportswear",
+            "Gymwear",
+            "Activewear",
+            "Athleisure"
+          ],
+          "answer": "Athleisure",
+          "note": "Comfy and cute."
+        },
+        {
+          "value": 200,
+          "text": "The 2019 'VSCO girl' trend came with a sticker-covered bottle from which brand?",
+          "choices": [
+            "Hydro Flask",
+            "Yeti",
+            "Stanley",
+            "Nalgene"
+          ],
+          "answer": "Hydro Flask",
+          "note": "Save the turtles, sksksk."
+        },
+        {
+          "value": 300,
+          "text": "Which New York trend-forecasting group popularized the term 'normcore' in 2013?",
+          "choices": [
+            "WGSN",
+            "K-Hole",
+            "Trend Union",
+            "Li Edelkoort"
+          ],
+          "answer": "K-Hole",
+          "note": "Dressing normally, on purpose."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Ninety Days Abroad",
+    "text": "What is the three-word subtitle of the 90 Day Fiance spin-off where Americans move overseas for their partners?",
+    "choices": [
+      "Happily Ever After",
+      "Before the 90 Days",
+      "The Other Way",
+      "Pillow Talk"
+    ],
+    "answer": "The Other Way",
+    "note": "The fiances come to them."
+  }
+}

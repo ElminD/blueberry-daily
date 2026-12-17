@@ -1,0 +1,144 @@
+{
+  "day": 183,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Punctuation Station",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of the symbol &?",
+          "choices": [
+            "Asterisk",
+            "Caret",
+            "Tilde",
+            "Ampersand"
+          ],
+          "answer": "Ampersand",
+          "note": "It is a ligature of 'et'."
+        },
+        {
+          "value": 200,
+          "text": "What is the name for three dots in a row marking an omission or a trailing-off?",
+          "choices": [
+            "Ellipsis",
+            "Elision",
+            "Ellipse",
+            "Dash"
+          ],
+          "answer": "Ellipsis",
+          "note": "Three dots can say a lot."
+        },
+        {
+          "value": 300,
+          "text": "What is the unusual name, coined at Bell Labs, for the # key on a telephone?",
+          "choices": [
+            "Interrobang",
+            "Octothorpe",
+            "Pilcrow",
+            "Obelus"
+          ],
+          "answer": "Octothorpe",
+          "note": "Eight points, a thorpe."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Open House Icons",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Selling Sunset's Emma Hernan runs a frozen-food company selling what?",
+          "choices": [
+            "Dumplings",
+            "Tamales",
+            "Empanadas",
+            "Burritos"
+          ],
+          "answer": "Empanadas",
+          "note": "Vegan, frozen, delicious."
+        },
+        {
+          "value": 200,
+          "text": "Selling Sunset: Christine Quinn's open house theme was 'Burgers and ___'.",
+          "choices": [
+            "Bubbly",
+            "Bikinis",
+            "Brunch",
+            "Botox"
+          ],
+          "answer": "Botox",
+          "note": "The Quinn-N-Out party."
+        },
+        {
+          "value": 300,
+          "text": "Davina Potratz's much-discussed Beverly Hills listing on Selling Sunset had which asking price?",
+          "choices": [
+            "$75 million",
+            "$50 million",
+            "$100 million",
+            "$25 million"
+          ],
+          "answer": "$75 million",
+          "note": "One very big house."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Latin for Meow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Felis catus is the scientific name of which animal?",
+          "choices": [
+            "The lynx",
+            "The domestic cat",
+            "The bobcat",
+            "The ocelot"
+          ],
+          "answer": "The domestic cat",
+          "note": "That is me, scientifically."
+        },
+        {
+          "value": 200,
+          "text": "What does the word 'ailurophile' mean?",
+          "choices": [
+            "A cat hater",
+            "A cat sitter",
+            "A cat lover",
+            "A cat breeder"
+          ],
+          "answer": "A cat lover",
+          "note": "Hello, fellow ailurophile."
+        },
+        {
+          "value": 300,
+          "text": "Ailurophile comes from the word ailouros, from which ancient language?",
+          "choices": [
+            "Latin",
+            "Egyptian",
+            "Arabic",
+            "Greek"
+          ],
+          "answer": "Greek",
+          "note": "Cat in Greek is ailouros."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Shopaholic's Column",
+    "text": "In Confessions of a Shopaholic (2009), Rebecca's column is called 'The Girl in the ___ Scarf'.",
+    "choices": [
+      "Green",
+      "Red",
+      "Blue",
+      "Pink"
+    ],
+    "answer": "Green",
+    "note": "A scarf that changed her career."
+  }
+}

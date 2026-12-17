@@ -1,0 +1,144 @@
+{
+  "day": 250,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Pants Party",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Capri pants are named after an island in which country?",
+          "choices": [
+            "Greece",
+            "France",
+            "Italy",
+            "Spain"
+          ],
+          "answer": "Italy",
+          "note": "Summer in Italy."
+        },
+        {
+          "value": 200,
+          "text": "Jodhpurs, with flared thighs, were designed for which sport?",
+          "choices": [
+            "Golf",
+            "Tennis",
+            "Cricket",
+            "Horse riding"
+          ],
+          "answer": "Horse riding",
+          "note": "A very horsey fashion."
+        },
+        {
+          "value": 300,
+          "text": "Plus fours, golf breeches, extend how many inches below the knee?",
+          "choices": [
+            "Four",
+            "Two",
+            "Six",
+            "Eight"
+          ],
+          "answer": "Four",
+          "note": "The name tells you."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Ninety Day Clock",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which US network has aired '90 Day Fiance' since 2014?",
+          "choices": [
+            "Bravo",
+            "TLC",
+            "E!",
+            "Lifetime"
+          ],
+          "answer": "TLC",
+          "note": "Love, visas and countdowns."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the fiance visa at the center of '90 Day Fiance'?",
+          "choices": [
+            "H-1B visa",
+            "F-1 visa",
+            "K-1 visa",
+            "B-2 visa"
+          ],
+          "answer": "K-1 visa",
+          "note": "Ninety days to marry."
+        },
+        {
+          "value": 300,
+          "text": "Which TV presenter hosts the '90 Day Fiance' tell-all specials?",
+          "choices": [
+            "Giuliana Rancic",
+            "Andy Cohen",
+            "Nancy O'Dell",
+            "Shaun Robinson"
+          ],
+          "answer": "Shaun Robinson",
+          "note": "The queen of the couch."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Rack 'Em Up",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which animal family grows antlers and sheds them every year?",
+          "choices": [
+            "Deer",
+            "Antelope",
+            "Cattle",
+            "Goats"
+          ],
+          "answer": "Deer",
+          "note": "New antlers each year."
+        },
+        {
+          "value": 200,
+          "text": "What is the fuzzy, blood-rich skin that covers growing antlers called?",
+          "choices": [
+            "Fur",
+            "Velvet",
+            "Fleece",
+            "Plush"
+          ],
+          "answer": "Velvet",
+          "note": "A velvet touch."
+        },
+        {
+          "value": 300,
+          "text": "Which North American animal sheds the outer sheath of its branched horns every year?",
+          "choices": [
+            "Bighorn sheep",
+            "Mountain goat",
+            "Pronghorn",
+            "Bison"
+          ],
+          "answer": "Pronghorn",
+          "note": "Not a deer, not an antelope."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Mink Condition",
+    "text": "In the Tonkinese cat, the 'mink' coat pattern goes with which eye color?",
+    "choices": [
+      "Gold",
+      "Deep blue",
+      "Copper",
+      "Aqua"
+    ],
+    "answer": "Aqua",
+    "note": "A very pretty blue-green."
+  }
+}

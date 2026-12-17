@@ -1,0 +1,144 @@
+{
+  "day": 142,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "It's All Greek to Rome",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Romans called the Greek god Zeus, king of the gods, by which name?",
+          "choices": [
+            "Mars",
+            "Saturn",
+            "Jupiter",
+            "Neptune"
+          ],
+          "answer": "Jupiter",
+          "note": "Even the Romans needed a king. I keep the sofa."
+        },
+        {
+          "value": 200,
+          "text": "Which Greek goddess of love did the Romans call Venus?",
+          "choices": [
+            "Athena",
+            "Hera",
+            "Artemis",
+            "Aphrodite"
+          ],
+          "answer": "Aphrodite",
+          "note": "Love, beauty and good snacks."
+        },
+        {
+          "value": 300,
+          "text": "The Roman name for the Greek messenger god Hermes is...",
+          "choices": [
+            "Mercury",
+            "Apollo",
+            "Vulcan",
+            "Pluto"
+          ],
+          "answer": "Mercury",
+          "note": "Winged sandals. I have only winged zoomies at 3 a.m."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "It Bag Roll Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Neverfull tote, launched in 2007, is made by which French house?",
+          "choices": [
+            "Chanel",
+            "Louis Vuitton",
+            "Hermès",
+            "Celine"
+          ],
+          "answer": "Louis Vuitton",
+          "note": "Never full. Unlike my food bowl, apparently."
+        },
+        {
+          "value": 200,
+          "text": "The Saddle bag, an icon of 1999, comes from which French house?",
+          "choices": [
+            "Givenchy",
+            "Lanvin",
+            "Dior",
+            "Chloé"
+          ],
+          "answer": "Dior",
+          "note": "It looks like a saddle. I looked like a rider once, on a vacuum robot."
+        },
+        {
+          "value": 300,
+          "text": "The Motorcycle bag, also called the City, arrived in 2001 from which house?",
+          "choices": [
+            "Prada",
+            "Fendi",
+            "Valentino",
+            "Balenciaga"
+          ],
+          "answer": "Balenciaga",
+          "note": "A softly slouchy leather classic of the early 2000s."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Kitten Calendar",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Are newborn kittens' eyes open or closed at birth?",
+          "choices": [
+            "Closed",
+            "Wide open",
+            "Open but blurry",
+            "One open, one closed"
+          ],
+          "answer": "Closed",
+          "note": "Every kitten starts out in the dark. Then comes the world."
+        },
+        {
+          "value": 200,
+          "text": "About how many days after birth do kittens' eyes usually begin to open?",
+          "choices": [
+            "1 to 2 days",
+            "7 to 10 days",
+            "3 to 4 days",
+            "14 to 21 days"
+          ],
+          "answer": "7 to 10 days",
+          "note": "And all kitten eyes start out blue."
+        },
+        {
+          "value": 300,
+          "text": "Young that are born helpless with eyes closed, like kittens, are called...",
+          "choices": [
+            "Precocial",
+            "Nocturnal",
+            "Altricial",
+            "Crepuscular"
+          ],
+          "answer": "Altricial",
+          "note": "Precocial babies walk right away. Kittens take their sweet time."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Tick Tally",
+    "text": "A newly hatched tick larva has how many legs? (Nymphs and adults have eight.)",
+    "choices": [
+      "Four",
+      "Eight",
+      "Ten",
+      "Six"
+    ],
+    "answer": "Six",
+    "note": "A larva gets its extra pair after its first meal and molt. Vets love this one."
+  }
+}

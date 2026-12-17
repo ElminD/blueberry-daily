@@ -294,7 +294,7 @@ describe("today's Rare Answers", () => {
     expect(scoreShown()).toBe('7 of 35');
     expect(screen.queryByRole('button', { name: 'Play again' })).toBeNull();
     expect(await shareText()).toBe(
-      ['🫐 Blueberry Daily, Day 1 · Rare Answers', 'Dove 7/35 crackers deep 🧀', '🟦🟦🟦🟦🟦🟦🟦', 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Rare Answers', 'Dove 7/35 crackers deep 🧀', '🟦🟦🟦🟦🟦🟦🟦', 'https://blueberry-daily-production.up.railway.app/'].join('\n'),
     );
   });
 
@@ -383,6 +383,22 @@ describe("today's Sudoku", () => {
     // Fill in every 5: the pad shows 5 as all placed.
     for (const cell of empties) if (level.solution[cell] === '5') enter(cell, 5);
     expect(screen.getByRole('button', { name: '5, all placed' })).toBeTruthy();
+  });
+
+  it('resets to the starting grid, and Undo brings it all back', () => {
+    at(2026, 12, 6);
+    seed(seen);
+    open();
+    click('Play: Sudoku');
+    const reset = () => screen.getByRole<HTMLButtonElement>('button', { name: 'Reset' });
+    expect(reset().disabled).toBe(true);
+    enter(empties[0]!, 2);
+    enter(empties[1]!, 7);
+    click('Reset');
+    expect([empties[0]!, empties[1]!].map((cell) => cells()[cell]!.textContent)).toEqual(['', '']);
+    expect(reset().disabled).toBe(true);
+    click('Undo');
+    expect([empties[0]!, empties[1]!].map((cell) => cells()[cell]!.textContent)).toEqual(['2', '7']);
   });
 
   it('takes Notes, erases them, and undoes', () => {
@@ -591,7 +607,7 @@ describe('earlier days', () => {
     expect(screen.getByText('10:00')).toBeTruthy();
     const difficulty = DIFFICULTY_NAMES[generateLevel(1).difficulty];
     expect(await shareText()).toBe(
-      ['🫐 Blueberry Daily, Day 1 · Sudoku', `🧩 ${difficulty}, solved in 10:00`, 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Sudoku', `🧩 ${difficulty}, solved in 10:00`, 'https://blueberry-daily-production.up.railway.app/'].join('\n'),
     );
     click('Play again');
     advance(65_000);

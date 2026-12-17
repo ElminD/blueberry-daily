@@ -1,0 +1,144 @@
+{
+  "day": 288,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Say Cheese, Please",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Parmigiano Reggiano is made in which country?",
+          "choices": [
+            "Italy",
+            "France",
+            "Spain",
+            "Switzerland"
+          ],
+          "answer": "Italy",
+          "note": "I would like to taste test it, please."
+        },
+        {
+          "value": 200,
+          "text": "In which country did Gouda cheese originate?",
+          "choices": [
+            "Belgium",
+            "Germany",
+            "The Netherlands",
+            "Denmark"
+          ],
+          "answer": "The Netherlands",
+          "note": "Named after a Dutch city."
+        },
+        {
+          "value": 300,
+          "text": "Roquefort cheese is made from the milk of which animal?",
+          "choices": [
+            "Sheep",
+            "Cow",
+            "Goat",
+            "Buffalo"
+          ],
+          "answer": "Sheep",
+          "note": "Blue and tangy, from sheep milk."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Critter Clip Classics",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In a famous early YouTube clip, a sudden sneeze startles the mother of which baby animal?",
+          "choices": [
+            "Kitten",
+            "Puppy",
+            "Monkey",
+            "Panda"
+          ],
+          "answer": "Panda",
+          "note": "Achoo! Mama panda jumped."
+        },
+        {
+          "value": 200,
+          "text": "The 2007 Dramatic Chipmunk clip actually shows which kind of animal?",
+          "choices": [
+            "A chipmunk",
+            "A prairie dog",
+            "A squirrel",
+            "A ground hog"
+          ],
+          "answer": "A prairie dog",
+          "note": "The most dramatic head turn in history."
+        },
+        {
+          "value": 300,
+          "text": "What was the name of the original cat in Charlie Schmidt's Keyboard Cat footage?",
+          "choices": [
+            "Fluffy",
+            "Bento",
+            "Skinny",
+            "Fatso"
+          ],
+          "answer": "Fatso",
+          "note": "A piano-playing legend."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cat of Many Names",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which wild cat species is also called the cougar and the mountain lion?",
+          "choices": [
+            "Lynx",
+            "Jaguar",
+            "Puma",
+            "Ocelot"
+          ],
+          "answer": "Puma",
+          "note": "One cat, so many names."
+        },
+        {
+          "value": 200,
+          "text": "Which US state has a rare big cat population called its 'panther'?",
+          "choices": [
+            "Florida",
+            "Texas",
+            "California",
+            "Montana"
+          ],
+          "answer": "Florida",
+          "note": "The Florida panther is a puma."
+        },
+        {
+          "value": 300,
+          "text": "What is the two-word scientific name of the cougar?",
+          "choices": [
+            "Panthera leo",
+            "Felis catus",
+            "Puma concolor",
+            "Lynx rufus"
+          ],
+          "answer": "Puma concolor",
+          "note": "Concolor means one color."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Wild in Utah",
+    "text": "On RHOSLC, Whitney Rose rebranded her skincare line Iris + Beau as what?",
+    "choices": [
+      "Rose Garden",
+      "Iris Glow",
+      "Salt Lake Skin",
+      "Wild Rose Beauty"
+    ],
+    "answer": "Wild Rose Beauty",
+    "note": "A rose by any other name still gets a facial."
+  }
+}

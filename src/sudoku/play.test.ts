@@ -159,6 +159,34 @@ describe('finishing', () => {
   });
 });
 
+describe('reset', () => {
+  it('clears every answer and note, keeps the Givens, and is one step to undo', () => {
+    const [a, b] = emptyCells as [number, number, ...number[]];
+    const played = run(
+      startSudoku(level),
+      { type: 'select', cell: a },
+      { type: 'digit', digit: wrongDigit(a) },
+      { type: 'toggle-notes' },
+      { type: 'select', cell: b },
+      { type: 'digit', digit: 1 },
+      { type: 'tick', elapsedMs: 5000 },
+    );
+    const fresh = run(played, { type: 'reset' });
+    expect(fresh.values).toEqual(startSudoku(level).values);
+    expect(fresh.notes.every((notes) => notes === 0)).toBe(true);
+    // The clock does not start over.
+    expect(fresh.elapsedMs).toBe(5000);
+    expect(shouldSave(played, fresh)).toBe(true);
+    const back = run(fresh, { type: 'undo' });
+    expect([back.values, back.notes]).toEqual([played.values, played.notes]);
+  });
+
+  it('does nothing to an untouched grid', () => {
+    const start = startSudoku(level);
+    expect(run(start, { type: 'reset' })).toBe(start);
+  });
+});
+
 describe('time', () => {
   it('adds up ticks without counting them as moves', () => {
     const state = run(startSudoku(level), { type: 'tick', elapsedMs: 1000 }, { type: 'tick', elapsedMs: 2500 }, { type: 'tick', elapsedMs: -5 });

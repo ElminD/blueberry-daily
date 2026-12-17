@@ -1,0 +1,144 @@
+{
+  "day": 180,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Oscar Night Musicals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who stars opposite Emma Stone in La La Land (2016)?",
+          "choices": [
+            "Ryan Gosling",
+            "Miles Teller",
+            "Bradley Cooper",
+            "Zac Efron"
+          ],
+          "answer": "Ryan Gosling",
+          "note": "Here's to the ones who dream."
+        },
+        {
+          "value": 200,
+          "text": "In Les Miserables (2012), who plays Inspector Javert?",
+          "choices": [
+            "Hugh Jackman",
+            "Russell Crowe",
+            "Eddie Redmayne",
+            "Colin Firth"
+          ],
+          "answer": "Russell Crowe",
+          "note": "Do you hear the people sing?"
+        },
+        {
+          "value": 300,
+          "text": "At the end of La La Land (2016), what is Sebastian's jazz club called?",
+          "choices": [
+            "Mia's",
+            "The Lighthouse",
+            "Seb's",
+            "Blue Note"
+          ],
+          "answer": "Seb's",
+          "note": "He finally opens his own club."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Paw Pad Geography",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The pads under each toe of a cat's paw are called what?",
+          "choices": [
+            "Heel pads",
+            "Dewclaw pads",
+            "Plantar pads",
+            "Digital pads"
+          ],
+          "answer": "Digital pads",
+          "note": "Little pads for sneaking."
+        },
+        {
+          "value": 200,
+          "text": "What is the large central pad on a cat's front paw called?",
+          "choices": [
+            "Metacarpal pad",
+            "Carpal pad",
+            "Digital pad",
+            "Metatarsal pad"
+          ],
+          "answer": "Metacarpal pad",
+          "note": "The biggest pad of them all."
+        },
+        {
+          "value": 300,
+          "text": "What is the small lone pad higher up on a cat's front leg, near the wrist, called?",
+          "choices": [
+            "Metacarpal pad",
+            "Carpal pad",
+            "Tarsal pad",
+            "Digital pad"
+          ],
+          "answer": "Carpal pad",
+          "note": "It helps with braking."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Eponymous Outfits",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which button-front knitted sweater is named after a British earl?",
+          "choices": [
+            "Pullover",
+            "Poncho",
+            "Cardigan",
+            "Hoodie"
+          ],
+          "answer": "Cardigan",
+          "note": "Named for the Earl of Cardigan."
+        },
+        {
+          "value": 200,
+          "text": "Tuxedo Park, which gave the tuxedo its name, is in which US state?",
+          "choices": [
+            "New Jersey",
+            "Connecticut",
+            "Virginia",
+            "New York"
+          ],
+          "answer": "New York",
+          "note": "Named for a place, not a penguin."
+        },
+        {
+          "value": 300,
+          "text": "What was the 19th-century profession of Jules Leotard, who gave the leotard its name?",
+          "choices": [
+            "Trapeze artist",
+            "Ballet dancer",
+            "Tailor",
+            "Fencer"
+          ],
+          "answer": "Trapeze artist",
+          "note": "He flew through the air."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Olson, Not the Twins",
+    "text": "Who was the announcer of The Price Is Right's 1972 CBS revival?",
+    "choices": [
+      "Rod Roddy",
+      "Johnny Olson",
+      "Gene Wood",
+      "Don Pardo"
+    ],
+    "answer": "Johnny Olson",
+    "note": "Come on down!"
+  }
+}

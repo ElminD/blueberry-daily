@@ -1,0 +1,144 @@
+{
+  "day": 351,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Wild at Heart",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Toyger, a striped domestic cat breed, was designed to look like which big cat?",
+          "choices": [
+            "Lion",
+            "Leopard",
+            "Jaguar",
+            "Tiger"
+          ],
+          "answer": "Tiger",
+          "note": "A tiny tiger that lives on the couch."
+        },
+        {
+          "value": 200,
+          "text": "The Savannah cat breed was created by crossing domestic cats with which long-legged African wild cat?",
+          "choices": [
+            "Serval",
+            "Caracal",
+            "Ocelot",
+            "Cheetah"
+          ],
+          "answer": "Serval",
+          "note": "Savannahs are tall, spotted and very athletic."
+        },
+        {
+          "value": 300,
+          "text": "The Bengal cat breed was created by crossing domestic cats with which small wild species?",
+          "choices": [
+            "Fishing cat",
+            "Asian leopard cat",
+            "Marbled cat",
+            "Sand cat"
+          ],
+          "answer": "Asian leopard cat",
+          "note": "That wild cousin gave Bengals their spots and shine."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Double or Nothing",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Jeopardy!, what is the hidden clue called that lets only the player who found it make a wager?",
+          "choices": [
+            "Double Down",
+            "Big Bet",
+            "Daily Double",
+            "Power Play"
+          ],
+          "answer": "Daily Double",
+          "note": "All in, on a hunch."
+        },
+        {
+          "value": 200,
+          "text": "How many hidden wagering clues are in one full game of Jeopardy!?",
+          "choices": [
+            "1",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": "3",
+          "note": "One in the first round and two in Double Jeopardy!."
+        },
+        {
+          "value": 300,
+          "text": "What is the minimum wager on a hidden wagering clue in Jeopardy!?",
+          "choices": [
+            "$5",
+            "$1",
+            "$10",
+            "$100"
+          ],
+          "answer": "$5",
+          "note": "A little bet is still a bet."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Dynasty Dressing",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The wide silhouette of 1980s power suits came from which padding?",
+          "choices": [
+            "Hip pads",
+            "Shoulder pads",
+            "Bustles",
+            "Crinolines"
+          ],
+          "answer": "Shoulder pads",
+          "note": "Big shoulders, big confidence."
+        },
+        {
+          "value": 200,
+          "text": "Flashdance (1983) turned which torn, off-the-shoulder gym garment into a trend?",
+          "choices": [
+            "A track jacket",
+            "A rugby shirt",
+            "A sweatshirt",
+            "A tuxedo shirt"
+          ],
+          "answer": "A sweatshirt",
+          "note": "Off-the-shoulder, on the dance floor."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer behind the glamorous gowns of the 1980s series Dynasty?",
+          "choices": [
+            "Bob Mackie",
+            "Halston",
+            "Edith Head",
+            "Nolan Miller"
+          ],
+          "answer": "Nolan Miller",
+          "note": "Nolan Miller dressed Dynasty in sequins and shoulders."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Sunset Reunion",
+    "text": "Which Queer Eye star hosted a Selling Sunset reunion special?",
+    "choices": [
+      "Tan France",
+      "Jonathan Van Ness",
+      "Antoni Porowski",
+      "Bobby Berk"
+    ],
+    "answer": "Tan France",
+    "note": "Tan has a fabulous eye for a good outfit."
+  }
+}

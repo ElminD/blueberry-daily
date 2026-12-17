@@ -1,0 +1,144 @@
+{
+  "day": 253,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Pros and Cha-Chas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many Mirrorball trophies did pro Derek Hough win on Dancing with the Stars (US) as a dancer?",
+          "choices": [
+            "4",
+            "6",
+            "5",
+            "7"
+          ],
+          "answer": "6",
+          "note": "Six trophies. Blueberry would have stolen the trophy case."
+        },
+        {
+          "value": 200,
+          "text": "Which Dancing with the Stars (US) pro won back-to-back in seasons 2 and 3 with Drew Lachey and Emmitt Smith?",
+          "choices": [
+            "Julianne Hough",
+            "Karina Smirnoff",
+            "Cheryl Burke",
+            "Kym Johnson"
+          ],
+          "answer": "Cheryl Burke",
+          "note": "Two seasons, two trophies. Nine lives would be nice for that."
+        },
+        {
+          "value": 300,
+          "text": "Which pro danced with Alfonso Ribeiro to win Dancing with the Stars (US) season 19?",
+          "choices": [
+            "Lindsay Arnold",
+            "Peta Murgatroyd",
+            "Sharna Burgess",
+            "Witney Carson"
+          ],
+          "answer": "Witney Carson",
+          "note": "He famously did the Carlton. I just do the cat loaf."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "That's All.",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor plays art director Nigel in The Devil Wears Prada (2006)?",
+          "choices": [
+            "Stanley Tucci",
+            "Simon Baker",
+            "Adrian Grenier",
+            "Tracie Thoms"
+          ],
+          "answer": "Stanley Tucci",
+          "note": "Nigel has the best lines about a closet full of belts."
+        },
+        {
+          "value": 200,
+          "text": "In The Devil Wears Prada (2006), Miranda says Andy's 'lumpy' sweater is not turquoise or lapis but which shade of blue?",
+          "choices": [
+            "Cobalt",
+            "Cerulean",
+            "Teal",
+            "Navy"
+          ],
+          "answer": "Cerulean",
+          "note": "My tie is navy. Not cerulean. I checked."
+        },
+        {
+          "value": 300,
+          "text": "In The Devil Wears Prada (2006), Miranda says which designer showed a 2002 collection of cerulean gowns?",
+          "choices": [
+            "Valentino",
+            "Carolina Herrera",
+            "Oscar de la Renta",
+            "Giorgio Armani"
+          ],
+          "answer": "Oscar de la Renta",
+          "note": "Florals? For spring? Groundbreaking."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Say Yes in Sitka",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Proposal (2009), editor Margaret Tate faces deportation to which country?",
+          "choices": [
+            "Mexico",
+            "Australia",
+            "United Kingdom",
+            "Canada"
+          ],
+          "answer": "Canada",
+          "note": "She has a visa problem. I have a hairball problem."
+        },
+        {
+          "value": 200,
+          "text": "In The Proposal (2009), Andrew Paxton's family lives in which Alaskan town?",
+          "choices": [
+            "Sitka",
+            "Juneau",
+            "Ketchikan",
+            "Anchorage"
+          ],
+          "answer": "Sitka",
+          "note": "Cold, scenic and a little bit wild."
+        },
+        {
+          "value": 300,
+          "text": "In The Proposal (2009), what is the name of the Paxton family's white puppy that an eagle snatches?",
+          "choices": [
+            "Bruno",
+            "Kevin",
+            "Biscuit",
+            "Winston"
+          ],
+          "answer": "Kevin",
+          "note": "Kevin is a very brave little floof."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Whale Kin",
+    "text": "Which land mammal is the closest living relative of whales and dolphins?",
+    "choices": [
+      "Rhinoceros",
+      "Elephant",
+      "Hippopotamus",
+      "Pig"
+    ],
+    "answer": "Hippopotamus",
+    "note": "Whales and hippos share a common ancestor. Splash!"
+  }
+}

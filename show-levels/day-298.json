@@ -1,0 +1,144 @@
+{
+  "day": 298,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Hot Seat History",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the original US format of Who Wants to Be a Millionaire, how many questions did you need to answer to win the million?",
+          "choices": [
+            "10",
+            "20",
+            "15",
+            "12"
+          ],
+          "answer": "15",
+          "note": "Final answer?"
+        },
+        {
+          "value": 200,
+          "text": "Who hosted the syndicated US version of Who Wants to Be a Millionaire from 2002?",
+          "choices": [
+            "Meredith Vieira",
+            "Regis Philbin",
+            "Cedric the Entertainer",
+            "Jimmy Kimmel"
+          ],
+          "answer": "Meredith Vieira",
+          "note": "A longtime host with a warm smile."
+        },
+        {
+          "value": 300,
+          "text": "Who was the first contestant to win the million-dollar top prize on the US Millionaire, in 1999?",
+          "choices": [
+            "Kevin Olmstead",
+            "Ken Jennings",
+            "John Carpenter",
+            "Chris Moneymaker"
+          ],
+          "answer": "John Carpenter",
+          "note": "He used a phone-a-friend for his last question."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Bravo Bash",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of Bravo's fan convention?",
+          "choices": [
+            "FanFest",
+            "BravoCon",
+            "Bravo Bash",
+            "BravoFest"
+          ],
+          "answer": "BravoCon",
+          "note": "Where the fans and the Housewives meet."
+        },
+        {
+          "value": 200,
+          "text": "Which city hosted the very first BravoCon in 2019?",
+          "choices": [
+            "Los Angeles",
+            "Chicago",
+            "Miami",
+            "New York City"
+          ],
+          "answer": "New York City",
+          "note": "Held in the city that never sleeps."
+        },
+        {
+          "value": 300,
+          "text": "Which city hosted BravoCon in 2023?",
+          "choices": [
+            "Atlanta",
+            "Las Vegas",
+            "Nashville",
+            "Orlando"
+          ],
+          "answer": "Las Vegas",
+          "note": "What happens at BravoCon, stays on Bravo."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Mode Magazine",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Ugly Betty, which actress plays Betty Suarez?",
+          "choices": [
+            "America Ferrera",
+            "Eva Longoria",
+            "Salma Hayek",
+            "Vanessa Williams"
+          ],
+          "answer": "America Ferrera",
+          "note": "A braces-wearing fashion intern."
+        },
+        {
+          "value": 200,
+          "text": "On Ugly Betty, in which New York City borough does Betty live with her family?",
+          "choices": [
+            "Brooklyn",
+            "The Bronx",
+            "Queens",
+            "Manhattan"
+          ],
+          "answer": "Queens",
+          "note": "Not Manhattan, but great views."
+        },
+        {
+          "value": 300,
+          "text": "On Ugly Betty, which scheming creative director is played by Vanessa Williams?",
+          "choices": [
+            "Wilhelmina Slater",
+            "Claire Meade",
+            "Amanda Tanen",
+            "Marc St. James"
+          ],
+          "answer": "Wilhelmina Slater",
+          "note": "A very high-fashion villain."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Make a Wish",
+    "text": "What is the anatomical name of a bird's wishbone, formed by the fused collarbones?",
+    "choices": [
+      "Sternum",
+      "Furcula",
+      "Keel",
+      "Coracoid"
+    ],
+    "answer": "Furcula",
+    "note": "Wish for an extra treat."
+  }
+}

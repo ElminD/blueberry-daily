@@ -1,0 +1,144 @@
+{
+  "day": 206,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Good Luck, Nanny",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays nanny Jessie Prescott on the Disney Channel show Jessie?",
+          "choices": [
+            "Bridgit Mendler",
+            "Selena Gomez",
+            "Debby Ryan",
+            "Dove Cameron"
+          ],
+          "answer": "Debby Ryan",
+          "note": "The Ross kids are a handful."
+        },
+        {
+          "value": 200,
+          "text": "On Good Luck Charlie, the Duncan family lives in which city?",
+          "choices": [
+            "Chicago",
+            "Denver",
+            "Portland",
+            "Seattle"
+          ],
+          "answer": "Denver",
+          "note": "Charlie's video diaries come from Colorado."
+        },
+        {
+          "value": 300,
+          "text": "On Jessie, the Ross kids' giant pet lizard, Mrs. Kipling, is which species?",
+          "choices": [
+            "Asian water monitor",
+            "Komodo dragon",
+            "Green iguana",
+            "Bearded dragon"
+          ],
+          "answer": "Asian water monitor",
+          "note": "A big reptile on a very big Manhattan penthouse."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "They're Grrreat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tony the Tiger has promoted which Kellogg's cereal since the 1950s?",
+          "choices": [
+            "Frosted Flakes",
+            "Froot Loops",
+            "Corn Pops",
+            "Rice Krispies"
+          ],
+          "answer": "Frosted Flakes",
+          "note": "A tiger who approves of breakfast."
+        },
+        {
+          "value": 200,
+          "text": "The sunglasses-wearing mascot Chester Cheetah promotes which snack brand?",
+          "choices": [
+            "Doritos",
+            "Pringles",
+            "Fritos",
+            "Cheetos"
+          ],
+          "answer": "Cheetos",
+          "note": "Cheesy. Even for a cat."
+        },
+        {
+          "value": 300,
+          "text": "Which fuel brand is famous for the slogan 'Put a tiger in your tank'?",
+          "choices": [
+            "Shell",
+            "BP",
+            "Esso",
+            "Texaco"
+          ],
+          "answer": "Esso",
+          "note": "Big cats, big mileage."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Whodunit Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the London street address of detective Sherlock Holmes?",
+          "choices": [
+            "10 Downing Street",
+            "12 Grimmauld Place",
+            "221B Baker Street",
+            "1 Abbey Road"
+          ],
+          "answer": "221B Baker Street",
+          "note": "Elementary."
+        },
+        {
+          "value": 200,
+          "text": "Which Belgian detective created by Agatha Christie is famous for his moustache?",
+          "choices": [
+            "Miss Marple",
+            "Hercule Poirot",
+            "Inspector Morse",
+            "Lord Peter Wimsey"
+          ],
+          "answer": "Hercule Poirot",
+          "note": "Little grey cells, big moustache."
+        },
+        {
+          "value": 300,
+          "text": "Agatha Christie's murder-mystery play that opened in London's West End in 1952 is called what?",
+          "choices": [
+            "The Mousetrap",
+            "Witness for the Prosecution",
+            "The Hollow",
+            "Black Coffee"
+          ],
+          "answer": "The Mousetrap",
+          "note": "It is still a cat-and-mouse game."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Strawberry and...",
+    "text": "RHONY's Tinsley Mortimer has a pair of rescue dogs named Strawberry and what?",
+    "choices": [
+      "Shortcake",
+      "Cheesecake",
+      "Sundae",
+      "Cupcake"
+    ],
+    "answer": "Shortcake",
+    "note": "A sweet pair of pups."
+  }
+}

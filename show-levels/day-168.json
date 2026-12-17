@@ -1,0 +1,144 @@
+{
+  "day": 168,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Sea Star Power",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Most sea star species have how many arms?",
+          "choices": [
+            "Five",
+            "Three",
+            "Seven",
+            "Nine"
+          ],
+          "answer": "Five",
+          "note": "Some species have many more, but five is typical."
+        },
+        {
+          "value": 200,
+          "text": "What are the tiny suction-tipped structures sea stars walk on called?",
+          "choices": [
+            "Tentacles",
+            "Tube feet",
+            "Spines",
+            "Gills"
+          ],
+          "answer": "Tube feet",
+          "note": "Hundreds of them. Imagine the foot massages."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the hydraulic system that powers a sea star's tube feet?",
+          "choices": [
+            "Circulatory system",
+            "Lymphatic system",
+            "Water vascular system",
+            "Respiratory system"
+          ],
+          "answer": "Water vascular system",
+          "note": "Fluid pressure moves each tube foot, one by one."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Wings and Things",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What heavenly title is given to the Victoria's Secret Fashion Show's contract models?",
+          "choices": [
+            "Muses",
+            "Goddesses",
+            "Stars",
+            "Angels"
+          ],
+          "answer": "Angels",
+          "note": "Wings on the runway. I know a thing or two about wings."
+        },
+        {
+          "value": 200,
+          "text": "Which pop star performed on the Victoria's Secret Fashion Show runway in both 2013 and 2014?",
+          "choices": [
+            "Taylor Swift",
+            "Katy Perry",
+            "Rihanna",
+            "Selena Gomez"
+          ],
+          "answer": "Taylor Swift",
+          "note": "A feather-wing event. I just have a tail."
+        },
+        {
+          "value": 300,
+          "text": "Which Chinese city hosted the 2017 Victoria's Secret Fashion Show?",
+          "choices": [
+            "Beijing",
+            "Shanghai",
+            "Hong Kong",
+            "Shenzhen"
+          ],
+          "answer": "Shanghai",
+          "note": "A big show in a big city."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Dip Happens",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the main ingredient of guacamole?",
+          "choices": [
+            "Tomato",
+            "Cucumber",
+            "Avocado",
+            "Peas"
+          ],
+          "answer": "Avocado",
+          "note": "Not a cat snack, but I would sniff the bowl anyway."
+        },
+        {
+          "value": 200,
+          "text": "Which legume is the main ingredient of hummus?",
+          "choices": [
+            "Lentils",
+            "Black beans",
+            "Soybeans",
+            "Chickpeas"
+          ],
+          "answer": "Chickpeas",
+          "note": "Mashed with tahini and lemon, it makes a classic dip."
+        },
+        {
+          "value": 300,
+          "text": "Tahini is made by grinding which seeds?",
+          "choices": [
+            "Sesame seeds",
+            "Sunflower seeds",
+            "Pumpkin seeds",
+            "Flax seeds"
+          ],
+          "answer": "Sesame seeds",
+          "note": "Tahini is the nutty paste that gives hummus its flavor."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Jay's Best Girl",
+    "text": "On Modern Family, what breed is Jay Pritchett's dog, Stella?",
+    "choices": [
+      "Pug",
+      "French Bulldog",
+      "Boston Terrier",
+      "English Bulldog"
+    ],
+    "answer": "French Bulldog",
+    "note": "Stella is a tiny comedian with a big attitude. Like a cat, in a dog suit."
+  }
+}

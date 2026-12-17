@@ -1,0 +1,144 @@
+{
+  "day": 239,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Charter Season",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On 'Below Deck', the crew meets after each charter to find out how much they were tipped. What is that meeting called?",
+          "choices": [
+            "Pay summit",
+            "Cash call",
+            "Crew bonus",
+            "Tip meeting"
+          ],
+          "answer": "Tip meeting",
+          "note": "The most anticipated meeting of the season."
+        },
+        {
+          "value": 200,
+          "text": "On 'Below Deck', what is the one-word name for the lead guest who books the charter?",
+          "choices": [
+            "Primary",
+            "Captain",
+            "Chief",
+            "Host"
+          ],
+          "answer": "Primary",
+          "note": "The boss of the guests."
+        },
+        {
+          "value": 300,
+          "text": "On 'Below Deck', the crew studies a document of the guests' wishes before a charter. What is it called?",
+          "choices": [
+            "Guest menu",
+            "Preference sheet",
+            "Charter plan",
+            "Wish list"
+          ],
+          "answer": "Preference sheet",
+          "note": "A list so long it needs its own table."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Beyond Catnip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which part of the valerian plant is dried and stuffed into cat toys?",
+          "choices": [
+            "Leaf",
+            "Flower",
+            "Root",
+            "Seed"
+          ],
+          "answer": "Root",
+          "note": "Some cats love it more than catnip."
+        },
+        {
+          "value": 200,
+          "text": "Silver vine belongs to the same plant genus, Actinidia, as which fuzzy supermarket fruit?",
+          "choices": [
+            "Mango",
+            "Papaya",
+            "Fig",
+            "Kiwi"
+          ],
+          "answer": "Kiwi",
+          "note": "A cousin of the kiwi."
+        },
+        {
+          "value": 300,
+          "text": "What is the Japanese name for silver vine, a catnip alternative?",
+          "choices": [
+            "Matatabi",
+            "Sakura",
+            "Mochi",
+            "Nekopon"
+          ],
+          "answer": "Matatabi",
+          "note": "A treat that many cats go wild for."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Pyramid Climbers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the original host of the US 'Pyramid' game show, also famous for 'American Bandstand'?",
+          "choices": [
+            "Bill Cullen",
+            "Dick Clark",
+            "Alex Trebek",
+            "Bob Barker"
+          ],
+          "answer": "Dick Clark",
+          "note": "America's oldest teenager."
+        },
+        {
+          "value": 200,
+          "text": "In the US 'Pyramid' shows, what is the name of the bonus round played at the big pyramid?",
+          "choices": [
+            "Final Climb",
+            "Top Pyramid",
+            "Winner's Circle",
+            "Golden Peak"
+          ],
+          "answer": "Winner's Circle",
+          "note": "Six categories, a clock, and a prize."
+        },
+        {
+          "value": 300,
+          "text": "What dollar amount was in the title of the original 1973 US 'Pyramid' show?",
+          "choices": [
+            "$5,000",
+            "$25,000",
+            "$100,000",
+            "$10,000"
+          ],
+          "answer": "$10,000",
+          "note": "Later versions raised the prize."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Aca-Audition",
+    "text": "In 'Pitch Perfect' (2012), Beca sings which song with a plastic cup at her audition?",
+    "choices": [
+      "Cups",
+      "Titanium",
+      "Price Tag",
+      "Since U Been Gone"
+    ],
+    "answer": "Cups",
+    "note": "Aca-awesome."
+  }
+}

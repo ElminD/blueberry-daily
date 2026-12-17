@@ -1,0 +1,144 @@
+{
+  "day": 338,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Leg Day at the Park",
+      "clues": [
+        {
+          "value": 100,
+          "text": "When a dog is alarmed, the hairs along its neck and back rise. What are they called?",
+          "choices": [
+            "Flews",
+            "Dewlaps",
+            "Hackles",
+            "Whiskers"
+          ],
+          "answer": "Hackles",
+          "note": "Raise your hackles, not your voice."
+        },
+        {
+          "value": 200,
+          "text": "A dog's height is measured at the ridge between the shoulder blades. What is it called?",
+          "choices": [
+            "Croup",
+            "Loin",
+            "Flank",
+            "Withers"
+          ],
+          "answer": "Withers",
+          "note": "Show dogs get measured here, no tape measure tantrums."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the joint in a dog's hind leg that matches the human knee?",
+          "choices": [
+            "Stifle",
+            "Hock",
+            "Carpus",
+            "Pastern"
+          ],
+          "answer": "Stifle",
+          "note": "The backward-looking joint lower down is the hock, which is really the ankle."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Dame of Punk",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Vivienne Westwood's early designs helped dress which 1970s music movement?",
+          "choices": [
+            "Disco",
+            "Punk",
+            "Glam metal",
+            "Grunge"
+          ],
+          "answer": "Punk",
+          "note": "Safety pins as accessories. Cats approve."
+        },
+        {
+          "value": 200,
+          "text": "Vivienne Westwood's logo shows which object circled by a Saturn-like ring?",
+          "choices": [
+            "A crown",
+            "A heart",
+            "An orb",
+            "A star"
+          ],
+          "answer": "An orb",
+          "note": "A royal orb with a punk twist."
+        },
+        {
+          "value": 300,
+          "text": "Vivienne Westwood's King's Road shop, at number 430, has gone by which name since 1980?",
+          "choices": [
+            "Paradise Row",
+            "Rocking Horse",
+            "Jubilee",
+            "World's End"
+          ],
+          "answer": "World's End",
+          "note": "It even has a clock that runs backward."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Sweaty Toe Beans",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On a hot day, cats sweat noticeably in only one place. Where?",
+          "choices": [
+            "Paw pads",
+            "Ears",
+            "Belly",
+            "Back"
+          ],
+          "answer": "Paw pads",
+          "note": "Sweaty toe beans, but only a little."
+        },
+        {
+          "value": 200,
+          "text": "When a cat licks its fur, the saliva helps cool it as it dries. What is that process called?",
+          "choices": [
+            "Condensation",
+            "Evaporation",
+            "Sublimation",
+            "Precipitation"
+          ],
+          "answer": "Evaporation",
+          "note": "A bath that doubles as air conditioning."
+        },
+        {
+          "value": 300,
+          "text": "Which is a normal body temperature, in degrees Fahrenheit, for a healthy cat?",
+          "choices": [
+            "98.6",
+            "104.5",
+            "101.5",
+            "96.0"
+          ],
+          "answer": "101.5",
+          "note": "Warmer than our 98.6, which is why cats love laps and sunbeams."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Yeah! Yeah! Yeah!",
+    "text": "Usher's 2004 album that includes the hits Yeah! and Burn is titled what?",
+    "choices": [
+      "Here I Stand",
+      "Raymond v. Raymond",
+      "8701",
+      "Confessions"
+    ],
+    "answer": "Confessions",
+    "note": "That one lived on the charts for ages. I would have danced."
+  }
+}

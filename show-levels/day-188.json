@@ -1,0 +1,144 @@
+{
+  "day": 188,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Curls and Fluff",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does a cat with a 'rex' coat look like?",
+          "choices": [
+            "Curly or wavy",
+            "Spiky",
+            "Hairless",
+            "Extra long"
+          ],
+          "answer": "Curly or wavy",
+          "note": "Devon and Cornish Rex have it."
+        },
+        {
+          "value": 200,
+          "text": "Is long hair in cats a dominant or a recessive trait?",
+          "choices": [
+            "Dominant",
+            "Recessive",
+            "Sex-linked",
+            "Co-dominant"
+          ],
+          "answer": "Recessive",
+          "note": "Both parents must carry it."
+        },
+        {
+          "value": 300,
+          "text": "Which gene's variants give cats long hair?",
+          "choices": [
+            "MC1R",
+            "KIT",
+            "FGF5",
+            "TYR"
+          ],
+          "answer": "FGF5",
+          "note": "A gene for fluff."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Skyscraper Scrapbook",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which giant ape climbs the Empire State Building in a famous 1933 film?",
+          "choices": [
+            "Mighty Joe Young",
+            "Donkey Kong",
+            "Magilla Gorilla",
+            "King Kong"
+          ],
+          "answer": "King Kong",
+          "note": "Biplanes and all."
+        },
+        {
+          "value": 200,
+          "text": "How many floors does the Empire State Building have?",
+          "choices": [
+            "102",
+            "100",
+            "110",
+            "120"
+          ],
+          "answer": "102",
+          "note": "Even more with the spire."
+        },
+        {
+          "value": 300,
+          "text": "The Empire State Building overtook which New York skyscraper as the world's tallest in 1931?",
+          "choices": [
+            "Woolworth Building",
+            "Chrysler Building",
+            "One World Trade",
+            "Flatiron Building"
+          ],
+          "answer": "Chrysler Building",
+          "note": "Art Deco heights."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Hug Me, Brotha",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays scheming little sister Megan on Drake & Josh?",
+          "choices": [
+            "Ariana Grande",
+            "Jennette McCurdy",
+            "Miranda Cosgrove",
+            "Victoria Justice"
+          ],
+          "answer": "Miranda Cosgrove",
+          "note": "A Nickelodeon star."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the movie theater where Josh works on Drake & Josh?",
+          "choices": [
+            "The Rialto",
+            "Cinema 8",
+            "Starlight",
+            "The Premiere"
+          ],
+          "answer": "The Premiere",
+          "note": "Popcorn and chaos."
+        },
+        {
+          "value": 300,
+          "text": "In which California city is Drake & Josh set?",
+          "choices": [
+            "San Diego",
+            "Los Angeles",
+            "San Francisco",
+            "Sacramento"
+          ],
+          "answer": "San Diego",
+          "note": "Sunny Southern California."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Prickly Baby",
+    "text": "What is a baby porcupine called?",
+    "choices": [
+      "Kit",
+      "Porcupette",
+      "Pinglet",
+      "Cub"
+    ],
+    "answer": "Porcupette",
+    "note": "Quills are soft at first."
+  }
+}

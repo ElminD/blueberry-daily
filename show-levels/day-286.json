@@ -1,0 +1,144 @@
+{
+  "day": 286,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Lana Is Watching",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Too Hot to Handle, what is the name of the virtual assistant that enforces the rules?",
+          "choices": [
+            "Siri",
+            "Alexa",
+            "Lana",
+            "Hannah"
+          ],
+          "answer": "Lana",
+          "note": "A cone-shaped assistant with a lot of opinions."
+        },
+        {
+          "value": 200,
+          "text": "Which comedian narrates Too Hot to Handle?",
+          "choices": [
+            "Desiree Burch",
+            "Tiffany Haddish",
+            "Ali Wong",
+            "Wanda Sykes"
+          ],
+          "answer": "Desiree Burch",
+          "note": "Her narration is half the fun."
+        },
+        {
+          "value": 300,
+          "text": "In Too Hot to Handle season 4, which actor hosted the fake show Wild Love?",
+          "choices": [
+            "Ryan Seacrest",
+            "Jerry O'Connell",
+            "Mario Lopez",
+            "Nick Lachey"
+          ],
+          "answer": "Mario Lopez",
+          "note": "Sneaky trick for a sneaky cat-like game."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Tower Power",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which country does the Leaning Tower of Pisa stand?",
+          "choices": [
+            "Spain",
+            "Italy",
+            "Greece",
+            "France"
+          ],
+          "answer": "Italy",
+          "note": "It has been leaning since it was built."
+        },
+        {
+          "value": 200,
+          "text": "What does the name Big Ben strictly refer to at the Palace of Westminster?",
+          "choices": [
+            "The clock face",
+            "The tower",
+            "The Clock Hall",
+            "The Great Bell"
+          ],
+          "answer": "The Great Bell",
+          "note": "Not the tower. The bell goes bong."
+        },
+        {
+          "value": 300,
+          "text": "Since 2012, what is the official name of the London clock tower that houses Big Ben?",
+          "choices": [
+            "Victoria Tower",
+            "Elizabeth Tower",
+            "Westminster Tower",
+            "Parliament Tower"
+          ],
+          "answer": "Elizabeth Tower",
+          "note": "Renamed for the Queen's Diamond Jubilee."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Ghost Mode",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Snapchat's logo shows which spooky figure on a yellow background?",
+          "choices": [
+            "A ghost",
+            "A bat",
+            "A cat",
+            "A skull"
+          ],
+          "answer": "A ghost",
+          "note": "Boo! Now you see it, now you don't."
+        },
+        {
+          "value": 200,
+          "text": "What was Snapchat's original name when it launched in 2011?",
+          "choices": [
+            "Snapyap",
+            "Flashchat",
+            "Picaboo",
+            "Peekaboo"
+          ],
+          "answer": "Picaboo",
+          "note": "The ghost app began as a peekaboo."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Snapchat's ghost mascot?",
+          "choices": [
+            "Ghostface Chillah",
+            "Casper",
+            "Boo",
+            "Sir Snaps"
+          ],
+          "answer": "Ghostface Chillah",
+          "note": "The name is a Wu-Tang wink."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Hello Again, Dolly",
+    "text": "Dolly the cloned sheep, born in 1996, was named after which country singer?",
+    "choices": [
+      "Loretta Lynn",
+      "Dolly Parton",
+      "Reba McEntire",
+      "Tammy Wynette"
+    ],
+    "answer": "Dolly Parton",
+    "note": "Born in Scotland, named in Nashville style."
+  }
+}

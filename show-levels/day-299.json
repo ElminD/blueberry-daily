@@ -1,0 +1,144 @@
+{
+  "day": 299,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Horn Section",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which protein, also found in hair and fingernails, makes up rhino horn?",
+          "choices": [
+            "Collagen",
+            "Calcium",
+            "Bone",
+            "Keratin"
+          ],
+          "answer": "Keratin",
+          "note": "The same stuff as your fingernails."
+        },
+        {
+          "value": 200,
+          "text": "What is the collective noun for a group of rhinos?",
+          "choices": [
+            "A pride",
+            "A crash",
+            "A flock",
+            "A pack"
+          ],
+          "answer": "A crash",
+          "note": "A very dramatic group name."
+        },
+        {
+          "value": 300,
+          "text": "Rhinos belong to which order of odd-toed ungulates, shared with horses and tapirs?",
+          "choices": [
+            "Artiodactyla",
+            "Proboscidea",
+            "Carnivora",
+            "Perissodactyla"
+          ],
+          "answer": "Perissodactyla",
+          "note": "Odd toes, odd name."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Denim Dictionary",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which dye traditionally gives blue jeans their color?",
+          "choices": [
+            "Cobalt",
+            "Navy",
+            "Indigo",
+            "Azure"
+          ],
+          "answer": "Indigo",
+          "note": "Blue jeans start out white."
+        },
+        {
+          "value": 200,
+          "text": "Denim takes its name from the French phrase 'serge de ...' using which French city?",
+          "choices": [
+            "Nîmes",
+            "Paris",
+            "Lyon",
+            "Bordeaux"
+          ],
+          "answer": "Nîmes",
+          "note": "De Nîmes became denim."
+        },
+        {
+          "value": 300,
+          "text": "The word jeans comes from the French name, Gênes, for which Italian port city?",
+          "choices": [
+            "Venice",
+            "Naples",
+            "Genoa",
+            "Milan"
+          ],
+          "answer": "Genoa",
+          "note": "The sailors wore the sturdy twill."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Web Series Glow-Ups",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Jane Austen novel does The Lizzie Bennet Diaries retell in vlog form?",
+          "choices": [
+            "Emma",
+            "Pride and Prejudice",
+            "Persuasion",
+            "Sense and Sensibility"
+          ],
+          "answer": "Pride and Prejudice",
+          "note": "Mr. Darcy gets a webcam."
+        },
+        {
+          "value": 200,
+          "text": "Which HBO series did Issa Rae make after her web series The Misadventures of Awkward Black Girl?",
+          "choices": [
+            "Atlanta",
+            "Girls",
+            "Barry",
+            "Insecure"
+          ],
+          "answer": "Insecure",
+          "note": "From web series to hit show."
+        },
+        {
+          "value": 300,
+          "text": "Which two creators began Broad City as a web series in 2009?",
+          "choices": [
+            "Tina Fey and Amy Poehler",
+            "Abbi Jacobson and Ilana Glazer",
+            "Kate McKinnon and Aidy Bryant",
+            "Phoebe Waller-Bridge and Lena Dunham"
+          ],
+          "answer": "Abbi Jacobson and Ilana Glazer",
+          "note": "Yas, queens."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Simba Says",
+    "text": "In Swahili, what does the word 'simba' mean?",
+    "choices": [
+      "Tiger",
+      "Cat",
+      "Lion",
+      "King"
+    ],
+    "answer": "Lion",
+    "note": "A big cat, and a very famous Lion King."
+  }
+}

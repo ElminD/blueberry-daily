@@ -1,0 +1,144 @@
+{
+  "day": 143,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Veto Meeting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Big Brother (US), what weekly competition prize can take a nominee off the block?",
+          "choices": [
+            "The Golden Key",
+            "The Head of Household",
+            "The Safety Pass",
+            "The Power of Veto"
+          ],
+          "answer": "The Power of Veto",
+          "note": "The veto is the best gift. After a tuna can."
+        },
+        {
+          "value": 200,
+          "text": "On Big Brother (US), what bland oatmeal-like food must the Have-Nots eat?",
+          "choices": [
+            "Slop",
+            "Mush",
+            "Gruel",
+            "Porridge"
+          ],
+          "answer": "Slop",
+          "note": "Even I would turn up my nose at it. Almost."
+        },
+        {
+          "value": 300,
+          "text": "On Big Brother 5 (US), which houseguest devised the Six Finger Plan?",
+          "choices": [
+            "Michael Ellis",
+            "Nakomis",
+            "Drew Daniel",
+            "Jase Wirey"
+          ],
+          "answer": "Nakomis",
+          "note": "Her plan was to get three veto players her side. Clever kitty."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Sharks and Fridays",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which teenage singer performed the 2011 viral song 'Friday'?",
+          "choices": [
+            "Selena Gomez",
+            "Taylor Swift",
+            "Rebecca Black",
+            "Demi Lovato"
+          ],
+          "answer": "Rebecca Black",
+          "note": "Everyone knew which seat to take. We can still hum it."
+        },
+        {
+          "value": 200,
+          "text": "The 2016 video Baby Shark Dance was released by which South Korean children's brand?",
+          "choices": [
+            "Pororo",
+            "Kakao Friends",
+            "Tayo",
+            "Pinkfong"
+          ],
+          "answer": "Pinkfong",
+          "note": "Doo doo doo doo doo doo. I am sorry in advance."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Baby Shark Dance become the first YouTube video to pass 10 billion views?",
+          "choices": [
+            "2022",
+            "2019",
+            "2020",
+            "2024"
+          ],
+          "answer": "2022",
+          "note": "That is a lot of doo doos."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Slayer Studies",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Buffy the Vampire Slayer, what is Buffy's last name?",
+          "choices": [
+            "Winters",
+            "Summers",
+            "Harris",
+            "Rosenberg"
+          ],
+          "answer": "Summers",
+          "note": "Sunny name, dark job."
+        },
+        {
+          "value": 200,
+          "text": "In Buffy the Vampire Slayer, what is the name of Buffy's younger sister, introduced in season 5?",
+          "choices": [
+            "Faith",
+            "Willow",
+            "Dawn",
+            "Cordelia"
+          ],
+          "answer": "Dawn",
+          "note": "A little sister who is also a mystery. Lemon would approve."
+        },
+        {
+          "value": 300,
+          "text": "What is the title of Buffy's 2001 musical episode?",
+          "choices": [
+            "Dance Till You Die",
+            "Song of the Slayer",
+            "Hush, Little Vampire",
+            "Once More, with Feeling"
+          ],
+          "answer": "Once More, with Feeling",
+          "note": "Everyone sings, and one episode is all you need."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Misty Kitty",
+    "text": "Which long-haired blue cat breed has a German-inspired name that means 'creature of the mist'?",
+    "choices": [
+      "Nebelung",
+      "Russian Blue",
+      "Chartreux",
+      "Korat"
+    ],
+    "answer": "Nebelung",
+    "note": "A silvery-blue coat that looks like fog. Very elegant, but I prefer tabby stripes."
+  }
+}

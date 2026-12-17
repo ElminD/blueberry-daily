@@ -1,7 +1,9 @@
 ﻿import { useEffect, useRef, useState } from 'react';
+import { httpAccountApi } from './account/client';
 import { clockStartingAt, systemClock } from './app/clock';
 import { DailyApp } from './app/DailyApp';
 import { isRehearsal, parseDebug, withoutParam, type DebugOptions } from './app/debug';
+import { moveIn } from './app/moveIn';
 import { gameSaveKeysToReset, hasMapLevel, hasShowLevel, hasWordLevel } from './app/gameSaves';
 import { browserStorage, rehearsalStorage } from './app/storage';
 import { loadLevels } from './daily/levels';
@@ -45,6 +47,10 @@ export const RESET_REHEARSAL_CONFIRM = 'Clear the rehearsal progress? The real p
 /** The daily app, set up for a rehearsal when ?date or ?sample is in the address. */
 function DailyRoute({ options }: { options: DebugOptions }) {
   const [setup] = useState(() => {
+    // Saves sent along by the old address, before anything reads what is stored here.
+    if (moveIn(window.location.hash, browserStorage())) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
     const rehearsal = isRehearsal(options);
     return {
       rehearsal,
@@ -53,6 +59,8 @@ function DailyRoute({ options }: { options: DebugOptions }) {
       // Sudoku has real Levels for many days ahead; a sample run keeps the same days as its sample Levels.
       sudokuLevels: options.sampleDays === null ? undefined : sudokuLevelsUpTo(loadSudokuLevels(), options.sampleDays),
       clock: options.date === null ? systemClock : clockStartingAt(options.date),
+      // A rehearsal must never reach a real account.
+      accountApi: rehearsal ? null : httpAccountApi(),
       // The other Games likewise stop after the sample days.
       ...(options.sampleDays === null ? {} : sampleDayFilters(options.sampleDays)),
     };
@@ -83,6 +91,7 @@ function DailyRoute({ options }: { options: DebugOptions }) {
       wordDays={setup.wordDays}
       mapDays={setup.mapDays}
       showDays={setup.showDays}
+      accountApi={setup.accountApi}
     />
   );
 }

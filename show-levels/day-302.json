@@ -1,0 +1,144 @@
+{
+  "day": 302,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Said in Beverly Hills",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which RHOBH Housewife is known for the motto 'Own it!'?",
+          "choices": [
+            "Kyle Richards",
+            "Erika Jayne",
+            "Lisa Rinna",
+            "Dorit Kemsley"
+          ],
+          "answer": "Lisa Rinna",
+          "note": "She says it with great confidence."
+        },
+        {
+          "value": 200,
+          "text": "In RHOBH season 11, which Hilton asked 'Who is Hunky Dory?'",
+          "choices": [
+            "Kathy Hilton",
+            "Paris Hilton",
+            "Nicky Hilton",
+            "Kyle Richards"
+          ],
+          "answer": "Kathy Hilton",
+          "note": "A famous line from a famous family."
+        },
+        {
+          "value": 300,
+          "text": "Which husband said the line 'Goodbye, Kyle' that Bravo fans turned into a meme?",
+          "choices": [
+            "Mauricio Umansky",
+            "Paul Kemsley",
+            "Ken Todd",
+            "Harry Hamlin"
+          ],
+          "answer": "Ken Todd",
+          "note": "Bravo fans quote it forever."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Shakira, Shakira",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Shakira is from which South American country?",
+          "choices": [
+            "Argentina",
+            "Colombia",
+            "Venezuela",
+            "Peru"
+          ],
+          "answer": "Colombia",
+          "note": "Hips don't lie."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of Shakira's 2001 album, her first recorded mainly in English?",
+          "choices": [
+            "Oral Fixation",
+            "Dónde Están los Ladrones",
+            "She Wolf",
+            "Laundry Service"
+          ],
+          "answer": "Laundry Service",
+          "note": "A big crossover moment."
+        },
+        {
+          "value": 300,
+          "text": "In which Colombian coastal city was Shakira born?",
+          "choices": [
+            "Cartagena",
+            "Barranquilla",
+            "Medellin",
+            "Bogota"
+          ],
+          "answer": "Barranquilla",
+          "note": "She is a hometown hero."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Get Ready With Mew",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In internet slang, what does OOTD stand for?",
+          "choices": [
+            "Outfit of the day",
+            "Out of the dark",
+            "Only on the desk",
+            "One of the days"
+          ],
+          "answer": "Outfit of the day",
+          "note": "A fashion photo staple."
+        },
+        {
+          "value": 200,
+          "text": "In internet slang, what does GRWM stand for?",
+          "choices": [
+            "Go rest with me",
+            "Great work, my man",
+            "Get ready with me",
+            "Gather round with me"
+          ],
+          "answer": "Get ready with me",
+          "note": "A glam video favorite."
+        },
+        {
+          "value": 300,
+          "text": "What does ASMR stand for?",
+          "choices": [
+            "Autonomous sensory meridian response",
+            "Auditory sound motion response",
+            "Autonomous sound mood relief",
+            "Automatic sensory media recording"
+          ],
+          "answer": "Autonomous sensory meridian response",
+          "note": "Soft sounds, big tingles."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Joint Venture",
+    "text": "Insects, spiders and crustaceans share which phylum, whose name means 'jointed foot'?",
+    "choices": [
+      "Mollusca",
+      "Arthropoda",
+      "Chordata",
+      "Annelida"
+    ],
+    "answer": "Arthropoda",
+    "note": "Lots of legs, lots of joints."
+  }
+}

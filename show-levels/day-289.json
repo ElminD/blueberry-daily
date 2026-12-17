@@ -1,0 +1,144 @@
+{
+  "day": 289,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Hay Is for Horses",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Horses very rarely can do which thing with an upset stomach, unlike dogs and cats?",
+          "choices": [
+            "Sneeze",
+            "Vomit",
+            "Cough",
+            "Yawn"
+          ],
+          "answer": "Vomit",
+          "note": "Their stomach entrance is very tight."
+        },
+        {
+          "value": 200,
+          "text": "Which large blind-ended pouch of a horse's gut ferments fiber with the help of microbes?",
+          "choices": [
+            "Stomach",
+            "Rectum",
+            "Duodenum",
+            "Cecum"
+          ],
+          "answer": "Cecum",
+          "note": "A giant fermentation vat in the hindgut."
+        },
+        {
+          "value": 300,
+          "text": "Each guttural pouch of a horse is an outpouching of which tube?",
+          "choices": [
+            "The trachea",
+            "The auditory (Eustachian) tube",
+            "The esophagus",
+            "The nasolacrimal duct"
+          ],
+          "answer": "The auditory (Eustachian) tube",
+          "note": "Horses have a very special pair of ear-to-throat pouches."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Potomac Primer",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Real Housewives of Potomac is named for a community in which US state?",
+          "choices": [
+            "Maryland",
+            "Virginia",
+            "Delaware",
+            "Pennsylvania"
+          ],
+          "answer": "Maryland",
+          "note": "A DC suburb with big personalities."
+        },
+        {
+          "value": 200,
+          "text": "In which year did The Real Housewives of Potomac premiere on Bravo?",
+          "choices": [
+            "2012",
+            "2014",
+            "2016",
+            "2018"
+          ],
+          "answer": "2016",
+          "note": "The franchise added another city."
+        },
+        {
+          "value": 300,
+          "text": "What was the working title of The Real Housewives of Potomac?",
+          "choices": [
+            "Potomac Ensemble",
+            "The Potomac Set",
+            "DC Divas",
+            "Capital Wives"
+          ],
+          "answer": "Potomac Ensemble",
+          "note": "Before it joined the Housewives family."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "McKinley High Notes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Glee, which actress plays cheer coach Sue Sylvester?",
+          "choices": [
+            "Kristin Chenoweth",
+            "Heather Morris",
+            "Amber Riley",
+            "Jane Lynch"
+          ],
+          "answer": "Jane Lynch",
+          "note": "She had a famous tracksuit."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of McKinley High's cheerleading squad on Glee?",
+          "choices": [
+            "Spartans",
+            "Cheerios",
+            "Titans",
+            "Pom Squad"
+          ],
+          "answer": "Cheerios",
+          "note": "Cereal for champions."
+        },
+        {
+          "value": 300,
+          "text": "On Glee, which rival show choir comes from Carmel High?",
+          "choices": [
+            "Warblers",
+            "New Directions",
+            "Aural Intensity",
+            "Vocal Adrenaline"
+          ],
+          "answer": "Vocal Adrenaline",
+          "note": "Jesse St. James's old team."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Pay Off That Loan",
+    "text": "In the Animal Crossing games, what is the name of the currency?",
+    "choices": [
+      "Bells",
+      "Coins",
+      "Gems",
+      "Rupees"
+    ],
+    "answer": "Bells",
+    "note": "Tom Nook gladly takes them."
+  }
+}

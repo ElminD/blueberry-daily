@@ -1,0 +1,144 @@
+{
+  "day": 189,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Beetle Mania",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ladybugs are actually what type of insect?",
+          "choices": [
+            "True bugs",
+            "Beetles",
+            "Flies",
+            "Moths"
+          ],
+          "answer": "Beetles",
+          "note": "Beetles in lipstick."
+        },
+        {
+          "value": 200,
+          "text": "What is the scientific name of the beetle order?",
+          "choices": [
+            "Lepidoptera",
+            "Hymenoptera",
+            "Coleoptera",
+            "Diptera"
+          ],
+          "answer": "Coleoptera",
+          "note": "Beetles are the largest order of animals."
+        },
+        {
+          "value": 300,
+          "text": "What are the hardened forewings that cover a beetle's flying wings called?",
+          "choices": [
+            "Halteres",
+            "Antennae",
+            "Mandibles",
+            "Elytra"
+          ],
+          "answer": "Elytra",
+          "note": "A built-in shell."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Jackie O-riginals",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Jackie Kennedy made which small, round, brimless hat her signature?",
+          "choices": [
+            "Pillbox hat",
+            "Fedora",
+            "Beret",
+            "Cloche"
+          ],
+          "answer": "Pillbox hat",
+          "note": "Neat as a cat's loaf."
+        },
+        {
+          "value": 200,
+          "text": "Jackie Kennedy's 1961 inauguration hat was made by which Bergdorf Goodman milliner?",
+          "choices": [
+            "Oleg Cassini",
+            "Halston",
+            "Hubert de Givenchy",
+            "Bill Blass"
+          ],
+          "answer": "Halston",
+          "note": "Halston later became a star designer."
+        },
+        {
+          "value": 300,
+          "text": "Which designer did Jackie Kennedy choose as her official White House couturier?",
+          "choices": [
+            "Halston",
+            "Valentino",
+            "Oleg Cassini",
+            "Hubert de Givenchy"
+          ],
+          "answer": "Oleg Cassini",
+          "note": "Her style set trends."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Claudia's Cloaks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosts The Traitors (UK), known for her fringe and knitwear?",
+          "choices": [
+            "Alan Cumming",
+            "Holly Willoughby",
+            "Davina McCall",
+            "Claudia Winkleman"
+          ],
+          "answer": "Claudia Winkleman",
+          "note": "Hello, my darlings."
+        },
+        {
+          "value": 200,
+          "text": "In The Traitors (UK) series 2 (2024), Diane and Ross were secretly what to each other?",
+          "choices": [
+            "Mother and son",
+            "Siblings",
+            "Cousins",
+            "Uncle and nephew"
+          ],
+          "answer": "Mother and son",
+          "note": "A very clever secret."
+        },
+        {
+          "value": 300,
+          "text": "Who shared the prize with Aaron Evans and Hannah Byczkowski in The Traitors (UK) series 1?",
+          "choices": [
+            "Wilf Webster",
+            "Meryl Williams",
+            "Kieran Tompsett",
+            "Amanda Lovett"
+          ],
+          "answer": "Meryl Williams",
+          "note": "Series 1, 2022."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Somebody Save Me",
+    "text": "Which actor plays Clark Kent on Smallville?",
+    "choices": [
+      "Brandon Routh",
+      "Henry Cavill",
+      "Tom Welling",
+      "Tyler Hoechlin"
+    ],
+    "answer": "Tom Welling",
+    "note": "Clark's TV years, 2001 to 2011."
+  }
+}

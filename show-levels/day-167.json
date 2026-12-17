@@ -1,0 +1,144 @@
+{
+  "day": 167,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Eleven in Vegas",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Ocean's Eleven (2001), in which city does the casino heist take place?",
+          "choices": [
+            "Atlantic City",
+            "Reno",
+            "Monte Carlo",
+            "Las Vegas"
+          ],
+          "answer": "Las Vegas",
+          "note": "A heist with eleven friends. I need only myself and the cookie cake."
+        },
+        {
+          "value": 200,
+          "text": "In Ocean's Eleven (2001), which actor plays Danny Ocean?",
+          "choices": [
+            "George Clooney",
+            "Brad Pitt",
+            "Matt Damon",
+            "Bruce Willis"
+          ],
+          "answer": "George Clooney",
+          "note": "Cool, calm and a very good coat."
+        },
+        {
+          "value": 300,
+          "text": "In Ocean's Eleven (2001), which actor plays casino owner Terry Benedict?",
+          "choices": [
+            "Al Pacino",
+            "Andy Garcia",
+            "Robert De Niro",
+            "Michael Caine"
+          ],
+          "answer": "Andy Garcia",
+          "note": "He is the one who does not get the money."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Hey, Vsauce",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Ze Frank's True Facts series describes what in each deadpan, narrated video?",
+          "choices": [
+            "Planets",
+            "Inventions",
+            "Animals",
+            "Cities"
+          ],
+          "answer": "Animals",
+          "note": "True facts: I am a very good animal."
+        },
+        {
+          "value": 200,
+          "text": "What first name does the host give in the greeting 'Hey, Vsauce. ___ here.'?",
+          "choices": [
+            "Derek",
+            "Henry",
+            "Hank",
+            "Michael"
+          ],
+          "answer": "Michael",
+          "note": "Curious questions from a curious YouTuber."
+        },
+        {
+          "value": 300,
+          "text": "Which physicist created and hosts the science channel Veritasium?",
+          "choices": [
+            "Derek Muller",
+            "Michael Stevens",
+            "Hank Green",
+            "Brady Haran"
+          ],
+          "answer": "Derek Muller",
+          "note": "He asks big questions about the world."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cheetah Sheet",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which big cat has plain solid black spots, instead of the rosettes of a leopard?",
+          "choices": [
+            "Jaguar",
+            "Cheetah",
+            "Snow leopard",
+            "Clouded leopard"
+          ],
+          "answer": "Cheetah",
+          "note": "A fast cat. I am fast when the food bag crinkles."
+        },
+        {
+          "value": 200,
+          "text": "What are the black lines running from a cheetah's inner eyes down to its mouth called?",
+          "choices": [
+            "Whisker lines",
+            "Nose stripes",
+            "Tear marks",
+            "Smile lines"
+          ],
+          "answer": "Tear marks",
+          "note": "Like built-in eyeliner. Very fashionable."
+        },
+        {
+          "value": 300,
+          "text": "What is the cheetah's two-word scientific name?",
+          "choices": [
+            "Panthera pardus",
+            "Panthera leo",
+            "Puma concolor",
+            "Acinonyx jubatus"
+          ],
+          "answer": "Acinonyx jubatus",
+          "note": "The only living member of its genus."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Whitney Heads East",
+    "text": "What is the title of the MTV spin-off of The Hills that followed Whitney Port to New York?",
+    "choices": [
+      "The City",
+      "Newport Beach",
+      "The Big Apple",
+      "Manhattan Girls"
+    ],
+    "answer": "The City",
+    "note": "Whitney left Los Angeles for fashion in New York. Cat approved."
+  }
+}

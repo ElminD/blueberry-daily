@@ -1,0 +1,144 @@
+{
+  "day": 209,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Quite Interesting",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On the British show QI, what do the letters stand for?",
+          "choices": [
+            "Question Island",
+            "Quite Interesting",
+            "Quick Intellect",
+            "Quiz Inc."
+          ],
+          "answer": "Quite Interesting",
+          "note": "Quite."
+        },
+        {
+          "value": 200,
+          "text": "Which comedian plays the Taskmaster in the UK series Taskmaster?",
+          "choices": [
+            "Greg Davies",
+            "Alex Horne",
+            "Richard Ayoade",
+            "Jimmy Carr"
+          ],
+          "answer": "Greg Davies",
+          "note": "Alex Horne is the assistant."
+        },
+        {
+          "value": 300,
+          "text": "Who was the original host of the UK game show The Crystal Maze in 1990?",
+          "choices": [
+            "Ed Tudor-Pole",
+            "Stephen Merchant",
+            "Noel Edmonds",
+            "Richard O'Brien"
+          ],
+          "answer": "Richard O'Brien",
+          "note": "Locked in a crystal dome. No treats."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "The Original Oranges",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In which year did the first season of RHOC premiere?",
+          "choices": [
+            "2002",
+            "2008",
+            "2010",
+            "2006"
+          ],
+          "answer": "2006",
+          "note": "The first Housewives franchise."
+        },
+        {
+          "value": 200,
+          "text": "How many Housewives were in the cast of RHOC season 1?",
+          "choices": [
+            "Three",
+            "Four",
+            "Five",
+            "Seven"
+          ],
+          "answer": "Five",
+          "note": "Vicki, Jeana, Lauri, Jo and Kimberly."
+        },
+        {
+          "value": 300,
+          "text": "Original Housewife Jeana Keough appeared in the 1980s music videos of which rock band?",
+          "choices": [
+            "Van Halen",
+            "ZZ Top",
+            "Journey",
+            "Foreigner"
+          ],
+          "answer": "ZZ Top",
+          "note": "Fuzzy beards and fast cars."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Smart Tube",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Marques Brownlee, known as MKBHD, is best known for reviewing what kind of products?",
+          "choices": [
+            "Cat food",
+            "Tech gadgets",
+            "Makeup",
+            "Cars"
+          ],
+          "answer": "Tech gadgets",
+          "note": "Phones, laptops and more."
+        },
+        {
+          "value": 200,
+          "text": "The animated science channel Kurzgesagt has which English phrase in its full name?",
+          "choices": [
+            "In a Nutshell",
+            "Made Simple",
+            "Explained",
+            "For Beginners"
+          ],
+          "answer": "In a Nutshell",
+          "note": "Science with cute birds."
+        },
+        {
+          "value": 300,
+          "text": "Marques Brownlee has played which disc sport professionally?",
+          "choices": [
+            "Disc golf",
+            "Dodgeball",
+            "Lacrosse",
+            "Ultimate frisbee"
+          ],
+          "answer": "Ultimate frisbee",
+          "note": "A tech reviewer with a great arm."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Howl at the Moon",
+    "text": "The Lykoi, a scruffy 'werewolf cat', gets its name from the Greek word for which animal?",
+    "choices": [
+      "Bear",
+      "Fox",
+      "Lion",
+      "Wolf"
+    ],
+    "answer": "Wolf",
+    "note": "Spooky, with a sleepy purr."
+  }
+}

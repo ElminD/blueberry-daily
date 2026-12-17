@@ -1,0 +1,144 @@
+{
+  "day": 316,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "BookTok Made Me Buy It",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who wrote 'It Ends with Us', the 2016 novel that surged again on TikTok?",
+          "choices": [
+            "Taylor Jenkins Reid",
+            "Emily Henry",
+            "Colleen Hoover",
+            "Sally Rooney"
+          ],
+          "answer": "Colleen Hoover",
+          "note": "BookTok turned it into a bestseller again."
+        },
+        {
+          "value": 200,
+          "text": "Who wrote 'A Court of Thorns and Roses'?",
+          "choices": [
+            "Rebecca Yarros",
+            "Sarah J. Maas",
+            "Suzanne Collins",
+            "Leigh Bardugo"
+          ],
+          "answer": "Sarah J. Maas",
+          "note": "Fae and romance."
+        },
+        {
+          "value": 300,
+          "text": "Who wrote 'The Song of Achilles', a 2011 novel that became a TikTok favorite?",
+          "choices": [
+            "Madeline Miller",
+            "Rick Riordan",
+            "Margaret Atwood",
+            "Donna Tartt"
+          ],
+          "answer": "Madeline Miller",
+          "note": "A Greek myth retold with lots of feelings."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "The Nose Knows Best",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's nose pad has a unique pattern. What human feature is it often compared to?",
+          "choices": [
+            "A birthmark",
+            "A freckle",
+            "A dimple",
+            "A fingerprint"
+          ],
+          "answer": "A fingerprint",
+          "note": "Boop me and you are touching one-of-a-kind."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of the vertical groove from a cat's nose to its upper lip?",
+          "choices": [
+            "Frenulum",
+            "Vibrissa",
+            "Philtrum",
+            "Septum"
+          ],
+          "answer": "Philtrum",
+          "note": "Humans have one too, right under the nose."
+        },
+        {
+          "value": 300,
+          "text": "What is the anatomical name for the bare skin of a cat's nose, the nose leather?",
+          "choices": [
+            "Nasal septum",
+            "Nasal planum",
+            "Rhinarium fold",
+            "Alar cartilage"
+          ],
+          "answer": "Nasal planum",
+          "note": "Also called the planum nasale."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "State Your Nickname",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which state is nicknamed the Lone Star State?",
+          "choices": [
+            "Texas",
+            "Oklahoma",
+            "Arizona",
+            "Nevada"
+          ],
+          "answer": "Texas",
+          "note": "Everything is bigger there."
+        },
+        {
+          "value": 200,
+          "text": "Which state is nicknamed the Garden State?",
+          "choices": [
+            "Delaware",
+            "Connecticut",
+            "Vermont",
+            "New Jersey"
+          ],
+          "answer": "New Jersey",
+          "note": "The Jersey Shore is a very different garden."
+        },
+        {
+          "value": 300,
+          "text": "Which state is nicknamed the Volunteer State?",
+          "choices": [
+            "Kentucky",
+            "Virginia",
+            "Tennessee",
+            "Alabama"
+          ],
+          "answer": "Tennessee",
+          "note": "The name goes back to its soldiers in the War of 1812."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Kandi's Songbook",
+    "text": "Which 1999 Destiny's Child number one hit did Kandi Burruss co-write?",
+    "choices": [
+      "Say My Name",
+      "Survivor",
+      "Bootylicious",
+      "Bills, Bills, Bills"
+    ],
+    "answer": "Bills, Bills, Bills",
+    "note": "A Real Housewives of Atlanta star with real hits."
+  }
+}

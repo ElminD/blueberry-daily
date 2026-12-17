@@ -1,0 +1,144 @@
+{
+  "day": 221,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Slide Into the DMs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does DM stand for on social media?",
+          "choices": [
+            "Daily mood",
+            "Direct message",
+            "Double mention",
+            "Digital media"
+          ],
+          "answer": "Direct message",
+          "note": "Private chats for public memes."
+        },
+        {
+          "value": 200,
+          "text": "'Finsta' is a blend of which two words?",
+          "choices": [
+            "Fake Instagram",
+            "Fun Instagram",
+            "Friend Instagram",
+            "Final Instagram"
+          ],
+          "answer": "Fake Instagram",
+          "note": "A private account for silly posts."
+        },
+        {
+          "value": 300,
+          "text": "On Twitter, a post whose replies far outnumber its likes is said to be what?",
+          "choices": [
+            "Muted",
+            "Trending",
+            "Quoted",
+            "Ratioed"
+          ],
+          "answer": "Ratioed",
+          "note": "A bad sign for the poster."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Lab Coats and Whiskers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Félicette, the first cat in space, was launched by which country?",
+          "choices": [
+            "Russia",
+            "United States",
+            "China",
+            "France"
+          ],
+          "answer": "France",
+          "note": "A true astro-cat."
+        },
+        {
+          "value": 200,
+          "text": "In which year did Félicette's rocket flight take place?",
+          "choices": [
+            "1957",
+            "1969",
+            "1963",
+            "1975"
+          ],
+          "answer": "1963",
+          "note": "Space dreams for a cat."
+        },
+        {
+          "value": 300,
+          "text": "CC, the first cloned pet cat, was born in 2001 at which university?",
+          "choices": [
+            "Stanford",
+            "Texas A&M",
+            "Cornell",
+            "Harvard"
+          ],
+          "answer": "Texas A&M",
+          "note": "A copy cat, literally."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Inch by Inch",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many ounces are in one pound?",
+          "choices": [
+            "12",
+            "16",
+            "10",
+            "20"
+          ],
+          "answer": "16",
+          "note": "A pound of cat is not much cat."
+        },
+        {
+          "value": 200,
+          "text": "How many feet are in one mile?",
+          "choices": [
+            "5,280",
+            "5,000",
+            "5,820",
+            "6,280"
+          ],
+          "answer": "5,280",
+          "note": "A long walk for tiny paws."
+        },
+        {
+          "value": 300,
+          "text": "How many yards are in one mile?",
+          "choices": [
+            "1,000",
+            "1,500",
+            "2,000",
+            "1,760"
+          ],
+          "answer": "1,760",
+          "note": "A long stretch of lawn."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Baking Across the Pond",
+    "text": "What is The Great British Bake Off called when it airs in the United States?",
+    "choices": [
+      "Bake Off Britain",
+      "British Baking Battle",
+      "Cake Boss UK",
+      "The Great British Baking Show"
+    ],
+    "answer": "The Great British Baking Show",
+    "note": "Same tent, different name."
+  }
+}

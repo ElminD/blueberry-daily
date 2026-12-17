@@ -1,0 +1,144 @@
+{
+  "day": 344,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Gear Check",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which type of cat collar has a clasp that pops open if it snags on something?",
+          "choices": [
+            "Breakaway collar",
+            "Choke collar",
+            "Martingale collar",
+            "Prong collar"
+          ],
+          "answer": "Breakaway collar",
+          "note": "Safety first. A snagged cat is a grumpy cat."
+        },
+        {
+          "value": 200,
+          "text": "Most cat scratching posts are wrapped in a rough plant-fiber rope called what?",
+          "choices": [
+            "Silk",
+            "Sisal",
+            "Wool",
+            "Velvet"
+          ],
+          "answer": "Sisal",
+          "note": "Sisal is made for claws. Furniture is not, but I try."
+        },
+        {
+          "value": 300,
+          "text": "The fiber used on scratching posts comes from which plant genus?",
+          "choices": [
+            "Aloe",
+            "Yucca",
+            "Agave",
+            "Opuntia"
+          ],
+          "answer": "Agave",
+          "note": "The same plant family that gives us tequila, in a very different form."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Tick Tock Tasks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Each challenge on NBC's Minute to Win It gives players how many seconds?",
+          "choices": [
+            "30",
+            "45",
+            "90",
+            "60"
+          ],
+          "answer": "60",
+          "note": "Sixty seconds to stack cups or stack cookies."
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host of Minute to Win It on NBC in 2010?",
+          "choices": [
+            "Guy Fieri",
+            "Steve Harvey",
+            "Ryan Seacrest",
+            "Howie Mandel"
+          ],
+          "answer": "Guy Fieri",
+          "note": "He knows a thing or two about snacks."
+        },
+        {
+          "value": 300,
+          "text": "Before each challenge on Minute to Win It, a video explains the rules. What is it called?",
+          "choices": [
+            "Briefing",
+            "Blueprint",
+            "Game plan",
+            "Instruction reel"
+          ],
+          "answer": "Blueprint",
+          "note": "The blueprint is clear. The cups are not."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Magic City Resumes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On RHOM, Alexia Nepola's nickname is 'the Cuban' which doll?",
+          "choices": [
+            "Bratz",
+            "Polly Pocket",
+            "Barbie",
+            "Cabbage Patch"
+          ],
+          "answer": "Barbie",
+          "note": "A pink-plastic nickname for a Miami glam queen."
+        },
+        {
+          "value": 200,
+          "text": "On RHOM, Guerdy Abraira works as which kind of professional?",
+          "choices": [
+            "Attorney",
+            "Dentist",
+            "Real estate agent",
+            "Event planner"
+          ],
+          "answer": "Event planner",
+          "note": "She plans parties. I plan naps."
+        },
+        {
+          "value": 300,
+          "text": "On RHOM, Dr. Nicole Martin's medical specialty is what?",
+          "choices": [
+            "Anesthesiology",
+            "Dermatology",
+            "Cardiology",
+            "Pediatrics"
+          ],
+          "answer": "Anesthesiology",
+          "note": "The doctor is in. Lots of vets know the drill, too."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Odd Number Out",
+    "text": "A mule's horse parent has 64 chromosomes and its donkey parent has 62. How many does a mule have?",
+    "choices": [
+      "61",
+      "63",
+      "65",
+      "126"
+    ],
+    "answer": "63",
+    "note": "That odd number is a big reason mules are almost always sterile."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 296,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "House Swap Holiday",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The Holiday (2006), which actress plays Iris, who swaps homes with Cameron Diaz's Amanda?",
+          "choices": [
+            "Kate Winslet",
+            "Rachel McAdams",
+            "Emily Blunt",
+            "Reese Witherspoon"
+          ],
+          "answer": "Kate Winslet",
+          "note": "Cozy cottage, cozy cat."
+        },
+        {
+          "value": 200,
+          "text": "In The Holiday, Iris's cottage is set in which English county?",
+          "choices": [
+            "Cornwall",
+            "Kent",
+            "Surrey",
+            "Devon"
+          ],
+          "answer": "Surrey",
+          "note": "Cottage vibes all around."
+        },
+        {
+          "value": 300,
+          "text": "In The Holiday, which silly character does Jude Law's Graham perform for his daughters at the dinner table?",
+          "choices": [
+            "Mr. Napkin Head",
+            "Mr. Spoon",
+            "Sir Fork",
+            "Captain Plate"
+          ],
+          "answer": "Mr. Napkin Head",
+          "note": "I would sit in the box the napkin came in."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Golden Hour",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who was the first Golden Bachelorette, in 2024?",
+          "choices": [
+            "Theresa Nist",
+            "Susan Noles",
+            "Leslie Fhima",
+            "Joan Vassos"
+          ],
+          "answer": "Joan Vassos",
+          "note": "A golden season."
+        },
+        {
+          "value": 200,
+          "text": "In The Golden Bachelor's first season, which paddle sport was played in the season's tournament group date?",
+          "choices": [
+            "Tennis",
+            "Pickleball",
+            "Volleyball",
+            "Croquet"
+          ],
+          "answer": "Pickleball",
+          "note": "Paddles up!"
+        },
+        {
+          "value": 300,
+          "text": "In which US state does Golden Bachelor season 1 lead Gerry Turner live?",
+          "choices": [
+            "Ohio",
+            "Illinois",
+            "Michigan",
+            "Indiana"
+          ],
+          "answer": "Indiana",
+          "note": "The Hoosier State."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "AKC Group Chat",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The American Kennel Club puts the Golden Retriever in which group?",
+          "choices": [
+            "Working",
+            "Herding",
+            "Sporting",
+            "Hound"
+          ],
+          "answer": "Sporting",
+          "note": "A dog that loves to fetch."
+        },
+        {
+          "value": 200,
+          "text": "The American Kennel Club puts the Dalmatian in which group?",
+          "choices": [
+            "Non-Sporting",
+            "Hound",
+            "Working",
+            "Terrier"
+          ],
+          "answer": "Non-Sporting",
+          "note": "A spotty dog with a spotty history."
+        },
+        {
+          "value": 300,
+          "text": "Which AKC group was created in 1983 by splitting it off from the Working Group?",
+          "choices": [
+            "Toy",
+            "Terrier",
+            "Herding",
+            "Hound"
+          ],
+          "answer": "Herding",
+          "note": "Sheepdogs and cattle dogs now have their own group."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Cover Girl, 1988",
+    "text": "Anna Wintour's first Vogue cover, in November 1988, paired a Christian Lacroix jeweled top with which everyday item?",
+    "choices": [
+      "Sweatpants",
+      "Leggings",
+      "Overalls",
+      "Jeans"
+    ],
+    "answer": "Jeans",
+    "note": "High-low styling before it had a name."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 342,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Good Vibes Only Feed",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tabitha Brown's warm cooking videos follow which plant-based diet?",
+          "choices": [
+            "Keto",
+            "Paleo",
+            "Vegan",
+            "Carnivore"
+          ],
+          "answer": "Vegan",
+          "note": "Her catchphrase is 'That's your business.' Mine is 'Meow.'"
+        },
+        {
+          "value": 200,
+          "text": "Before his food-review videos, Keith Lee competed professionally in which combat sport?",
+          "choices": [
+            "Boxing",
+            "Fencing",
+            "Judo",
+            "Mixed martial arts"
+          ],
+          "answer": "Mixed martial arts",
+          "note": "A fighter turned food critic."
+        },
+        {
+          "value": 300,
+          "text": "What is the one-word title of the 2024 book by creator Drew Afualo?",
+          "choices": [
+            "Loud",
+            "Roar",
+            "Fierce",
+            "Brave"
+          ],
+          "answer": "Loud",
+          "note": "A book as bold as her videos."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "USA Villa Bosses",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who hosted Love Island USA season 6 in 2024?",
+          "choices": [
+            "Lala Kent",
+            "Ariana Madix",
+            "Scheana Shay",
+            "Katie Maloney"
+          ],
+          "answer": "Ariana Madix",
+          "note": "A new host, and the same recoupling drama."
+        },
+        {
+          "value": 200,
+          "text": "Love Island USA moved to which streaming service with season 4 in 2022?",
+          "choices": [
+            "Hulu",
+            "Netflix",
+            "Peacock",
+            "Max"
+          ],
+          "answer": "Peacock",
+          "note": "From network TV to streaming."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted Love Island USA seasons 1 through 3, when the show aired on CBS?",
+          "choices": [
+            "Maria Menounos",
+            "Jenna Dewan",
+            "Lauren Zima",
+            "Arielle Vandenberg"
+          ],
+          "answer": "Arielle Vandenberg",
+          "note": "She welcomed Islanders in the first three seasons."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Many Happy Returns",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A golden wedding anniversary celebrates how many years?",
+          "choices": [
+            "50",
+            "40",
+            "60",
+            "75"
+          ],
+          "answer": "50",
+          "note": "Fifty years of sharing the couch."
+        },
+        {
+          "value": 200,
+          "text": "A silver wedding anniversary celebrates how many years?",
+          "choices": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "answer": "25",
+          "note": "Twenty-five years, polished."
+        },
+        {
+          "value": 300,
+          "text": "In the US traditional list, what is the gift material for a first wedding anniversary?",
+          "choices": [
+            "Cotton",
+            "Wood",
+            "Paper",
+            "Leather"
+          ],
+          "answer": "Paper",
+          "note": "Paper, because cats love boxes and wrapping."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "A Is for Olive",
+    "text": "The film Easy A (2010) is inspired by which Nathaniel Hawthorne novel?",
+    "choices": [
+      "Moby-Dick",
+      "The Great Gatsby",
+      "Little Women",
+      "The Scarlet Letter"
+    ],
+    "answer": "The Scarlet Letter",
+    "note": "Olive reads it in English class and the rest is school history."
+  }
+}

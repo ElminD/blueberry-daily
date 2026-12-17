@@ -91,5 +91,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Accounts and leaderboards always come from the server, never from the cache.
+  if (url.pathname.startsWith('/api/')) return;
   event.respondWith(request.mode === 'navigate' ? networkFirstWithTimeout(request) : cacheFirst(request));
 });

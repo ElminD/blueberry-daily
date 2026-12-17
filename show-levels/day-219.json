@@ -1,0 +1,144 @@
+{
+  "day": 219,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Rock Stars of Rushmore",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many US presidents are carved into Mount Rushmore?",
+          "choices": [
+            "Three",
+            "Five",
+            "Six",
+            "Four"
+          ],
+          "answer": "Four",
+          "note": "Washington, Jefferson, Roosevelt and Lincoln."
+        },
+        {
+          "value": 200,
+          "text": "In which state is Mount Rushmore located?",
+          "choices": [
+            "Wyoming",
+            "Montana",
+            "South Dakota",
+            "North Dakota"
+          ],
+          "answer": "South Dakota",
+          "note": "The Black Hills."
+        },
+        {
+          "value": 300,
+          "text": "Which sculptor designed and led the carving of Mount Rushmore?",
+          "choices": [
+            "Daniel Chester French",
+            "Gutzon Borglum",
+            "Augustus Saint-Gaudens",
+            "Frederic Bartholdi"
+          ],
+          "answer": "Gutzon Borglum",
+          "note": "A mountain of work."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Chew on This",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What do you call the food a cow brings back up to chew again?",
+          "choices": [
+            "Curd",
+            "Cud",
+            "Cad",
+            "Chyme"
+          ],
+          "answer": "Cud",
+          "note": "Rumination is a hard-working lunch break."
+        },
+        {
+          "value": 200,
+          "text": "What is the largest compartment of a cow's stomach, a big fermentation vat?",
+          "choices": [
+            "The rumen",
+            "The reticulum",
+            "The omasum",
+            "The abomasum"
+          ],
+          "answer": "The rumen",
+          "note": "Billions of microbes call it home."
+        },
+        {
+          "value": 300,
+          "text": "Which compartment of a cow's stomach has a honeycomb-patterned lining?",
+          "choices": [
+            "The rumen",
+            "The omasum",
+            "The abomasum",
+            "The reticulum"
+          ],
+          "answer": "The reticulum",
+          "note": "Honeycomb for the win."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Three-Layer Fur",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the word for a cat losing old fur from its coat?",
+          "choices": [
+            "Grooming",
+            "Matting",
+            "Felting",
+            "Shedding"
+          ],
+          "answer": "Shedding",
+          "note": "Fur on the couch is a love letter."
+        },
+        {
+          "value": 200,
+          "text": "What are the long, coarse outer hairs of a cat's topcoat called?",
+          "choices": [
+            "Down hairs",
+            "Whiskers",
+            "Guard hairs",
+            "Ear tufts"
+          ],
+          "answer": "Guard hairs",
+          "note": "The first line of defense."
+        },
+        {
+          "value": 300,
+          "text": "A cat's coat has outer, middle and soft undercoat layers. The middle layer is made of which hairs?",
+          "choices": [
+            "Vibrissae",
+            "Awn hairs",
+            "Lanugo",
+            "Cilia"
+          ],
+          "answer": "Awn hairs",
+          "note": "Not guard, not down, just awn."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Villa Dessert Course",
+    "text": "On Love Island UK, what dessert completes the game 'Snog, Marry, ___'?",
+    "choices": [
+      "Cake",
+      "Pie",
+      "Tart",
+      "Pudding"
+    ],
+    "answer": "Pie",
+    "note": "Pie is a good choice."
+  }
+}

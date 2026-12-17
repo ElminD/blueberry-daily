@@ -1,0 +1,144 @@
+{
+  "day": 238,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Catwalk Chaos",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which supermodel stumbled in towering blue platform shoes at a 1993 Vivienne Westwood show and laughed it off?",
+          "choices": [
+            "Kate Moss",
+            "Cindy Crawford",
+            "Naomi Campbell",
+            "Linda Evangelista"
+          ],
+          "answer": "Naomi Campbell",
+          "note": "She got right back up. Cat landing."
+        },
+        {
+          "value": 200,
+          "text": "At Alexander McQueen's spring 1999 show, Shalom Harlow's white dress was spray-painted by which machines?",
+          "choices": [
+            "Drones",
+            "Interns",
+            "Cannons",
+            "Robots"
+          ],
+          "answer": "Robots",
+          "note": "Fashion and robots, live on stage."
+        },
+        {
+          "value": 300,
+          "text": "In 2007, Karl Lagerfeld staged a Fendi show on which ancient landmark?",
+          "choices": [
+            "Great Wall of China",
+            "Colosseum",
+            "Parthenon",
+            "Machu Picchu"
+          ],
+          "answer": "Great Wall of China",
+          "note": "A very long runway."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Loft 4D",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actress plays Jess Day on 'New Girl'?",
+          "choices": [
+            "Mindy Kaling",
+            "Zooey Deschanel",
+            "Emma Stone",
+            "Kaley Cuoco"
+          ],
+          "answer": "Zooey Deschanel",
+          "note": "Adorkable."
+        },
+        {
+          "value": 200,
+          "text": "On 'New Girl', what is the loft's chaotic drinking game with confusing rules called?",
+          "choices": [
+            "Bar Rules",
+            "Loft Games",
+            "True American",
+            "Beer Pong"
+          ],
+          "answer": "True American",
+          "note": "Not a drinking game I'd play."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Winston's cat on 'New Girl'?",
+          "choices": [
+            "Mittens",
+            "Tigger",
+            "Winnie",
+            "Furguson"
+          ],
+          "answer": "Furguson",
+          "note": "A cat from the loft. Respect."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Jelly Roll Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What substance makes up most of a jellyfish's body?",
+          "choices": [
+            "Water",
+            "Gelatin",
+            "Cartilage",
+            "Fat"
+          ],
+          "answer": "Water",
+          "note": "Mostly just water."
+        },
+        {
+          "value": 200,
+          "text": "Jellyfish, corals and sea anemones share which phylum?",
+          "choices": [
+            "Mollusca",
+            "Cnidaria",
+            "Echinodermata",
+            "Porifera"
+          ],
+          "answer": "Cnidaria",
+          "note": "A family of stingers."
+        },
+        {
+          "value": 300,
+          "text": "Inside each stinging cell of a jellyfish is a harpoon-like capsule. What is it called?",
+          "choices": [
+            "Statocyst",
+            "Ocellus",
+            "Nematocyst",
+            "Rhopalium"
+          ],
+          "answer": "Nematocyst",
+          "note": "Tiny harpoons with big effects."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Eat Your Veggies",
+    "text": "Smudge, the white cat of the 'woman yelling at a cat' meme, lives in which country?",
+    "choices": [
+      "United States",
+      "United Kingdom",
+      "Australia",
+      "Canada"
+    ],
+    "answer": "Canada",
+    "note": "He sat at the table and became famous."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 172,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "No. 5 Alive",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which film star famously said Chanel No. 5 was all she wore to bed?",
+          "choices": [
+            "Marilyn Monroe",
+            "Grace Kelly",
+            "Audrey Hepburn",
+            "Elizabeth Taylor"
+          ],
+          "answer": "Marilyn Monroe",
+          "note": "Sweet dreams in a famous bottle."
+        },
+        {
+          "value": 200,
+          "text": "In which year was Chanel No. 5 launched?",
+          "choices": [
+            "1913",
+            "1921",
+            "1935",
+            "1950"
+          ],
+          "answer": "1921",
+          "note": "Still a bestseller a century later."
+        },
+        {
+          "value": 300,
+          "text": "Which perfumer composed Chanel No. 5 for Coco Chanel?",
+          "choices": [
+            "Jacques Guerlain",
+            "Edmond Roudnitska",
+            "Ernest Beaux",
+            "Jean-Claude Ellena"
+          ],
+          "answer": "Ernest Beaux",
+          "note": "Beaux gave us the number five."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "SUR Menu Stars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Vanderpump Rules, SUR's famous fried appetizer balls are made of which cheese?",
+          "choices": [
+            "Mozzarella",
+            "Brie",
+            "Cheddar",
+            "Goat cheese"
+          ],
+          "answer": "Goat cheese",
+          "note": "I would sit by that plate all night."
+        },
+        {
+          "value": 200,
+          "text": "Lisa Vanderpump's restaurant SUR sits on which West Hollywood boulevard?",
+          "choices": [
+            "Robertson",
+            "Sunset",
+            "Melrose",
+            "Wilshire"
+          ],
+          "answer": "Robertson",
+          "note": "A hot spot with a famous address."
+        },
+        {
+          "value": 300,
+          "text": "On Vanderpump Rules season 3, which wine does Stassi order after telling Scheana she isn't sure what she did to her?",
+          "choices": [
+            "Chardonnay",
+            "Pinot Grigio",
+            "Merlot",
+            "Rose"
+          ],
+          "answer": "Pinot Grigio",
+          "note": "A famously dramatic drink order."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Pocket Pets",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How does a sugar glider travel from tree to tree?",
+          "choices": [
+            "Hopping",
+            "Swinging",
+            "Gliding",
+            "Swimming"
+          ],
+          "answer": "Gliding",
+          "note": "Skin flaps between the limbs act like a wing."
+        },
+        {
+          "value": 200,
+          "text": "A relaxed pet rat grinding its teeth contentedly is doing what?",
+          "choices": [
+            "Barbering",
+            "Snuffling",
+            "Burrowing",
+            "Bruxing"
+          ],
+          "answer": "Bruxing",
+          "note": "Rats do it when happy, like my purr."
+        },
+        {
+          "value": 300,
+          "text": "Which gland behind a rat's eye makes the red porphyrin 'tears'?",
+          "choices": [
+            "Harderian gland",
+            "Lacrimal gland",
+            "Thyroid gland",
+            "Parotid gland"
+          ],
+          "answer": "Harderian gland",
+          "note": "Red tears are porphyrin, not blood."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Bikini Bottom Band",
+    "text": "In SpongeBob SquarePants, which instrument does Squidward play?",
+    "choices": [
+      "Trumpet",
+      "Clarinet",
+      "Oboe",
+      "Flute"
+    ],
+    "answer": "Clarinet",
+    "note": "He practices more than he purrs."
+  }
+}

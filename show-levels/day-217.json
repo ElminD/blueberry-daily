@@ -1,0 +1,144 @@
+{
+  "day": 217,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Bend and Snap Style",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Legally Blonde (2001), what costume does Elle wear to a party she was told was a costume party?",
+          "choices": [
+            "A cat",
+            "A bunny",
+            "A fairy",
+            "A cowgirl"
+          ],
+          "answer": "A bunny",
+          "note": "Hot pink and unforgettable."
+        },
+        {
+          "value": 200,
+          "text": "In Legally Blonde (2001), what was Elle's undergraduate major?",
+          "choices": [
+            "Fashion merchandising",
+            "Law",
+            "Psychology",
+            "Art history"
+          ],
+          "answer": "Fashion merchandising",
+          "note": "Of course it was."
+        },
+        {
+          "value": 300,
+          "text": "Who was the costume designer of Legally Blonde (2001)?",
+          "choices": [
+            "Edith Head",
+            "Colleen Atwood",
+            "Patricia Field",
+            "Sophie de Rakoff"
+          ],
+          "answer": "Sophie de Rakoff",
+          "note": "All that pink."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Keys to the House",
+      "clues": [
+        {
+          "value": 100,
+          "text": "For the first 22 seasons of Big Brother (US), what was the grand prize?",
+          "choices": [
+            "$250,000",
+            "$1 million",
+            "$100,000",
+            "$500,000"
+          ],
+          "answer": "$500,000",
+          "note": "Half a million in a house."
+        },
+        {
+          "value": 200,
+          "text": "Which Big Brother 2 (US) winner is known as Dr. Will?",
+          "choices": [
+            "Dan Gheesling",
+            "Rachel Reilly",
+            "Will Kirby",
+            "Jordan Lloyd"
+          ],
+          "answer": "Will Kirby",
+          "note": "Doctor's orders: watch more Big Brother."
+        },
+        {
+          "value": 300,
+          "text": "Who won Big Brother 6 (US)?",
+          "choices": [
+            "Janelle Pierzina",
+            "Maggie Ausburn",
+            "Ivette Corredero",
+            "Kaysar Ridha"
+          ],
+          "answer": "Maggie Ausburn",
+          "note": "A winning name."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Upstream Battle",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Adult salmon swim back up their home rivers to do what?",
+          "choices": [
+            "Hibernate",
+            "Spawn",
+            "Molt",
+            "Feed on krill"
+          ],
+          "answer": "Spawn",
+          "note": "One tough commute."
+        },
+        {
+          "value": 200,
+          "text": "Fish that live in the sea but spawn in fresh water, like salmon, are called what?",
+          "choices": [
+            "Anadromous",
+            "Catadromous",
+            "Amphibious",
+            "Pelagic"
+          ],
+          "answer": "Anadromous",
+          "note": "Salmon run uphill."
+        },
+        {
+          "value": 300,
+          "text": "Fish that live in fresh water but spawn in the sea, like freshwater eels, are called what?",
+          "choices": [
+            "Anadromous",
+            "Benthic",
+            "Pelagic",
+            "Catadromous"
+          ],
+          "answer": "Catadromous",
+          "note": "Eels do it the opposite way."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Squirrel!",
+    "text": "In the Pixar film Up (2009), the talking dog Dug is which breed?",
+    "choices": [
+      "Labrador Retriever",
+      "Beagle",
+      "Border Collie",
+      "Golden Retriever"
+    ],
+    "answer": "Golden Retriever",
+    "note": "Squirrel! Even I get distracted by that."
+  }
+}

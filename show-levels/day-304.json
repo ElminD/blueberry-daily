@@ -1,0 +1,144 @@
+{
+  "day": 304,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Stay Classy",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Anchorman: The Legend of Ron Burgundy (2004), in which city does Ron anchor the news?",
+          "choices": [
+            "San Diego",
+            "Los Angeles",
+            "San Francisco",
+            "Phoenix"
+          ],
+          "answer": "San Diego",
+          "note": "Stay classy."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Ron Burgundy's beloved dog in Anchorman?",
+          "choices": [
+            "Brutus",
+            "Max",
+            "Baxter",
+            "Rex"
+          ],
+          "answer": "Baxter",
+          "note": "Stay classy, San Diego."
+        },
+        {
+          "value": 300,
+          "text": "In Anchorman, what is the channel number of Ron's news team?",
+          "choices": [
+            "4",
+            "2",
+            "7",
+            "9"
+          ],
+          "answer": "4",
+          "note": "Channel 4 news team."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Oodles of Doodles",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A Labradoodle is a Labrador Retriever crossed with which breed?",
+          "choices": [
+            "Beagle",
+            "Husky",
+            "Collie",
+            "Poodle"
+          ],
+          "answer": "Poodle",
+          "note": "Poodle mix, doodle name."
+        },
+        {
+          "value": 200,
+          "text": "A Puggle is a Pug crossed with which breed?",
+          "choices": [
+            "Poodle",
+            "Beagle",
+            "Pomeranian",
+            "Corgi"
+          ],
+          "answer": "Beagle",
+          "note": "Pug plus beagle, a snuffly mix."
+        },
+        {
+          "value": 300,
+          "text": "A Pomsky is a Pomeranian crossed with which breed?",
+          "choices": [
+            "Samoyed",
+            "Akita",
+            "Malamute",
+            "Siberian Husky"
+          ],
+          "answer": "Siberian Husky",
+          "note": "A very fluffy mix."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Brit Fit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Designer Stella McCartney is the daughter of which Beatle?",
+          "choices": [
+            "John Lennon",
+            "George Harrison",
+            "Paul McCartney",
+            "Ringo Starr"
+          ],
+          "answer": "Paul McCartney",
+          "note": "A cruelty-free fashion pioneer."
+        },
+        {
+          "value": 200,
+          "text": "The Paul Smith label's signature pattern is which multicolored pattern?",
+          "choices": [
+            "Stripes",
+            "Polka dots",
+            "Plaid",
+            "Checks"
+          ],
+          "answer": "Stripes",
+          "note": "Stripes of every color."
+        },
+        {
+          "value": 300,
+          "text": "The British brand Mulberry was founded in 1971 in which English county?",
+          "choices": [
+            "Kent",
+            "Devon",
+            "Somerset",
+            "Yorkshire"
+          ],
+          "answer": "Somerset",
+          "note": "Bags with British charm."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Bow Tie Guy",
+    "text": "Blippi, the children's entertainer, is known for an outfit in which two colors?",
+    "choices": [
+      "Red and yellow",
+      "Green and purple",
+      "Pink and white",
+      "Orange and blue"
+    ],
+    "answer": "Orange and blue",
+    "note": "A very bright look."
+  }
+}

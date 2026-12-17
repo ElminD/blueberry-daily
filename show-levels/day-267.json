@@ -1,0 +1,144 @@
+{
+  "day": 267,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Treat Yourself",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Cat grass sold in pet stores is usually the young shoots of which plant?",
+          "choices": [
+            "Ivy",
+            "Lily",
+            "Azalea",
+            "Wheat"
+          ],
+          "answer": "Wheat",
+          "note": "Ivy, lilies and azaleas are a big no for cats. Wheat is safe."
+        },
+        {
+          "value": 200,
+          "text": "At most, what share of a cat's daily calories should come from treats?",
+          "choices": [
+            "10 percent",
+            "25 percent",
+            "50 percent",
+            "1 percent"
+          ],
+          "answer": "10 percent",
+          "note": "The rest should be a complete and balanced diet. Sadly."
+        },
+        {
+          "value": 300,
+          "text": "Which US body's nutrient profiles stand behind a 'complete and balanced' cat food label?",
+          "choices": [
+            "USDA",
+            "AAFCO",
+            "FDA",
+            "WSAVA"
+          ],
+          "answer": "AAFCO",
+          "note": "The profiles come from AAFCO, the pet food nutrition group."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Goodbye!",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Weakest Link, what one-word send-off follows 'You are the weakest link'?",
+          "choices": [
+            "Farewell",
+            "Bye",
+            "Goodbye",
+            "Sayonara"
+          ],
+          "answer": "Goodbye",
+          "note": "Said with a very stern look."
+        },
+        {
+          "value": 200,
+          "text": "Who hosted the original UK The Weakest Link and the 2001 NBC version?",
+          "choices": [
+            "Jeremy Clarkson",
+            "Bob Saget",
+            "Anne Hegerty",
+            "Anne Robinson"
+          ],
+          "answer": "Anne Robinson",
+          "note": "Her stare could freeze milk."
+        },
+        {
+          "value": 300,
+          "text": "Who hosts the 2020 NBC revival of Weakest Link?",
+          "choices": [
+            "Jane Lynch",
+            "Wanda Sykes",
+            "Kristen Bell",
+            "Ellen DeGeneres"
+          ],
+          "answer": "Jane Lynch",
+          "note": "A friendlier take on goodbye."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "First to the Finale",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which supermodel hosted the 2019 Bravo revival of Project Runway (season 17)?",
+          "choices": [
+            "Heidi Klum",
+            "Karlie Kloss",
+            "Gigi Hadid",
+            "Tyra Banks"
+          ],
+          "answer": "Karlie Kloss",
+          "note": "Auf Wiedersehen, hello Karlie."
+        },
+        {
+          "value": 200,
+          "text": "Who won season 1 of Project Runway?",
+          "choices": [
+            "Chloe Dao",
+            "Daniel Vosovic",
+            "Jay McCarroll",
+            "Austin Scarlett"
+          ],
+          "answer": "Jay McCarroll",
+          "note": "The very first winner."
+        },
+        {
+          "value": 300,
+          "text": "Who won season 2 of Project Runway?",
+          "choices": [
+            "Jay McCarroll",
+            "Jeffrey Sebelia",
+            "Santino Rice",
+            "Chloe Dao"
+          ],
+          "answer": "Chloe Dao",
+          "note": "She followed the first winner with her own trophy."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Mimi's Comeback",
+    "text": "Which 2005 Mariah Carey album includes We Belong Together?",
+    "choices": [
+      "The Emancipation of Mimi",
+      "Butterfly",
+      "Daydream",
+      "Charmbracelet"
+    ],
+    "answer": "The Emancipation of Mimi",
+    "note": "A big comeback album. Mimi is a purrfect name."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 220,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Welcome to Newport",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In The O.C., Ryan Atwood comes from which California city?",
+          "choices": [
+            "Chino",
+            "Fresno",
+            "Oakland",
+            "Compton"
+          ],
+          "answer": "Chino",
+          "note": "Before he met the Cohens."
+        },
+        {
+          "value": 200,
+          "text": "Which band performs the theme song 'California' for The O.C.?",
+          "choices": [
+            "Death Cab for Cutie",
+            "Modest Mouse",
+            "Jimmy Eat World",
+            "Phantom Planet"
+          ],
+          "answer": "Phantom Planet",
+          "note": "Welcome to the O.C."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Seth Cohen's plastic toy horse in The O.C.?",
+          "choices": [
+            "Major Mane",
+            "Sir Galloway",
+            "Captain Oats",
+            "Admiral Neigh"
+          ],
+          "answer": "Captain Oats",
+          "note": "A very good horse."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Chucks and Cats",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What shape sits in the middle of the Converse Chuck Taylor All Star ankle patch?",
+          "choices": [
+            "A heart",
+            "A circle",
+            "A star",
+            "A lightning bolt"
+          ],
+          "answer": "A star",
+          "note": "Pair them with anything."
+        },
+        {
+          "value": 200,
+          "text": "Rudolf Dassler founded Puma. His brother Adolf founded which rival brand?",
+          "choices": [
+            "Reebok",
+            "Adidas",
+            "Nike",
+            "Fila"
+          ],
+          "answer": "Adidas",
+          "note": "Two brothers, two brands."
+        },
+        {
+          "value": 300,
+          "text": "Converse was founded in 1908 in Malden, which is in which US state?",
+          "choices": [
+            "Massachusetts",
+            "New York",
+            "Ohio",
+            "California"
+          ],
+          "answer": "Massachusetts",
+          "note": "Sneakers started in Boston's backyard."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Ports of Call",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Below Deck Down Under's first season was filmed in which country?",
+          "choices": [
+            "Australia",
+            "New Zealand",
+            "Fiji",
+            "Thailand"
+          ],
+          "answer": "Australia",
+          "note": "Sun and surf."
+        },
+        {
+          "value": 200,
+          "text": "Below Deck Adventure's first season was filmed among the fjords of which country?",
+          "choices": [
+            "Iceland",
+            "Sweden",
+            "Finland",
+            "Norway"
+          ],
+          "answer": "Norway",
+          "note": "Cold waters and warm drama."
+        },
+        {
+          "value": 300,
+          "text": "Which longtime captain led the crew of the original Below Deck?",
+          "choices": [
+            "Sandy Yawn",
+            "Glenn Shephard",
+            "Lee Rosbach",
+            "Kerry Titheradge"
+          ],
+          "answer": "Lee Rosbach",
+          "note": "Captain Lee knows how to run a ship."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Beyond Diamond",
+    "text": "How many subscribers earn a YouTube channel a Red Diamond Play Button?",
+    "choices": [
+      "10 million",
+      "50 million",
+      "100 million",
+      "1 billion"
+    ],
+    "answer": "100 million",
+    "note": "Even a cat video would love that."
+  }
+}

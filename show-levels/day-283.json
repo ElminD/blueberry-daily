@@ -1,0 +1,144 @@
+{
+  "day": 283,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Love Letters & Booths",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who wrote the novel that The Fault in Our Stars (2014) is based on?",
+          "choices": [
+            "Nicholas Sparks",
+            "Rainbow Rowell",
+            "Jenny Han",
+            "John Green"
+          ],
+          "answer": "John Green",
+          "note": "Okay? Okay. A tearjerker for sure."
+        },
+        {
+          "value": 200,
+          "text": "Which actress played Lara Jean in To All the Boys I've Loved Before (2018)?",
+          "choices": [
+            "Zendaya",
+            "Lana Condor",
+            "Sofia Carson",
+            "Camila Mendes"
+          ],
+          "answer": "Lana Condor",
+          "note": "Lara Jean wrote letters. I write demands for tuna."
+        },
+        {
+          "value": 300,
+          "text": "In The Kissing Booth (2018), what is the name of Elle's best friend?",
+          "choices": [
+            "Noah Flynn",
+            "Marco Peña",
+            "Jake Wills",
+            "Lee Flynn"
+          ],
+          "answer": "Lee Flynn",
+          "note": "Elle and Lee share a rulebook and a lot of drama."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "The Password Is",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Golden Girls star was a frequent guest on the US game show Password and married its host?",
+          "choices": [
+            "Bea Arthur",
+            "Rue McClanahan",
+            "Betty White",
+            "Estelle Getty"
+          ],
+          "answer": "Betty White",
+          "note": "She loved animals as much as I love naps."
+        },
+        {
+          "value": 200,
+          "text": "Who hosted the original US version of Password, starting in 1961?",
+          "choices": [
+            "Allen Ludden",
+            "Bob Barker",
+            "Bill Cullen",
+            "Art Fleming"
+          ],
+          "answer": "Allen Ludden",
+          "note": "He hosted from the first episode."
+        },
+        {
+          "value": 300,
+          "text": "Who hosted the 2022 NBC revival of Password?",
+          "choices": [
+            "Wayne Brady",
+            "Steve Harvey",
+            "Keke Palmer",
+            "Drew Barrymore"
+          ],
+          "answer": "Keke Palmer",
+          "note": "Keke Palmer, one name away from a guess."
+        }
+      ]
+    },
+    {
+      "category": "internet",
+      "title": "Trick Shot Dudes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What kind of videos made the group Dude Perfect famous?",
+          "choices": [
+            "Cooking",
+            "Trick shots",
+            "Pranks",
+            "Makeup tutorials"
+          ],
+          "answer": "Trick shots",
+          "note": "Basketball off a rooftop? Sure."
+        },
+        {
+          "value": 200,
+          "text": "At which Texas university were the five Dude Perfect founders roommates?",
+          "choices": [
+            "Baylor",
+            "Rice",
+            "UT Austin",
+            "Texas A&M"
+          ],
+          "answer": "Texas A&M",
+          "note": "Whoop! The group started in College Station."
+        },
+        {
+          "value": 300,
+          "text": "Which animal is the Dude Perfect mascot?",
+          "choices": [
+            "Bear",
+            "Panda",
+            "Tiger",
+            "Wolf"
+          ],
+          "answer": "Panda",
+          "note": "The panda dances. Cats prefer to nap."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Glam in Europe",
+    "text": "On the Real Housewives of Beverly Hills season 8 cast trip, the group traveled to which European capital?",
+    "choices": [
+      "Paris",
+      "Rome",
+      "Berlin",
+      "Vienna"
+    ],
+    "answer": "Berlin",
+    "note": "Packed bags, big drama, and the Brandenburg Gate."
+  }
+}

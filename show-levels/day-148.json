@@ -1,0 +1,144 @@
+{
+  "day": 148,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Moves Gone Viral",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In the 2011 planking craze, people imitated which object by lying stiff and face down?",
+          "choices": [
+            "A wooden plank",
+            "A surfboard",
+            "A ladder",
+            "A log"
+          ],
+          "answer": "A wooden plank",
+          "note": "I plank on the back of the couch. Daily."
+        },
+        {
+          "value": 200,
+          "text": "Which NFL quarterback's touchdown celebrations helped spread the dab in 2015?",
+          "choices": [
+            "Tom Brady",
+            "Cam Newton",
+            "Russell Wilson",
+            "Aaron Rodgers"
+          ],
+          "answer": "Cam Newton",
+          "note": "A little move with a big arm. I dab with a paw."
+        },
+        {
+          "value": 300,
+          "text": "The floss dance spread after 'Backpack Kid' did it on SNL in 2017 with which singer's performance of 'Swish Swish'?",
+          "choices": [
+            "Taylor Swift",
+            "Ariana Grande",
+            "Katy Perry",
+            "Lady Gaga"
+          ],
+          "answer": "Katy Perry",
+          "note": "Left, right, hips going. A very good time for a dance."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Powerhouse Pipes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which Kelly Clarkson album from 2004 includes 'Since U Been Gone'?",
+          "choices": [
+            "Thankful",
+            "My December",
+            "Stronger",
+            "Breakaway"
+          ],
+          "answer": "Breakaway",
+          "note": "A great album for a big singing voice."
+        },
+        {
+          "value": 200,
+          "text": "Which 2001 P!nk album includes 'Get the Party Started'?",
+          "choices": [
+            "Missundaztood",
+            "Try This",
+            "I'm Not Dead",
+            "Funhouse"
+          ],
+          "answer": "Missundaztood",
+          "note": "A party that gets started right. I prefer to start it with a jump on the bed."
+        },
+        {
+          "value": 300,
+          "text": "What is P!nk's real first name?",
+          "choices": [
+            "Pamela",
+            "Alecia",
+            "Alexis",
+            "Annette"
+          ],
+          "answer": "Alecia",
+          "note": "Alecia Beth Moore. The star behind the pink."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Goblet Gossip",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Is Blind (US), what color are the metallic goblets the cast drinks from?",
+          "choices": [
+            "Silver",
+            "Rose",
+            "Gold",
+            "Copper"
+          ],
+          "answer": "Gold",
+          "note": "Gold goblets, but I would rather lap from a bowl."
+        },
+        {
+          "value": 200,
+          "text": "What is the title of the Love Is Blind (US) follow-up specials that revisit a cast later?",
+          "choices": [
+            "Life After the Pods",
+            "Love and Blindness",
+            "The Reunion Years",
+            "After the Altar"
+          ],
+          "answer": "After the Altar",
+          "note": "A peek at how real life goes after the pod walls come down."
+        },
+        {
+          "value": 300,
+          "text": "Which creator, head of Kinetic Content, created Love Is Blind?",
+          "choices": [
+            "Chris Coelen",
+            "Mike Fleiss",
+            "Ryan Seacrest",
+            "Mark Burnett"
+          ],
+          "answer": "Chris Coelen",
+          "note": "The pods have no windows. Cats would never allow this."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "animals",
+    "title": "Twin Trouble",
+    "text": "In cattle, what is the term for a usually sterile heifer born twin to a bull calf?",
+    "choices": [
+      "Steer",
+      "Freemartin",
+      "Dry cow",
+      "Maiden heifer"
+    ],
+    "answer": "Freemartin",
+    "note": "Blood is shared in the womb, and the female's reproductive tract is usually affected. Vets love this one."
+  }
+}

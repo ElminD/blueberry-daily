@@ -1,0 +1,144 @@
+{
+  "day": 364,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Hive Mind",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the single egg-laying female of a honeybee hive called?",
+          "choices": [
+            "Queen",
+            "Worker",
+            "Scout",
+            "Nurse"
+          ],
+          "answer": "Queen",
+          "note": "One queen per hive."
+        },
+        {
+          "value": 200,
+          "text": "What are male honeybees called?",
+          "choices": [
+            "Workers",
+            "Drones",
+            "Scouts",
+            "Foragers"
+          ],
+          "answer": "Drones",
+          "note": "Drones don't gather nectar and have no stinger."
+        },
+        {
+          "value": 300,
+          "text": "Which dance do worker honeybees use to share the direction and distance of food?",
+          "choices": [
+            "Round dance",
+            "Hive jig",
+            "Waggle dance",
+            "Pollen two-step"
+          ],
+          "answer": "Waggle dance",
+          "note": "A waggle dance can send a whole hive to the best flowers."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Le Chat Art",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Le Chat Noir, the famous Paris cabaret, has a name that means what in English?",
+          "choices": [
+            "The Night Cat",
+            "The Gray Cat",
+            "The Lucky Cat",
+            "The Black Cat"
+          ],
+          "answer": "The Black Cat",
+          "note": "A cabaret named for a cat. Obviously a hit."
+        },
+        {
+          "value": 200,
+          "text": "Which artist created the iconic 1896 black-cat poster for the Tournee du Chat Noir?",
+          "choices": [
+            "Theophile Steinlen",
+            "Henri de Toulouse-Lautrec",
+            "Alphonse Mucha",
+            "Jules Cheret"
+          ],
+          "answer": "Theophile Steinlen",
+          "note": "The poster is a classic."
+        },
+        {
+          "value": 300,
+          "text": "Who plays the cat-painting artist Louis Wain in The Electrical Life of Louis Wain (2021)?",
+          "choices": [
+            "Eddie Redmayne",
+            "Benedict Cumberbatch",
+            "Tom Hardy",
+            "Hugh Laurie"
+          ],
+          "answer": "Benedict Cumberbatch",
+          "note": "Louis Wain painted wonderful cats."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Leading Ladies of Lit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who wrote the 1813 novel Pride and Prejudice?",
+          "choices": [
+            "Mary Shelley",
+            "George Eliot",
+            "Jane Austen",
+            "Elizabeth Gaskell"
+          ],
+          "answer": "Jane Austen",
+          "note": "Elizabeth Bennet is a leading lady forever."
+        },
+        {
+          "value": 200,
+          "text": "In the novel Little Women, which March sister wants to be a writer?",
+          "choices": [
+            "Meg",
+            "Beth",
+            "Amy",
+            "Jo"
+          ],
+          "answer": "Jo",
+          "note": "Jo writes, Meg marries, Beth plays piano, Amy paints."
+        },
+        {
+          "value": 300,
+          "text": "Who wrote the 1847 novel Jane Eyre?",
+          "choices": [
+            "Charlotte Bronte",
+            "Louisa May Alcott",
+            "Mary Shelley",
+            "Elizabeth Gaskell"
+          ],
+          "answer": "Charlotte Bronte",
+          "note": "Jane Eyre is a classic."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Sign-Off Wisdom",
+    "text": "Ellen DeGeneres ended every episode of her talk show with 'Be ___ to one another.' What is the word?",
+    "choices": [
+      "Good",
+      "Kind",
+      "Nice",
+      "Gentle"
+    ],
+    "answer": "Kind",
+    "note": "Words to live by. Cats say it with purrs."
+  }
+}

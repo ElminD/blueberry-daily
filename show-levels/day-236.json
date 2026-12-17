@@ -1,0 +1,144 @@
+{
+  "day": 236,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Crazy Rich Trivia",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In 'Crazy Rich Asians' (2018), Nick Young's family lives in which country?",
+          "choices": [
+            "Singapore",
+            "Malaysia",
+            "Hong Kong",
+            "Thailand"
+          ],
+          "answer": "Singapore",
+          "note": "A glittering city for a glittering movie."
+        },
+        {
+          "value": 200,
+          "text": "Which tile game do Rachel and Eleanor play in their showdown scene?",
+          "choices": [
+            "Dominoes",
+            "Mahjong",
+            "Scrabble",
+            "Go"
+          ],
+          "answer": "Mahjong",
+          "note": "A game of very quiet drama."
+        },
+        {
+          "value": 300,
+          "text": "Rachel Chu is an economics professor at which university?",
+          "choices": [
+            "Columbia University",
+            "Stanford University",
+            "New York University",
+            "Harvard University"
+          ],
+          "answer": "New York University",
+          "note": "A smart heroine."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Haute Stuff",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What does the French phrase 'haute couture' literally mean?",
+          "choices": [
+            "High society",
+            "Fine fabric",
+            "Great design",
+            "High sewing"
+          ],
+          "answer": "High sewing",
+          "note": "The fanciest sewing there is."
+        },
+        {
+          "value": 200,
+          "text": "What does the French phrase 'pret-a-porter' mean in English?",
+          "choices": [
+            "Ready-to-wear",
+            "Made-to-order",
+            "Hand-stitched",
+            "Runway-ready"
+          ],
+          "answer": "Ready-to-wear",
+          "note": "Off the rack."
+        },
+        {
+          "value": 300,
+          "text": "A test garment, called a toile in French, is usually sewn in which cheap fabric?",
+          "choices": [
+            "Velvet",
+            "Muslin",
+            "Silk",
+            "Tweed"
+          ],
+          "answer": "Muslin",
+          "note": "Practice first, silk second."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Disney Cat Burglars",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Disney's 'Cinderella' (1950), what is the name of the stepmother's sly black cat?",
+          "choices": [
+            "Figaro",
+            "Si",
+            "Lucifer",
+            "Tom"
+          ],
+          "answer": "Lucifer",
+          "note": "A villain with whiskers."
+        },
+        {
+          "value": 200,
+          "text": "In Disney's 'Pinocchio' (1940), what is the name of Geppetto's tuxedo kitten?",
+          "choices": [
+            "Lucifer",
+            "Gus",
+            "Oliver",
+            "Figaro"
+          ],
+          "answer": "Figaro",
+          "note": "A tuxedo cat. Like family."
+        },
+        {
+          "value": 300,
+          "text": "In 'Lady and the Tramp' (1955), who owns the Siamese cats Si and Am?",
+          "choices": [
+            "Aunt Sarah",
+            "Jim Dear",
+            "Darling",
+            "Tony"
+          ],
+          "answer": "Aunt Sarah",
+          "note": "Their song is a whole mood."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Jack's Lantern",
+    "text": "Before pumpkins, the Irish originally carved jack-o'-lanterns from which vegetable?",
+    "choices": [
+      "Cabbage",
+      "Turnip",
+      "Carrot",
+      "Onion"
+    ],
+    "answer": "Turnip",
+    "note": "Spooky, and a little lumpy."
+  }
+}

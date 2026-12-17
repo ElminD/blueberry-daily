@@ -1,0 +1,144 @@
+{
+  "day": 160,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Marshmallow Files",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In season 1 of Veronica Mars, what is Veronica's father Keith Mars' profession?",
+          "choices": [
+            "Private investigator",
+            "Police officer",
+            "Lawyer",
+            "Journalist"
+          ],
+          "answer": "Private investigator",
+          "note": "Detective cats do exist. Mostly looking for snacks."
+        },
+        {
+          "value": 200,
+          "text": "Which band performs the Veronica Mars theme song 'We Used to Be Friends'?",
+          "choices": [
+            "Weezer",
+            "The Dandy Warhols",
+            "Death Cab for Cutie",
+            "The Killers"
+          ],
+          "answer": "The Dandy Warhols",
+          "note": "A catchy theme for a very sharp detective."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Veronica's pit bull?",
+          "choices": [
+            "Wedge",
+            "Sidekick",
+            "Backup",
+            "Shadow"
+          ],
+          "answer": "Backup",
+          "note": "A loyal friend. I have Lemon."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Cats With Day Jobs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Tama, the calico cat who became a railway celebrity in 2007, lived in which country?",
+          "choices": [
+            "China",
+            "Thailand",
+            "South Korea",
+            "Japan"
+          ],
+          "answer": "Japan",
+          "note": "A cat with a real job. I work in cookie cake security."
+        },
+        {
+          "value": 200,
+          "text": "What job title did Tama the cat hold at Kishi Station?",
+          "choices": [
+            "Stationmaster",
+            "Conductor",
+            "Ticket seller",
+            "Engineer"
+          ],
+          "answer": "Stationmaster",
+          "note": "She even wore a little hat. Beautiful."
+        },
+        {
+          "value": 300,
+          "text": "Stubbs the cat was the beloved honorary mayor of which small Alaska town?",
+          "choices": [
+            "Fairbanks",
+            "Talkeetna",
+            "Sitka",
+            "Seward"
+          ],
+          "answer": "Talkeetna",
+          "note": "A cat mayor is a fine idea. I run for office with treats."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Checkmate, Meow",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many squares are on a chessboard?",
+          "choices": [
+            "32",
+            "48",
+            "64",
+            "81"
+          ],
+          "answer": "64",
+          "note": "Eight by eight. A lot of squares to sit on."
+        },
+        {
+          "value": 200,
+          "text": "How many pieces does each player have at the start of a chess game?",
+          "choices": [
+            "8",
+            "12",
+            "20",
+            "16"
+          ],
+          "answer": "16",
+          "note": "Eight pawns and eight pieces. A team of 16."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the chess move in which the king and a rook move together?",
+          "choices": [
+            "Castling",
+            "Fianchetto",
+            "Promotion",
+            "En passant"
+          ],
+          "answer": "Castling",
+          "note": "A move that keeps the king safe. I keep myself safe on the couch."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Blind in Texas Again",
+    "text": "Love Is Blind US season 5 (2023) cast came from which Texas city?",
+    "choices": [
+      "Dallas",
+      "Houston",
+      "Austin",
+      "San Antonio"
+    ],
+    "answer": "Houston",
+    "note": "Season 3 was in Dallas, the other big Texas city."
+  }
+}

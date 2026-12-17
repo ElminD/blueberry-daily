@@ -1,0 +1,144 @@
+{
+  "day": 339,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "Four for Glen Coco",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Mean Girls (2004), on which continent was Cady homeschooled before North Shore High?",
+          "choices": [
+            "Asia",
+            "Europe",
+            "South America",
+            "Africa"
+          ],
+          "answer": "Africa",
+          "note": "Cady learned to survive the jungle, then the cafeteria."
+        },
+        {
+          "value": 200,
+          "text": "In Mean Girls (2004), what date does Cady tell Aaron Samuels it is?",
+          "choices": [
+            "October 3rd",
+            "October 31st",
+            "September 3rd",
+            "March 3rd"
+          ],
+          "answer": "October 3rd",
+          "note": "Fans celebrate it as Mean Girls Day every year."
+        },
+        {
+          "value": 300,
+          "text": "In Mean Girls (2004), how many candy canes does Glen Coco get?",
+          "choices": [
+            "Two",
+            "Four",
+            "Three",
+            "Six"
+          ],
+          "answer": "Four",
+          "note": "Four for you, Glen Coco. You go, Glen Coco."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Civics Class Is In",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many amendments make up the US Bill of Rights?",
+          "choices": [
+            "12",
+            "13",
+            "10",
+            "27"
+          ],
+          "answer": "10",
+          "note": "The first ten amendments, ratified in 1791."
+        },
+        {
+          "value": 200,
+          "text": "How many US senators are there in total?",
+          "choices": [
+            "50",
+            "435",
+            "538",
+            "100"
+          ],
+          "answer": "100",
+          "note": "Two per state, and none of them are cats."
+        },
+        {
+          "value": 300,
+          "text": "In which year was the 19th Amendment, granting women the right to vote, ratified?",
+          "choices": [
+            "1920",
+            "1913",
+            "1927",
+            "1936"
+          ],
+          "answer": "1920",
+          "note": "A big milestone for voters."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Pod Squad",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Love Is Blind, singles get to know each other through a wall in private rooms called what?",
+          "choices": [
+            "Suites",
+            "Pods",
+            "Dens",
+            "Bungalows"
+          ],
+          "answer": "Pods",
+          "note": "Love at first sound. I fall for a can opener the same way."
+        },
+        {
+          "value": 200,
+          "text": "Love Is Blind co-host Nick Lachey first became famous in which boy band?",
+          "choices": [
+            "NSYNC",
+            "O-Town",
+            "98 Degrees",
+            "Backstreet Boys"
+          ],
+          "answer": "98 Degrees",
+          "note": "Nick and Vanessa Lachey host the Netflix series."
+        },
+        {
+          "value": 300,
+          "text": "Love Is Blind (US) season 1, released in 2020, was set in which city?",
+          "choices": [
+            "Chicago",
+            "Seattle",
+            "Nashville",
+            "Atlanta"
+          ],
+          "answer": "Atlanta",
+          "note": "Peachtree love stories."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Head of the Class",
+    "text": "Costume designer Edith Head won how many Academy Awards?",
+    "choices": [
+      "8",
+      "4",
+      "12",
+      "15"
+    ],
+    "answer": "8",
+    "note": "More Oscars than any other woman, and she was a legend in dark bangs."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 218,
+  "categories": [
+    {
+      "category": "internet",
+      "title": "Awkward Interview Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which comedian hosts the deadpan interview series Between Two Ferns?",
+          "choices": [
+            "Will Ferrell",
+            "Jack Black",
+            "Zach Galifianakis",
+            "Steve Carell"
+          ],
+          "answer": "Zach Galifianakis",
+          "note": "The ferns make the whole show."
+        },
+        {
+          "value": 200,
+          "text": "On Chicken Shop Date, which host takes celebrities on dates in London chicken shops?",
+          "choices": [
+            "Emma Chamberlain",
+            "Amelia Dimoldenberg",
+            "Nikkie de Jager",
+            "Lilly Singh"
+          ],
+          "answer": "Amelia Dimoldenberg",
+          "note": "Awkward and adorable."
+        },
+        {
+          "value": 300,
+          "text": "On Subway Takes, host Kareem Rahma's microphone is disguised as which fare card?",
+          "choices": [
+            "A MetroCard",
+            "A library card",
+            "A gift card",
+            "A MetroNorth ticket"
+          ],
+          "answer": "A MetroCard",
+          "note": "Hot takes on the train."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "90210 Taglines",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Lisa Rinna's first RHOBH tagline ended 'it's only true when it comes from my...' what?",
+          "choices": [
+            "Lips",
+            "Mouth",
+            "Heart",
+            "Mind"
+          ],
+          "answer": "Lips",
+          "note": "A bold first impression."
+        },
+        {
+          "value": 200,
+          "text": "Lisa Vanderpump's RHOBH tagline says life isn't all diamonds and what?",
+          "choices": [
+            "Roses",
+            "Champagne",
+            "Pearls",
+            "Rosé"
+          ],
+          "answer": "Rosé",
+          "note": "But it should be."
+        },
+        {
+          "value": 300,
+          "text": "Erika Girardi's season 6 tagline calls her an enigma, wrapped in a riddle, and what?",
+          "choices": [
+            "Chanel",
+            "Cashmere",
+            "Cash",
+            "Couture"
+          ],
+          "answer": "Cash",
+          "note": "She does like to sparkle."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Spirit Fingers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which sport is at the center of the 2000 film Bring It On?",
+          "choices": [
+            "Gymnastics",
+            "Dance",
+            "Cheerleading",
+            "Volleyball"
+          ],
+          "answer": "Cheerleading",
+          "note": "Spirit fingers, everyone."
+        },
+        {
+          "value": 200,
+          "text": "Which actress plays Toros captain Torrance Shipman in Bring It On?",
+          "choices": [
+            "Eliza Dushku",
+            "Kirsten Dunst",
+            "Gabrielle Union",
+            "Jesse Bradford"
+          ],
+          "answer": "Kirsten Dunst",
+          "note": "Cheer captain extraordinaire."
+        },
+        {
+          "value": 300,
+          "text": "In Bring It On, which choreographer sells the same routine to several squads?",
+          "choices": [
+            "Sparky Polastri",
+            "Cliff Pantone",
+            "Jesse Sparks",
+            "Pepper Polastri"
+          ],
+          "answer": "Sparky Polastri",
+          "note": "Big moves, borrowed ideas."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "fashion",
+    "title": "Shady Classic",
+    "text": "Which trapezoid-shaped plastic-frame sunglasses did Ray-Ban introduce in 1952?",
+    "choices": [
+      "Wayfarer",
+      "Aviator",
+      "Clubmaster",
+      "Round Metal"
+    ],
+    "answer": "Wayfarer",
+    "note": "Always in style."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 300,
+  "categories": [
+    {
+      "category": "pop-culture",
+      "title": "DreamWorks Dreams",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which actor voices Po in Kung Fu Panda (2008)?",
+          "choices": [
+            "Jack Black",
+            "Seth Rogen",
+            "Mike Myers",
+            "Eddie Murphy"
+          ],
+          "answer": "Jack Black",
+          "note": "Skadoosh!"
+        },
+        {
+          "value": 200,
+          "text": "In How to Train Your Dragon (2010), which dragon species is Toothless?",
+          "choices": [
+            "Gronckle",
+            "Nadder",
+            "Night Fury",
+            "Zippleback"
+          ],
+          "answer": "Night Fury",
+          "note": "Light Fury is his later friend."
+        },
+        {
+          "value": 300,
+          "text": "In Kung Fu Panda (2008), what kind of animal is Master Shifu?",
+          "choices": [
+            "Red panda",
+            "Giant panda",
+            "Raccoon",
+            "Fox"
+          ],
+          "answer": "Red panda",
+          "note": "A small master with big skills."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Running a Little Warm",
+      "clues": [
+        {
+          "value": 100,
+          "text": "A cat's normal body temperature is higher or lower than a human's?",
+          "choices": [
+            "Lower",
+            "The same",
+            "Depends on fur color",
+            "Higher"
+          ],
+          "answer": "Higher",
+          "note": "So warm, so perfect for laps."
+        },
+        {
+          "value": 200,
+          "text": "What is a cat's normal rectal temperature range in degrees Fahrenheit?",
+          "choices": [
+            "97.5 to 99.5",
+            "100.5 to 102.5",
+            "98.6 to 99.6",
+            "103.5 to 105.5"
+          ],
+          "answer": "100.5 to 102.5",
+          "note": "Vets take it with a lubricated thermometer."
+        },
+        {
+          "value": 300,
+          "text": "When a vet presses a cat's gum, what is the normal capillary refill time?",
+          "choices": [
+            "About 5 seconds",
+            "About 10 seconds",
+            "About 30 seconds",
+            "Under 2 seconds"
+          ],
+          "answer": "Under 2 seconds",
+          "note": "Pink gums that bounce back fast are a good sign."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Sanasa, Sanasa",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On The Simple Life, who is Paris Hilton's co-star and fellow heiress?",
+          "choices": [
+            "Kim Kardashian",
+            "Lindsay Lohan",
+            "Nicole Richie",
+            "Jessica Simpson"
+          ],
+          "answer": "Nicole Richie",
+          "note": "That's hot."
+        },
+        {
+          "value": 200,
+          "text": "In The Simple Life season 1 (2003), in which state did Paris and Nicole live on a farm?",
+          "choices": [
+            "Arkansas",
+            "Texas",
+            "Iowa",
+            "Kansas"
+          ],
+          "answer": "Arkansas",
+          "note": "Farm life, not mall life."
+        },
+        {
+          "value": 300,
+          "text": "What was the surname of the host family on The Simple Life season 1?",
+          "choices": [
+            "Duncan",
+            "Hilton",
+            "Leding",
+            "Johnson"
+          ],
+          "answer": "Leding",
+          "note": "They hosted two city girls."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Roy G. Biv",
+    "text": "In the traditional seven-color rainbow list, which color comes between blue and violet?",
+    "choices": [
+      "Cyan",
+      "Teal",
+      "Turquoise",
+      "Indigo"
+    ],
+    "answer": "Indigo",
+    "note": "The I in Roy G. Biv."
+  }
+}

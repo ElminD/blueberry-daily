@@ -1,0 +1,144 @@
+{
+  "day": 208,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Best in Show",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The first big cat show, held at the Crystal Palace in 1871, took place in which city?",
+          "choices": [
+            "London",
+            "Paris",
+            "New York",
+            "Edinburgh"
+          ],
+          "answer": "London",
+          "note": "Fur-st place for the capital."
+        },
+        {
+          "value": 200,
+          "text": "Which artist organized the Crystal Palace show and was called 'the Father of the Cat Fancy'?",
+          "choices": [
+            "Beatrix Potter",
+            "John Tenniel",
+            "Edward Lear",
+            "Harrison Weir"
+          ],
+          "answer": "Harrison Weir",
+          "note": "A man who loved cats. Obviously."
+        },
+        {
+          "value": 300,
+          "text": "In which year was that first Crystal Palace cat show?",
+          "choices": [
+            "1851",
+            "1901",
+            "1871",
+            "1925"
+          ],
+          "answer": "1871",
+          "note": "Cats have been showing off for a long time."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Cult Classics Kit",
+      "clues": [
+        {
+          "value": 100,
+          "text": "MAC Ruby Woo is a famous shade of which makeup product?",
+          "choices": [
+            "Blush",
+            "Nail polish",
+            "Lipstick",
+            "Eyeshadow"
+          ],
+          "answer": "Lipstick",
+          "note": "A red classic."
+        },
+        {
+          "value": 200,
+          "text": "Glossier Boy Brow is used to groom which part of the face?",
+          "choices": [
+            "Lashes",
+            "Eyebrows",
+            "Lips",
+            "Cheeks"
+          ],
+          "answer": "Eyebrows",
+          "note": "Fluffy brows, like whiskers."
+        },
+        {
+          "value": 300,
+          "text": "How many eyeshadows were in Urban Decay's original 2010 Naked palette?",
+          "choices": [
+            "12",
+            "8",
+            "16",
+            "24"
+          ],
+          "answer": "12",
+          "note": "A dozen neutrals."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "K-Pop Quiz",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the name of BTS's fan base?",
+          "choices": [
+            "ARMY",
+            "Blinks",
+            "Once",
+            "Carats"
+          ],
+          "answer": "ARMY",
+          "note": "Blinks follow Blackpink."
+        },
+        {
+          "value": 200,
+          "text": "BTS's 2020 single, their first sung entirely in English, has which title?",
+          "choices": [
+            "Butter",
+            "Boy With Luv",
+            "Spring Day",
+            "Dynamite"
+          ],
+          "answer": "Dynamite",
+          "note": "Shining through the dark."
+        },
+        {
+          "value": 300,
+          "text": "Which Blackpink member was born in Thailand?",
+          "choices": [
+            "Jennie",
+            "Jisoo",
+            "Lisa",
+            "Rose"
+          ],
+          "answer": "Lisa",
+          "note": "Born in Buriram."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "game-show",
+    "title": "Merchant of Where?",
+    "text": "The traveler Marco Polo is known as a merchant from which Italian city?",
+    "choices": [
+      "Genoa",
+      "Florence",
+      "Venice",
+      "Rome"
+    ],
+    "answer": "Venice",
+    "note": "Explorers need snacks for the trip."
+  }
+}

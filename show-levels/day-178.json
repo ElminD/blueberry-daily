@@ -1,0 +1,144 @@
+{
+  "day": 178,
+  "categories": [
+    {
+      "category": "game-show",
+      "title": "Champs Among Champs",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who won Jeopardy! The Greatest of All Time in 2020?",
+          "choices": [
+            "Brad Rutter",
+            "James Holzhauer",
+            "Ken Jennings",
+            "Matt Amodio"
+          ],
+          "answer": "Ken Jennings",
+          "note": "The tournament crowned one champion."
+        },
+        {
+          "value": 200,
+          "text": "Who won the 2005 Jeopardy! Ultimate Tournament of Champions?",
+          "choices": [
+            "Ken Jennings",
+            "Jerome Vered",
+            "Nancy Zerg",
+            "Brad Rutter"
+          ],
+          "answer": "Brad Rutter",
+          "note": "He never lost a regular-play game."
+        },
+        {
+          "value": 300,
+          "text": "In which year did Jeopardy! drop its rule retiring champions after five wins?",
+          "choices": [
+            "2003",
+            "1984",
+            "1998",
+            "2010"
+          ],
+          "answer": "2003",
+          "note": "Ken's run came after that change."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Bluth Family Values",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Bluth family on Arrested Development sells frozen what at a boardwalk stand?",
+          "choices": [
+            "Strawberries",
+            "Bananas",
+            "Pineapples",
+            "Grapes"
+          ],
+          "answer": "Bananas",
+          "note": "There is always money in the banana stand."
+        },
+        {
+          "value": 200,
+          "text": "What is Gob Bluth's chosen profession on Arrested Development?",
+          "choices": [
+            "Lawyer",
+            "Pilot",
+            "Magician",
+            "Chef"
+          ],
+          "answer": "Magician",
+          "note": "He made a huge mistake."
+        },
+        {
+          "value": 300,
+          "text": "Which executive producer narrates Arrested Development?",
+          "choices": [
+            "Rob Reiner",
+            "Jason Bateman",
+            "Henry Winkler",
+            "Ron Howard"
+          ],
+          "answer": "Ron Howard",
+          "note": "His narration is part of the joke."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Turkish Delights",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Turkish Van is nicknamed the swimming cat for its love of what?",
+          "choices": [
+            "Water",
+            "Snow",
+            "Laser pointers",
+            "Boxes"
+          ],
+          "answer": "Water",
+          "note": "Most cats say no thank you."
+        },
+        {
+          "value": 200,
+          "text": "The Turkish Angora's old name, Angora, belongs to which Turkish city?",
+          "choices": [
+            "Istanbul",
+            "Ankara",
+            "Izmir",
+            "Antalya"
+          ],
+          "answer": "Ankara",
+          "note": "Angora is the old name of Ankara."
+        },
+        {
+          "value": 300,
+          "text": "The Turkish Van's single coat is compared to which luxury fiber?",
+          "choices": [
+            "Burlap",
+            "Denim",
+            "Cashmere",
+            "Tweed"
+          ],
+          "answer": "Cashmere",
+          "note": "Soft, silky and water-resistant."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Peaches on Broadway",
+    "text": "RHOA's NeNe Leakes and Kandi Burruss both joined Broadway's Chicago as which role?",
+    "choices": [
+      "Roxie Hart",
+      "Velma Kelly",
+      "Billy Flynn",
+      "Matron Mama Morton"
+    ],
+    "answer": "Matron Mama Morton",
+    "note": "Razzle dazzle."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 214,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Hump Day Heroes",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many humps does a dromedary camel have?",
+          "choices": [
+            "Two",
+            "Three",
+            "One",
+            "None"
+          ],
+          "answer": "One",
+          "note": "Bactrian camels have two."
+        },
+        {
+          "value": 200,
+          "text": "What does a camel's hump mainly store?",
+          "choices": [
+            "Water",
+            "Fat",
+            "Milk",
+            "Air"
+          ],
+          "answer": "Fat",
+          "note": "A built-in snack stash. I understand."
+        },
+        {
+          "value": 300,
+          "text": "Camels and their relatives have red blood cells of which unusual shape?",
+          "choices": [
+            "Oval",
+            "Round",
+            "Square",
+            "Star-shaped"
+          ],
+          "answer": "Oval",
+          "note": "Other mammals have round discs."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Apple Meets Newton",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which force pulls a dropped object toward the Earth?",
+          "choices": [
+            "Gravity",
+            "Friction",
+            "Magnetism",
+            "Inertia"
+          ],
+          "answer": "Gravity",
+          "note": "Cats test it daily with glasses on tables."
+        },
+        {
+          "value": 200,
+          "text": "Newton's third law says every action has an equal and opposite what?",
+          "choices": [
+            "Motion",
+            "Force field",
+            "Resistance",
+            "Reaction"
+          ],
+          "answer": "Reaction",
+          "note": "Like a cat to a cucumber."
+        },
+        {
+          "value": 300,
+          "text": "What is the SI unit of force?",
+          "choices": [
+            "Joule",
+            "Watt",
+            "Newton",
+            "Pascal"
+          ],
+          "answer": "Newton",
+          "note": "Named for Sir Isaac."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Princess Sidekicks",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In Tangled (2010), what kind of animal is Rapunzel's sidekick Pascal?",
+          "choices": [
+            "A frog",
+            "A gecko",
+            "A chameleon",
+            "A lizard"
+          ],
+          "answer": "A chameleon",
+          "note": "He changes colors with his mood."
+        },
+        {
+          "value": 200,
+          "text": "In Moana (2016), what is the name of the dim-witted rooster who stows away on the boat?",
+          "choices": [
+            "Maui",
+            "Heihei",
+            "Tamatoa",
+            "Pua"
+          ],
+          "answer": "Heihei",
+          "note": "Not the sharpest bird."
+        },
+        {
+          "value": 300,
+          "text": "In The Princess and the Frog (2009), firefly Ray is in love with a star named what?",
+          "choices": [
+            "Evangeline",
+            "Estelle",
+            "Eloise",
+            "Evelyn"
+          ],
+          "answer": "Evangeline",
+          "note": "Love shining across the bayou."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Boys' Club",
+    "text": "A group of male cheetahs that live and hunt together is called what?",
+    "choices": [
+      "A coalition",
+      "A pride",
+      "A clowder",
+      "A troop"
+    ],
+    "answer": "A coalition",
+    "note": "Cheetahs are cousins I admire, though I prefer naps."
+  }
+}

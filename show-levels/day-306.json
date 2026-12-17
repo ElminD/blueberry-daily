@@ -1,0 +1,144 @@
+{
+  "day": 306,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Talon Show",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which eagle is the national bird of the United States?",
+          "choices": [
+            "Golden eagle",
+            "Harpy eagle",
+            "Bald eagle",
+            "Steller's sea eagle"
+          ],
+          "answer": "Bald eagle",
+          "note": "The one on the dollar."
+        },
+        {
+          "value": 200,
+          "text": "What is the word for an eagle's lofty nest?",
+          "choices": [
+            "Eyrie",
+            "Burrow",
+            "Den",
+            "Lodge"
+          ],
+          "answer": "Eyrie",
+          "note": "High up, with a good view."
+        },
+        {
+          "value": 300,
+          "text": "The genus name of the bald eagle, Haliaeetus, means what?",
+          "choices": [
+            "Bald head",
+            "White tail",
+            "Sea eagle",
+            "Fish hawk"
+          ],
+          "answer": "Sea eagle",
+          "note": "It likes fish."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Mad Hatters",
+      "clues": [
+        {
+          "value": 100,
+          "text": "What is the small decorative headpiece worn on a clip or band at British weddings and races?",
+          "choices": [
+            "Boater",
+            "Fascinator",
+            "Beret",
+            "Cloche"
+          ],
+          "answer": "Fascinator",
+          "note": "Tiny hat, big statement."
+        },
+        {
+          "value": 200,
+          "text": "The bowler hat is called what in the United States?",
+          "choices": [
+            "Fedora",
+            "Panama",
+            "Homburg",
+            "Derby"
+          ],
+          "answer": "Derby",
+          "note": "Same hat, different name."
+        },
+        {
+          "value": 300,
+          "text": "The fez, a tasselled hat, is named after a city in which country?",
+          "choices": [
+            "Egypt",
+            "Morocco",
+            "Turkey",
+            "Tunisia"
+          ],
+          "answer": "Morocco",
+          "note": "A hat named for a city."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Class Is in Session",
+      "clues": [
+        {
+          "value": 100,
+          "text": "On Are You Smarter Than a 5th Grader? (Fox, 2007), who helps the adult contestant?",
+          "choices": [
+            "Fifth-grade students",
+            "Teachers",
+            "Parents",
+            "The audience"
+          ],
+          "answer": "Fifth-grade students",
+          "note": "Back to school."
+        },
+        {
+          "value": 200,
+          "text": "Who was the original host of 1 vs. 100 on NBC in 2006?",
+          "choices": [
+            "Howie Mandel",
+            "Steve Harvey",
+            "Bob Saget",
+            "Drew Carey"
+          ],
+          "answer": "Bob Saget",
+          "note": "1 vs. 100, a crowd of challengers."
+        },
+        {
+          "value": 300,
+          "text": "On Are You Smarter Than a 5th Grader?, which 'cheat' shows a classmate's answer before you decide to use it?",
+          "choices": [
+            "Peek",
+            "Copy",
+            "Save",
+            "Glance"
+          ],
+          "answer": "Peek",
+          "note": "Peek and decide."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "blueberry",
+    "title": "Purr-fect Five",
+    "text": "On the 9-point body condition scale for cats, which score is the exact midpoint?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": "5",
+    "note": "Not too fluffy, not too thin."
+  }
+}

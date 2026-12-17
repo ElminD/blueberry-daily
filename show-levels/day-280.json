@@ -1,0 +1,144 @@
+{
+  "day": 280,
+  "categories": [
+    {
+      "category": "animals",
+      "title": "Heart to Heart",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many chambers does a mammal's heart have?",
+          "choices": [
+            "Four",
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "answer": "Four",
+          "note": "Two atria and two ventricles."
+        },
+        {
+          "value": 200,
+          "text": "How many chambers does a fish's heart have?",
+          "choices": [
+            "Three",
+            "Two",
+            "Four",
+            "One"
+          ],
+          "answer": "Two",
+          "note": "One atrium and one ventricle."
+        },
+        {
+          "value": 300,
+          "text": "How many chambers does the heart of a frog have?",
+          "choices": [
+            "Two",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": "Three",
+          "note": "Two atria and one ventricle."
+        }
+      ]
+    },
+    {
+      "category": "blueberry",
+      "title": "Well-Read Whiskers",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Dewey Readmore Books, the famous orange cat, lived in which kind of public building?",
+          "choices": [
+            "A bookstore",
+            "A school",
+            "A museum",
+            "A library"
+          ],
+          "answer": "A library",
+          "note": "A cat among the books."
+        },
+        {
+          "value": 200,
+          "text": "Which 18th-century English dictionary writer doted on a cat named Hodge?",
+          "choices": [
+            "Samuel Johnson",
+            "Alexander Pope",
+            "Daniel Defoe",
+            "Noah Webster"
+          ],
+          "answer": "Samuel Johnson",
+          "note": "A writer with a cat."
+        },
+        {
+          "value": 300,
+          "text": "Samuel Johnson went out to buy which seafood for Hodge himself?",
+          "choices": [
+            "Sardines",
+            "Oysters",
+            "Salmon",
+            "Lobster"
+          ],
+          "answer": "Oysters",
+          "note": "Even a dictionary writer shops for his cat."
+        }
+      ]
+    },
+    {
+      "category": "game-show",
+      "title": "Leap of Faith",
+      "clues": [
+        {
+          "value": 100,
+          "text": "How many days are in a leap year?",
+          "choices": [
+            "365",
+            "364",
+            "366",
+            "367"
+          ],
+          "answer": "366",
+          "note": "One extra day in February."
+        },
+        {
+          "value": 200,
+          "text": "How many days are in a fortnight?",
+          "choices": [
+            "10",
+            "12",
+            "21",
+            "14"
+          ],
+          "answer": "14",
+          "note": "Two weeks."
+        },
+        {
+          "value": 300,
+          "text": "A century year such as 2000 is a leap year only if divisible by what number?",
+          "choices": [
+            "400",
+            "100",
+            "4",
+            "200"
+          ],
+          "answer": "400",
+          "note": "The Gregorian rule."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "Skip the Line",
+    "text": "On The Amazing Race (US), what task lets the first team to finish it skip everything else and go straight to the Pit Stop?",
+    "choices": [
+      "Express Pass",
+      "Fast Forward",
+      "Yield",
+      "U-Turn"
+    ],
+    "answer": "Fast Forward",
+    "note": "A shortcut worth taking."
+  }
+}

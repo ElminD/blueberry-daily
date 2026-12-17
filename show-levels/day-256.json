@@ -1,0 +1,144 @@
+{
+  "day": 256,
+  "categories": [
+    {
+      "category": "fashion",
+      "title": "Karat Cake",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which karat number means pure gold?",
+          "choices": [
+            "24",
+            "18",
+            "22",
+            "14"
+          ],
+          "answer": "24",
+          "note": "Pure, soft and very shiny."
+        },
+        {
+          "value": 200,
+          "text": "What three-digit number is stamped on sterling silver to show its purity?",
+          "choices": [
+            "800",
+            "925",
+            "950",
+            "999"
+          ],
+          "answer": "925",
+          "note": "92.5 percent silver, 7.5 percent other metals."
+        },
+        {
+          "value": 300,
+          "text": "White gold is usually plated with which metal for a bright white finish?",
+          "choices": [
+            "Zinc",
+            "Copper",
+            "Rhodium",
+            "Cobalt"
+          ],
+          "answer": "Rhodium",
+          "note": "A thin plating that can wear off over time."
+        }
+      ]
+    },
+    {
+      "category": "reality-tv",
+      "title": "Valley Village People",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Valley (2024) is a spin-off of which Bravo series?",
+          "choices": [
+            "Summer House",
+            "Southern Charm",
+            "Below Deck",
+            "Vanderpump Rules"
+          ],
+          "answer": "Vanderpump Rules",
+          "note": "SUR alumni moved over the hill."
+        },
+        {
+          "value": 200,
+          "text": "The Valley is set in which part of Los Angeles?",
+          "choices": [
+            "The San Fernando Valley",
+            "Malibu",
+            "Venice Beach",
+            "Downtown"
+          ],
+          "answer": "The San Fernando Valley",
+          "note": "Sunny, suburban and full of drama."
+        },
+        {
+          "value": 300,
+          "text": "The Valley cast member Nia Booko, known as Nia Sanchez, won which national pageant title in 2014?",
+          "choices": [
+            "Miss America",
+            "Miss USA",
+            "Miss Universe",
+            "Miss Teen USA"
+          ],
+          "answer": "Miss USA",
+          "note": "She represented Nevada and won the crown."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Fang Club",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Which American snake has a warning rattle on its tail?",
+          "choices": [
+            "Copperhead",
+            "Cottonmouth",
+            "Rattlesnake",
+            "Coral snake"
+          ],
+          "answer": "Rattlesnake",
+          "note": "Fair warning, delivered by tail."
+        },
+        {
+          "value": 200,
+          "text": "Boas and pythons subdue their prey by which method?",
+          "choices": [
+            "Venom injection",
+            "Spitting",
+            "Hypnosis",
+            "Constriction"
+          ],
+          "answer": "Constriction",
+          "note": "A tight squeeze, not a bite of venom."
+        },
+        {
+          "value": 300,
+          "text": "Rattlesnakes and copperheads belong to a group named for their heat-sensing facial organs. What is it?",
+          "choices": [
+            "Pit vipers",
+            "True vipers",
+            "Elapids",
+            "Colubrids"
+          ],
+          "answer": "Pit vipers",
+          "note": "The pits sense warm-blooded prey."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "pop-culture",
+    "title": "Zip Code Reboot",
+    "text": "In the 2008 series 90210, which high school do the Wilson siblings attend?",
+    "choices": [
+      "Beverly Hills High",
+      "West Beverly Hills High",
+      "West Beverly High",
+      "Hollywood High"
+    ],
+    "answer": "West Beverly Hills High",
+    "note": "The zip code is back and so is the drama."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "day": 192,
+  "categories": [
+    {
+      "category": "reality-tv",
+      "title": "Summer Should Be Fun",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Summer House is set in the Hamptons, which are on which New York island?",
+          "choices": [
+            "Long Island",
+            "Staten Island",
+            "Fire Island",
+            "Manhattan"
+          ],
+          "answer": "Long Island",
+          "note": "Hamptons, housemates, drama."
+        },
+        {
+          "value": 200,
+          "text": "Kyle Cooke's shouted line: 'Summer should be ___!'",
+          "choices": [
+            "Hot",
+            "Fun",
+            "Sweet",
+            "Long"
+          ],
+          "answer": "Fun",
+          "note": "A famous Summer House line."
+        },
+        {
+          "value": 300,
+          "text": "Lindsay Hubbard's Bravo merch reads 'Don't ___ Me'. What word completes it?",
+          "choices": [
+            "Annoy",
+            "Challenge",
+            "Activate",
+            "Worry"
+          ],
+          "answer": "Activate",
+          "note": "A catchphrase of Summer House."
+        }
+      ]
+    },
+    {
+      "category": "pop-culture",
+      "title": "Pigeon Creek Postcard",
+      "clues": [
+        {
+          "value": 100,
+          "text": "Who plays Melanie in Sweet Home Alabama (2002)?",
+          "choices": [
+            "Kate Hudson",
+            "Jennifer Garner",
+            "Anne Hathaway",
+            "Reese Witherspoon"
+          ],
+          "answer": "Reese Witherspoon",
+          "note": "A Southern charmer."
+        },
+        {
+          "value": 200,
+          "text": "In Sweet Home Alabama, what does Jake make from sand struck by lightning?",
+          "choices": [
+            "Glass",
+            "Pottery",
+            "Jewelry",
+            "Metal sculptures"
+          ],
+          "answer": "Glass",
+          "note": "A real process."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of Melanie's small Alabama hometown?",
+          "choices": [
+            "Pelican Bay",
+            "Pigeon Creek",
+            "Dogwood Hollow",
+            "Magnolia Falls"
+          ],
+          "answer": "Pigeon Creek",
+          "note": "A very Southern place."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Yves Dropping",
+      "clues": [
+        {
+          "value": 100,
+          "text": "YSL stands for Yves Saint ___.",
+          "choices": [
+            "Lauren",
+            "Lorraine",
+            "Laurent",
+            "Lafayette"
+          ],
+          "answer": "Laurent",
+          "note": "A major fashion house."
+        },
+        {
+          "value": 200,
+          "text": "What is the name of Yves Saint Laurent's 1966 tuxedo suit for women?",
+          "choices": [
+            "La Veste",
+            "Le Tuxe",
+            "Le Blazer",
+            "Le Smoking"
+          ],
+          "answer": "Le Smoking",
+          "note": "A bold look for its time."
+        },
+        {
+          "value": 300,
+          "text": "In which country was Yves Saint Laurent born, in the city of Oran?",
+          "choices": [
+            "Algeria",
+            "France",
+            "Morocco",
+            "Tunisia"
+          ],
+          "answer": "Algeria",
+          "note": "He moved to Paris as a young man."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "internet",
+    "title": "Convention Season",
+    "text": "Which California city became the long-time home of VidCon?",
+    "choices": [
+      "San Diego",
+      "Anaheim",
+      "San Francisco",
+      "Las Vegas"
+    ],
+    "answer": "Anaheim",
+    "note": "Creators and fans meet in person."
+  }
+}

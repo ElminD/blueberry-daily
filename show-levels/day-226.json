@@ -1,0 +1,144 @@
+{
+  "day": 226,
+  "categories": [
+    {
+      "category": "blueberry",
+      "title": "Dilute Deluxe",
+      "clues": [
+        {
+          "value": 100,
+          "text": "In coat genetics, which pale color is the dilute form of orange?",
+          "choices": [
+            "Peach",
+            "Tan",
+            "Cream",
+            "Ivory"
+          ],
+          "answer": "Cream",
+          "note": "Orange tabbies dilute to cream. Still handsome."
+        },
+        {
+          "value": 200,
+          "text": "Chocolate cats can have a dilute version known as which color?",
+          "choices": [
+            "Cinnamon",
+            "Ebony",
+            "Fawn",
+            "Lilac"
+          ],
+          "answer": "Lilac",
+          "note": "Also called lavender. Very fancy."
+        },
+        {
+          "value": 300,
+          "text": "Which gene is responsible for dilute coat colors in cats?",
+          "choices": [
+            "MLPH (melanophilin)",
+            "MC1R",
+            "KIT",
+            "TYR"
+          ],
+          "answer": "MLPH (melanophilin)",
+          "note": "A little pigment clumping makes the colors softer."
+        }
+      ]
+    },
+    {
+      "category": "animals",
+      "title": "Passport Pups",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Chihuahua breed is named for, and comes from, which country?",
+          "choices": [
+            "Spain",
+            "Mexico",
+            "Peru",
+            "Cuba"
+          ],
+          "answer": "Mexico",
+          "note": "A tiny dog with a very big personality."
+        },
+        {
+          "value": 200,
+          "text": "Despite the name, the Great Dane was developed in which country?",
+          "choices": [
+            "Denmark",
+            "Sweden",
+            "Germany",
+            "Britain"
+          ],
+          "answer": "Germany",
+          "note": "Nothing Danish about it."
+        },
+        {
+          "value": 300,
+          "text": "The Australian Shepherd was actually developed in which country?",
+          "choices": [
+            "Australia",
+            "Britain",
+            "New Zealand",
+            "United States"
+          ],
+          "answer": "United States",
+          "note": "Fooled again by a name."
+        }
+      ]
+    },
+    {
+      "category": "fashion",
+      "title": "Dior Darlings",
+      "clues": [
+        {
+          "value": 100,
+          "text": "The Lady Dior handbag was renamed in honor of which royal?",
+          "choices": [
+            "Princess Diana",
+            "Queen Elizabeth II",
+            "Princess Grace",
+            "Kate Middleton"
+          ],
+          "answer": "Princess Diana",
+          "note": "A bag with a royal fan."
+        },
+        {
+          "value": 200,
+          "text": "At age 21, which designer became head of Dior after Christian Dior in 1957?",
+          "choices": [
+            "Pierre Cardin",
+            "Yves Saint Laurent",
+            "Hubert de Givenchy",
+            "Karl Lagerfeld"
+          ],
+          "answer": "Yves Saint Laurent",
+          "note": "Very young for a very big job."
+        },
+        {
+          "value": 300,
+          "text": "What is the name of the quilted stitching pattern on the Lady Dior bag?",
+          "choices": [
+            "Matelasse",
+            "Chevron",
+            "Cannage",
+            "Houndstooth"
+          ],
+          "answer": "Cannage",
+          "note": "It echoes the look of woven cane chairs."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "reality-tv",
+    "title": "OC Island Time",
+    "text": "On RHOC season 13, the cast took a trip to which Caribbean island country?",
+    "choices": [
+      "Barbados",
+      "The Bahamas",
+      "Aruba",
+      "Jamaica"
+    ],
+    "answer": "Jamaica",
+    "note": "Island trips: where friendships get tested."
+  }
+}
