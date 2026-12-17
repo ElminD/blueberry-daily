@@ -199,6 +199,30 @@ describe('saving progress', () => {
   });
 });
 
+describe('the games in src/games/', () => {
+  test('a result comes back on another phone and scores; a made-up one is turned away', async () => {
+    const now = () => new Date(noonOn(12));
+    const phone = browser({ now });
+    await phone.call('signup', { username: 'Maggie', password: 'a good password' });
+    const progress: Progress = {
+      ...emptyProgress(),
+      games: {
+        quick: { results: { 12: { detail: { marks: '3333333333' }, completedAt: noonOn(12) } } },
+        groups: { results: { 12: { detail: { solved: true, rows: [] }, completedAt: noonOn(12) } } },
+        nothing: { results: { 12: { detail: {}, completedAt: noonOn(12) } } },
+      },
+    };
+    await phone.call('sync', { progress, offset: 0 });
+    const second = browser({ now });
+    await second.call('login', { username: 'Maggie', password: 'a good password' });
+    const { data } = await second.call<SyncReply>('sync', { progress: emptyProgress(), offset: 0 });
+    expect(Object.keys(data.progress.games)).toEqual(['quick']);
+    expect(data.progress.games.quick!.results['12']!.detail).toEqual({ marks: '3333333333' });
+    const board = await second.call<Leaderboard>('leaderboard?tab=today&offset=0');
+    expect(board.data.rows[0]).toMatchObject({ username: 'Maggie', points: 100 });
+  });
+});
+
 describe('leaderboards', () => {
   const board = async (phone: ReturnType<typeof browser>, tab: string) => (await phone.call<Leaderboard>(`leaderboard?tab=${tab}&offset=0`)).data;
 
