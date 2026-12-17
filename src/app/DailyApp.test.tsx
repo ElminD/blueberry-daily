@@ -385,6 +385,22 @@ describe("today's Sudoku", () => {
     expect(screen.getByRole('button', { name: '5, all placed' })).toBeTruthy();
   });
 
+  it('resets to the starting grid, and Undo brings it all back', () => {
+    at(2026, 12, 6);
+    seed(seen);
+    open();
+    click('Play: Sudoku');
+    const reset = () => screen.getByRole<HTMLButtonElement>('button', { name: 'Reset' });
+    expect(reset().disabled).toBe(true);
+    enter(empties[0]!, 2);
+    enter(empties[1]!, 7);
+    click('Reset');
+    expect([empties[0]!, empties[1]!].map((cell) => cells()[cell]!.textContent)).toEqual(['', '']);
+    expect(reset().disabled).toBe(true);
+    click('Undo');
+    expect([empties[0]!, empties[1]!].map((cell) => cells()[cell]!.textContent)).toEqual(['2', '7']);
+  });
+
   it('takes Notes, erases them, and undoes', () => {
     at(2026, 12, 6);
     seed(seen);

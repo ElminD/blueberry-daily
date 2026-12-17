@@ -1,5 +1,6 @@
 export { Sprite, type SpriteProps } from './Sprite';
 export { PixelImage, type PixelImageProps } from './PixelImage';
+export { PixelPicture } from './PixelPicture';
 export { LemonSprite, type LemonSpriteProps } from './LemonSprite';
 export { FRAME_NAMES, animatedRuns, type FrameName, type SpriteFrame, type SpriteMood, type SpriteMotion } from './motion';
 export { Fruit, type FruitProps } from './fruit/Fruit';

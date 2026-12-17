@@ -39,6 +39,8 @@ export type SudokuAction =
   | { type: 'erase' }
   | { type: 'toggle-notes' }
   | { type: 'undo' }
+  /** Back to the Givens. One move, so Undo brings everything back. */
+  | { type: 'reset' }
   | { type: 'tick'; elapsedMs: number };
 
 /** Older moves are dropped past this many, so the saved state stays small. */
@@ -125,8 +127,16 @@ export function reduceSudoku(state: SudokuPlayState, action: SudokuAction): Sudo
     }
     case 'toggle-notes':
       return { ...state, notesMode: !state.notesMode, revision: state.revision + 1 };
+    case 'reset': {
+      const changes = new Map<number, { value: number; notes: number }>();
+      for (let cell = 0; cell < CELL_COUNT; cell++) {
+        if (!isGiven(state, cell) && (state.values[cell] !== 0 || state.notes[cell] !== 0)) changes.set(cell, { value: 0, notes: 0 });
+      }
+      // The time keeps running: starting the grid over does not start the clock over.
+      return commit(state, changes);
+    }
     case 'undo': {
-      const last = state.undo.at(-1);
+      const last = state.undo[state.undo.length - 1];
       if (!last) return state;
       const values = [...state.values];
       const notes = [...state.notes];
