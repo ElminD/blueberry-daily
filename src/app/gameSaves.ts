@@ -47,6 +47,11 @@ export function showSaveKey(day: number): string {
   return `blueberry-daily:show:in-progress:day-${day}`;
 }
 
+/** "blueberry-daily:game:<id>:day-5", for the games in src/games/. */
+export function miniGameSaveKey(id: string, day: number): string {
+  return `blueberry-daily:game:${id}:day-${day}`;
+}
+
 /** True when a part-played (or just finished, not yet recorded) Level is saved under the key. */
 export function hasSave(storage: StorageLike | null, key: string): boolean {
   try {
@@ -57,7 +62,7 @@ export function hasSave(storage: StorageLike | null, key: string): boolean {
   }
 }
 
-const SAVE_KEY = /^blueberry-daily:(?:word:day-\d+|map:in-progress:day-\d+|show:in-progress:day-\d+)(:rehearsal)?$/;
+const SAVE_KEY = /^blueberry-daily:(?:word:day-\d+|map:in-progress:day-\d+|show:in-progress:day-\d+|game:[a-z-]+:day-\d+)(:rehearsal)?$/;
 
 /**
  * Of every key in localStorage, the per-day Level saves of these Games that ?reset

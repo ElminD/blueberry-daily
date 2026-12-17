@@ -14,6 +14,11 @@ function shareText(game: string, day: number, lines: readonly string[]): string 
   return [`🫐 ${WORDS.appName}, Day ${day} · ${game}`, ...lines, SHARE_LINK].join('\n');
 }
 
+/** Any of the games in src/games/: the game writes its own lines. */
+export function gameShare(name: string, day: number, lines: readonly string[]): string {
+  return shareText(name, day, lines);
+}
+
 /** One square per Rarity tier, from the most obvious answer to the rarest. */
 export const RARITY_EMOJI: Readonly<Record<Rarity, string>> = { 1: '🟦', 2: '🟩', 3: '🟪', 4: '🫐' };
 /** A timed-out Prompt. */

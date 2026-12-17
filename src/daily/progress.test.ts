@@ -36,6 +36,7 @@ describe('emptyProgress', () => {
       word: { results: {} },
       map: { results: {} },
       show: { results: {} },
+      games: {},
     });
   });
 });

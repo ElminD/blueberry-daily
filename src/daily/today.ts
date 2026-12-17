@@ -6,6 +6,7 @@ import type { SudokuLevel } from '../sudoku/types';
 import { countdownTo, dayNumberFor, type Countdown } from './calendar';
 import {
   daysWithACompletion,
+  gameResultFor,
   mapResultFor,
   showResultFor,
   resultFor,
@@ -13,6 +14,7 @@ import {
   sudokuResultFor,
   wordResultFor,
   type DayResult,
+  type GameDayResult,
   type MapDayResult,
   type Progress,
   type ShowDayResult,
@@ -94,6 +96,8 @@ export interface HomeToday {
   mapReplayable: ReplayableSavedDay<MapDayResult>[];
   show: SavedGameToday<ShowDayResult>;
   showReplayable: ReplayableSavedDay<ShowDayResult>[];
+  /** The games in src/games/, by id. `today` is null before a game's first day: it does not show at all. */
+  games: Record<string, { today: SavedGameToday<GameDayResult> | null; earlier: ReplayableSavedDay<GameDayResult>[] }>;
 }
 
 /** The Birthday Greeting is due; `then` is what shows once she dismisses it. */
@@ -116,6 +120,8 @@ export interface TodayInput {
   map?: DaySource;
   /** The Blueberry Show days and saves. None if left out. */
   show?: DaySource;
+  /** The games in src/games/, by id. None if left out. */
+  games?: Readonly<Record<string, DaySource & { firstDay: number }>>;
   progress: Progress;
 }
 
@@ -146,7 +152,7 @@ export function sudokuResumeFor(progress: Progress, level: SudokuLevel): SudokuP
   return saved && saved.givens === level.givens.replace(/\./g, '0') ? saved : null;
 }
 
-export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_DAYS, map = NO_DAYS, show = NO_DAYS, progress }: TodayInput): Today {
+export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_DAYS, map = NO_DAYS, show = NO_DAYS, games = {}, progress }: TodayInput): Today {
   const day = dayNumberFor(now);
   if (day < 1) return { kind: 'countdown', countdown: countdownTo(now) };
 
@@ -184,6 +190,15 @@ export function resolveToday({ now, levels, sudokuLevels = NO_SUDOKU, word = NO_
     mapReplayable: savedGameEarlier(map, day, (d) => mapResultFor(progress, d)),
     show: savedGameToday(show, day, showResultFor(progress, day)),
     showReplayable: savedGameEarlier(show, day, (d) => showResultFor(progress, d)),
+    games: Object.fromEntries(
+      Object.entries(games).map(([id, source]) => [
+        id,
+        {
+          today: day < source.firstDay ? null : savedGameToday(source, day, gameResultFor(progress, id, day)),
+          earlier: savedGameEarlier(source, day, (d) => gameResultFor(progress, id, d)),
+        },
+      ]),
+    ),
   };
   return progress.greetingSeen ? home : { kind: 'greeting', day, then: home };
 }

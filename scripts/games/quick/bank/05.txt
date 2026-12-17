@@ -1,0 +1,56 @@
+# Days 21 to 25
+# Day 21
+food:1 | Granny Smith and Honeycrisp are kinds of which fruit? | Apple | Pear ; Plum ; Peach | Honeycrisp is the official state fruit of Minnesota. | https://en.wikipedia.org/wiki/Honeycrisp
+science:1 | Which planet is famous for its bright rings? | Saturn | Mars ; Venus ; Mercury | The rings are made mostly of water ice. | https://en.wikipedia.org/wiki/Rings_of_Saturn
+history:2 | Which US document begins with the words We the People? | The Constitution | The Bill of Rights ; The Gettysburg Address ; The Mayflower Compact | It was written in Philadelphia in 1787. | https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+language:2 | NASA is said as one word but stands for several. What is such a word called? | An acronym | A palindrome ; A prefix ; A homonym | Scuba and laser are acronyms too. | https://en.wikipedia.org/wiki/Acronym
+animals:3 | Which marsupial from Tasmania is known for its loud screeches? | Tasmanian devil | Wombat ; Quokka ; Numbat | It has one of the strongest bites for its size of any mammal. | https://en.wikipedia.org/wiki/Tasmanian_devil
+sports:3 | Which swimming stroke is the fastest in a race? | Freestyle | Butterfly ; Backstroke ; Breaststroke | Most swimmers use the front crawl in freestyle races. | https://en.wikipedia.org/wiki/Freestyle_swimming
+geography:3 | Turkey, Ukraine and Bulgaria all have a shore on which sea? | Black Sea | Red Sea ; Baltic Sea ; Aegean Sea | Its deep water has almost no oxygen, so old shipwrecks last there. | https://en.wikipedia.org/wiki/Black_Sea
+film:3 | In which 2000 movie does a Roman general fight in the arena for revenge? | Gladiator | Troy ; Braveheart ; Spartacus | It won the Oscar for Best Picture. | https://en.wikipedia.org/wiki/Gladiator_(2000_film)
+music:3 | Which singer earned the title Queen of Soul? | Aretha Franklin | Whitney Houston ; Diana Ross ; Tina Turner | She was the first woman in the Rock and Roll Hall of Fame. | https://en.wikipedia.org/wiki/Aretha_Franklin
+iowa:4 | Jazz cornetist Bix Beiderbecke was born in which Iowa city on the Mississippi? | Davenport | Dubuque ; Muscatine ; Keokuk | He was born there in 1903. | https://en.wikipedia.org/wiki/Bix_Beiderbecke
+# Day 22
+food:1 | Which flat bread, made from corn or wheat, is used for tacos? | Tortilla | Pita ; Naan ; Baguette | The word means little cake in Spanish. | https://en.wikipedia.org/wiki/Tortilla
+geography:2 | Which mountain range includes Mount Everest? | Himalayas | Andes ; Alps ; Rockies | The name means home of snow in Sanskrit. | https://en.wikipedia.org/wiki/Himalayas
+film:3 | Which 1984 action movie gave us the line I'll be back? | The Terminator | RoboCop ; Predator ; Total Recall | The title robot was played by Arnold Schwarzenegger. | https://en.wikipedia.org/wiki/The_Terminator
+sports:3 | How long is an Olympic swimming pool? | 50 meters | 25 meters ; 75 meters ; 100 meters | Short course races use pools half as long, 25 meters. | https://en.wikipedia.org/wiki/Olympic-size_swimming_pool
+animals:3 | Which land animal carries its baby the longest before birth? | Elephant | Giraffe ; Rhinoceros ; Hippo | The wait is nearly two years. | https://en.wikipedia.org/wiki/Elephant
+science:3 | Earthquakes happen along cracks in the Earth's crust called what? | Faults | Ridges ; Craters ; Deltas | Sudden slips along faults cause most earthquakes. | https://en.wikipedia.org/wiki/Fault_(geology)
+history:3 | Which ancient North African city fought Rome in the Punic Wars? | Carthage | Alexandria ; Memphis ; Troy | Its general Hannibal marched an army with elephants over the Alps. | https://en.wikipedia.org/wiki/Punic_Wars
+books:3 | Who wrote the poem The Raven, first printed in 1845? | Edgar Allan Poe | Walt Whitman ; Robert Frost ; Emily Dickinson | The poem's speaker is visited by a raven at midnight. | https://en.wikipedia.org/wiki/The_Raven
+music:3 | Which girl group sang Independent Women in 2000? | Destiny's Child | TLC ; Spice Girls ; Pussycat Dolls | It was in the film Charlie's Angels. | https://en.wikipedia.org/wiki/Independent_Women_Part_I
+iowa:3 | Which river forms most of Iowa's western border? | Missouri | Platte ; Big Sioux ; Des Moines | Omaha and Council Bluffs sit on either side of it. | https://en.wikipedia.org/wiki/Iowa
+# Day 23
+language:1 | The marks in don't and it's are called what? | Apostrophes | Hyphens ; Brackets ; Colons | They show missing letters or ownership. | https://en.wikipedia.org/wiki/Apostrophe
+food:2 | Black, green and oolong are all kinds of which drink? | Tea | Coffee ; Cocoa ; Cider | They all come from the same plant. | https://en.wikipedia.org/wiki/Tea
+sports:2 | In tennis, what is the score called when both players have 40? | Deuce | Love ; Advantage ; Tiebreak | The next point won after it is called advantage. | https://en.wikipedia.org/wiki/Glossary_of_tennis_terms
+film:2 | In which 2004 Pixar film does a family of superheroes try to live quietly? | The Incredibles | Megamind ; Monsters, Inc. ; Big Hero 6 | The family name is Parr. | https://en.wikipedia.org/wiki/The_Incredibles
+geography:2 | Reykjavik is the capital of which island country? | Iceland | Ireland ; Greenland ; Finland | It is the northernmost capital of a sovereign state. | https://en.wikipedia.org/wiki/Reykjav%C3%ADk
+books:3 | Who wrote the Little House on the Prairie books? | Laura Ingalls Wilder | Beverly Cleary ; Louisa May Alcott ; L. M. Montgomery | The family lived for a time in Burr Oak, Iowa. | https://en.wikipedia.org/wiki/Laura_Ingalls_Wilder
+iowa:3 | The musical The Music Man takes place in which made-up Iowa town? | River City | Harmony Falls ; Cedar Grove ; Maple Hill | Its writer, Meredith Willson, grew up in Mason City. | https://en.wikipedia.org/wiki/The_Music_Man
+science:3 | Weather happens in which layer of Earth's atmosphere? | Troposphere | Stratosphere ; Mesosphere ; Ionosphere | It is the lowest layer, the one we live in. | https://en.wikipedia.org/wiki/Troposphere
+animals:3 | Which seabird has the widest wingspan of any living bird? | Albatross | Condor ; Pelican ; Osprey | Its wings can span more than 11 feet. | https://en.wikipedia.org/wiki/Wandering_albatross
+history:4 | Who led the first team to reach the South Pole, in 1911? | Roald Amundsen | Robert Scott ; Ernest Shackleton ; Robert Peary | Scott's team arrived about a month later. | https://en.wikipedia.org/wiki/Roald_Amundsen
+# Day 24
+language:1 | Hot and cold are examples of what kind of word pair? | Antonyms | Synonyms ; Acronyms ; Rhymes | Antonyms have opposite meanings. | https://en.wikipedia.org/wiki/Opposite_(semantics)
+film:1 | Which Disney princess has very long magic golden hair? | Rapunzel | Cinderella ; Belle ; Ariel | Her movie, Tangled, came out in 2010. | https://en.wikipedia.org/wiki/Tangled
+science:2 | Which vitamin does your skin make when sunlight hits it? | Vitamin D | Vitamin A ; Vitamin C ; Vitamin K | It helps the body use calcium. | https://en.wikipedia.org/wiki/Vitamin_D
+life:2 | How many inches are in one foot? | 12 | 10 ; 14 ; 16 | Three feet make one yard. | https://en.wikipedia.org/wiki/Foot_(unit)
+geography:2 | What is the capital of Texas? | Austin | Houston ; Dallas ; San Antonio | The city is known for its live music. | https://en.wikipedia.org/wiki/Austin,_Texas
+sports:3 | The Heisman Trophy goes to the best player in which sport? | College football | Baseball ; Hockey ; Soccer | It is named for the coach John Heisman. | https://en.wikipedia.org/wiki/Heisman_Trophy
+history:3 | Who painted the ceiling of the Sistine Chapel in the early 1500s? | Michelangelo | Raphael ; Botticelli ; Titian | It took him about four years. | https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling
+food:3 | Hollandaise sauce is made from butter and which other main ingredient? | Egg yolks | Cream ; Flour ; Cheese | It is the sauce on eggs Benedict. | https://en.wikipedia.org/wiki/Hollandaise_sauce
+tv:3 | On which reality show do designers compete while a mentor says make it work? | Project Runway | Top Chef ; Queer Eye ; Face Off | The show began in 2004. | https://en.wikipedia.org/wiki/Project_Runway ; https://en.wikipedia.org/wiki/Tim_Gunn
+iowa:3 | Effigy Mounds in Iowa preserves ancient earth mounds shaped like what? | Animals | Pyramids ; Stars ; Boats | Many of them are shaped like bears or birds. | https://en.wikipedia.org/wiki/Effigy_Mounds_National_Monument
+# Day 25
+food:2 | Which grain is the main ingredient in sake? | Rice | Barley ; Corn ; Rye | It is brewed more like beer than wine. | https://en.wikipedia.org/wiki/Sake
+science:2 | Which is the lightest of all the chemical elements? | Hydrogen | Helium ; Oxygen ; Carbon | It is the most common element in the universe. | https://en.wikipedia.org/wiki/Hydrogen
+music:2 | What does MTV stand for? | Music Television | Movie Television ; Modern Tunes Video ; Music Trade Value | The channel began in 1981. | https://en.wikipedia.org/wiki/MTV
+animals:3 | How many toes does a typical cat have on each back paw? | Four | Three ; Five ; Six | The front paws have five. | https://en.wikipedia.org/wiki/Polydactyl_cat
+sports:3 | Super Bowls are numbered using which kind of numerals? | Roman numerals | Greek numerals ; Binary numbers ; Tally marks | The first one was played in January 1967. | https://en.wikipedia.org/wiki/Super_Bowl
+nature:3 | Which tree-like grass is one of the fastest growing plants on Earth? | Bamboo | Sugarcane ; Corn ; Reed | Some kinds grow about three feet in a day. | https://en.wikipedia.org/wiki/Bamboo
+history:3 | Which famous Paris prison fortress was stormed on July 14, 1789? | The Bastille | The Louvre ; Versailles ; The Tuileries | The date is now France's national day. | https://en.wikipedia.org/wiki/Storming_of_the_Bastille
+books:3 | Who wrote the 1925 novel The Great Gatsby? | F. Scott Fitzgerald | Ernest Hemingway ; John Steinbeck ; William Faulkner | He was born in St. Paul, Minnesota. | https://en.wikipedia.org/wiki/F._Scott_Fitzgerald
+iowa:3 | Iowa raises more of which farm animal than any other state? | Hogs | Cattle ; Sheep ; Turkeys | There are several times more hogs than people in Iowa. | https://www.iowapork.org/ ; https://en.wikipedia.org/wiki/Iowa
+geography:4 | Which strait separates Alaska from Russia? | Bering Strait | Davis Strait ; Hudson Strait ; Drake Passage | It is only about 50 miles wide. | https://en.wikipedia.org/wiki/Bering_Strait

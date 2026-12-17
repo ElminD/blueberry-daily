@@ -26,7 +26,7 @@ Run it with `DATABASE_URL` set to the database's public URL.
 
 ## Points and streaks
 
-- Every Game is worth up to 100 points a day, 500 in all. Rare Answers, Where's Blueberry? and The Blueberry Show pay the share of the top score. Blueberry's Word pays 100 for one guess, 12 less for each more, and 10 less for the hint. Sudoku pays 100 for a fast solve, down to 40 for a slow one. The rules are in `src/account/scoring.ts`.
+- Every Game is worth up to 100 points a day. Rare Answers, Where's Blueberry? and The Blueberry Show pay the share of the top score. Blueberry's Word pays 100 for one guess, 12 less for each more, and 10 less for the hint. Sudoku pays 100 for a fast solve, down to 40 for a slow one. The rules are in `src/account/scoring.ts`, and in `score.ts` in each folder of `src/games/` for the rest.
 - Only a Level finished on its own day counts, for points and for streaks. Earlier days can still be played and are still saved.
 - The streak on the home screen counts any day with a finished Level, even one caught up on later, so it can be longer than the one on the leaderboard.
 - The first result saved for a Level stands.

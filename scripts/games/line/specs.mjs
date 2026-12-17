@@ -1,0 +1,125 @@
+// One entry per chart. The numbers are never written here: build.mjs reads them from the raw files in
+// ./raw, which are copies of the sources opened with the web tools (see `source`). Each spec only picks
+// a window of years (from, to), where the chart is cut (cut = the last year or month she is shown),
+// how to show the units, and the sentence for the reveal.
+// The link a player can open: the series page, which charts and lists the numbers. The raw copies in ./raw
+// came from https://fred.stlouisfed.org/graph/fredgraph.csv?id=<id>&fq=Annual&fam=avg (fam=sum for miles).
+const FRED = (id) => `https://fred.stlouisfed.org/series/${id}`;
+const bls = (id, what) => ({
+  name: `U.S. Bureau of Labor Statistics, ${what}, yearly average of the monthly prices published, via FRED`,
+  url: FRED(id),
+});
+const cen = (what) => ({ name: `U.S. Census Bureau, ${what}, via FRED`, url: '' });
+const noaa = (station, place) => ({
+  name: `NOAA National Centers for Environmental Information, 1991-2020 U.S. Climate Normals, monthly, ${place}`,
+  url: `https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=${station}&dataTypes=MLY-SNOW-NORMAL,MLY-TAVG-NORMAL,MLY-PRCP-NORMAL&format=csv&includeStationName=true`,
+});
+
+export const SPECS = [
+  // ---- grocery prices
+  { id: 'eggs', kind: 'groceries', file: 'APU0000708111', from: 2000, to: 2025, cut: 2019, title: 'Price of a dozen eggs', yLabel: 'Dollars per dozen', dec: 2, money: true,
+    source: bls('APU0000708111', 'average price of Grade A large eggs per dozen, U.S. city average') },
+  { id: 'milk', kind: 'groceries', file: 'APU0000709112', from: 2004, to: 2025, cut: 2018, title: 'Price of a gallon of milk', yLabel: 'Dollars per gallon', dec: 2, money: true,
+    source: bls('APU0000709112', 'average price of whole milk per gallon, U.S. city average') },
+  { id: 'bread', kind: 'groceries', file: 'APU0000702111', from: 2000, to: 2025, cut: 2016, title: 'Price of a pound of white bread', yLabel: 'Dollars per pound', dec: 2, money: true,
+    source: bls('APU0000702111', 'average price of white pan bread per pound, U.S. city average') },
+  { id: 'beef', kind: 'groceries', file: 'APU0000703112', from: 2000, to: 2025, cut: 2015, title: 'Price of a pound of ground beef', yLabel: 'Dollars per pound', dec: 2, money: true,
+    source: bls('APU0000703112', 'average price of 100% ground beef per pound, U.S. city average') },
+  { id: 'bananas', kind: 'groceries', file: 'APU0000711211', from: 2000, to: 2025, cut: 2013, title: 'Price of a pound of bananas', yLabel: 'Dollars per pound', dec: 2, money: true,
+    source: bls('APU0000711211', 'average price of bananas per pound, U.S. city average') },
+  { id: 'chicken', kind: 'groceries', file: 'APU0000706111', from: 2000, to: 2025, cut: 2016, title: 'Price of a pound of whole chicken', yLabel: 'Dollars per pound', dec: 2, money: true,
+    source: bls('APU0000706111', 'average price of fresh whole chicken per pound, U.S. city average') },
+  { id: 'coffee', kind: 'groceries', file: 'APU0000717311', from: 2009, to: 2025, cut: 2019, title: 'Price of a pound of ground coffee', yLabel: 'Dollars per pound', dec: 2, money: true,
+    source: bls('APU0000717311', 'average price of 100% ground roast coffee per pound, U.S. city average') },
+  // ---- energy prices
+  { id: 'gas', kind: 'energy', file: 'APU000074714', from: 1998, to: 2025, cut: 2014, title: 'Price of a gallon of gas', yLabel: 'Dollars per gallon', dec: 2, money: true,
+    source: bls('APU000074714', 'average price of unleaded regular gasoline per gallon, U.S. city average') },
+  { id: 'power', kind: 'energy', file: 'APU000072610', from: 1996, to: 2025, cut: 2016, title: 'Price of electricity at home', yLabel: 'Dollars per kilowatt-hour', dec: 3, money: true,
+    source: bls('APU000072610', 'average price of electricity per kilowatt-hour, U.S. city average') },
+  { id: 'oil', kind: 'energy', file: 'DCOILBRENTEU', from: 1998, to: 2025, cut: 2013, title: 'Price of a barrel of Brent crude oil', yLabel: 'Dollars per barrel', dec: 0, money: true,
+    source: { name: 'U.S. Energy Information Administration, Europe Brent spot price, yearly average of daily prices, via FRED', url: FRED('DCOILBRENTEU') } },
+  // ---- world commodity prices
+  { id: 'cocoa', kind: 'commodity', file: 'PCOCOUSDM', from: 2000, to: 2025, cut: 2020, title: 'World price of cocoa beans', yLabel: 'Dollars per metric ton', dec: 0, money: true,
+    source: { name: 'International Monetary Fund, global price of cocoa beans, yearly average of monthly prices, via FRED', url: FRED('PCOCOUSDM') } },
+  { id: 'maize', kind: 'commodity', file: 'PMAIZMTUSDM', from: 1998, to: 2025, cut: 2019, title: 'World price of corn', yLabel: 'Dollars per metric ton', dec: 0, money: true,
+    source: { name: 'International Monetary Fund, global price of maize (corn), yearly average of monthly prices, via FRED', url: FRED('PMAIZMTUSDM') } },
+  { id: 'coffeeworld', kind: 'commodity', file: 'PCOFFOTMUSDM', from: 1998, to: 2025, cut: 2019, title: 'World price of coffee beans', yLabel: 'Cents per pound', dec: 0, money: false,
+    source: { name: 'International Monetary Fund, global price of other mild Arabica coffee, yearly average of monthly prices, via FRED', url: FRED('PCOFFOTMUSDM') } },
+  // ---- housing
+  { id: 'newhome', kind: 'housing', file: 'MSPUS', from: 1996, to: 2025, cut: 2019, title: 'Typical price of a new house', yLabel: 'Median sale price, thousands of dollars (K)', div: 1000, suffix: 'K', dec: 0, money: true,
+    source: { name: 'U.S. Census Bureau and HUD, median sales price of new houses sold in the United States, yearly average of quarterly values, via FRED', url: FRED('MSPUS') } },
+  { id: 'mortgage19', kind: 'housing', file: 'MORTGAGE30US', from: 1996, to: 2025, cut: 2019, title: 'Rate on a 30-year home loan', yLabel: 'Percent', dec: 2, money: false,
+    source: { name: 'Freddie Mac, 30-year fixed-rate mortgage average, yearly average of weekly rates, via FRED', url: FRED('MORTGAGE30US') } },
+  { id: 'mortgage79', kind: 'housing', file: 'MORTGAGE30US', from: 1971, to: 1990, cut: 1979, title: 'Rate on a 30-year home loan, older years', yLabel: 'Percent', dec: 2, money: false,
+    source: { name: 'Freddie Mac, 30-year fixed-rate mortgage average, yearly average of weekly rates, via FRED', url: FRED('MORTGAGE30US') } },
+  { id: 'starts', kind: 'housing', file: 'HOUST', from: 1996, to: 2015, cut: 2005, title: 'New homes started', yLabel: 'Thousands of homes per year', dec: 0, money: false,
+    source: { name: 'U.S. Census Bureau and HUD, new privately owned housing units started, yearly average of monthly annualized rates, via FRED', url: FRED('HOUST') } },
+  { id: 'ownrate', kind: 'housing', file: 'RHORUSQ156N', from: 2003, to: 2019, cut: 2009, title: 'Share of homes lived in by their owners', yLabel: 'Percent of homes', dec: 1, money: false,
+    source: { name: 'U.S. Census Bureau, homeownership rate for the United States, yearly average of quarterly values, via FRED', url: FRED('RHORUSQ156N') } },
+  // ---- money and work
+  { id: 'income', kind: 'money', file: 'MEHOINUSA672N', from: 1996, to: 2025, cut: 2016, title: 'Typical household income', yLabel: 'Thousands of 2025 dollars', div: 1000, suffix: 'K', dec: 1, money: true,
+    source: { name: 'U.S. Census Bureau, real median household income in the United States (2025 dollars), via FRED', url: FRED('MEHOINUSA672N') } },
+  { id: 'wages', kind: 'money', file: 'CES0500000003', from: 2007, to: 2025, cut: 2016, title: 'Average pay per hour', yLabel: 'Dollars per hour, not adjusted for inflation', dec: 2, money: true,
+    source: { name: 'U.S. Bureau of Labor Statistics, average hourly earnings of all employees, total private, yearly average of monthly values, via FRED', url: FRED('CES0500000003') } },
+  { id: 'iaincome', kind: 'money', file: 'IAPCPI', from: 1996, to: 2025, cut: 2013, title: 'Yearly income per person in Iowa', yLabel: 'Thousands of dollars, not adjusted for inflation', div: 1000, suffix: 'K', dec: 1, money: true,
+    source: { name: 'U.S. Bureau of Economic Analysis, per capita personal income in Iowa, via FRED', url: FRED('IAPCPI') } },
+  { id: 'iajobs', kind: 'work', file: 'IAUR', from: 1996, to: 2025, cut: 2015, title: 'Iowa unemployment rate', yLabel: 'Percent of the labor force', dec: 1, money: false,
+    source: { name: 'U.S. Bureau of Labor Statistics, unemployment rate in Iowa, yearly average of monthly rates, via FRED', url: FRED('IAUR') } },
+  { id: 'online', kind: 'shopping', file: 'ECOMPCTSA', from: 2000, to: 2025, cut: 2016, title: 'Share of retail sales made online', yLabel: 'Percent of all retail sales', dec: 1, money: false,
+    source: { name: 'U.S. Census Bureau, e-commerce retail sales as a percent of total sales, yearly average of quarterly values, via FRED', url: FRED('ECOMPCTSA') } },
+  // ---- cars and roads
+  { id: 'cars', kind: 'cars', file: 'ALTSALES', from: 1996, to: 2015, cut: 2007, title: 'New cars and light trucks sold in a year', yLabel: 'Millions of vehicles', dec: 1, money: false,
+    source: { name: 'U.S. Bureau of Economic Analysis, light weight vehicle sales, yearly average of monthly annualized rates, via FRED', url: FRED('ALTSALES') } },
+  { id: 'miles', kind: 'cars', file: 'TRFVOLUSM227NFWA', from: 1996, to: 2025, cut: 2018, title: 'Miles driven on U.S. roads in a year', yLabel: 'Trillions of miles', div: 1000000, dec: 2, money: false,
+    source: { name: 'U.S. Federal Highway Administration, vehicle miles traveled, yearly sum of monthly values, via FRED', url: FRED('TRFVOLUSM227NFWA') } },
+  // ---- how many people live there: states
+  { id: 'iowa', kind: 'states', file: 'IAPOP', from: 1975, to: 1996, cut: 1983, title: 'People living in Iowa', yLabel: 'Millions of people', div: 1000, dec: 2, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Iowa, via FRED', url: FRED('IAPOP') } },
+  { id: 'minn', kind: 'states', file: 'MNPOP', from: 1996, to: 2025, cut: 2012, title: 'People living in Minnesota', yLabel: 'Millions of people', div: 1000, dec: 2, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Minnesota, via FRED', url: FRED('MNPOP') } },
+  { id: 'neb', kind: 'states', file: 'NEPOP', from: 1996, to: 2025, cut: 2015, title: 'People living in Nebraska', yLabel: 'Millions of people', div: 1000, dec: 2, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Nebraska, via FRED', url: FRED('NEPOP') } },
+  { id: 'fla', kind: 'states', file: 'FLPOP', from: 1960, to: 1989, cut: 1975, title: 'People living in Florida', yLabel: 'Millions of people', div: 1000, dec: 1, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Florida, via FRED', url: FRED('FLPOP') } },
+  { id: 'tex', kind: 'states', file: 'TXPOP', from: 1996, to: 2025, cut: 2012, title: 'People living in Texas', yLabel: 'Millions of people', div: 1000, dec: 1, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Texas, via FRED', url: FRED('TXPOP') } },
+  { id: 'alaska', kind: 'states', file: 'AKPOP', from: 1996, to: 2025, cut: 2012, title: 'People living in Alaska', yLabel: 'Thousands of people', dec: 0, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Alaska, via FRED', url: FRED('AKPOP') } },
+  { id: 'ill', kind: 'states', file: 'ILPOP', from: 1996, to: 2025, cut: 2013, title: 'People living in Illinois', yLabel: 'Millions of people', div: 1000, dec: 2, money: false,
+    source: { name: 'U.S. Census Bureau, resident population of Illinois, via FRED', url: FRED('ILPOP') } },
+  // ---- how many people live there: countries
+  { id: 'japan', kind: 'countries', file: 'POPTOTJPA647NWDB', from: 2000, to: 2025, cut: 2010, title: 'People living in Japan', yLabel: 'Millions of people', div: 1000000, dec: 2, money: false,
+    source: { name: 'World Bank, total population of Japan (World Development Indicators), via FRED', url: FRED('POPTOTJPA647NWDB') } },
+  { id: 'mexico', kind: 'countries', file: 'POPTOTMXA647NWDB', from: 1960, to: 1989, cut: 1975, title: 'People living in Mexico', yLabel: 'Millions of people', div: 1000000, dec: 1, money: false,
+    source: { name: 'World Bank, total population of Mexico (World Development Indicators), via FRED', url: FRED('POPTOTMXA647NWDB') } },
+  // ---- people and phones
+  { id: 'phones', kind: 'phones', file: 'ITCELSETSP2USA', from: 1995, to: 2019, cut: 2007, title: 'Cell phone subscriptions in the U.S.', yLabel: 'Subscriptions per 100 people', dec: 0, money: false,
+    source: { name: 'World Bank, mobile cellular subscriptions per 100 people, United States (World Development Indicators), via FRED', url: FRED('ITCELSETSP2USA') } },
+  { id: 'births', kind: 'babies', file: 'SPDYNTFRTINUSA', from: 1968, to: 1990, cut: 1978, title: 'Babies per woman in the U.S.', yLabel: 'Babies per woman over a lifetime', dec: 2, money: false,
+    source: { name: 'World Bank, fertility rate, total (births per woman), United States (World Development Indicators), via FRED', url: FRED('SPDYNTFRTINUSA') } },
+  // ---- weather, 1991-2020 normals. months: 1 = Jan. start = first month shown.
+  { id: 'dsmsnow', kind: 'snow', noaa: ['USW00014933', 'snow'], start: 7, cut: 12, title: 'Snow in Des Moines', yLabel: 'Inches of snow in a typical month', dec: 1,
+    source: noaa('USW00014933', 'Des Moines International Airport, Iowa') },
+  { id: 'dsmtemp', kind: 'temp', noaa: ['USW00014933', 'temp'], start: 1, cut: 5, title: 'Des Moines temperatures', yLabel: 'Typical average temperature, degrees F', dec: 1,
+    source: noaa('USW00014933', 'Des Moines International Airport, Iowa') },
+  { id: 'mpls', kind: 'temp', noaa: ['USW00014922', 'temp'], start: 7, cut: 11, title: 'Minneapolis temperatures', yLabel: 'Typical average temperature, degrees F', dec: 1,
+    source: noaa('USW00014922', 'Minneapolis-St. Paul International Airport, Minnesota') },
+  { id: 'phx', kind: 'temp', noaa: ['USW00023183', 'temp'], start: 1, cut: 4, title: 'Phoenix temperatures', yLabel: 'Typical average temperature, degrees F', dec: 1,
+    source: noaa('USW00023183', 'Phoenix Sky Harbor International Airport, Arizona') },
+  { id: 'duluth', kind: 'temp', noaa: ['USW00014913', 'temp'], start: 1, cut: 7, title: 'Duluth temperatures', yLabel: 'Typical average temperature, degrees F', dec: 1,
+    source: noaa('USW00014913', 'Duluth, Minnesota') },
+  { id: 'ancsnow', kind: 'snow', noaa: ['USW00026451', 'snow'], start: 7, cut: 10, title: 'Snow in Anchorage', yLabel: 'Inches of snow in a typical month', dec: 1,
+    source: noaa('USW00026451', 'Anchorage International Airport, Alaska') },
+  { id: 'bufsnow', kind: 'snow', noaa: ['USW00014733', 'snow'], start: 7, cut: 10, title: 'Snow in Buffalo', yLabel: 'Inches of snow in a typical month', dec: 1,
+    source: noaa('USW00014733', 'Buffalo, New York') },
+  { id: 'fssnow', kind: 'snow', noaa: ['USW00014944', 'snow'], start: 7, cut: 12, title: 'Snow in Sioux Falls', yLabel: 'Inches of snow in a typical month', dec: 1,
+    source: noaa('USW00014944', 'Sioux Falls, South Dakota') },
+  { id: 'seaain', kind: 'rain', noaa: ['USW00024233', 'precip'], start: 7, cut: 11, title: 'Rain and snow in Seattle', yLabel: 'Inches of precipitation in a typical month', dec: 2,
+    source: noaa('USW00024233', 'Seattle-Tacoma International Airport, Washington') },
+  { id: 'miarain', kind: 'rain', noaa: ['USW00012839', 'precip'], start: 1, cut: 4, title: 'Rain in Miami', yLabel: 'Inches of precipitation in a typical month', dec: 2,
+    source: noaa('USW00012839', 'Miami International Airport, Florida') },
+  { id: 'denrain', kind: 'rain', noaa: ['USW00003017', 'precip'], start: 1, cut: 3, title: 'Rain and snow in Denver', yLabel: 'Inches of precipitation in a typical month', dec: 2,
+    source: noaa('USW00003017', 'Denver International Airport, Colorado') },
+  { id: 'cidrain', kind: 'rain', noaa: ['USW00014990', 'precip'], start: 1, cut: 4, title: 'Rain and snow in Cedar Rapids', yLabel: 'Inches of precipitation in a typical month', dec: 2,
+    source: noaa('USW00014990', 'Cedar Rapids Municipal Airport, Iowa') },
+];

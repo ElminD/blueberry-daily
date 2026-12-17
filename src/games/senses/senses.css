@@ -1,0 +1,446 @@
+/* Cat Senses. Class names start with g-senses. */
+.g-senses {
+  --g-senses-fixed: 350px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-3));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-3));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.g-senses-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-senses-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-senses-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.g-senses-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
+.g-senses-header__end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-senses-round {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.g-senses-title.bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+}
+
+.g-senses-pips {
+  display: flex;
+  gap: 4px;
+  order: 2;
+}
+
+.g-senses-pip {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--bb-navy);
+  background: var(--bb-cream);
+}
+
+.g-senses-pip--now {
+  background: var(--bb-pink);
+}
+
+.g-senses-pip--done {
+  background: var(--bb-blue);
+}
+
+/* The playing field of each round. */
+.g-senses-field {
+  display: block;
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-cream);
+  overflow: hidden;
+}
+
+.g-senses-field--drag {
+  touch-action: none;
+  cursor: pointer;
+}
+
+.g-senses-field--count {
+  width: min(100%, calc((100vh - var(--g-senses-fixed)) * 1.3333));
+  width: min(100%, calc((100dvh - var(--g-senses-fixed)) * 1.3333));
+  min-width: 200px;
+  aspect-ratio: 4 / 3;
+}
+
+.g-senses-field--aim {
+  width: min(100%, calc((100vh - var(--g-senses-fixed)) * 1.4286));
+  width: min(100%, calc((100dvh - var(--g-senses-fixed)) * 1.4286));
+  min-width: 220px;
+  height: auto;
+}
+
+.g-senses-field--angle {
+  width: min(100%, calc((100vh - var(--g-senses-fixed)) * 1.25));
+  width: min(100%, calc((100dvh - var(--g-senses-fixed)) * 1.25));
+  min-width: 220px;
+  height: auto;
+}
+
+.g-senses-field--halve {
+  width: min(100%, calc(100vh - var(--g-senses-fixed)));
+  width: min(100%, calc(100dvh - var(--g-senses-fixed)));
+  min-width: 200px;
+  height: auto;
+}
+
+.g-senses-field--beat {
+  width: min(100%, calc((100vh - var(--g-senses-fixed)) * 1.3333));
+  width: min(100%, calc((100dvh - var(--g-senses-fixed)) * 1.3333));
+  min-width: 200px;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.g-senses-treat {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  line-height: 0;
+}
+
+.g-senses-treat svg {
+  width: 100%;
+  height: 100%;
+}
+
+.g-senses-cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: var(--text-2xl);
+  color: var(--bb-slate);
+}
+
+.g-senses-say {
+  min-height: 2.4em;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-navy);
+  text-align: center;
+}
+
+.g-senses-key {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-slate);
+  text-align: center;
+}
+
+.g-senses-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-senses-adjuster {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.g-senses-readout {
+  min-height: 1.6em;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.g-senses-big {
+  font-size: var(--text-xl);
+  line-height: 1;
+  color: var(--bb-navy);
+}
+
+.g-senses-hint {
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+.g-senses-adjuster__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-senses-step {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-pink-light);
+  box-shadow: 0 var(--px) 0 var(--bb-navy);
+  font-size: 2rem;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--bb-navy);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.g-senses-step:active:not(:disabled) {
+  transform: translateY(var(--px));
+  box-shadow: none;
+}
+
+.g-senses-step:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.g-senses-slider {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 40px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  touch-action: pan-y;
+}
+
+.g-senses-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-sky);
+}
+
+.g-senses-slider::-moz-range-track {
+  height: 4px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-sky);
+}
+
+.g-senses-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 30px;
+  height: 34px;
+  margin-top: -14px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-rose);
+  border-radius: 0;
+}
+
+.g-senses-slider::-moz-range-thumb {
+  width: 24px;
+  height: 28px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-rose);
+  border-radius: 0;
+}
+
+.g-senses-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) var(--space-3);
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-cream);
+  text-align: center;
+}
+
+.g-senses-summary__score.bb-text {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  color: var(--bb-navy);
+}
+
+.g-senses-summary .bb-text--sm {
+  line-height: 1.15;
+}
+
+.g-senses-actions {
+  margin-top: auto;
+}
+
+/* Beat round */
+.g-senses-pad {
+  width: min(48%, 150px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 4px solid var(--bb-navy);
+  background: var(--bb-blue-soft);
+  box-shadow: 0 6px 0 var(--bb-navy);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.g-senses-pad:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 var(--bb-navy);
+}
+
+.g-senses-pad:disabled {
+  background: var(--bb-sky);
+  cursor: default;
+}
+
+.g-senses-paw {
+  width: 70%;
+  height: auto;
+}
+
+.g-senses-beats {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.g-senses-beat {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-cream);
+  font-size: var(--text-sm);
+  line-height: 1;
+  color: var(--bb-slate);
+}
+
+.g-senses-beat--on {
+  background: var(--bb-rose);
+  color: #ffffff;
+}
+
+.g-senses-gaps {
+  width: 100%;
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-senses-gaps__title,
+.g-senses-gaps__paw-label {
+  font-size: var(--text-sm);
+  line-height: 1.1;
+  color: var(--bb-slate);
+}
+
+.g-senses-gaps__paw-label {
+  text-align: right;
+  color: var(--bb-success-strong);
+}
+
+.g-senses-gaps__plot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.g-senses-gaps__bar {
+  box-sizing: border-box;
+  min-width: 70px;
+  padding: 2px 8px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-blue-light);
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  color: var(--bb-navy);
+}
+
+.g-senses-gaps__paw {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 0;
+  border-left: 4px dashed var(--bb-success-strong);
+}
+
+/* Results */
+.g-senses-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+.g-senses-row {
+  display: grid;
+  grid-template-columns: 4.2em 1fr 2em;
+  align-items: center;
+  column-gap: var(--space-2);
+  row-gap: 2px;
+}
+
+.g-senses-row__bar {
+  display: block;
+  height: 14px;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-sky);
+}
+
+.g-senses-row__fill {
+  display: block;
+  height: 100%;
+  background: var(--bb-blue);
+}
+
+.g-senses-row__score {
+  text-align: right;
+}
+
+.g-senses-row__fact {
+  grid-column: 1 / -1;
+  font-size: var(--text-sm);
+  line-height: 1.15;
+  color: var(--bb-slate);
+}
+
+/* Very narrow phones: the header keeps Back, the name and the day. */
+@media (max-width: 349px) {
+  .g-senses-header .sprite-slot {
+    display: none;
+  }
+}

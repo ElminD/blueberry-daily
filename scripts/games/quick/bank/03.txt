@@ -1,0 +1,56 @@
+# Days 11 to 15
+# Day 11
+food:1 | Which grain is used to make most dried pasta? | Wheat | Rye ; Oats ; Rice | Most of it is made from a hard kind called durum wheat. | https://en.wikipedia.org/wiki/Pasta
+animals:1 | A caterpillar builds a chrysalis and becomes what? | A butterfly | A beetle ; A dragonfly ; A ladybug | The stage inside the chrysalis is called the pupa. | https://en.wikipedia.org/wiki/Butterfly
+sports:1 | In bowling, what is it called to knock down all ten pins with your first ball? | A strike | A spare ; A split ; A gutter | Three strikes in a row is called a turkey. | https://en.wikipedia.org/wiki/Strike_(bowling)
+science:1 | At sea level, what is the boiling point of water in degrees Celsius? | 100 | 90 ; 110 ; 212 | It is 212 on the Fahrenheit scale. | https://en.wikipedia.org/wiki/Boiling_point
+geography:2 | Which US state is made up entirely of islands? | Hawaii | Alaska ; Delaware ; Rhode Island | It has eight main islands. | https://en.wikipedia.org/wiki/Hawaii
+language:2 | A phrase like break a leg means something other than its words. What is it called? | An idiom | A pun ; A proverb ; A riddle | Break a leg is a way of wishing someone good luck. | https://en.wikipedia.org/wiki/Idiom
+iowa:2 | What is Iowa's nickname? | The Hawkeye State | The Prairie State ; The Buckeye State ; The Cornhusker State | The University of Iowa teams are the Hawkeyes too. | https://en.wikipedia.org/wiki/Iowa
+film:2 | Which 1977 movie opens with a long time ago in a galaxy far, far away? | Star Wars | Star Trek ; Alien ; Close Encounters | It opened in theaters in May 1977. | https://en.wikipedia.org/wiki/Star_Wars_(film)
+history:2 | Who became the first person to travel into space, in 1961? | Yuri Gagarin | Alan Shepard ; John Glenn ; Neil Armstrong | His flight around Earth lasted about 108 minutes. | https://en.wikipedia.org/wiki/Yuri_Gagarin
+music:3 | Which composer wrote the Ninth Symphony that ends with Ode to Joy? | Beethoven | Mozart ; Bach ; Brahms | He was almost completely deaf when it first played in 1824. | https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)
+# Day 12
+food:2 | Edamame are young green pods of which bean? | Soybean | Lima bean ; Fava bean ; Mung bean | They are often boiled or steamed in the pod and salted. | https://en.wikipedia.org/wiki/Edamame
+animals:2 | Which bird lays the biggest egg of any bird alive today? | Ostrich | Emu ; Eagle ; Swan | It is also the fastest bird on land. | https://en.wikipedia.org/wiki/Ostrich
+sports:2 | In golf, what is a score of one under par on a hole called? | A birdie | An eagle ; A bogey ; An albatross | Two under par is called an eagle. | https://en.wikipedia.org/wiki/Glossary_of_golf
+history:2 | The Parthenon temple stands on a hill called the Acropolis in which city? | Athens | Sparta ; Delphi ; Corinth | Work on it began in 447 BC. | https://en.wikipedia.org/wiki/Parthenon
+books:2 | In The Lion, the Witch and the Wardrobe, which land do the children enter? | Narnia | Oz ; Neverland ; Wonderland | C. S. Lewis published the book in 1950. | https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe
+film:2 | Which 2007 animated movie stars a rat who loves to cook in Paris? | Ratatouille | Flushed Away ; Chicken Run ; Open Season | Its title dish is a vegetable stew from Nice, in southern France. | https://en.wikipedia.org/wiki/Ratatouille
+science:3 | Which organ in the body makes insulin? | Pancreas | Liver ; Kidney ; Spleen | Insulin helps cells use sugar from food. | https://en.wikipedia.org/wiki/Insulin
+geography:3 | Which city is built across two continents, split by the Bosphorus? | Istanbul | Athens ; Cairo ; Moscow | Part of it is in Europe and part is in Asia. | https://en.wikipedia.org/wiki/Istanbul
+music:3 | Which instrument, nicknamed the king of instruments, uses pipes and keyboards? | Organ | Accordion ; Harpsichord ; Bagpipe | Some big church organs have thousands of pipes. | https://en.wikipedia.org/wiki/Pipe_organ
+iowa:3 | Which Iowa city calls itself the City of Five Seasons? | Cedar Rapids | Waterloo ; Sioux City ; Fort Dodge | The fifth season is for enjoying the other four. | https://en.wikipedia.org/wiki/Cedar_Rapids,_Iowa
+# Day 13
+animals:1 | Which insect lives in a hive and makes honey? | A honeybee | A wasp ; A hornet ; A firefly | Workers do a waggle dance to tell others where food is. | https://en.wikipedia.org/wiki/Honey_bee
+tv:1 | Which cartoon character lives in a pineapple under the sea? | SpongeBob SquarePants | Patrick Star ; Squidward ; Mr. Krabs | The show first aired in 1999. | https://en.wikipedia.org/wiki/SpongeBob_SquarePants
+food:2 | Neapolitan pizza comes from which Italian city? | Naples | Rome ; Milan ; Venice | The pizza maker's craft there is a UNESCO heritage art. | https://en.wikipedia.org/wiki/Neapolitan_pizza
+life:1 | What does RSVP ask you to do? | Reply | Arrive early ; Bring a gift ; Dress up | It comes from the French for please reply. | https://en.wikipedia.org/wiki/RSVP
+nature:2 | What do we call a tree that drops its leaves each fall? | Deciduous | Evergreen ; Tropical ; Coniferous | Maples and oaks are deciduous trees. | https://en.wikipedia.org/wiki/Deciduous
+geography:2 | The longest border between two countries is shared by the US and which country? | Canada | Mexico ; Russia ; Cuba | It runs about 5,500 miles, counting Alaska. | https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border
+iowa:2 | What is the capital of Iowa? | Des Moines | Cedar Rapids ; Davenport ; Sioux City | It has been the capital since 1857. | https://en.wikipedia.org/wiki/Des_Moines,_Iowa ; https://en.wikipedia.org/wiki/Iowa_City,_Iowa
+language:3 | Which language does the word tsunami come from? | Japanese | Chinese ; Hawaiian ; Korean | It means harbor wave. | https://en.wikipedia.org/wiki/Tsunami
+history:3 | In which country did the Renaissance begin? | Italy | France ; England ; Spain | It started in Florence in the 1300s. | https://en.wikipedia.org/wiki/Renaissance
+music:3 | Which Russian composer wrote the ballet The Nutcracker? | Tchaikovsky | Stravinsky ; Prokofiev ; Rachmaninoff | It first played in 1892 in St. Petersburg. | https://en.wikipedia.org/wiki/The_Nutcracker
+# Day 14
+food:1 | Which Italian frozen dessert is denser than ice cream, with less air whipped in? | Gelato | Soft serve ; Sherbet ; Frozen yogurt | Its name is simply the Italian word for frozen. | https://en.wikipedia.org/wiki/Gelato
+animals:1 | Which animal is nicknamed the ship of the desert? | Camel | Horse ; Llama ; Donkey | Dromedaries have one hump and Bactrian camels have two. | https://en.wikipedia.org/wiki/Camel
+film:2 | In which 2009 Pixar movie does a house float away on balloons? | Up | Brave ; Coco ; Cars | Its hero, Carl, once sold balloons at the city zoo. | https://en.wikipedia.org/wiki/Up_(2009_film)
+books:2 | Which author created the detective Sherlock Holmes? | Arthur Conan Doyle | Agatha Christie ; Edgar Allan Poe ; Charles Dickens | He first appeared in A Study in Scarlet in 1887. | https://en.wikipedia.org/wiki/Arthur_Conan_Doyle
+geography:2 | On which continent is the Amazon rainforest? | South America | Africa ; Asia ; Australia | The Amazon River flows about 4,000 miles to the Atlantic. | https://en.wikipedia.org/wiki/Amazon_River
+sports:3 | Which country won the first soccer World Cup, in 1930? | Uruguay | Brazil ; Argentina ; Italy | It also hosted that first tournament. | https://en.wikipedia.org/wiki/1930_FIFA_World_Cup
+science:3 | Table salt is made of sodium and which other element? | Chlorine | Chromium ; Carbon ; Calcium | Its chemical name is sodium chloride. | https://en.wikipedia.org/wiki/Sodium_chloride
+fashion:3 | Traditional wooden shoes from the Netherlands are called what? | Clogs | Loafers ; Espadrilles ; Moccasins | In Dutch they are called klompen. | https://en.wikipedia.org/wiki/Clog
+history:3 | Which empire did Genghis Khan found in the early 1200s? | Mongol Empire | Ottoman Empire ; Persian Empire ; Byzantine Empire | It grew into the biggest connected land empire in history. | https://en.wikipedia.org/wiki/Mongol_Empire
+iowa:3 | Which US president was born in West Branch, Iowa? | Herbert Hoover | Harry Truman ; Dwight Eisenhower ; Calvin Coolidge | His birthplace is now a national historic site. | https://www.nps.gov/heho/index.htm
+# Day 15
+food:2 | In Japanese cooking, what is thinly sliced raw fish served without rice called? | Sashimi | Tempura ; Teriyaki ; Ramen | Sushi, by contrast, is built around vinegared rice. | https://en.wikipedia.org/wiki/Sashimi
+books:2 | Which author wrote Matilda and The BFG? | Roald Dahl | A. A. Milne ; Dr. Seuss ; Beverly Cleary | He was born in Wales in 1916 to Norwegian parents. | https://en.wikipedia.org/wiki/Roald_Dahl
+sports:2 | Which city hosted the 2008 Summer Olympics? | Beijing | Athens ; London ; Sydney | The opening ceremony began on 8-8-08 at 8:08 pm. | https://en.wikipedia.org/wiki/2008_Summer_Olympics
+science:2 | What is the name for the study of weather? | Meteorology | Geology ; Ecology ; Astronomy | The word comes from Greek for things high in the sky. | https://en.wikipedia.org/wiki/Meteorology
+geography:3 | Mount Kilimanjaro, the tallest mountain in Africa, is in which country? | Tanzania | Kenya ; Uganda ; Ethiopia | It is a dormant volcano. | https://en.wikipedia.org/wiki/Mount_Kilimanjaro
+animals:3 | Which is the biggest kind of penguin? | Emperor | King ; Adelie ; Gentoo | It can stand about three feet tall. | https://en.wikipedia.org/wiki/Emperor_penguin
+nature:3 | The largest coral reef system in the world sits off the coast of which country? | Australia | Belize ; Mexico ; Fiji | It stretches for more than 1,400 miles. | https://en.wikipedia.org/wiki/Great_Barrier_Reef
+music:2 | A group of four singers or players is called a what? | Quartet | Trio ; Quintet ; Octet | In Italian it is called a quartetto. | https://en.wikipedia.org/wiki/Quartet
+history:3 | Who became the first woman to win a Nobel Prize, in 1903? | Marie Curie | Lise Meitner ; Jane Addams ; Dorothy Hodgkin | She won again in 1911, in a different science. | https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/
+iowa:4 | A 1992 novel made covered bridges in which Iowa county famous? | Madison County | Polk County ; Linn County ; Story County | Winterset, its county seat, is also where John Wayne was born. | https://en.wikipedia.org/wiki/Madison_County,_Iowa

@@ -1,0 +1,4866 @@
+[
+ [
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "What is a baby cat called?",
+   "c": [
+    "Calf",
+    "Kitten",
+    "Cub",
+    "Joey"
+   ],
+   "a": 1,
+   "f": "Kittens open their eyes at about one to two weeks old.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Kitten"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which grain is popcorn made from?",
+   "c": [
+    "Wheat",
+    "Rice",
+    "Corn",
+    "Barley"
+   ],
+   "a": 2,
+   "f": "Heat turns the water inside the kernel to steam, and the hard shell bursts.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Popcorn"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 1,
+   "q": "In which US state is the city of Las Vegas?",
+   "c": [
+    "Nevada",
+    "Utah",
+    "Nebraska",
+    "Arizona"
+   ],
+   "a": 0,
+   "f": "Las Vegas means the meadows in Spanish.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Las_Vegas"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "What color are Dorothy's magic slippers in the 1939 movie of Oz?",
+   "c": [
+    "Emerald green",
+    "Ruby red",
+    "Silver",
+    "Gold"
+   ],
+   "a": 1,
+   "f": "In the original book by L. Frank Baum, the slippers were silver.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ruby_slippers"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 2,
+   "q": "The trumpet belongs to which family of instruments?",
+   "c": [
+    "Woodwind",
+    "Strings",
+    "Percussion",
+    "Brass"
+   ],
+   "a": 3,
+   "f": "Players make the sound by buzzing their lips into a mouthpiece.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Trumpet"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Which queen ruled Britain for 63 years, from 1837 to 1901?",
+   "c": [
+    "Victoria",
+    "Mary",
+    "Elizabeth I",
+    "Anne"
+   ],
+   "a": 0,
+   "f": "A whole age, the Victorian era, is named for her.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Queen_Victoria"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 2,
+   "q": "Words like \"there\" and \"their\" sound alike. What are they called?",
+   "c": [
+    "Acronyms",
+    "Synonyms",
+    "Homophones",
+    "Antonyms"
+   ],
+   "a": 2,
+   "f": "Rain, reign and rein are homophones too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Homophone"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "The University of Iowa has its main campus in which city?",
+   "c": [
+    "Iowa City",
+    "Cedar Falls",
+    "Dubuque",
+    "Ames"
+   ],
+   "a": 0,
+   "f": "Iowa City was the state capital until 1857.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa_City,_Iowa"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "What is the center of an atom called?",
+   "c": [
+    "Molecule",
+    "Shell",
+    "Electron",
+    "Nucleus"
+   ],
+   "a": 3,
+   "f": "It holds the protons and neutrons.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Atomic_nucleus"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "Which tree species grows tallest?",
+   "c": [
+    "Giant sequoia",
+    "Coast redwood",
+    "Douglas fir",
+    "Sugar maple"
+   ],
+   "a": 1,
+   "f": "The tallest known one is about 380 feet high.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hyperion_(tree)"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which fruit wears its seeds on the outside?",
+   "c": [
+    "Cherry",
+    "Grape",
+    "Blueberry",
+    "Strawberry"
+   ],
+   "a": 3,
+   "f": "Each speck on the skin is really a tiny fruit with a seed inside.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Strawberry"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which animal is the tallest on land?",
+   "c": [
+    "Ostrich",
+    "Giraffe",
+    "Elephant",
+    "Moose"
+   ],
+   "a": 1,
+   "f": "A baby giraffe is already about six feet tall at birth.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Giraffe"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 1,
+   "q": "How many players from one team are on the court in basketball?",
+   "c": [
+    "Four",
+    "Six",
+    "Seven",
+    "Five"
+   ],
+   "a": 3,
+   "f": "The game was invented in 1891 by James Naismith.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Basketball"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Lima is the capital of which South American country?",
+   "c": [
+    "Ecuador",
+    "Peru",
+    "Chile",
+    "Bolivia"
+   ],
+   "a": 1,
+   "f": "The city sits on the Pacific coast.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Lima"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 2,
+   "q": "Which of these instruments is a woodwind?",
+   "c": [
+    "Trumpet",
+    "Trombone",
+    "Clarinet",
+    "Tuba"
+   ],
+   "a": 2,
+   "f": "It makes sound with a single thin reed.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Clarinet"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 2,
+   "q": "What do honeybees collect from flowers to make honey?",
+   "c": [
+    "Nectar",
+    "Sap",
+    "Dew",
+    "Resin"
+   ],
+   "a": 0,
+   "f": "In the hive, water dries out of the nectar until it is thick honey.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Honey"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "What does the P in 4 PM stand for?",
+   "c": [
+    "Past",
+    "Peak",
+    "Post",
+    "Prime"
+   ],
+   "a": 2,
+   "f": "PM is short for post meridiem, Latin for after midday.",
+   "s": [
+    "https://en.wikipedia.org/wiki/12-hour_clock"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which ancient people built the mountain city of Machu Picchu?",
+   "c": [
+    "Inca",
+    "Aztec",
+    "Maya",
+    "Olmec"
+   ],
+   "a": 0,
+   "f": "It sits high in the Andes mountains of Peru.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Machu_Picchu"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "What is the official state bird of Iowa?",
+   "c": [
+    "Northern cardinal",
+    "Robin",
+    "Pheasant",
+    "Eastern goldfinch"
+   ],
+   "a": 3,
+   "f": "Iowa made it the state bird in 1933.",
+   "s": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._state_birds"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Which is the largest lake in Africa by area?",
+   "c": [
+    "Lake Malawi",
+    "Lake Tanganyika",
+    "Lake Victoria",
+    "Lake Chad"
+   ],
+   "a": 2,
+   "f": "Uganda, Kenya and Tanzania share its shores.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Lake_Victoria"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which bean is the main ingredient in hummus?",
+   "c": [
+    "Black bean",
+    "Kidney bean",
+    "Chickpea",
+    "Lentil"
+   ],
+   "a": 2,
+   "f": "Chickpeas are also called garbanzo beans.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hummus"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which animal is famous for building dams?",
+   "c": [
+    "Badger",
+    "Muskrat",
+    "Otter",
+    "Beaver"
+   ],
+   "a": 3,
+   "f": "Its front teeth never stop growing.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Beaver"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In which sport do players hit a shuttlecock over a net?",
+   "c": [
+    "Squash",
+    "Badminton",
+    "Curling",
+    "Lacrosse"
+   ],
+   "a": 1,
+   "f": "The sport is named after Badminton House in England.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Badminton"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 2,
+   "q": "Which kind of tree grows acorns?",
+   "c": [
+    "Maple",
+    "Elm",
+    "Birch",
+    "Oak"
+   ],
+   "a": 3,
+   "f": "Jays and squirrels bury acorns, which helps new oaks grow.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Acorn"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "On which continent is most of Egypt?",
+   "c": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "Australia"
+   ],
+   "a": 2,
+   "f": "Only the Sinai Peninsula is in Asia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Egypt"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Which US president appears on the penny?",
+   "c": [
+    "Lincoln",
+    "Washington",
+    "Jefferson",
+    "Roosevelt"
+   ],
+   "a": 0,
+   "f": "He first appeared on the cent in 1909, a hundred years after his birth.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Lincoln_cent"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "In the first Toy Story movie, what kind of toy is Woody?",
+   "c": [
+    "A soldier",
+    "An astronaut",
+    "A cowboy",
+    "A pirate"
+   ],
+   "a": 2,
+   "f": "It was the first full-length film made entirely with computer animation.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Toy_Story"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 2,
+   "q": "A word spelled the same backward and forward, like level, is called what?",
+   "c": [
+    "Acronym",
+    "Homonym",
+    "Anagram",
+    "Palindrome"
+   ],
+   "a": 3,
+   "f": "Racecar and kayak are palindromes too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Palindrome"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "Which river forms most of Iowa's eastern border?",
+   "c": [
+    "Mississippi",
+    "Platte",
+    "Missouri",
+    "Des Moines"
+   ],
+   "a": 0,
+   "f": "It separates Iowa from Wisconsin and Illinois.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which composer wrote The Four Seasons?",
+   "c": [
+    "Handel",
+    "Vivaldi",
+    "Haydn",
+    "Mozart"
+   ],
+   "a": 1,
+   "f": "It is a set of four violin concertos, published in 1725.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "life",
+   "l": 1,
+   "q": "Which US coin is worth ten cents?",
+   "c": [
+    "Quarter",
+    "Dime",
+    "Penny",
+    "Nickel"
+   ],
+   "a": 1,
+   "f": "The dime is the smallest US coin by size.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Dime_(United_States_coin)"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Koalas feed almost only on the leaves of which tree?",
+   "c": [
+    "Eucalyptus",
+    "Bamboo",
+    "Maple",
+    "Willow"
+   ],
+   "a": 0,
+   "f": "The leaves give little energy, so koalas sleep most of the day.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Koala"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which cheese is traditionally crumbled on a Greek salad?",
+   "c": [
+    "Swiss",
+    "Feta",
+    "Cheddar",
+    "Brie"
+   ],
+   "a": 1,
+   "f": "It is traditionally made from sheep's milk.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Feta"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "Who wrote the children's book Charlotte's Web?",
+   "c": [
+    "Dr. Seuss",
+    "Beverly Cleary",
+    "E. B. White",
+    "Roald Dahl"
+   ],
+   "a": 2,
+   "f": "It was published in 1952 and stars a pig named Wilbur.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Charlotte%27s_Web"
+   ]
+  },
+  {
+   "t": "tv",
+   "l": 2,
+   "q": "Which game show has a big spinning wheel and a puzzle board of letters?",
+   "c": [
+    "Family Feud",
+    "Jeopardy!",
+    "The Price Is Right",
+    "Wheel of Fortune"
+   ],
+   "a": 3,
+   "f": "It first aired on NBC in 1975.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Which ancient people built the Colosseum in Rome?",
+   "c": [
+    "Romans",
+    "Persians",
+    "Egyptians",
+    "Greeks"
+   ],
+   "a": 0,
+   "f": "It opened around the year 80.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Colosseum"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "How many holes are played in a full round of golf?",
+   "c": [
+    "12",
+    "24",
+    "9",
+    "18"
+   ],
+   "a": 3,
+   "f": "St Andrews in Scotland settled on 18 holes in 1764.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "The Moon's pull on the oceans causes which daily rise and fall?",
+   "c": [
+    "Waves",
+    "Tides",
+    "Currents",
+    "Storms"
+   ],
+   "a": 1,
+   "f": "Many coasts get two high tides a day.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tide"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "What is the only mammal that can truly fly?",
+   "c": [
+    "Sugar glider",
+    "Colugo",
+    "Bat",
+    "Flying squirrel"
+   ],
+   "a": 2,
+   "f": "Squirrels and gliders only glide.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Bat"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which small Iowa town is home to the Field of Dreams movie site?",
+   "c": [
+    "Dyersville",
+    "Waterloo",
+    "Newton",
+    "Ottumwa"
+   ],
+   "a": 0,
+   "f": "The 1989 film was shot on a working farm there.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Field_of_Dreams"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which breed of cat is the state cat of Maine?",
+   "c": [
+    "Maine Coon",
+    "Sphynx",
+    "Siamese",
+    "Persian"
+   ],
+   "a": 0,
+   "f": "Maine named it the official state cat in 1985.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Maine_Coon"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which nut is ground up to make marzipan?",
+   "c": [
+    "Cashew",
+    "Almond",
+    "Walnut",
+    "Peanut"
+   ],
+   "a": 1,
+   "f": "Marzipan is a sweet paste of ground almonds and sugar.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Marzipan"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In which sport would you use a pommel horse?",
+   "c": [
+    "Gymnastics",
+    "Polo",
+    "Fencing",
+    "Rodeo"
+   ],
+   "a": 0,
+   "f": "It is a men's event with two handles on top.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pommel_horse"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "Which gas do plants take in from the air to make food?",
+   "c": [
+    "Nitrogen",
+    "Carbon dioxide",
+    "Helium",
+    "Oxygen"
+   ],
+   "a": 1,
+   "f": "Plants use sunlight to turn it and water into sugar.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Photosynthesis"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "Which language does the word kindergarten come from?",
+   "c": [
+    "German",
+    "Latin",
+    "Dutch",
+    "Swedish"
+   ],
+   "a": 0,
+   "f": "It means children's garden.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Kindergarten"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 3,
+   "q": "Blue jeans are traditionally made from which sturdy cotton cloth?",
+   "c": [
+    "Velvet",
+    "Satin",
+    "Denim",
+    "Linen"
+   ],
+   "a": 2,
+   "f": "The name comes from serge de Nimes, a French fabric.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Denim"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Who directed the 1975 shark movie Jaws?",
+   "c": [
+    "George Lucas",
+    "Ridley Scott",
+    "Rob Reiner",
+    "Steven Spielberg"
+   ],
+   "a": 3,
+   "f": "Many people call it the first summer blockbuster.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Jaws_(film)"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Who was the first woman to fly solo across the Atlantic Ocean?",
+   "c": [
+    "Jacqueline Cochran",
+    "Amelia Earhart",
+    "Bessie Coleman",
+    "Harriet Quimby"
+   ],
+   "a": 1,
+   "f": "She did it in May 1932.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Amelia_Earhart"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which Iowa city sits across the Missouri River from Omaha?",
+   "c": [
+    "Davenport",
+    "Bettendorf",
+    "Council Bluffs",
+    "Sioux City"
+   ],
+   "a": 2,
+   "f": "It is the largest city in southwest Iowa.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which river is the longest in Europe?",
+   "c": [
+    "Rhine",
+    "Seine",
+    "Danube",
+    "Volga"
+   ],
+   "a": 3,
+   "f": "It is about 2,200 miles long and ends in the Caspian Sea.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Volga"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which fruit is dried to make prunes?",
+   "c": [
+    "Fig",
+    "Grape",
+    "Plum",
+    "Apricot"
+   ],
+   "a": 2,
+   "f": "Prunes are dried plums of certain varieties.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Prune"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which sea animal has a hard shell and walks sideways?",
+   "c": [
+    "Crab",
+    "Snail",
+    "Lobster",
+    "Shrimp"
+   ],
+   "a": 0,
+   "f": "Most crabs scuttle sideways, though a few walk forward.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Crab"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 1,
+   "q": "In soccer, which player is allowed to use their hands?",
+   "c": [
+    "Winger",
+    "Striker",
+    "Defender",
+    "Goalkeeper"
+   ],
+   "a": 3,
+   "f": "The rules first named a separate goalkeeper in 1871.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 1,
+   "q": "Which of these metals is pulled toward a magnet?",
+   "c": [
+    "Gold",
+    "Copper",
+    "Iron",
+    "Aluminum"
+   ],
+   "a": 2,
+   "f": "Steel is pulled too, because it is mostly iron.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Magnet"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 2,
+   "q": "Which of these words stays the same in the plural?",
+   "c": [
+    "Sheep",
+    "Goose",
+    "Mouse",
+    "Child"
+   ],
+   "a": 0,
+   "f": "Deer and moose do too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/English_plurals"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "In the 2001 movie Shrek, what kind of creature is Shrek?",
+   "c": [
+    "A giant",
+    "An ogre",
+    "A goblin",
+    "A troll"
+   ],
+   "a": 1,
+   "f": "It won the first Oscar given for Best Animated Feature.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Shrek"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "Iowa painter Grant Wood is best known for which 1930 painting?",
+   "c": [
+    "Freedom from Want",
+    "The Gleaners",
+    "American Gothic",
+    "Nighthawks"
+   ],
+   "a": 2,
+   "f": "The house in the painting is in Eldon, Iowa.",
+   "s": [
+    "https://en.wikipedia.org/wiki/American_Gothic"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which US state is nicknamed the Lone Star State?",
+   "c": [
+    "Oklahoma",
+    "Arizona",
+    "New Mexico",
+    "Texas"
+   ],
+   "a": 3,
+   "f": "Its flag has a single white star on a blue stripe.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Flag_of_Texas"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "In music, what does crescendo tell a player to do?",
+   "c": [
+    "Get faster",
+    "Get louder",
+    "Get softer",
+    "Stop playing"
+   ],
+   "a": 1,
+   "f": "It comes from an Italian word meaning growing.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Crescendo"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Whose soldiers made a famous stand at Thermopylae in 480 BC?",
+   "c": [
+    "Athens",
+    "Carthage",
+    "Troy",
+    "Sparta"
+   ],
+   "a": 3,
+   "f": "About 300 Spartans fought there beside allied Greek forces.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which vegetable is famous for making people cry as it is cut?",
+   "c": [
+    "Onion",
+    "Celery",
+    "Carrot",
+    "Pepper"
+   ],
+   "a": 0,
+   "f": "Cutting it releases a gas that stings the eyes.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Onion"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which flightless bird lives in Antarctica and swims very well?",
+   "c": [
+    "Kiwi",
+    "Penguin",
+    "Ostrich",
+    "Emu"
+   ],
+   "a": 1,
+   "f": "Its wings work like flippers in the water.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Penguin"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "Which country hosted the first modern Olympic Games in 1896?",
+   "c": [
+    "England",
+    "France",
+    "Italy",
+    "Greece"
+   ],
+   "a": 3,
+   "f": "They were held in Athens.",
+   "s": [
+    "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+   ]
+  },
+  {
+   "t": "tv",
+   "l": 2,
+   "q": "On which game show do players open numbered cases hoping for a big prize?",
+   "c": [
+    "Family Feud",
+    "Jeopardy!",
+    "Deal or No Deal",
+    "Wheel of Fortune"
+   ],
+   "a": 2,
+   "f": "The US version began in 2005 with Howie Mandel.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Deal_or_No_Deal_(American_game_show)"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which is the smallest country in the world by area?",
+   "c": [
+    "Monaco",
+    "Malta",
+    "San Marino",
+    "Vatican City"
+   ],
+   "a": 3,
+   "f": "It sits inside the city of Rome.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Vatican_City"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "Which planet is famous for its Great Red Spot, a giant storm?",
+   "c": [
+    "Mars",
+    "Saturn",
+    "Jupiter",
+    "Neptune"
+   ],
+   "a": 2,
+   "f": "Astronomers first recorded it in 1831.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Great_Red_Spot"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which divided city's wall came down in 1989?",
+   "c": [
+    "Berlin",
+    "Budapest",
+    "Prague",
+    "Vienna"
+   ],
+   "a": 0,
+   "f": "East and West Germany reunited in 1990.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Berlin_Wall"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "Words like buzz, sizzle and meow imitate a sound. What is that called?",
+   "c": [
+    "Alliteration",
+    "Onomatopoeia",
+    "Metaphor",
+    "Idiom"
+   ],
+   "a": 1,
+   "f": "Pow and splash are other examples.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Onomatopoeia"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which pop singer released the 2008 album Fearless?",
+   "c": [
+    "Kelly Clarkson",
+    "Katy Perry",
+    "Miley Cyrus",
+    "Taylor Swift"
+   ],
+   "a": 3,
+   "f": "It won Album of the Year at the 2010 Grammys.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Fearless_(Taylor_Swift_album)"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "What do we call the colorful arc made when sunlight passes through raindrops?",
+   "c": [
+    "An aurora",
+    "A mirage",
+    "A rainbow",
+    "A halo"
+   ],
+   "a": 2,
+   "f": "It has seven traditional color names, from red to violet.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Rainbow"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which of these fruits is a citrus?",
+   "c": [
+    "Mango",
+    "Peach",
+    "Lemon",
+    "Apple"
+   ],
+   "a": 2,
+   "f": "Citrus fruits are rich in vitamin C.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Citrus"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 1,
+   "q": "Everglades National Park is a huge wetland in which state?",
+   "c": [
+    "Louisiana",
+    "Georgia",
+    "Alabama",
+    "Florida"
+   ],
+   "a": 3,
+   "f": "It was the first national park created to protect its variety of wildlife.",
+   "s": [
+    "https://www.nps.gov/ever/index.htm"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "How many players does a baseball team have in the field at one time?",
+   "c": [
+    "Ten",
+    "Nine",
+    "Eleven",
+    "Eight"
+   ],
+   "a": 1,
+   "f": "Three outfielders, four infielders, a pitcher and a catcher.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Baseball_positions"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "Which animal is the biggest on Earth?",
+   "c": [
+    "Blue whale",
+    "Whale shark",
+    "Giraffe",
+    "African elephant"
+   ],
+   "a": 0,
+   "f": "It can grow longer than 80 feet.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Blue_whale"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 2,
+   "q": "Which Italian city hosts one of the four big fashion weeks?",
+   "c": [
+    "Naples",
+    "Venice",
+    "Milan",
+    "Turin"
+   ],
+   "a": 2,
+   "f": "The others are in New York, London and Paris.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Milan_Fashion_Week"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "In Alice in Wonderland, what does Alice follow down a rabbit hole?",
+   "c": [
+    "A white rabbit",
+    "A red fox",
+    "A black cat",
+    "A blue bird"
+   ],
+   "a": 0,
+   "f": "The book was written by Lewis Carroll in 1865.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+   ]
+  },
+  {
+   "t": "life",
+   "l": 2,
+   "q": "How many sides does a stop sign have?",
+   "c": [
+    "Five",
+    "Six",
+    "Ten",
+    "Eight"
+   ],
+   "a": 3,
+   "f": "Its shape lets drivers recognize it even from behind.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Stop_sign"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which part of the plant makes seeds?",
+   "c": [
+    "Leaf",
+    "Flower",
+    "Root",
+    "Stem"
+   ],
+   "a": 1,
+   "f": "After a flower is pollinated, seeds can grow inside it.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Flower"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which Iowa city is home to Iowa State University?",
+   "c": [
+    "Ames",
+    "Dubuque",
+    "Ottumwa",
+    "Mason City"
+   ],
+   "a": 0,
+   "f": "Iowa State is known for its Cyclones teams.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ames,_Iowa"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which string instrument has seven foot pedals that change its pitches?",
+   "c": [
+    "Banjo",
+    "Harp",
+    "Dulcimer",
+    "Cello"
+   ],
+   "a": 1,
+   "f": "A full-size concert harp has 47 strings.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pedal_harp"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which country is the home of the dish paella?",
+   "c": [
+    "Greece",
+    "Portugal",
+    "Mexico",
+    "Spain"
+   ],
+   "a": 3,
+   "f": "It began near Valencia as a rice dish cooked over a fire.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Paella"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "Bats and dolphins find things with sound echoes. What is that skill called?",
+   "c": [
+    "Echolocation",
+    "Mimicry",
+    "Camouflage",
+    "Hibernation"
+   ],
+   "a": 0,
+   "f": "Bats make high squeaks and listen for what bounces back.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Animal_echolocation"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In which sport do teams compete for the Stanley Cup?",
+   "c": [
+    "Baseball",
+    "Ice hockey",
+    "Soccer",
+    "Lacrosse"
+   ],
+   "a": 1,
+   "f": "The cup is named for Lord Stanley, a governor general of Canada.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Stanley_Cup"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which country is the largest in the world by area?",
+   "c": [
+    "China",
+    "Brazil",
+    "Canada",
+    "Russia"
+   ],
+   "a": 3,
+   "f": "It spans eleven time zones.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Russia"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which movie features a clownfish father searching the ocean for his son?",
+   "c": [
+    "Moana",
+    "Shark Tale",
+    "Finding Nemo",
+    "The Little Mermaid"
+   ],
+   "a": 2,
+   "f": "It came out in 2003.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Finding_Nemo"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which pharaoh's tomb, found in 1922, held a famous golden burial mask?",
+   "c": [
+    "Tutankhamun",
+    "Ramses II",
+    "Cleopatra",
+    "Khufu"
+   ],
+   "a": 0,
+   "f": "Howard Carter found the tomb in Egypt's Valley of the Kings.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tutankhamun"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "What is the hardest natural substance on Earth?",
+   "c": [
+    "Granite",
+    "Diamond",
+    "Quartz",
+    "Steel"
+   ],
+   "a": 1,
+   "f": "It is made of carbon atoms packed in a tight pattern.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Diamond"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "Which is the only continent with no permanent human residents?",
+   "c": [
+    "Europe",
+    "Australia",
+    "Antarctica",
+    "Greenland"
+   ],
+   "a": 2,
+   "f": "Only research staff stay there, and they rotate.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Antarctica"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which Iowa river city has a steep bluff cable car, the Fenelon Place Elevator?",
+   "c": [
+    "Burlington",
+    "Dubuque",
+    "Clinton",
+    "Davenport"
+   ],
+   "a": 1,
+   "f": "It was first built in 1882 so a banker could ride home for lunch.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Fenelon_Place_Elevator"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "In Italian, ciao is used to say hello and what else?",
+   "c": [
+    "Goodbye",
+    "Please",
+    "Sorry",
+    "Thank you"
+   ],
+   "a": 0,
+   "f": "It began as a Venetian greeting meaning your servant.",
+   "s": [
+    "https://en.wiktionary.org/wiki/ciao"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which dairy product is churned to make butter?",
+   "c": [
+    "Whey",
+    "Cheese",
+    "Cream",
+    "Yogurt"
+   ],
+   "a": 2,
+   "f": "Churning separates the fat from the buttermilk.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Butter"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which big cat lives in a family group called a pride?",
+   "c": [
+    "Cheetah",
+    "Tiger",
+    "Leopard",
+    "Lion"
+   ],
+   "a": 3,
+   "f": "A pride has related females, their cubs and a few males.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Lion"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "How many points is a touchdown worth in American football?",
+   "c": [
+    "Seven",
+    "Three",
+    "Six",
+    "Five"
+   ],
+   "a": 2,
+   "f": "A kick after the touchdown can add one more.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Touchdown"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which sea lies between southern Europe and northern Africa?",
+   "c": [
+    "Black",
+    "Mediterranean",
+    "Red",
+    "Caspian"
+   ],
+   "a": 1,
+   "f": "The name means in the middle of the land.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Mediterranean_Sea"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "What force slows two surfaces as they slide against each other?",
+   "c": [
+    "Buoyancy",
+    "Gravity",
+    "Friction",
+    "Inertia"
+   ],
+   "a": 2,
+   "f": "It turns some of the motion into heat.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Friction"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which 1993 movie brings dinosaurs back to life on an island park?",
+   "c": [
+    "Jumanji",
+    "Jurassic Park",
+    "Godzilla",
+    "King Kong"
+   ],
+   "a": 1,
+   "f": "It was based on a Michael Crichton novel.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the novel Little Women?",
+   "c": [
+    "Emily Bronte",
+    "L. M. Montgomery",
+    "Jane Austen",
+    "Louisa May Alcott"
+   ],
+   "a": 3,
+   "f": "The first part came out in 1868.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Little_Women"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which document, sealed in 1215, limited the power of the English king?",
+   "c": [
+    "Magna Carta",
+    "Domesday Book",
+    "Mayflower Compact",
+    "Bill of Rights"
+   ],
+   "a": 0,
+   "f": "King John agreed to it at a meadow called Runnymede.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Magna_Carta"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 3,
+   "q": "Which designer is famous for shoes with shiny red soles?",
+   "c": [
+    "Jimmy Choo",
+    "Manolo Blahnik",
+    "Salvatore Ferragamo",
+    "Christian Louboutin"
+   ],
+   "a": 3,
+   "f": "He first painted a sole with red nail polish in the early 1990s.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Christian_Louboutin"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "The loose-meat sandwich chain Maid-Rite began in which Iowa town?",
+   "c": [
+    "Muscatine",
+    "Mason City",
+    "Clear Lake",
+    "Oskaloosa"
+   ],
+   "a": 0,
+   "f": "It opened there in 1926.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Maid-Rite"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which grain is used to make most dried pasta?",
+   "c": [
+    "Wheat",
+    "Rye",
+    "Oats",
+    "Rice"
+   ],
+   "a": 0,
+   "f": "Most of it is made from a hard kind called durum wheat.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pasta"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "A caterpillar builds a chrysalis and becomes what?",
+   "c": [
+    "A dragonfly",
+    "A ladybug",
+    "A butterfly",
+    "A beetle"
+   ],
+   "a": 2,
+   "f": "The stage inside the chrysalis is called the pupa.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Butterfly"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 1,
+   "q": "In bowling, what is it called to knock down all ten pins with your first ball?",
+   "c": [
+    "A strike",
+    "A split",
+    "A gutter",
+    "A spare"
+   ],
+   "a": 0,
+   "f": "Three strikes in a row is called a turkey.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Strike_(bowling)"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 1,
+   "q": "At sea level, what is the boiling point of water in degrees Celsius?",
+   "c": [
+    "212",
+    "90",
+    "110",
+    "100"
+   ],
+   "a": 3,
+   "f": "It is 212 on the Fahrenheit scale.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Boiling_point"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which US state is made up entirely of islands?",
+   "c": [
+    "Delaware",
+    "Rhode Island",
+    "Hawaii",
+    "Alaska"
+   ],
+   "a": 2,
+   "f": "It has eight main islands.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 2,
+   "q": "A phrase like break a leg means something other than its words. What is it called?",
+   "c": [
+    "A proverb",
+    "An idiom",
+    "A riddle",
+    "A pun"
+   ],
+   "a": 1,
+   "f": "Break a leg is a way of wishing someone good luck.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Idiom"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "What is Iowa's nickname?",
+   "c": [
+    "The Cornhusker State",
+    "The Prairie State",
+    "The Hawkeye State",
+    "The Buckeye State"
+   ],
+   "a": 2,
+   "f": "The University of Iowa teams are the Hawkeyes too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which 1977 movie opens with a long time ago in a galaxy far, far away?",
+   "c": [
+    "Star Trek",
+    "Alien",
+    "Close Encounters",
+    "Star Wars"
+   ],
+   "a": 3,
+   "f": "It opened in theaters in May 1977.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Who became the first person to travel into space, in 1961?",
+   "c": [
+    "John Glenn",
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Alan Shepard"
+   ],
+   "a": 1,
+   "f": "His flight around Earth lasted about 108 minutes.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which composer wrote the Ninth Symphony that ends with Ode to Joy?",
+   "c": [
+    "Brahms",
+    "Mozart",
+    "Bach",
+    "Beethoven"
+   ],
+   "a": 3,
+   "f": "He was almost completely deaf when it first played in 1824.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Edamame are young green pods of which bean?",
+   "c": [
+    "Soybean",
+    "Fava bean",
+    "Mung bean",
+    "Lima bean"
+   ],
+   "a": 0,
+   "f": "They are often boiled or steamed in the pod and salted.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Edamame"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "Which bird lays the biggest egg of any bird alive today?",
+   "c": [
+    "Swan",
+    "Ostrich",
+    "Emu",
+    "Eagle"
+   ],
+   "a": 1,
+   "f": "It is also the fastest bird on land.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ostrich"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In golf, what is a score of one under par on a hole called?",
+   "c": [
+    "A birdie",
+    "An albatross",
+    "An eagle",
+    "A bogey"
+   ],
+   "a": 0,
+   "f": "Two under par is called an eagle.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Glossary_of_golf"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "The Parthenon temple stands on a hill called the Acropolis in which city?",
+   "c": [
+    "Corinth",
+    "Sparta",
+    "Delphi",
+    "Athens"
+   ],
+   "a": 3,
+   "f": "Work on it began in 447 BC.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Parthenon"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "In The Lion, the Witch and the Wardrobe, which land do the children enter?",
+   "c": [
+    "Oz",
+    "Neverland",
+    "Narnia",
+    "Wonderland"
+   ],
+   "a": 2,
+   "f": "C. S. Lewis published the book in 1950.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which 2007 animated movie stars a rat who loves to cook in Paris?",
+   "c": [
+    "Chicken Run",
+    "Ratatouille",
+    "Open Season",
+    "Flushed Away"
+   ],
+   "a": 1,
+   "f": "Its title dish is a vegetable stew from Nice, in southern France.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ratatouille"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which organ in the body makes insulin?",
+   "c": [
+    "Pancreas",
+    "Spleen",
+    "Liver",
+    "Kidney"
+   ],
+   "a": 0,
+   "f": "Insulin helps cells use sugar from food.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Insulin"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Which city is built across two continents, split by the Bosphorus?",
+   "c": [
+    "Athens",
+    "Istanbul",
+    "Cairo",
+    "Moscow"
+   ],
+   "a": 1,
+   "f": "Part of it is in Europe and part is in Asia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Istanbul"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which instrument, nicknamed the king of instruments, uses pipes and keyboards?",
+   "c": [
+    "Accordion",
+    "Harpsichord",
+    "Organ",
+    "Bagpipe"
+   ],
+   "a": 2,
+   "f": "Some big church organs have thousands of pipes.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pipe_organ"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which Iowa city calls itself the City of Five Seasons?",
+   "c": [
+    "Waterloo",
+    "Sioux City",
+    "Fort Dodge",
+    "Cedar Rapids"
+   ],
+   "a": 3,
+   "f": "The fifth season is for enjoying the other four.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cedar_Rapids,_Iowa"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which insect lives in a hive and makes honey?",
+   "c": [
+    "A wasp",
+    "A hornet",
+    "A honeybee",
+    "A firefly"
+   ],
+   "a": 2,
+   "f": "Workers do a waggle dance to tell others where food is.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Honey_bee"
+   ]
+  },
+  {
+   "t": "tv",
+   "l": 1,
+   "q": "Which cartoon character lives in a pineapple under the sea?",
+   "c": [
+    "SpongeBob SquarePants",
+    "Patrick Star",
+    "Squidward",
+    "Mr. Krabs"
+   ],
+   "a": 0,
+   "f": "The show first aired in 1999.",
+   "s": [
+    "https://en.wikipedia.org/wiki/SpongeBob_SquarePants"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Neapolitan pizza comes from which Italian city?",
+   "c": [
+    "Milan",
+    "Naples",
+    "Venice",
+    "Rome"
+   ],
+   "a": 1,
+   "f": "The pizza maker's craft there is a UNESCO heritage art.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Neapolitan_pizza"
+   ]
+  },
+  {
+   "t": "life",
+   "l": 1,
+   "q": "What does RSVP ask you to do?",
+   "c": [
+    "Reply",
+    "Dress up",
+    "Arrive early",
+    "Bring a gift"
+   ],
+   "a": 0,
+   "f": "It comes from the French for please reply.",
+   "s": [
+    "https://en.wikipedia.org/wiki/RSVP"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 2,
+   "q": "What do we call a tree that drops its leaves each fall?",
+   "c": [
+    "Evergreen",
+    "Tropical",
+    "Coniferous",
+    "Deciduous"
+   ],
+   "a": 3,
+   "f": "Maples and oaks are deciduous trees.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Deciduous"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "The longest border between two countries is shared by the US and which country?",
+   "c": [
+    "Russia",
+    "Canada",
+    "Cuba",
+    "Mexico"
+   ],
+   "a": 1,
+   "f": "It runs about 5,500 miles, counting Alaska.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "What is the capital of Iowa?",
+   "c": [
+    "Cedar Rapids",
+    "Davenport",
+    "Des Moines",
+    "Sioux City"
+   ],
+   "a": 2,
+   "f": "It has been the capital since 1857.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "https://en.wikipedia.org/wiki/Iowa_City,_Iowa"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "Which language does the word tsunami come from?",
+   "c": [
+    "Chinese",
+    "Japanese",
+    "Hawaiian",
+    "Korean"
+   ],
+   "a": 1,
+   "f": "It means harbor wave.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tsunami"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "In which country did the Renaissance begin?",
+   "c": [
+    "England",
+    "Spain",
+    "France",
+    "Italy"
+   ],
+   "a": 3,
+   "f": "It started in Florence in the 1300s.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Renaissance"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which Russian composer wrote the ballet The Nutcracker?",
+   "c": [
+    "Tchaikovsky",
+    "Rachmaninoff",
+    "Stravinsky",
+    "Prokofiev"
+   ],
+   "a": 0,
+   "f": "It first played in 1892 in St. Petersburg.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Nutcracker"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which Italian frozen dessert is denser than ice cream, with less air whipped in?",
+   "c": [
+    "Soft serve",
+    "Sherbet",
+    "Frozen yogurt",
+    "Gelato"
+   ],
+   "a": 3,
+   "f": "Its name is simply the Italian word for frozen.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Gelato"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 1,
+   "q": "Which animal is nicknamed the ship of the desert?",
+   "c": [
+    "Camel",
+    "Donkey",
+    "Horse",
+    "Llama"
+   ],
+   "a": 0,
+   "f": "Dromedaries have one hump and Bactrian camels have two.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Camel"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "In which 2009 Pixar movie does a house float away on balloons?",
+   "c": [
+    "Brave",
+    "Coco",
+    "Cars",
+    "Up"
+   ],
+   "a": 3,
+   "f": "Its hero, Carl, once sold balloons at the city zoo.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Up_(2009_film)"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "Which author created the detective Sherlock Holmes?",
+   "c": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Arthur Conan Doyle",
+    "Charles Dickens"
+   ],
+   "a": 2,
+   "f": "He first appeared in A Study in Scarlet in 1887.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "On which continent is the Amazon rainforest?",
+   "c": [
+    "Asia",
+    "South America",
+    "Australia",
+    "Africa"
+   ],
+   "a": 1,
+   "f": "The Amazon River flows about 4,000 miles to the Atlantic.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Amazon_River"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "Which country won the first soccer World Cup, in 1930?",
+   "c": [
+    "Italy",
+    "Brazil",
+    "Uruguay",
+    "Argentina"
+   ],
+   "a": 2,
+   "f": "It also hosted that first tournament.",
+   "s": [
+    "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Table salt is made of sodium and which other element?",
+   "c": [
+    "Calcium",
+    "Chromium",
+    "Carbon",
+    "Chlorine"
+   ],
+   "a": 3,
+   "f": "Its chemical name is sodium chloride.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sodium_chloride"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 3,
+   "q": "Traditional wooden shoes from the Netherlands are called what?",
+   "c": [
+    "Clogs",
+    "Espadrilles",
+    "Moccasins",
+    "Loafers"
+   ],
+   "a": 0,
+   "f": "In Dutch they are called klompen.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Clog"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which empire did Genghis Khan found in the early 1200s?",
+   "c": [
+    "Persian Empire",
+    "Byzantine Empire",
+    "Mongol Empire",
+    "Ottoman Empire"
+   ],
+   "a": 2,
+   "f": "It grew into the biggest connected land empire in history.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Mongol_Empire"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which US president was born in West Branch, Iowa?",
+   "c": [
+    "Calvin Coolidge",
+    "Herbert Hoover",
+    "Harry Truman",
+    "Dwight Eisenhower"
+   ],
+   "a": 1,
+   "f": "His birthplace is now a national historic site.",
+   "s": [
+    "https://www.nps.gov/heho/index.htm"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 2,
+   "q": "In Japanese cooking, what is thinly sliced raw fish served without rice called?",
+   "c": [
+    "Teriyaki",
+    "Sashimi",
+    "Ramen",
+    "Tempura"
+   ],
+   "a": 1,
+   "f": "Sushi, by contrast, is built around vinegared rice.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sashimi"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "Which author wrote Matilda and The BFG?",
+   "c": [
+    "Dr. Seuss",
+    "Beverly Cleary",
+    "A. A. Milne",
+    "Roald Dahl"
+   ],
+   "a": 3,
+   "f": "He was born in Wales in 1916 to Norwegian parents.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Roald_Dahl"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "Which city hosted the 2008 Summer Olympics?",
+   "c": [
+    "London",
+    "Sydney",
+    "Beijing",
+    "Athens"
+   ],
+   "a": 2,
+   "f": "The opening ceremony began on 8-8-08 at 8:08 pm.",
+   "s": [
+    "https://en.wikipedia.org/wiki/2008_Summer_Olympics"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "What is the name for the study of weather?",
+   "c": [
+    "Ecology",
+    "Astronomy",
+    "Geology",
+    "Meteorology"
+   ],
+   "a": 3,
+   "f": "The word comes from Greek for things high in the sky.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Meteorology"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Mount Kilimanjaro, the tallest mountain in Africa, is in which country?",
+   "c": [
+    "Ethiopia",
+    "Kenya",
+    "Tanzania",
+    "Uganda"
+   ],
+   "a": 2,
+   "f": "It is a dormant volcano.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which is the biggest kind of penguin?",
+   "c": [
+    "Emperor",
+    "Adelie",
+    "Gentoo",
+    "King"
+   ],
+   "a": 0,
+   "f": "It can stand about three feet tall.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Emperor_penguin"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "The largest coral reef system in the world sits off the coast of which country?",
+   "c": [
+    "Belize",
+    "Mexico",
+    "Fiji",
+    "Australia"
+   ],
+   "a": 3,
+   "f": "It stretches for more than 1,400 miles.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 2,
+   "q": "A group of four singers or players is called a what?",
+   "c": [
+    "Trio",
+    "Quintet",
+    "Quartet",
+    "Octet"
+   ],
+   "a": 2,
+   "f": "In Italian it is called a quartetto.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Quartet"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Who became the first woman to win a Nobel Prize, in 1903?",
+   "c": [
+    "Jane Addams",
+    "Marie Curie",
+    "Dorothy Hodgkin",
+    "Lise Meitner"
+   ],
+   "a": 1,
+   "f": "She won again in 1911, in a different science.",
+   "s": [
+    "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "A 1992 novel made covered bridges in which Iowa county famous?",
+   "c": [
+    "Madison County",
+    "Linn County",
+    "Story County",
+    "Polk County"
+   ],
+   "a": 0,
+   "f": "Winterset, its county seat, is also where John Wayne was born.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Madison_County,_Iowa"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which 1994 Disney movie follows a lion cub named Simba?",
+   "c": [
+    "The Lion King",
+    "Hercules",
+    "Aladdin",
+    "Mulan"
+   ],
+   "a": 0,
+   "f": "Elton John and Tim Rice wrote its songs.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Lion_King"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In which sport do the US and Europe compete for the Ryder Cup?",
+   "c": [
+    "Cricket",
+    "Golf",
+    "Tennis",
+    "Rugby"
+   ],
+   "a": 1,
+   "f": "The teams meet every two years.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ryder_Cup"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which pricey spice comes from the threads of crocus flowers?",
+   "c": [
+    "Cardamom",
+    "Turmeric",
+    "Paprika",
+    "Saffron"
+   ],
+   "a": 3,
+   "f": "Each flower gives only three tiny threads.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Saffron"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "Which bird can turn its head about three quarters of the way around?",
+   "c": [
+    "Parrot",
+    "Owl",
+    "Heron",
+    "Hawk"
+   ],
+   "a": 1,
+   "f": "An owl has 14 neck bones, twice as many as a human.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Owl"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "The lowest dry land on Earth is on the shore of which salty lake?",
+   "c": [
+    "Red Sea",
+    "Caspian Sea",
+    "Dead Sea",
+    "Sea of Galilee"
+   ],
+   "a": 2,
+   "f": "Its water is so salty that people float easily.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Dead_Sea"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which Austrian composer wrote the opera The Magic Flute?",
+   "c": [
+    "Haydn",
+    "Mozart",
+    "Schubert",
+    "Strauss"
+   ],
+   "a": 1,
+   "f": "It first played in 1791, the year he died.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Magic_Flute"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which unit measures the flow of electric current?",
+   "c": [
+    "Watt",
+    "Volt",
+    "Ohm",
+    "Ampere"
+   ],
+   "a": 3,
+   "f": "It is often shortened to amp.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Ampere"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "What is the study of where words come from called?",
+   "c": [
+    "Etymology",
+    "Entomology",
+    "Ecology",
+    "Anatomy"
+   ],
+   "a": 0,
+   "f": "Entomology is the study of insects.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Etymology"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Who led Britain as prime minister for most of World War II?",
+   "c": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Anthony Eden"
+   ],
+   "a": 2,
+   "f": "He took over in May 1940.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Winston_Churchill"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "In which corner of Iowa are the Iowa Great Lakes, like Okoboji?",
+   "c": [
+    "Northwest",
+    "Southwest",
+    "Northeast",
+    "Southeast"
+   ],
+   "a": 0,
+   "f": "They lie in Dickinson County, on the Minnesota line.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa_Great_Lakes"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "sports",
+   "l": 1,
+   "q": "In basketball, how many points is one free throw worth?",
+   "c": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "a": 0,
+   "f": "A shot from behind the arc is worth three.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Free_throw"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 2,
+   "q": "In folk music, what is another name for the violin?",
+   "c": [
+    "Banjo",
+    "Mandolin",
+    "Dulcimer",
+    "Fiddle"
+   ],
+   "a": 3,
+   "f": "Some fiddlers use a flatter bridge to make fast bowing easier.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Fiddle"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "What is melted on top of a creme brulee to make its crunchy crust?",
+   "c": [
+    "Salt",
+    "Honey",
+    "Sugar",
+    "Chocolate"
+   ],
+   "a": 2,
+   "f": "Its name is French for burnt cream.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "What do we call a scientist who studies animals?",
+   "c": [
+    "Botanist",
+    "Zoologist",
+    "Geologist",
+    "Chemist"
+   ],
+   "a": 1,
+   "f": "Zoo comes from the Greek word for animal.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Zoology"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 2,
+   "q": "What huge life-size sculpture is made each year at the Iowa State Fair?",
+   "c": [
+    "A butter cow",
+    "A honey bear",
+    "A cheese horse",
+    "A corn pig"
+   ],
+   "a": 0,
+   "f": "It has been a fair tradition since 1911.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa_State_Fair"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "Who wrote the fantasy novel The Hobbit?",
+   "c": [
+    "C. S. Lewis",
+    "Roald Dahl",
+    "Philip Pullman",
+    "J. R. R. Tolkien"
+   ],
+   "a": 3,
+   "f": "It was published in 1937.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Hobbit"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "The Industrial Revolution began in which country in the late 1700s?",
+   "c": [
+    "France",
+    "The US",
+    "Great Britain",
+    "Germany"
+   ],
+   "a": 2,
+   "f": "Textile mills were among the first factories.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Industrial_Revolution"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "Groundhogs spend winter in a deep sleep called what?",
+   "c": [
+    "Migration",
+    "Hibernation",
+    "Camouflage",
+    "Molting"
+   ],
+   "a": 1,
+   "f": "Their heartbeat slows way down while they sleep.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Groundhog"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Which country in Africa is the largest by area?",
+   "c": [
+    "Algeria",
+    "Egypt",
+    "Sudan",
+    "Nigeria"
+   ],
+   "a": 0,
+   "f": "Most of it is covered by the Sahara.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Algeria"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 4,
+   "q": "Which star is the closest to the Sun?",
+   "c": [
+    "Vega",
+    "Proxima Centauri",
+    "Betelgeuse",
+    "Sirius"
+   ],
+   "a": 1,
+   "f": "It is about 4.2 light-years away.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Proxima_Centauri"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "music",
+   "l": 1,
+   "q": "Which band sang the 1968 hit Hey Jude?",
+   "c": [
+    "The Beatles",
+    "The Who",
+    "The Rolling Stones",
+    "Queen"
+   ],
+   "a": 0,
+   "f": "The song runs more than seven minutes.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hey_Jude"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which vegetable is fermented to make sauerkraut?",
+   "c": [
+    "Beet",
+    "Turnip",
+    "Cucumber",
+    "Cabbage"
+   ],
+   "a": 3,
+   "f": "The word means sour cabbage in German.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sauerkraut"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "In which track and field event did the Fosbury Flop change the sport?",
+   "c": [
+    "Long jump",
+    "High jump",
+    "Hurdles",
+    "Pole vault"
+   ],
+   "a": 1,
+   "f": "Dick Fosbury won Olympic gold with it in 1968.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Fosbury_Flop"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "Which of these languages is written in the Cyrillic alphabet?",
+   "c": [
+    "Greek",
+    "Hindi",
+    "Russian",
+    "Hebrew"
+   ],
+   "a": 2,
+   "f": "The alphabet is named for Saint Cyril.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cyrillic_script"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Who directed the 1997 movie Titanic?",
+   "c": [
+    "Robert Zemeckis",
+    "Ridley Scott",
+    "Peter Jackson",
+    "James Cameron"
+   ],
+   "a": 3,
+   "f": "It won 11 Academy Awards.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "What kind of rock forms when lava or magma cools and hardens?",
+   "c": [
+    "Metamorphic",
+    "Igneous",
+    "Fossil",
+    "Sedimentary"
+   ],
+   "a": 1,
+   "f": "Granite and basalt are igneous rocks.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Igneous_rock"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which sea creature has no brain, only a net of nerves?",
+   "c": [
+    "Crab",
+    "Shark",
+    "Jellyfish",
+    "Octopus"
+   ],
+   "a": 2,
+   "f": "Jellyfish are older than the dinosaurs.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Jellyfish"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which machine did Johannes Gutenberg develop in Europe in the 1400s?",
+   "c": [
+    "Telescope",
+    "Compass",
+    "Steam engine",
+    "Printing press"
+   ],
+   "a": 3,
+   "f": "It helped books spread far faster than copying by hand.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which big-band leader known for In the Mood was born in Clarinda, Iowa?",
+   "c": [
+    "Glenn Miller",
+    "Duke Ellington",
+    "Tommy Dorsey",
+    "Benny Goodman"
+   ],
+   "a": 0,
+   "f": "He was born there in 1904.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Glenn_Miller"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which US state borders just one other state?",
+   "c": [
+    "Vermont",
+    "Delaware",
+    "Maine",
+    "Rhode Island"
+   ],
+   "a": 2,
+   "f": "It touches only New Hampshire.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Maine"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "film",
+   "l": 2,
+   "q": "Which actor voices Woody in the Toy Story movies?",
+   "c": [
+    "John Goodman",
+    "Tim Allen",
+    "Billy Crystal",
+    "Tom Hanks"
+   ],
+   "a": 3,
+   "f": "Tim Allen voices Buzz Lightyear.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Toy_Story_(franchise)"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which green herb is the main ingredient in pesto?",
+   "c": [
+    "Cilantro",
+    "Parsley",
+    "Basil",
+    "Mint"
+   ],
+   "a": 2,
+   "f": "Pesto comes from Genoa, in Italy.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pesto"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "What kind of animal is a Komodo dragon?",
+   "c": [
+    "A lizard",
+    "A crocodile",
+    "A salamander",
+    "A snake"
+   ],
+   "a": 0,
+   "f": "It is the biggest living lizard.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Komodo_dragon"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "Which winter sport mixes cross-country skiing with rifle shooting?",
+   "c": [
+    "Pentathlon",
+    "Decathlon",
+    "Biathlon",
+    "Triathlon"
+   ],
+   "a": 2,
+   "f": "It became an official Olympic sport in 1960.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Biathlon"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Lake Titicaca lies high in the Andes between Peru and which other country?",
+   "c": [
+    "Chile",
+    "Bolivia",
+    "Ecuador",
+    "Argentina"
+   ],
+   "a": 1,
+   "f": "Its surface is over 12,000 feet above sea level.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Lake_Titicaca"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "On the pH scale, what number is pure water?",
+   "c": [
+    "0",
+    "5",
+    "14",
+    "7"
+   ],
+   "a": 3,
+   "f": "Lower numbers are acids and higher ones are bases.",
+   "s": [
+    "https://en.wikipedia.org/wiki/PH"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which treaty formally ended World War I with Germany in 1919?",
+   "c": [
+    "Treaty of Versailles",
+    "Treaty of Tordesillas",
+    "Treaty of Paris",
+    "Treaty of Ghent"
+   ],
+   "a": 0,
+   "f": "It was signed in the Hall of Mirrors.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Which novel opens with the line Call me Ishmael?",
+   "c": [
+    "Treasure Island",
+    "Robinson Crusoe",
+    "Kidnapped",
+    "Moby-Dick"
+   ],
+   "a": 3,
+   "f": "Herman Melville published it in 1851.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Moby-Dick"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 3,
+   "q": "Which soft, flat, round hat is linked with France and the Basque region?",
+   "c": [
+    "Bowler",
+    "Beanie",
+    "Beret",
+    "Fedora"
+   ],
+   "a": 2,
+   "f": "Many armies and artists have worn it too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Beret"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "The Amana Colonies in Iowa were founded by settlers from which country?",
+   "c": [
+    "Sweden",
+    "Germany",
+    "The Netherlands",
+    "Norway"
+   ],
+   "a": 1,
+   "f": "They shared their work, meals and property until 1932.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Amana_Colonies"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "language",
+   "l": 1,
+   "q": "Big and large are examples of what kind of word pair?",
+   "c": [
+    "Idioms",
+    "Antonyms",
+    "Synonyms",
+    "Homophones"
+   ],
+   "a": 2,
+   "f": "Synonyms mean nearly the same thing.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Synonym"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "Which major tennis tournament is played on grass in London?",
+   "c": [
+    "Wimbledon",
+    "French Open",
+    "Australian Open",
+    "US Open"
+   ],
+   "a": 0,
+   "f": "It has been played since 1877.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "In what year did the first Harry Potter movie come out?",
+   "c": [
+    "1999",
+    "2001",
+    "2003",
+    "2005"
+   ],
+   "a": 1,
+   "f": "It was based on the first book in the series.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Which Egyptian queen allied with both Julius Caesar and Mark Antony?",
+   "c": [
+    "Isis",
+    "Nefertiti",
+    "Cleopatra",
+    "Hatshepsut"
+   ],
+   "a": 2,
+   "f": "She ruled Egypt until 30 BC.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cleopatra"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which cheese is traditionally paired with tomato and basil in a Caprese salad?",
+   "c": [
+    "Parmesan",
+    "Gorgonzola",
+    "Ricotta",
+    "Mozzarella"
+   ],
+   "a": 3,
+   "f": "The red, white and green match the Italian flag.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Caprese_salad"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Which cold desert covers much of Mongolia and northern China?",
+   "c": [
+    "Gobi",
+    "Mojave",
+    "Kalahari",
+    "Sahara"
+   ],
+   "a": 0,
+   "f": "Its winters can be very harsh.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Gobi_Desert"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which is the largest and lowest-pitched string instrument in a modern orchestra?",
+   "c": [
+    "Violin",
+    "Double bass",
+    "Cello",
+    "Viola"
+   ],
+   "a": 1,
+   "f": "It is also called the contrabass.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Double_bass"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "What is a female swan called?",
+   "c": [
+    "A pen",
+    "A hen",
+    "A cygnet",
+    "A cob"
+   ],
+   "a": 0,
+   "f": "A male is a cob and a baby is a cygnet.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Swan"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 4,
+   "q": "What is the SI unit of energy?",
+   "c": [
+    "Pascal",
+    "Watt",
+    "Newton",
+    "Joule"
+   ],
+   "a": 3,
+   "f": "It is named for the physicist James Prescott Joule.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Joule"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "Which is the biggest natural lake in Iowa?",
+   "c": [
+    "West Okoboji",
+    "Spirit Lake",
+    "Clear Lake",
+    "Storm Lake"
+   ],
+   "a": 1,
+   "f": "It covers more than 5,000 acres.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Spirit_Lake_(Iowa)"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Granny Smith and Honeycrisp are kinds of which fruit?",
+   "c": [
+    "Apple",
+    "Pear",
+    "Plum",
+    "Peach"
+   ],
+   "a": 0,
+   "f": "Honeycrisp is the official state fruit of Minnesota.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Honeycrisp"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 1,
+   "q": "Which planet is famous for its bright rings?",
+   "c": [
+    "Mercury",
+    "Mars",
+    "Venus",
+    "Saturn"
+   ],
+   "a": 3,
+   "f": "The rings are made mostly of water ice.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Rings_of_Saturn"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 2,
+   "q": "Which US document begins with the words We the People?",
+   "c": [
+    "The Bill of Rights",
+    "The Gettysburg Address",
+    "The Constitution",
+    "The Mayflower Compact"
+   ],
+   "a": 2,
+   "f": "It was written in Philadelphia in 1787.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 2,
+   "q": "NASA is said as one word but stands for several. What is such a word called?",
+   "c": [
+    "A homonym",
+    "An acronym",
+    "A palindrome",
+    "A prefix"
+   ],
+   "a": 1,
+   "f": "Scuba and laser are acronyms too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Acronym"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which marsupial from Tasmania is known for its loud screeches?",
+   "c": [
+    "Wombat",
+    "Quokka",
+    "Tasmanian devil",
+    "Numbat"
+   ],
+   "a": 2,
+   "f": "It has one of the strongest bites for its size of any mammal.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tasmanian_devil"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "Which swimming stroke is the fastest in a race?",
+   "c": [
+    "Butterfly",
+    "Freestyle",
+    "Backstroke",
+    "Breaststroke"
+   ],
+   "a": 1,
+   "f": "Most swimmers use the front crawl in freestyle races.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Freestyle_swimming"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Turkey, Ukraine and Bulgaria all have a shore on which sea?",
+   "c": [
+    "Black Sea",
+    "Baltic Sea",
+    "Aegean Sea",
+    "Red Sea"
+   ],
+   "a": 0,
+   "f": "Its deep water has almost no oxygen, so old shipwrecks last there.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Black_Sea"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "In which 2000 movie does a Roman general fight in the arena for revenge?",
+   "c": [
+    "Troy",
+    "Gladiator",
+    "Braveheart",
+    "Spartacus"
+   ],
+   "a": 1,
+   "f": "It won the Oscar for Best Picture.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Gladiator_(2000_film)"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which singer earned the title Queen of Soul?",
+   "c": [
+    "Tina Turner",
+    "Whitney Houston",
+    "Diana Ross",
+    "Aretha Franklin"
+   ],
+   "a": 3,
+   "f": "She was the first woman in the Rock and Roll Hall of Fame.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Aretha_Franklin"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "Jazz cornetist Bix Beiderbecke was born in which Iowa city on the Mississippi?",
+   "c": [
+    "Davenport",
+    "Keokuk",
+    "Dubuque",
+    "Muscatine"
+   ],
+   "a": 0,
+   "f": "He was born there in 1903.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Bix_Beiderbecke"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 1,
+   "q": "Which flat bread, made from corn or wheat, is used for tacos?",
+   "c": [
+    "Tortilla",
+    "Naan",
+    "Baguette",
+    "Pita"
+   ],
+   "a": 0,
+   "f": "The word means little cake in Spanish.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tortilla"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Which mountain range includes Mount Everest?",
+   "c": [
+    "Andes",
+    "Alps",
+    "Himalayas",
+    "Rockies"
+   ],
+   "a": 2,
+   "f": "The name means home of snow in Sanskrit.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Himalayas"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Which 1984 action movie gave us the line I'll be back?",
+   "c": [
+    "RoboCop",
+    "Predator",
+    "Total Recall",
+    "The Terminator"
+   ],
+   "a": 3,
+   "f": "The title robot was played by Arnold Schwarzenegger.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Terminator"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "How long is an Olympic swimming pool?",
+   "c": [
+    "100 meters",
+    "50 meters",
+    "25 meters",
+    "75 meters"
+   ],
+   "a": 1,
+   "f": "Short course races use pools half as long, 25 meters.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which land animal carries its baby the longest before birth?",
+   "c": [
+    "Hippo",
+    "Giraffe",
+    "Elephant",
+    "Rhinoceros"
+   ],
+   "a": 2,
+   "f": "The wait is nearly two years.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Elephant"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Earthquakes happen along cracks in the Earth's crust called what?",
+   "c": [
+    "Craters",
+    "Deltas",
+    "Ridges",
+    "Faults"
+   ],
+   "a": 3,
+   "f": "Sudden slips along faults cause most earthquakes.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Fault_(geology)"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which ancient North African city fought Rome in the Punic Wars?",
+   "c": [
+    "Troy",
+    "Carthage",
+    "Alexandria",
+    "Memphis"
+   ],
+   "a": 1,
+   "f": "Its general Hannibal marched an army with elephants over the Alps.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Punic_Wars"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the poem The Raven, first printed in 1845?",
+   "c": [
+    "Walt Whitman",
+    "Robert Frost",
+    "Emily Dickinson",
+    "Edgar Allan Poe"
+   ],
+   "a": 3,
+   "f": "The poem's speaker is visited by a raven at midnight.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Raven"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which girl group sang Independent Women in 2000?",
+   "c": [
+    "TLC",
+    "Spice Girls",
+    "Destiny's Child",
+    "Pussycat Dolls"
+   ],
+   "a": 2,
+   "f": "It was in the film Charlie's Angels.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Independent_Women_Part_I"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Which river forms most of Iowa's western border?",
+   "c": [
+    "Missouri",
+    "Des Moines",
+    "Platte",
+    "Big Sioux"
+   ],
+   "a": 0,
+   "f": "Omaha and Council Bluffs sit on either side of it.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "language",
+   "l": 1,
+   "q": "The marks in don't and it's are called what?",
+   "c": [
+    "Colons",
+    "Apostrophes",
+    "Hyphens",
+    "Brackets"
+   ],
+   "a": 1,
+   "f": "They show missing letters or ownership.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Apostrophe"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Black, green and oolong are all kinds of which drink?",
+   "c": [
+    "Coffee",
+    "Cocoa",
+    "Cider",
+    "Tea"
+   ],
+   "a": 3,
+   "f": "They all come from the same plant.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tea"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "In tennis, what is the score called when both players have 40?",
+   "c": [
+    "Deuce",
+    "Advantage",
+    "Tiebreak",
+    "Love"
+   ],
+   "a": 0,
+   "f": "The next point won after it is called advantage.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Glossary_of_tennis_terms"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 2,
+   "q": "In which 2004 Pixar film does a family of superheroes try to live quietly?",
+   "c": [
+    "Monsters, Inc.",
+    "Big Hero 6",
+    "The Incredibles",
+    "Megamind"
+   ],
+   "a": 2,
+   "f": "The family name is Parr.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Incredibles"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Reykjavik is the capital of which island country?",
+   "c": [
+    "Greenland",
+    "Finland",
+    "Ireland",
+    "Iceland"
+   ],
+   "a": 3,
+   "f": "It is the northernmost capital of a sovereign state.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Reykjav%C3%ADk"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the Little House on the Prairie books?",
+   "c": [
+    "Louisa May Alcott",
+    "L. M. Montgomery",
+    "Laura Ingalls Wilder",
+    "Beverly Cleary"
+   ],
+   "a": 2,
+   "f": "The family lived for a time in Burr Oak, Iowa.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Laura_Ingalls_Wilder"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "The musical The Music Man takes place in which made-up Iowa town?",
+   "c": [
+    "Cedar Grove",
+    "River City",
+    "Maple Hill",
+    "Harmony Falls"
+   ],
+   "a": 1,
+   "f": "Its writer, Meredith Willson, grew up in Mason City.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Music_Man"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Weather happens in which layer of Earth's atmosphere?",
+   "c": [
+    "Mesosphere",
+    "Ionosphere",
+    "Stratosphere",
+    "Troposphere"
+   ],
+   "a": 3,
+   "f": "It is the lowest layer, the one we live in.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Troposphere"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which seabird has the widest wingspan of any living bird?",
+   "c": [
+    "Albatross",
+    "Condor",
+    "Pelican",
+    "Osprey"
+   ],
+   "a": 0,
+   "f": "Its wings can span more than 11 feet.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Wandering_albatross"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 4,
+   "q": "Who led the first team to reach the South Pole, in 1911?",
+   "c": [
+    "Ernest Shackleton",
+    "Robert Peary",
+    "Roald Amundsen",
+    "Robert Scott"
+   ],
+   "a": 2,
+   "f": "Scott's team arrived about a month later.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Roald_Amundsen"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "language",
+   "l": 1,
+   "q": "Hot and cold are examples of what kind of word pair?",
+   "c": [
+    "Synonyms",
+    "Acronyms",
+    "Rhymes",
+    "Antonyms"
+   ],
+   "a": 3,
+   "f": "Antonyms have opposite meanings.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Opposite_(semantics)"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 1,
+   "q": "Which Disney princess has very long magic golden hair?",
+   "c": [
+    "Rapunzel",
+    "Cinderella",
+    "Belle",
+    "Ariel"
+   ],
+   "a": 0,
+   "f": "Her movie, Tangled, came out in 2010.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tangled"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "Which vitamin does your skin make when sunlight hits it?",
+   "c": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 2,
+   "f": "It helps the body use calcium.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Vitamin_D"
+   ]
+  },
+  {
+   "t": "life",
+   "l": 2,
+   "q": "How many inches are in one foot?",
+   "c": [
+    "10",
+    "14",
+    "16",
+    "12"
+   ],
+   "a": 3,
+   "f": "Three feet make one yard.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Foot_(unit)"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "What is the capital of Texas?",
+   "c": [
+    "Austin",
+    "San Antonio",
+    "Houston",
+    "Dallas"
+   ],
+   "a": 0,
+   "f": "The city is known for its live music.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Austin,_Texas"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "The Heisman Trophy goes to the best player in which sport?",
+   "c": [
+    "Soccer",
+    "College football",
+    "Baseball",
+    "Hockey"
+   ],
+   "a": 1,
+   "f": "It is named for the coach John Heisman.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Heisman_Trophy"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Who painted the ceiling of the Sistine Chapel in the early 1500s?",
+   "c": [
+    "Michelangelo",
+    "Titian",
+    "Raphael",
+    "Botticelli"
+   ],
+   "a": 0,
+   "f": "It took him about four years.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 3,
+   "q": "Hollandaise sauce is made from butter and which other main ingredient?",
+   "c": [
+    "Cream",
+    "Egg yolks",
+    "Flour",
+    "Cheese"
+   ],
+   "a": 1,
+   "f": "It is the sauce on eggs Benedict.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hollandaise_sauce"
+   ]
+  },
+  {
+   "t": "tv",
+   "l": 3,
+   "q": "On which reality show do designers compete while a mentor says make it work?",
+   "c": [
+    "Face Off",
+    "Top Chef",
+    "Project Runway",
+    "Queer Eye"
+   ],
+   "a": 2,
+   "f": "The show began in 2004.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Project_Runway",
+    "https://en.wikipedia.org/wiki/Tim_Gunn"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Effigy Mounds in Iowa preserves ancient earth mounds shaped like what?",
+   "c": [
+    "Stars",
+    "Animals",
+    "Boats",
+    "Pyramids"
+   ],
+   "a": 1,
+   "f": "Many of them are shaped like bears or birds.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Effigy_Mounds_National_Monument"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Which grain is the main ingredient in sake?",
+   "c": [
+    "Corn",
+    "Rye",
+    "Rice",
+    "Barley"
+   ],
+   "a": 2,
+   "f": "It is brewed more like beer than wine.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sake"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 2,
+   "q": "Which is the lightest of all the chemical elements?",
+   "c": [
+    "Hydrogen",
+    "Oxygen",
+    "Carbon",
+    "Helium"
+   ],
+   "a": 0,
+   "f": "It is the most common element in the universe.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Hydrogen"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 2,
+   "q": "What does MTV stand for?",
+   "c": [
+    "Music Trade Value",
+    "Movie Television",
+    "Modern Tunes Video",
+    "Music Television"
+   ],
+   "a": 3,
+   "f": "The channel began in 1981.",
+   "s": [
+    "https://en.wikipedia.org/wiki/MTV"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "How many toes does a typical cat have on each back paw?",
+   "c": [
+    "Four",
+    "Six",
+    "Three",
+    "Five"
+   ],
+   "a": 0,
+   "f": "The front paws have five.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Polydactyl_cat"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "Super Bowls are numbered using which kind of numerals?",
+   "c": [
+    "Binary numbers",
+    "Roman numerals",
+    "Tally marks",
+    "Greek numerals"
+   ],
+   "a": 1,
+   "f": "The first one was played in January 1967.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Super_Bowl"
+   ]
+  },
+  {
+   "t": "nature",
+   "l": 3,
+   "q": "Which tree-like grass is one of the fastest growing plants on Earth?",
+   "c": [
+    "Corn",
+    "Reed",
+    "Bamboo",
+    "Sugarcane"
+   ],
+   "a": 2,
+   "f": "Some kinds grow about three feet in a day.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Bamboo"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which famous Paris prison fortress was stormed on July 14, 1789?",
+   "c": [
+    "The Louvre",
+    "The Bastille",
+    "Versailles",
+    "The Tuileries"
+   ],
+   "a": 1,
+   "f": "The date is now France's national day.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the 1925 novel The Great Gatsby?",
+   "c": [
+    "Ernest Hemingway",
+    "John Steinbeck",
+    "William Faulkner",
+    "F. Scott Fitzgerald"
+   ],
+   "a": 3,
+   "f": "He was born in St. Paul, Minnesota.",
+   "s": [
+    "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Iowa raises more of which farm animal than any other state?",
+   "c": [
+    "Hogs",
+    "Turkeys",
+    "Cattle",
+    "Sheep"
+   ],
+   "a": 0,
+   "f": "There are several times more hogs than people in Iowa.",
+   "s": [
+    "https://www.iowapork.org/",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which strait separates Alaska from Russia?",
+   "c": [
+    "Hudson Strait",
+    "Bering Strait",
+    "Drake Passage",
+    "Davis Strait"
+   ],
+   "a": 1,
+   "f": "It is only about 50 miles wide.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Bering_Strait"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 2,
+   "q": "Kimchi, a spicy fermented cabbage dish, is a staple of which country's cooking?",
+   "c": [
+    "Thailand",
+    "South Korea",
+    "Japan",
+    "China"
+   ],
+   "a": 1,
+   "f": "It can also be made with radish and other vegetables.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Kimchi"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 2,
+   "q": "Old Faithful, a famous geyser, is in which US national park?",
+   "c": [
+    "Yosemite",
+    "Grand Teton",
+    "Yellowstone",
+    "Zion"
+   ],
+   "a": 2,
+   "f": "Yellowstone was the first national park in the world.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 3,
+   "q": "Players earn a green jacket for winning which golf tournament?",
+   "c": [
+    "The Masters",
+    "The US Open",
+    "The Open Championship",
+    "The PGA Championship"
+   ],
+   "a": 0,
+   "f": "It is played at Augusta National in Georgia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Masters_Tournament"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "Which of these languages grew out of Latin?",
+   "c": [
+    "German",
+    "Russian",
+    "Polish",
+    "Italian"
+   ],
+   "a": 3,
+   "f": "French, Spanish and Romanian did too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Romance_languages"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Who directed the Lord of the Rings movies?",
+   "c": [
+    "Tim Burton",
+    "Christopher Nolan",
+    "Peter Jackson",
+    "James Cameron"
+   ],
+   "a": 2,
+   "f": "The movies were filmed in New Zealand.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "Which composer wrote the Brandenburg Concertos?",
+   "c": [
+    "Handel",
+    "Telemann",
+    "Corelli",
+    "Bach"
+   ],
+   "a": 3,
+   "f": "He sent them to a German nobleman in 1721.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Brandenburg_Concertos"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Who was the first US president to live in the White House?",
+   "c": [
+    "George Washington",
+    "John Adams",
+    "Thomas Jefferson",
+    "James Madison"
+   ],
+   "a": 1,
+   "f": "Adams moved there in 1800, when the capital left Philadelphia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/White_House"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which blood type can be given to almost anyone in an emergency?",
+   "c": [
+    "AB positive",
+    "A positive",
+    "B negative",
+    "O negative"
+   ],
+   "a": 3,
+   "f": "Its red cells have none of the common surface markers.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Blood_type"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 4,
+   "q": "Which bird flies from the Arctic to the Antarctic and back each year?",
+   "c": [
+    "Albatross",
+    "Snow goose",
+    "Arctic tern",
+    "Puffin"
+   ],
+   "a": 2,
+   "f": "Its yearly round trip averages about 44,000 miles.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Arctic_tern"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "The dome of the Iowa State Capitol is covered in what?",
+   "c": [
+    "Gold leaf",
+    "Brick",
+    "Copper",
+    "Glass"
+   ],
+   "a": 0,
+   "f": "The thin sheets of gold are 23 karat.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iowa_State_Capitol"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "Matches in which sport are split into periods called chukkers?",
+   "c": [
+    "Croquet",
+    "Lacrosse",
+    "Rodeo",
+    "Polo"
+   ],
+   "a": 3,
+   "f": "Riders on horseback hit a ball with a mallet.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Polo"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 3,
+   "q": "A classic Reuben sandwich has rye bread, Swiss cheese, sauerkraut and which meat?",
+   "c": [
+    "Turkey",
+    "Roast beef",
+    "Corned beef",
+    "Ham"
+   ],
+   "a": 2,
+   "f": "Russian or Thousand Island dressing goes on too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Reuben_sandwich"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which animal is a mammal that lays eggs?",
+   "c": [
+    "Kangaroo",
+    "Koala",
+    "Armadillo",
+    "Platypus"
+   ],
+   "a": 3,
+   "f": "Echidnas lay eggs too.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Monotreme"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Which was Disney's first full-length animated movie, released in 1937?",
+   "c": [
+    "Bambi",
+    "Snow White",
+    "Cinderella",
+    "Pinocchio"
+   ],
+   "a": 1,
+   "f": "It was a huge hit and paid for a new studio.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "Pella, Iowa, holds a spring festival called Tulip Time to honor which heritage?",
+   "c": [
+    "German",
+    "Swedish",
+    "Dutch",
+    "Czech"
+   ],
+   "a": 2,
+   "f": "Dutch settlers founded the town in 1847.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Pella,_Iowa"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the 1960 novel To Kill a Mockingbird?",
+   "c": [
+    "Toni Morrison",
+    "Harper Lee",
+    "Maya Angelou",
+    "Truman Capote"
+   ],
+   "a": 1,
+   "f": "It is set in a small town in Alabama.",
+   "s": [
+    "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 3,
+   "q": "Which long draped garment is traditionally worn by many women in India?",
+   "c": [
+    "Sari",
+    "Dirndl",
+    "Kimono",
+    "Hanbok"
+   ],
+   "a": 0,
+   "f": "It can be from 4.5 to 9 yards long.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sari"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which is the longest river in Asia?",
+   "c": [
+    "Mekong",
+    "Ganges",
+    "Yangtze",
+    "Yellow River"
+   ],
+   "a": 2,
+   "f": "It flows across China to the East China Sea.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Yangtze"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 4,
+   "q": "Cells release energy from food in a process called what?",
+   "c": [
+    "Photosynthesis",
+    "Digestion",
+    "Fermentation",
+    "Cellular respiration"
+   ],
+   "a": 3,
+   "f": "Much of it happens in the cell's mitochondria.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cellular_respiration"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 4,
+   "q": "Which country was the first to let all women vote in national elections, in 1893?",
+   "c": [
+    "New Zealand",
+    "The US",
+    "Britain",
+    "Australia"
+   ],
+   "a": 0,
+   "f": "Women there first voted in November 1893.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "tv",
+   "l": 2,
+   "q": "Which cartoon family lives at 742 Evergreen Terrace in Springfield?",
+   "c": [
+    "The Griffins",
+    "The Flintstones",
+    "The Jetsons",
+    "The Simpsons"
+   ],
+   "a": 3,
+   "f": "The show began as shorts in 1987.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Simpsons"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 2,
+   "q": "The Iditarod is a long race across Alaska run by which animals?",
+   "c": [
+    "Horses",
+    "Sled dogs",
+    "Reindeer",
+    "Camels"
+   ],
+   "a": 1,
+   "f": "It covers close to 1,000 miles.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 3,
+   "q": "Which is the biggest of all the big cats?",
+   "c": [
+    "Tiger",
+    "Jaguar",
+    "Leopard",
+    "Lion"
+   ],
+   "a": 0,
+   "f": "A big male can weigh more than 500 pounds.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Tiger"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 3,
+   "q": "Nairobi is the capital of which East African country?",
+   "c": [
+    "Ethiopia",
+    "Tanzania",
+    "Kenya",
+    "Uganda"
+   ],
+   "a": 2,
+   "f": "Wild animals live in a national park right next to the city.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Nairobi"
+   ]
+  },
+  {
+   "t": "film",
+   "l": 3,
+   "q": "Which 2008 Pixar movie follows a small robot cleaning up a deserted Earth?",
+   "c": [
+    "WALL-E",
+    "Monsters, Inc.",
+    "Cars",
+    "Ratatouille"
+   ],
+   "a": 0,
+   "f": "Its hero speaks very few words.",
+   "s": [
+    "https://en.wikipedia.org/wiki/WALL-E"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "In Hawaiian, aloha means hello, goodbye and what else?",
+   "c": [
+    "Thanks",
+    "Welcome",
+    "Love",
+    "Friend"
+   ],
+   "a": 2,
+   "f": "Mahalo is the word for thank you.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Aloha"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which element has the chemical symbol Na?",
+   "c": [
+    "Sodium",
+    "Neon",
+    "Nitrogen",
+    "Nickel"
+   ],
+   "a": 0,
+   "f": "The symbol comes from the Latin word natrium.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sodium"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "The 1969 Woodstock music festival was held in which state?",
+   "c": [
+    "Vermont",
+    "New York",
+    "Pennsylvania",
+    "California"
+   ],
+   "a": 1,
+   "f": "It took place on a farm in the town of Bethel.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Woodstock"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 4,
+   "q": "Which rich Mexican sauce is made with chilies and often a little chocolate?",
+   "c": [
+    "Guacamole",
+    "Salsa",
+    "Pico de gallo",
+    "Mole"
+   ],
+   "a": 3,
+   "f": "Mole poblano comes from the city of Puebla.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Mole_(sauce)"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 3,
+   "q": "The University of Northern Iowa is in which Iowa city on the Cedar River?",
+   "c": [
+    "Iowa City",
+    "Cedar Falls",
+    "Waterloo",
+    "Ames"
+   ],
+   "a": 1,
+   "f": "Its teams are called the Panthers.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Cedar_Falls,_Iowa",
+    "https://en.wikipedia.org/wiki/University_of_Northern_Iowa"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "animals",
+   "l": 2,
+   "q": "Which sense do dogs rely on most?",
+   "c": [
+    "Touch",
+    "Sight",
+    "Taste",
+    "Smell"
+   ],
+   "a": 3,
+   "f": "A dog's nose has up to 300 million scent receptors.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Dog_anatomy"
+   ]
+  },
+  {
+   "t": "fashion",
+   "l": 2,
+   "q": "What is the traditional Japanese robe tied with a wide sash called?",
+   "c": [
+    "Hanbok",
+    "Kimono",
+    "Poncho",
+    "Cheongsam"
+   ],
+   "a": 1,
+   "f": "The sash is called an obi.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Kimono"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 3,
+   "q": "Who wrote the 1951 novel The Catcher in the Rye?",
+   "c": [
+    "Jack Kerouac",
+    "Kurt Vonnegut",
+    "J. D. Salinger",
+    "Ray Bradbury"
+   ],
+   "a": 2,
+   "f": "The narrator is a teenager named Holden.",
+   "s": [
+    "https://en.wikipedia.org/wiki/The_Catcher_in_the_Rye"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 3,
+   "q": "On which instrument was Louis Armstrong most famous?",
+   "c": [
+    "Trumpet",
+    "Trombone",
+    "Clarinet",
+    "Saxophone"
+   ],
+   "a": 0,
+   "f": "He was born in New Orleans.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Louis_Armstrong"
+   ]
+  },
+  {
+   "t": "food",
+   "l": 3,
+   "q": "Which spice gives most yellow curry its color?",
+   "c": [
+    "Cinnamon",
+    "Turmeric",
+    "Cumin",
+    "Paprika"
+   ],
+   "a": 1,
+   "f": "It is also a relative of ginger.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Turmeric"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "Which green pigment in leaves absorbs sunlight for the plant?",
+   "c": [
+    "Chlorophyll",
+    "Insulin",
+    "Melanin",
+    "Keratin"
+   ],
+   "a": 0,
+   "f": "It soaks up mostly blue and red light.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Chlorophyll"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 4,
+   "q": "At most how many clubs may a golfer carry in a round?",
+   "c": [
+    "16",
+    "18",
+    "12",
+    "14"
+   ],
+   "a": 3,
+   "f": "Players may not share clubs with each other.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Golf_club"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 4,
+   "q": "Which Chinese dynasty built most of the Great Wall that tourists visit today?",
+   "c": [
+    "Qing",
+    "Ming",
+    "Han",
+    "Tang"
+   ],
+   "a": 1,
+   "f": "Most of that wall was built in the 1300s to 1600s.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which sea in the Atlantic has no coast and is named for floating seaweed?",
+   "c": [
+    "Sargasso Sea",
+    "Arabian Sea",
+    "Bering Sea",
+    "Coral Sea"
+   ],
+   "a": 0,
+   "f": "Currents, not land, mark its edges.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Sargasso_Sea"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "Which Iowa-born scientist won the 1970 Nobel Peace Prize for helping grow more food?",
+   "c": [
+    "Henry Wallace",
+    "George Washington Carver",
+    "Norman Borlaug",
+    "Luther Burbank"
+   ],
+   "a": 2,
+   "f": "He grew up on a farm near Cresco, Iowa.",
+   "s": [
+    "https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/"
+   ]
+  }
+ ],
+ [
+  {
+   "t": "food",
+   "l": 3,
+   "q": "Which cold tomato soup comes from Spain?",
+   "c": [
+    "Minestrone",
+    "Borscht",
+    "Bisque",
+    "Gazpacho"
+   ],
+   "a": 3,
+   "f": "It began in the region of Andalusia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Gazpacho"
+   ]
+  },
+  {
+   "t": "books",
+   "l": 2,
+   "q": "Who created the bear Winnie-the-Pooh?",
+   "c": [
+    "Lewis Carroll",
+    "Kenneth Grahame",
+    "A. A. Milne",
+    "Beatrix Potter"
+   ],
+   "a": 2,
+   "f": "Pooh was named for a real bear called Winnipeg.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Winnie-the-Pooh"
+   ]
+  },
+  {
+   "t": "language",
+   "l": 3,
+   "q": "The word alphabet comes from the first two letters of which alphabet?",
+   "c": [
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Greek"
+   ],
+   "a": 3,
+   "f": "Those letters are alpha and beta.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Alphabet"
+   ]
+  },
+  {
+   "t": "science",
+   "l": 3,
+   "q": "About how fast does light travel in empty space?",
+   "c": [
+    "93,000 miles a second",
+    "1,860,000 miles a second",
+    "186,000 miles a second",
+    "18,600 miles a second"
+   ],
+   "a": 2,
+   "f": "Sunlight takes about eight minutes to reach Earth.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Speed_of_light"
+   ]
+  },
+  {
+   "t": "history",
+   "l": 3,
+   "q": "Which was the first lasting English settlement in America, founded in 1607?",
+   "c": [
+    "Plymouth",
+    "Jamestown",
+    "Roanoke",
+    "Salem"
+   ],
+   "a": 1,
+   "f": "It was in what is now Virginia.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Jamestown,_Virginia"
+   ]
+  },
+  {
+   "t": "music",
+   "l": 4,
+   "q": "Which American composer wrote Rhapsody in Blue?",
+   "c": [
+    "Aaron Copland",
+    "Leonard Bernstein",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "a": 3,
+   "f": "It premiered in New York in 1924.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Rhapsody_in_Blue"
+   ]
+  },
+  {
+   "t": "animals",
+   "l": 4,
+   "q": "What is a baby bat called?",
+   "c": [
+    "A pup",
+    "A chick",
+    "A kit",
+    "A cub"
+   ],
+   "a": 0,
+   "f": "Most bats give birth to a single pup at a time.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Bat"
+   ]
+  },
+  {
+   "t": "geography",
+   "l": 4,
+   "q": "Which is the longest mountain range on land?",
+   "c": [
+    "The Rockies",
+    "The Alps",
+    "The Andes",
+    "The Himalayas"
+   ],
+   "a": 2,
+   "f": "It runs along the west side of South America.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Andes"
+   ]
+  },
+  {
+   "t": "sports",
+   "l": 4,
+   "q": "Which figure skating jump, first landed in 1882, is named for a Norwegian skater?",
+   "c": [
+    "The Axel",
+    "The Salchow",
+    "The toe loop",
+    "The Lutz"
+   ],
+   "a": 0,
+   "f": "It is the only jump that begins skating forward.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Axel_jump"
+   ]
+  },
+  {
+   "t": "iowa",
+   "l": 4,
+   "q": "The University of Iowa's football stadium is named for which Heisman Trophy winner?",
+   "c": [
+    "Hayden Fry",
+    "Nile Kinnick",
+    "Kirk Ferentz",
+    "Forest Evashevski"
+   ],
+   "a": 1,
+   "f": "He won the award in 1939.",
+   "s": [
+    "https://en.wikipedia.org/wiki/Nile_Kinnick"
+   ]
+  }
+ ]
+]

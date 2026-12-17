@@ -24,6 +24,7 @@ import {
 import { resultsForDay } from '../daily/results';
 import { allNapping, currentStreak, resolveToday, sudokuResumeFor, type DaySource, type HomeToday, type Today } from '../daily/today';
 import type { LevelResults as LevelResultsData, PlayState } from '../game/play';
+import { GAMES } from '../games';
 import type { Level } from '../levels/types';
 import { LevelResults, PlayLevel, SudokuPlay, SudokuResults } from '../screens';
 import type { Difficulty } from '../sudoku/difficulty';
@@ -42,8 +43,8 @@ import {
   type GameEntry,
   type GameId,
 } from './DailyScreens';
-import { hasMapLevel, hasSave, hasShowLevel, hasWordLevel, mapSaveKey, showSaveKey, wordSaveKey } from './gameSaves';
-import { SAVED_GAMES, type SavedGame, type SavedGameId, type SavedResult } from './savedGames';
+import { hasMapLevel, hasSave, hasShowLevel, hasWordLevel, mapSaveKey, miniGameSaveKey, showSaveKey, wordSaveKey } from './gameSaves';
+import { SAVED_GAMES, SAVED_GAME_ORDER, type SavedGame, type SavedGameId, type SavedResult } from './savedGames';
 import { GREETING } from './greeting';
 import { WORDS, dayDateLabel, savedScoreLabel, sudokuDetail, sudokuTimeLabel } from './labels';
 import { rewardPhotoFor } from './rewardPhotos';
@@ -70,6 +71,8 @@ interface DailyAppProps {
   mapDays?: (day: number) => boolean;
   /** Which days have a Blueberry Show Level. Defaults to the bundled ones. */
   showDays?: (day: number) => boolean;
+  /** Whether the games in src/games/ show. On unless a sample run or a test says otherwise. */
+  miniGames?: boolean;
   /** The account server. Left out, the app has no accounts, as in a rehearsal. */
   accountApi?: AccountApi | null;
 }
@@ -114,6 +117,7 @@ export function DailyApp({
   wordDays = hasWordLevel,
   mapDays = hasMapLevel,
   showDays = hasShowLevel,
+  miniGames = true,
   accountApi = null,
 }: DailyAppProps) {
   const levels = useMemo(() => levelsProp ?? loadLevels(), [levelsProp]);
@@ -150,15 +154,24 @@ export function DailyApp({
       word: source(wordDays, wordSaveKey),
       map: source(mapDays, mapSaveKey),
       show: source(showDays, showSaveKey),
+      games: miniGames
+        ? Object.fromEntries(
+            GAMES.map(({ id, firstDay, puzzles }) => [
+              id,
+              { firstDay, ...source((day) => day >= firstDay && day < firstDay + puzzles, (day) => miniGameSaveKey(id, day)) },
+            ]),
+          )
+        : {},
       progress,
     });
-  }, [now, levels, sudokuLevels, progress, storage, wordDays, mapDays, showDays, view]);
+  }, [now, levels, sudokuLevels, progress, storage, wordDays, mapDays, showDays, miniGames, view]);
   useRefreshWhenTheDayChanges(today, clock, refresh);
 
   // The Games' own part-played saves, for every day so far.
   const clearStarted = useCallback(() => {
     for (let day = dayNumberFor(clock()); day >= 1; day -= 1) {
-      for (const key of [wordSaveKey(day), mapSaveKey(day), showSaveKey(day)]) storage?.removeItem?.(key);
+      const keys = [wordSaveKey(day), mapSaveKey(day), showSaveKey(day), ...GAMES.map(({ id }) => miniGameSaveKey(id, day))];
+      for (const key of keys) storage?.removeItem?.(key);
     }
   }, [clock, storage]);
   const account = useAccount({ api: accountApi, storage, progress, progressRef, updateProgress, clearStarted });
@@ -300,7 +313,7 @@ export function DailyApp({
 
   if (view.kind === 'saved-play') {
     const { game: id, day, counts } = view;
-    const game = SAVED_GAMES[id];
+    const game = SAVED_GAMES[id]!;
     const isToday = today.kind !== 'countdown' && day === today.day;
     return (
       <Suspense fallback={null}>
@@ -374,7 +387,7 @@ export function DailyApp({
       rows: sudokuRows(today),
       openEarlier: openEarlierSudokuDay,
     },
-    ...SAVED_GAME_ORDER.map((id) => savedGameDescriptor(SAVED_GAMES[id], today, setView, openSavedDay)),
+    ...SAVED_GAME_ORDER.map((id) => savedGameDescriptor(SAVED_GAMES[id]!, today, setView, openSavedDay)).filter((game) => game !== null),
   ];
 
   const withEarlierDays = games.filter((game) => game.rows.length > 0);
@@ -399,7 +412,7 @@ export function DailyApp({
 
   if (view.kind === 'saved-result') {
     const { game: id, day, justSolved, replay } = view;
-    const game = SAVED_GAMES[id];
+    const game = SAVED_GAMES[id]!;
     const saved = game.resultFor(progress, day);
     const isToday = day === today.day;
     const back = (
@@ -606,17 +619,15 @@ interface GameDescriptor {
   openEarlier: (day: number) => void;
 }
 
-/** The Games after Rare Answers and Sudoku, in home screen order. */
-const SAVED_GAME_ORDER: readonly SavedGameId[] = ['word', 'map', 'show'];
-
 function savedGameDescriptor(
   game: SavedGame,
   today: HomeToday,
   setView: (view: View) => void,
   openDay: (game: SavedGame, day: number) => void,
-): GameDescriptor {
-  const base = { name: game.name, detail: game.detail };
+): GameDescriptor | null {
+  const base = { name: game.name, detail: game.detail, small: game.small };
   const state = game.today(today);
+  if (state === null) return null;
   const card: GameEntry =
     state.kind === 'napping'
       ? { ...base, status: 'napping' }

@@ -1,0 +1,56 @@
+# Days 6 to 10
+# Day 6
+food:1 | Which fruit is dried to make prunes? | Plum | Grape ; Apricot ; Fig | Prunes are dried plums of certain varieties. | https://en.wikipedia.org/wiki/Prune
+animals:1 | Which sea animal has a hard shell and walks sideways? | Crab | Lobster ; Shrimp ; Snail | Most crabs scuttle sideways, though a few walk forward. | https://en.wikipedia.org/wiki/Crab
+sports:1 | In soccer, which player is allowed to use their hands? | Goalkeeper | Striker ; Defender ; Winger | The rules first named a separate goalkeeper in 1871. | https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)
+science:1 | Which of these metals is pulled toward a magnet? | Iron | Gold ; Copper ; Aluminum | Steel is pulled too, because it is mostly iron. | https://en.wikipedia.org/wiki/Magnet
+language:2 | Which of these words stays the same in the plural? | Sheep | Goose ; Mouse ; Child | Deer and moose do too. | https://en.wikipedia.org/wiki/English_plurals
+film:2 | In the 2001 movie Shrek, what kind of creature is Shrek? | An ogre | A troll ; A giant ; A goblin | It won the first Oscar given for Best Animated Feature. | https://en.wikipedia.org/wiki/Shrek
+iowa:2 | Iowa painter Grant Wood is best known for which 1930 painting? | American Gothic | Nighthawks ; Freedom from Want ; The Gleaners | The house in the painting is in Eldon, Iowa. | https://en.wikipedia.org/wiki/American_Gothic
+geography:2 | Which US state is nicknamed the Lone Star State? | Texas | Oklahoma ; Arizona ; New Mexico | Its flag has a single white star on a blue stripe. | https://en.wikipedia.org/wiki/Flag_of_Texas
+music:3 | In music, what does crescendo tell a player to do? | Get louder | Get faster ; Get softer ; Stop playing | It comes from an Italian word meaning growing. | https://en.wikipedia.org/wiki/Crescendo
+history:3 | Whose soldiers made a famous stand at Thermopylae in 480 BC? | Sparta | Troy ; Athens ; Carthage | About 300 Spartans fought there beside allied Greek forces. | https://en.wikipedia.org/wiki/Battle_of_Thermopylae
+# Day 7
+food:1 | Which vegetable is famous for making people cry as it is cut? | Onion | Carrot ; Pepper ; Celery | Cutting it releases a gas that stings the eyes. | https://en.wikipedia.org/wiki/Onion
+animals:1 | Which flightless bird lives in Antarctica and swims very well? | Penguin | Ostrich ; Emu ; Kiwi | Its wings work like flippers in the water. | https://en.wikipedia.org/wiki/Penguin
+sports:2 | Which country hosted the first modern Olympic Games in 1896? | Greece | France ; Italy ; England | They were held in Athens. | https://en.wikipedia.org/wiki/1896_Summer_Olympics
+tv:2 | On which game show do players open numbered cases hoping for a big prize? | Deal or No Deal | Wheel of Fortune ; Family Feud ; Jeopardy! | The US version began in 2005 with Howie Mandel. | https://en.wikipedia.org/wiki/Deal_or_No_Deal_(American_game_show)
+geography:2 | Which is the smallest country in the world by area? | Vatican City | Monaco ; Malta ; San Marino | It sits inside the city of Rome. | https://en.wikipedia.org/wiki/Vatican_City
+science:2 | Which planet is famous for its Great Red Spot, a giant storm? | Jupiter | Mars ; Saturn ; Neptune | Astronomers first recorded it in 1831. | https://en.wikipedia.org/wiki/Great_Red_Spot
+history:3 | Which divided city's wall came down in 1989? | Berlin | Vienna ; Budapest ; Prague | East and West Germany reunited in 1990. | https://en.wikipedia.org/wiki/Berlin_Wall
+language:3 | Words like buzz, sizzle and meow imitate a sound. What is that called? | Onomatopoeia | Alliteration ; Metaphor ; Idiom | Pow and splash are other examples. | https://en.wikipedia.org/wiki/Onomatopoeia
+music:3 | Which pop singer released the 2008 album Fearless? | Taylor Swift | Katy Perry ; Miley Cyrus ; Kelly Clarkson | It won Album of the Year at the 2010 Grammys. | https://en.wikipedia.org/wiki/Fearless_(Taylor_Swift_album)
+nature:3 | What do we call the colorful arc made when sunlight passes through raindrops? | A rainbow | A halo ; An aurora ; A mirage | It has seven traditional color names, from red to violet. | https://en.wikipedia.org/wiki/Rainbow
+# Day 8
+food:1 | Which of these fruits is a citrus? | Lemon | Apple ; Mango ; Peach | Citrus fruits are rich in vitamin C. | https://en.wikipedia.org/wiki/Citrus
+geography:1 | Everglades National Park is a huge wetland in which state? | Florida | Louisiana ; Georgia ; Alabama | It was the first national park created to protect its variety of wildlife. | https://www.nps.gov/ever/index.htm
+sports:2 | How many players does a baseball team have in the field at one time? | Nine | Eight ; Ten ; Eleven | Three outfielders, four infielders, a pitcher and a catcher. | https://en.wikipedia.org/wiki/Baseball_positions
+animals:2 | Which animal is the biggest on Earth? | Blue whale | African elephant ; Whale shark ; Giraffe | It can grow longer than 80 feet. | https://en.wikipedia.org/wiki/Blue_whale
+fashion:2 | Which Italian city hosts one of the four big fashion weeks? | Milan | Naples ; Venice ; Turin | The others are in New York, London and Paris. | https://en.wikipedia.org/wiki/Milan_Fashion_Week
+books:2 | In Alice in Wonderland, what does Alice follow down a rabbit hole? | A white rabbit | A black cat ; A blue bird ; A red fox | The book was written by Lewis Carroll in 1865. | https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland
+life:2 | How many sides does a stop sign have? | Eight | Five ; Six ; Ten | Its shape lets drivers recognize it even from behind. | https://en.wikipedia.org/wiki/Stop_sign
+science:3 | Which part of the plant makes seeds? | Flower | Root ; Stem ; Leaf | After a flower is pollinated, seeds can grow inside it. | https://en.wikipedia.org/wiki/Flower
+iowa:3 | Which Iowa city is home to Iowa State University? | Ames | Dubuque ; Ottumwa ; Mason City | Iowa State is known for its Cyclones teams. | https://en.wikipedia.org/wiki/Ames,_Iowa
+music:3 | Which string instrument has seven foot pedals that change its pitches? | Harp | Cello ; Banjo ; Dulcimer | A full-size concert harp has 47 strings. | https://en.wikipedia.org/wiki/Pedal_harp
+# Day 9
+food:2 | Which country is the home of the dish paella? | Spain | Portugal ; Mexico ; Greece | It began near Valencia as a rice dish cooked over a fire. | https://en.wikipedia.org/wiki/Paella
+animals:2 | Bats and dolphins find things with sound echoes. What is that skill called? | Echolocation | Mimicry ; Camouflage ; Hibernation | Bats make high squeaks and listen for what bounces back. | https://en.wikipedia.org/wiki/Animal_echolocation
+sports:2 | In which sport do teams compete for the Stanley Cup? | Ice hockey | Baseball ; Soccer ; Lacrosse | The cup is named for Lord Stanley, a governor general of Canada. | https://en.wikipedia.org/wiki/Stanley_Cup
+geography:2 | Which country is the largest in the world by area? | Russia | Canada ; China ; Brazil | It spans eleven time zones. | https://en.wikipedia.org/wiki/Russia
+film:2 | Which movie features a clownfish father searching the ocean for his son? | Finding Nemo | Shark Tale ; The Little Mermaid ; Moana | It came out in 2003. | https://en.wikipedia.org/wiki/Finding_Nemo
+history:3 | Which pharaoh's tomb, found in 1922, held a famous golden burial mask? | Tutankhamun | Ramses II ; Cleopatra ; Khufu | Howard Carter found the tomb in Egypt's Valley of the Kings. | https://en.wikipedia.org/wiki/Tutankhamun
+science:3 | What is the hardest natural substance on Earth? | Diamond | Quartz ; Steel ; Granite | It is made of carbon atoms packed in a tight pattern. | https://en.wikipedia.org/wiki/Diamond
+nature:3 | Which is the only continent with no permanent human residents? | Antarctica | Australia ; Greenland ; Europe | Only research staff stay there, and they rotate. | https://en.wikipedia.org/wiki/Antarctica
+iowa:3 | Which Iowa river city has a steep bluff cable car, the Fenelon Place Elevator? | Dubuque | Davenport ; Burlington ; Clinton | It was first built in 1882 so a banker could ride home for lunch. | https://en.wikipedia.org/wiki/Fenelon_Place_Elevator
+language:3 | In Italian, ciao is used to say hello and what else? | Goodbye | Thank you ; Please ; Sorry | It began as a Venetian greeting meaning your servant. | https://en.wiktionary.org/wiki/ciao
+# Day 10
+food:1 | Which dairy product is churned to make butter? | Cream | Cheese ; Yogurt ; Whey | Churning separates the fat from the buttermilk. | https://en.wikipedia.org/wiki/Butter
+animals:1 | Which big cat lives in a family group called a pride? | Lion | Tiger ; Leopard ; Cheetah | A pride has related females, their cubs and a few males. | https://en.wikipedia.org/wiki/Lion
+sports:2 | How many points is a touchdown worth in American football? | Six | Three ; Five ; Seven | A kick after the touchdown can add one more. | https://en.wikipedia.org/wiki/Touchdown
+geography:2 | Which sea lies between southern Europe and northern Africa? | Mediterranean | Caspian ; Black ; Red | The name means in the middle of the land. | https://en.wikipedia.org/wiki/Mediterranean_Sea
+science:2 | What force slows two surfaces as they slide against each other? | Friction | Gravity ; Inertia ; Buoyancy | It turns some of the motion into heat. | https://en.wikipedia.org/wiki/Friction
+film:2 | Which 1993 movie brings dinosaurs back to life on an island park? | Jurassic Park | Jumanji ; Godzilla ; King Kong | It was based on a Michael Crichton novel. | https://en.wikipedia.org/wiki/Jurassic_Park_(film)
+books:3 | Who wrote the novel Little Women? | Louisa May Alcott | Jane Austen ; Emily Bronte ; L. M. Montgomery | The first part came out in 1868. | https://en.wikipedia.org/wiki/Little_Women
+history:3 | Which document, sealed in 1215, limited the power of the English king? | Magna Carta | Domesday Book ; Mayflower Compact ; Bill of Rights | King John agreed to it at a meadow called Runnymede. | https://en.wikipedia.org/wiki/Magna_Carta
+fashion:3 | Which designer is famous for shoes with shiny red soles? | Christian Louboutin | Jimmy Choo ; Manolo Blahnik ; Salvatore Ferragamo | He first painted a sole with red nail polish in the early 1990s. | https://en.wikipedia.org/wiki/Christian_Louboutin
+iowa:4 | The loose-meat sandwich chain Maid-Rite began in which Iowa town? | Muscatine | Mason City ; Clear Lake ; Oskaloosa | It opened there in 1926. | https://en.wikipedia.org/wiki/Maid-Rite

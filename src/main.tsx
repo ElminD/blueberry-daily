@@ -20,7 +20,12 @@ const mapPreview = isMapPreview(window.location.search);
 // ?show (or ?show=<day>): The Blueberry Show (#88).
 const ShowRoute = lazy(() => import('./show/ShowRoute').then((m) => ({ default: m.ShowRoute })));
 
+// ?game=<id>&puzzle=<n>: one of the games in src/games/.
+const GamePreview = lazy(() => import('./games/GamePreview'));
+const gamePreview = new URLSearchParams(window.location.search).has('game');
+
 function Root() {
+  if (gamePreview) return <GamePreview />;
   if (wordPreview) return <WordPreview />;
   if (mapPreview) return <MapPreview />;
   if (isShowRoute(window.location.search)) return <ShowRoute />;

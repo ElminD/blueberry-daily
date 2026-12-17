@@ -1,0 +1,324 @@
+/*
+ * Four of a Kind. The four groups run from easiest to hardest and each has its own color AND a pixel
+ * symbol (a square, a circle, a triangle, a diamond), so color is never the only clue.
+ */
+:root {
+  --g-groups-0: var(--bb-rare);
+  --g-groups-1: var(--bb-success);
+  --g-groups-2: #8fc1f0;
+  --g-groups-3: var(--bb-pink);
+}
+
+.g-groups-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.g-groups-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-groups-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-groups-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.g-groups-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
+.g-groups-intro.bb-text {
+  line-height: 1.15;
+}
+
+.g-groups-mistakes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--bb-page-text-muted);
+}
+
+.g-groups-pips {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.g-groups-pip {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--bb-navy);
+  background: transparent;
+}
+
+.g-groups-pip--on {
+  background: var(--bb-navy);
+}
+
+/* The board: found bars first, then the tiles that are left. A row is as tall as a bar. */
+.g-groups-board {
+  --gg-gap: 6px;
+  --gg-row: clamp(46px, calc((100vh - 285px) / 4.3), 78px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gg-gap);
+}
+
+@supports (height: 1dvh) {
+  .g-groups-board {
+    --gg-row: clamp(46px, calc((100dvh - 285px) / 4.3), 78px);
+  }
+}
+
+.g-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gg-gap);
+}
+
+.g-groups-tile {
+  --frame-fill: var(--bb-cream);
+  --frame-depth: 3px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: var(--gg-row);
+  margin-bottom: 3px;
+  padding: 2px 5px;
+  cursor: pointer;
+  color: var(--bb-navy);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  touch-action: manipulation;
+}
+
+.g-groups-tile--l8 {
+  font-size: 1.1rem;
+}
+
+.g-groups-tile--l9 {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.g-groups-tile--l10 {
+  font-size: 0.9rem;
+  letter-spacing: 0;
+}
+
+.g-groups-tile--l12 {
+  font-size: 0.8rem;
+  letter-spacing: 0;
+}
+
+.g-groups-tile__text {
+  position: relative;
+  z-index: 1;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+
+/* Picked: dark tile with light letters and a small tick, so it does not rely on color alone. */
+.g-groups-tile--on {
+  --frame-fill: var(--bb-navy);
+  --frame-hi: var(--bb-slate);
+  color: var(--bb-cream);
+}
+
+.g-groups-tile__tick {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  background: var(--bb-rare);
+  z-index: 1;
+}
+
+.g-groups-tile:disabled {
+  cursor: default;
+}
+
+@media (hover: hover) {
+  .g-groups-tile:hover:not(:disabled):not(.g-groups-tile--on) {
+    --frame-fill: var(--bb-pink-light);
+  }
+}
+
+.g-groups-bar {
+  height: var(--gg-row);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 2px var(--space-2);
+  border: 3px solid var(--bb-navy);
+  color: var(--bb-navy);
+  text-align: center;
+  line-height: 1.05;
+}
+
+.g-groups-bar--0 {
+  background: var(--g-groups-0);
+}
+.g-groups-bar--1 {
+  background: var(--g-groups-1);
+}
+.g-groups-bar--2 {
+  background: var(--g-groups-2);
+}
+.g-groups-bar--3 {
+  background: var(--g-groups-3);
+}
+
+/* Groups she did not find are shown dashed and paler. */
+.g-groups-bar--missed {
+  border-style: dashed;
+}
+
+.g-groups-bar__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.g-groups-bar__tiles {
+  font-size: 1rem;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.g-groups-symbol {
+  flex: none;
+}
+
+.g-groups-message {
+  min-height: 1.4em;
+  text-align: center;
+  font-size: var(--text-md);
+  line-height: 1.15;
+}
+
+.g-groups-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+
+.g-groups-action.bb-button {
+  padding-inline: var(--space-2);
+  min-width: 0;
+}
+
+.g-groups-check.bb-button:disabled,
+.g-groups-action.bb-button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* Results. */
+.g-groups-results__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.g-groups-results__bars .g-groups-bar {
+  height: auto;
+  min-height: 52px;
+  padding-block: 6px;
+}
+
+.g-groups-guesses {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.g-groups-guess {
+  display: flex;
+  gap: 4px;
+}
+
+.g-groups-chip {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--bb-navy);
+  color: var(--bb-navy);
+}
+
+.g-groups-chip--0 {
+  background: var(--g-groups-0);
+}
+.g-groups-chip--1 {
+  background: var(--g-groups-1);
+}
+.g-groups-chip--2 {
+  background: var(--g-groups-2);
+}
+.g-groups-chip--3 {
+  background: var(--g-groups-3);
+}
+
+@media (max-width: 340px) {
+  .g-groups-board {
+    --gg-gap: 5px;
+  }
+  .g-groups-tile {
+    padding-inline: 2px;
+    font-size: 1.15rem;
+  }
+  .g-groups-tile--l8 {
+    font-size: 1rem;
+  }
+  .g-groups-tile--l9 {
+    font-size: 0.88rem;
+  }
+  .g-groups-tile--l10 {
+    font-size: 0.78rem;
+  }
+  .g-groups-tile--l12 {
+    font-size: 0.7rem;
+  }
+}

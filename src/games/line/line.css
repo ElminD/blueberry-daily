@@ -1,0 +1,323 @@
+/*
+ * Finish the Line. Her line is dashed with square dots in rose, the real line is solid with round dots in
+ * navy, so the two differ by shape as well as color.
+ */
+.g-line-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.g-line-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-line-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-line-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.g-line-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
+.g-line-titlebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  line-height: 1;
+}
+
+.g-line-unit.bb-text {
+  line-height: 1;
+  margin: 0;
+}
+
+.g-line-title.bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.g-line-board {
+  background: var(--bb-cream);
+  outline: 2px solid var(--bb-outline);
+  outline-offset: -2px;
+  padding: var(--space-1);
+  min-width: 0;
+}
+
+.g-line-board:focus-visible {
+  outline: 3px solid var(--bb-focus);
+}
+
+.g-line-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The board only: a finger drawing must not scroll the page. */
+.g-line-svg--draw {
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.g-line-plot {
+  fill: #ffffff;
+}
+
+.g-line-hatch-bg {
+  fill: #eaf3fc;
+}
+
+.g-line-hatch-bar {
+  fill: #cfe1f5;
+}
+
+.g-line-grid {
+  stroke: #b8c8de;
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.g-line-tick,
+.g-line-axis,
+.g-line-hint {
+  font-family: var(--bb-font);
+  font-size: 13px;
+  fill: var(--bb-slate);
+}
+
+.g-line-axis {
+  font-size: 12px;
+}
+
+.g-line-hint {
+  fill: var(--bb-navy);
+  font-size: 15px;
+}
+
+.g-line-cut {
+  stroke: var(--bb-navy);
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+  shape-rendering: crispEdges;
+}
+
+.g-line-real,
+.g-line-hers {
+  fill: none;
+  stroke-linejoin: miter;
+  stroke-linecap: butt;
+}
+
+.g-line-real {
+  stroke: var(--bb-navy);
+  stroke-width: 3;
+}
+
+.g-line-real--over {
+  stroke-width: 3.5;
+}
+
+.g-line-real-dot {
+  fill: var(--bb-navy);
+}
+
+.g-line-real-dot--over {
+  fill: #ffffff;
+  stroke: var(--bb-navy);
+  stroke-width: 2;
+}
+
+.g-line-hers {
+  stroke: var(--bb-rose);
+  stroke-width: 3;
+  stroke-dasharray: 7 4;
+}
+
+.g-line-hers-dot {
+  fill: var(--bb-rose);
+  stroke: #ffffff;
+  stroke-width: 1;
+}
+
+.g-line-selected {
+  fill: none;
+  stroke: var(--bb-navy);
+  stroke-width: 2;
+}
+
+.g-line-intro.bb-text {
+  line-height: 1.1;
+  margin: 0;
+}
+
+.g-line-status {
+  margin: 0;
+  min-height: 1.5em;
+  text-align: center;
+  font-size: var(--text-sm);
+  line-height: 1.15;
+  color: var(--bb-page-text);
+}
+
+.g-line-tools {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr 1.2fr 1.2fr 1.2fr;
+  gap: var(--space-1);
+}
+
+.g-line-tool.bb-button {
+  min-height: var(--bb-touch);
+  padding-inline: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.g-line-check.bb-button {
+  min-height: var(--bb-touch);
+}
+
+.g-line-reveal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-line-legend {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1;
+}
+
+.g-line-key {
+  display: inline-block;
+  width: 28px;
+  height: 0;
+  border-top: 3px solid var(--bb-navy);
+  margin-left: var(--space-3);
+}
+
+.g-line-key:first-child {
+  margin-left: 0;
+}
+
+.g-line-key--hers {
+  border-top: 3px dashed var(--bb-rose);
+}
+
+.g-line-sentence {
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: 1.15;
+  text-align: center;
+}
+
+.g-line-source {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.1;
+  text-align: center;
+  color: var(--bb-page-text-muted);
+}
+
+.g-line-source a {
+  color: var(--bb-blue-deep);
+  text-decoration: underline;
+  display: inline-block;
+  padding: 8px 6px;
+  margin: -8px -6px;
+}
+
+.g-line-next.bb-button {
+  min-height: var(--bb-touch);
+}
+
+/* Results */
+.g-line-rows {
+  list-style: none;
+  margin: var(--space-3) 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+.g-line-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-1) var(--space-3);
+  align-items: center;
+  font-size: var(--text-sm);
+  line-height: 1.1;
+}
+
+.g-line-row__bar {
+  grid-column: 1 / 2;
+  height: 12px;
+  background: #ffffff;
+  outline: 2px solid var(--bb-outline);
+  outline-offset: -2px;
+}
+
+.g-line-row__fill {
+  display: block;
+  height: 100%;
+  background: var(--bb-blue);
+}
+
+.g-line-row__mark {
+  grid-row: 1 / 3;
+  grid-column: 2;
+  text-align: right;
+  font-size: var(--text-md);
+}
+
+.g-line-row__word {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+@media (max-height: 640px) {
+  .g-line-column {
+    gap: var(--space-1);
+  }
+}
+
+/* On the narrowest phones "Clear" and "Down" overflow their buttons at the usual size. */
+@media (max-width: 340px) {
+  .g-line-tool.bb-button {
+    font-size: 1rem;
+    padding-inline: 0;
+  }
+}

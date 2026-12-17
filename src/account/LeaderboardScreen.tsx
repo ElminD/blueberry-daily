@@ -8,7 +8,7 @@ import './account.css';
 const TAB_NAMES: Readonly<Record<LeaderboardTab, string>> = { today: 'Today', week: 'Week', all: 'All time', streak: 'Streaks' };
 
 const NOTES: Readonly<Record<LeaderboardTab, string>> = {
-  today: 'Up to 100 points a game, 500 a day.',
+  today: 'Up to 100 points a game.',
   week: 'Points from the last 7 days.',
   all: 'Every point since Day 1.',
   streak: 'Days in a row with at least one game finished.',

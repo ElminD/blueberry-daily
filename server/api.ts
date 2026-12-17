@@ -4,7 +4,7 @@
 // The phone sends its whole progress record and the server takes what it does not have yet. The
 // first result saved for a Level stands, as on the phone. Points are worked out here, never taken
 // from the phone. The result itself is still the phone's word, so this is a leaderboard for friends.
-import { scoredResults, streaksOf, type ScoredGame } from '../src/account/scoring';
+import { scoredResults, streaksOf, type CoreGame } from '../src/account/scoring';
 import {
   LEADERBOARD_TABS,
   MAX_PASSWORD,
@@ -108,12 +108,16 @@ async function saveResults(db: Db, user: User, progress: Progress, offset: numbe
 }
 
 async function progressFor(db: Db, user: User): Promise<Progress> {
-  const rows = await db.query<{ game: ScoredGame; day: number; result: unknown }>(
+  const rows = await db.query<{ game: string; day: number; result: unknown }>(
     `select game, day, result from results where user_id = $1`,
     [user.id],
   );
-  const sections: Record<ScoredGame, Record<string, unknown>> = { rare: {}, sudoku: {}, word: {}, map: {}, show: {} };
-  for (const { game, day, result } of rows) sections[game][String(day)] = result;
+  const sections: Record<CoreGame, Record<string, unknown>> = { rare: {}, sudoku: {}, word: {}, map: {}, show: {} };
+  const games: Record<string, { results: Record<string, unknown> }> = {};
+  for (const { game, day, result } of rows) {
+    const results = game in sections ? sections[game as CoreGame] : (games[game] ??= { results: {} }).results;
+    results[String(day)] = result;
+  }
   return readProgress({
     ...emptyProgress(),
     greetingSeen: true,
@@ -122,6 +126,7 @@ async function progressFor(db: Db, user: User): Promise<Progress> {
     word: { results: sections.word },
     map: { results: sections.map },
     show: { results: sections.show },
+    games,
   });
 }
 

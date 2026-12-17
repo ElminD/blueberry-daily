@@ -1,0 +1,209 @@
+/*
+ * First Notes. The picture of the notes uses the blues of the theme, and the sounding note gets a
+ * thicker outline as well as a different color, so color is never the only clue.
+ */
+.g-tune-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  -webkit-touch-callout: none;
+}
+
+.g-tune-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 0;
+}
+
+.g-tune-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-tune-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.g-tune-back.bb-button {
+  padding-inline: var(--space-4);
+}
+
+.g-tune-intro.bb-text {
+  line-height: 1.15;
+}
+
+/* Six tries, each with how many notes it plays. */
+.g-tune-tries {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-tune-try {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 28px;
+  border: 2px solid var(--bb-navy);
+  background: var(--bb-cream);
+  color: var(--bb-navy);
+  font-size: var(--text-sm);
+  line-height: 1;
+}
+
+.g-tune-try--now {
+  background: var(--bb-blue-soft);
+  box-shadow: 0 0 0 2px var(--bb-navy);
+}
+
+.g-tune-try--wrong {
+  background: var(--bb-pink-light);
+}
+
+.g-tune-try--skipped {
+  background: var(--bb-sky);
+}
+
+.g-tune-try--right {
+  background: var(--bb-success);
+}
+
+.g-tune-try--next {
+  opacity: 0.7;
+}
+
+.g-tune-try__mark {
+  font-weight: 700;
+}
+
+/* The falling-notes picture. It takes the height that is left, but never more than it can use. */
+.g-tune-fall {
+  display: block;
+  width: 100%;
+  height: clamp(72px, 18vh, 140px);
+  height: clamp(72px, 18dvh, 140px);
+  border: 3px solid var(--bb-navy);
+}
+
+.g-tune-fall__bg {
+  fill: var(--bb-sky);
+}
+
+.g-tune-fall__note {
+  fill: var(--bb-blue);
+  stroke: var(--bb-navy);
+  stroke-width: 2;
+}
+
+.g-tune-fall__note--on {
+  fill: var(--bb-rare);
+  stroke-width: 4;
+}
+
+.g-tune-message {
+  min-height: 1.3em;
+  margin: 0;
+  text-align: center;
+  font-size: var(--text-md);
+  line-height: 1.15;
+  color: var(--bb-page-text);
+}
+
+.g-tune-list {
+  flex: 1 1 64px;
+  min-height: 64px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-cream);
+}
+
+.g-tune-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-1) var(--space-3);
+  border: 0;
+  border-bottom: 2px solid var(--bb-blue-soft);
+  background: transparent;
+  color: var(--bb-navy);
+  font: inherit;
+  font-size: var(--text-md);
+  text-align: left;
+  cursor: pointer;
+}
+
+.g-tune-item[aria-pressed='true'] {
+  background: var(--bb-blue-soft);
+  font-weight: 700;
+}
+
+.g-tune-item[aria-pressed='true']::after {
+  content: '✓';
+}
+
+.g-tune-item__via {
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+.g-tune-empty {
+  padding: var(--space-3);
+  color: var(--bb-slate);
+  font-size: var(--text-md);
+}
+
+.g-tune-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.g-tune-hint {
+  margin: 0;
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--bb-page-text-muted);
+  line-height: 1.1;
+}
+
+.g-tune-results .g-tune-fall {
+  margin-block: var(--space-2);
+}
+
+.g-tune-squares {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-lg);
+  letter-spacing: 0.1em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .g-tune-item,
+  .g-tune-try {
+    transition: none;
+  }
+}
