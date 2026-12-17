@@ -172,7 +172,8 @@
 
 .sudoku-tools {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* Undo, Notes (the widest) and Reset. */
+  grid-template-columns: 1fr 1.3fr 1fr;
   gap: var(--space-2);
 }
 

@@ -30,6 +30,7 @@
   --show-light: #dbe6ff;
   /* Gold or white text on blue gets a hard one-pixel drop shadow, like TV captions. */
   --show-text-shadow: var(--px) var(--px) 0 var(--show-ink);
+  height: 100vh;
   height: 100dvh;
   display: flex;
   flex-direction: column;

@@ -84,6 +84,7 @@ export function SudokuPlay({ level, initialState, onSave, onFinished, onBack, no
   const selected = state.selected;
   const selectedDigit = selected === null ? 0 : state.values[selected]!;
   const canUndo = state.undo.length > 0;
+  const canReset = state.values.some((value, cell) => !isGiven(state, cell) && (value !== 0 || state.notes[cell] !== 0));
 
   return (
     <Screen className="sudoku-screen">
@@ -150,6 +151,9 @@ export function SudokuPlay({ level, initialState, onSave, onFinished, onBack, no
           onClick={() => dispatch({ type: 'toggle-notes' })}
         >
           Notes {state.notesMode ? 'on' : 'off'}
+        </Button>
+        <Button variant="secondary" disabled={!canReset} onClick={() => dispatch({ type: 'reset' })}>
+          Reset
         </Button>
       </div>
 

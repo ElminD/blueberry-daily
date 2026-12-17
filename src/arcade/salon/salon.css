@@ -8,6 +8,7 @@
   --salon-wall: #fde4ea;
   --salon-stripe: #fbd3de;
   --salon-gold: #ffd65c;
+  min-height: 100vh;
   min-height: 100dvh;
   padding: calc(env(safe-area-inset-top) + var(--space-3)) calc(env(safe-area-inset-right) + var(--space-4))
     calc(env(safe-area-inset-bottom) + var(--space-6)) calc(env(safe-area-inset-left) + var(--space-4));

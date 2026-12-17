@@ -2,6 +2,7 @@
 
 /* The play screen fills exactly one screen: question, map, footer. Nothing scrolls. */
 .map-play {
+  height: 100vh;
   height: 100dvh;
   max-width: var(--bb-column);
   margin: 0 auto;

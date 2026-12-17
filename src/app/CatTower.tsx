@@ -5,10 +5,11 @@
 // sat in a cardboard box, curled up in a pink bed, raking a rope post, or hanging off a shelf with the rest of them dangling.
 // No cat is ever on screen twice (see towerPlan). Every cat can be tapped. Coconut's hammock is
 // barely holding. Nothing here is saved or scored.
-import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { createContext, memo, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import {
   LemonSprite,
   PixelImage,
+  PixelPicture,
   Sprite,
   composeBlueberry,
   composeCoconut,
@@ -51,6 +52,7 @@ import {
   type TowerCat,
 } from '../sprites/tower';
 import { coconutLookOptions } from './CoconutCorner';
+import { isOldSafari } from './oldSafari';
 import { MIN_GAP, createTowerPlan, type PerchPose, type TowerFloor } from './towerPlan';
 import { loadWorn, outfitOf, type Worn } from './wardrobeStore';
 import './CatTower.css';
@@ -64,6 +66,17 @@ const POSE_WORDS: Readonly<Record<PerchPose, string>> = {
   'sleep-curled': 'curled up asleep',
   'sleep-belly-up': 'asleep belly up',
 };
+
+/**
+ * One piece of the tower. Drawn as SVG it comes to thousands of elements, which is more than an old
+ * iPhone can scroll, so in an old Safari each piece is a single image instead. They look the same.
+ */
+function TowerPicture({ sprite, scale }: { sprite: ComposedSprite; scale: number }) {
+  const asImage = useContext(DrawAsImages);
+  return asImage ? <PixelPicture sprite={sprite} scale={scale} /> : <PixelImage sprite={sprite} scale={scale} decorative />;
+}
+
+const DrawAsImages = createContext(false);
 
 /** How long each tap animation runs; these match CatTower.css. */
 export const POKE_MS = { perch: 900, hammock: 1200, sag: 1800, hide: 1600, scratch: 1400, hang: 1200, pompom: 1500 } as const;
@@ -90,6 +103,18 @@ const at = ({ x, y, scale }: Place): CSSProperties => ({ left: x * scale, top: y
 
 function Heart({ count }: { count: number }) {
   return count > 0 ? <span key={count} className="cat-tower__heart" aria-hidden /> : null;
+}
+
+/**
+ * With Reduce Motion on, the tricks do not play, so a tap on a cat that has no heart of its own shows
+ * this one instead. Otherwise it stays hidden.
+ */
+function QuietHeart({ floor, count, scale }: { floor: TowerFloor; count: number; scale: number }) {
+  return (
+    <span className="cat-tower__mark cat-tower__mark--quiet" style={at({ x: CAT_X[floor.bay] + 16, y: 8, scale })}>
+      <Heart count={count} />
+    </span>
+  );
 }
 
 /** One cat as a button, somewhere on its floor. */
@@ -147,7 +172,7 @@ function PosedCat({ cat, pose, scale, worn }: { cat: TowerCat; pose: PerchPose; 
   if (cat === 'lemon') {
     return <LemonSprite name={pose as 'sit'} outfit={sitting ? outfitOf<LemonOutfitName>(worn.lemon) : undefined} scale={scale} label="" />;
   }
-  return <PixelImage sprite={sprite!} scale={scale} decorative />;
+  return <TowerPicture sprite={sprite!} scale={scale} />;
 }
 
 /** The front of one bay on its own (the other bay left out), so it can move with the cat in it. */
@@ -156,7 +181,7 @@ function BayFront({ kind, bay, cat, scale, className = '' }: { kind: BayKind; ba
   if (!sprite) return null;
   return (
     <div className={`cat-tower__front ${className}`}>
-      <PixelImage sprite={sprite} scale={scale} decorative />
+      <TowerPicture sprite={sprite} scale={scale} />
     </div>
   );
 }
@@ -198,7 +223,7 @@ function Clip({ x, y, w, h, scale, children }: { x: number; y: number; w: number
 }
 
 function Door({ floor, cat, scale, worn }: SpotProps) {
-  const { active, poke } = usePoke(POKE_MS.hide);
+  const { active, count, poke } = usePoke(POKE_MS.hide);
   const bx = BAY_X[floor.bay];
   return (
     <>
@@ -214,12 +239,13 @@ function Door({ floor, cat, scale, worn }: SpotProps) {
         </CatButton>
       </Clip>
       <BayFront kind="door" bay={floor.bay} scale={scale} />
+      <QuietHeart floor={floor} count={count} scale={scale} />
     </>
   );
 }
 
 function Window({ floor, cat, scale }: SpotProps) {
-  const { active, poke } = usePoke(POKE_MS.hide);
+  const { active, count, poke } = usePoke(POKE_MS.hide);
   const bx = BAY_X[floor.bay];
   return (
     <>
@@ -231,10 +257,11 @@ function Window({ floor, cat, scale }: SpotProps) {
           active={active}
           onPoke={poke}
         >
-          <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+          <TowerPicture sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} />
         </CatButton>
       </Clip>
       <BayFront kind="window" bay={floor.bay} scale={scale} />
+      <QuietHeart floor={floor} count={count} scale={scale} />
     </>
   );
 }
@@ -252,7 +279,7 @@ function Box({ floor, cat, scale }: SpotProps) {
           active={active}
           onPoke={poke}
         >
-          <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+          <TowerPicture sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} />
         </CatButton>
       </Clip>
       <BayFront kind="box" bay={floor.bay} cat={cat} scale={scale} />
@@ -295,44 +322,48 @@ function Hammock({ floor, cat, scale }: SpotProps) {
   return (
     <div className={`cat-tower__sling${heavy ? ' cat-tower__sling--heavy' : ''}${active ? ' cat-tower__sling--poked' : ''}`}>
       <CatButton spot="hammock" label={label} place={{ x: CAT_X[floor.bay], y: hammockHeadY(heavy), scale }} active={active} onPoke={poke}>
-        <PixelImage sprite={head} scale={scale} decorative />
+        <TowerPicture sprite={head} scale={scale} />
         {!heavy && <Heart count={count} />}
       </CatButton>
       <BayFront kind={kind} bay={floor.bay} cat={cat} scale={scale} />
       {heavy && (
         <div className="cat-tower__front cat-tower__rip" style={at({ x: BAY_X[floor.bay], y: 0, scale })}>
-          <PixelImage sprite={towerRip()} scale={scale} decorative />
+          <TowerPicture sprite={towerRip()} scale={scale} />
         </div>
       )}
+      {heavy && <QuietHeart floor={floor} count={count} scale={scale} />}
     </div>
   );
 }
 
 function Scratch({ floor, cat, scale }: SpotProps) {
-  const { active, poke } = usePoke(POKE_MS.scratch);
+  const { active, count, poke } = usePoke(POKE_MS.scratch);
   const post = floor.sisal ?? 1;
   // Stood square in front of the post, seen from behind.
   return (
-    <CatButton
-      spot="scratch"
-      label={`${NAMES[cat]}, stretched up the scratching post with ${their(cat)} back to us. Tap for a good scratch`}
-      place={{ x: POST_X[post] + POST_W / 2 - SCRATCH_SPINE - 0.5, y: BOARD_Y - SCRATCH_HEIGHT, scale }}
-      active={active}
-      onPoke={poke}
-    >
-      <span className="cat-tower__body">
-        {SCRATCH_FRAMES.map((frame) => (
-          <span key={frame} className={`cat-tower__rake cat-tower__rake--${frame}`}>
-            <PixelImage sprite={composeScratching(cat, frame)} scale={scale} decorative />
-          </span>
-        ))}
-      </span>
-    </CatButton>
+    <>
+      <CatButton
+        spot="scratch"
+        label={`${NAMES[cat]}, stretched up the scratching post with ${their(cat)} back to us. Tap for a good scratch`}
+        place={{ x: POST_X[post] + POST_W / 2 - SCRATCH_SPINE - 0.5, y: BOARD_Y - SCRATCH_HEIGHT, scale }}
+        active={active}
+        onPoke={poke}
+      >
+        <span className="cat-tower__body">
+          {SCRATCH_FRAMES.map((frame) => (
+            <span key={frame} className={`cat-tower__rake cat-tower__rake--${frame}`}>
+              <TowerPicture sprite={composeScratching(cat, frame)} scale={scale} />
+            </span>
+          ))}
+        </span>
+      </CatButton>
+      <QuietHeart floor={floor} count={count} scale={scale} />
+    </>
   );
 }
 
 function Hang({ floor, cat, scale }: SpotProps) {
-  const { active, poke } = usePoke(POKE_MS.hang);
+  const { active, count, poke } = usePoke(POKE_MS.hang);
   return (
     <>
       <CatButton
@@ -342,12 +373,13 @@ function Hang({ floor, cat, scale }: SpotProps) {
         active={active}
         onPoke={poke}
       >
-        <PixelImage sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} decorative />
+        <TowerPicture sprite={composeTowerHead(cat, { reaction: active ? 'wide-eyed' : 'calm' })} scale={scale} />
         <span className="cat-tower__dangle" style={{ top: (HANG_BODY_Y - HANG_HEAD_Y) * scale }}>
-          <PixelImage sprite={composeHangingBody(cat)} scale={scale} decorative />
+          <TowerPicture sprite={composeHangingBody(cat)} scale={scale} />
         </span>
       </CatButton>
       <BayFront kind="shelf" bay={floor.bay} cat={cat} scale={scale} className={active ? 'cat-tower__grip cat-tower__grip--poked' : 'cat-tower__grip'} />
+      <QuietHeart floor={floor} count={count} scale={scale} />
     </>
   );
 }
@@ -363,7 +395,7 @@ function Pompom({ bay, scale }: { bay: BayIndex; scale: number }) {
       data-poked={active || undefined}
       onClick={poke}
     >
-      <PixelImage sprite={towerPompom()} scale={scale} decorative />
+      <TowerPicture sprite={towerPompom()} scale={scale} />
     </button>
   );
 }
@@ -381,7 +413,7 @@ const Floor = memo(function Floor({ floor, scale, worn }: { floor: TowerFloor; s
       data-bays={floor.bays.join(' ')}
       style={{ top: floor.index * FLOOR_HEIGHT * scale, height: FLOOR_HEIGHT * scale }}
     >
-      <PixelImage sprite={towerBack({ bays: floor.bays, sisal: floor.sisal, top: floor.index === 0 })} scale={scale} decorative />
+      <TowerPicture sprite={towerBack({ bays: floor.bays, sisal: floor.sisal, top: floor.index === 0 })} scale={scale} />
       {([0, 1] as const).map((bay) => (Spot && floor.bay === bay ? null : <BayFront key={bay} kind={floor.bays[bay]} bay={bay} scale={scale} />))}
       {Spot && floor.cat && <Spot floor={floor} cat={floor.cat} scale={scale} worn={worn} />}
       {floor.pompom !== undefined && <Pompom bay={floor.pompom} scale={scale} />}
@@ -401,6 +433,7 @@ export function CatTower({ day }: { day: number }) {
   const [perScreen] = useState(() => Math.ceil((typeof window === 'undefined' ? 800 : window.innerHeight || 800) / floorPx));
   const plan = useMemo(() => createTowerPlan(day, Math.max(MIN_GAP, perScreen + 2)), [day, perScreen]);
   const [worn] = useState(loadWorn);
+  const [asImages] = useState(() => typeof navigator !== 'undefined' && isOldSafari(navigator.userAgent));
   // Only the floors near the screen are drawn. The tower always ends a screen below them, so there
   // is always further to scroll.
   const [range, setRange] = useState({ first: 0, last: perScreen + 1 });
@@ -435,9 +468,11 @@ export function CatTower({ day }: { day: number }) {
       aria-label="The cat tower. It goes on as far as you scroll"
       style={{ width: TOWER_WIDTH * scale, height: floors * floorPx }}
     >
-      {shown.map((floor) => (
-        <Floor key={floor.index} floor={floor} scale={scale} worn={worn} />
-      ))}
+      <DrawAsImages.Provider value={asImages}>
+        {shown.map((floor) => (
+          <Floor key={floor.index} floor={floor} scale={scale} worn={worn} />
+        ))}
+      </DrawAsImages.Provider>
     </div>
   );
 }

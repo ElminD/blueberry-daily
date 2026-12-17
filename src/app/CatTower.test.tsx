@@ -80,6 +80,22 @@ describe('CatTower', () => {
     expect([...seen].sort()).toEqual([...TOWER_SPOTS].sort());
   });
 
+  test('an old Safari gets one image per piece, and the cats can still be tapped', () => {
+    const { container: svg, unmount } = render(<CatTower day={1} />);
+    expect(svg.querySelector('.cat-tower__floor > img')).toBeNull();
+    const before = svg.querySelectorAll('*').length;
+    unmount();
+    vi.spyOn(window.navigator, 'userAgent', 'get').mockReturnValue(
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 16_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148',
+    );
+    const { container } = render(<CatTower day={1} />);
+    expect(container.querySelector('.cat-tower__floor > img')).toBeTruthy();
+    expect(container.querySelectorAll('*').length).toBeLessThan(before / 3);
+    const cat = container.querySelector<HTMLElement>('.cat-tower__cat')!;
+    fireEvent.click(cat);
+    expect(container.querySelector('.cat-tower__heart')).toBeTruthy();
+  });
+
   test('a floor shows what is in both of its bays', () => {
     const plan = createTowerPlan(1, testGap());
     let index = 1;

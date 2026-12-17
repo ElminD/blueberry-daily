@@ -19,6 +19,9 @@ import type { Difficulty } from '../sudoku/difficulty';
 import { isSudokuPlayState, type SudokuPlayState } from '../sudoku/play';
 import type { WordResult } from '../word/rules';
 
+/** Object.hasOwn, which iPhones before iOS 15.4 do not have. */
+const hasOwn = (record: object, key: string) => Object.prototype.hasOwnProperty.call(record, key);
+
 export const PROGRESS_VERSION = 2;
 export const PROGRESS_STORAGE_KEY = 'blueberry-daily:progress-v2';
 /** Where version 1 lived. Read once to migrate, never written. */
@@ -149,7 +152,7 @@ export function recordCompletion(progress: Progress, day: number, state: PlaySta
   if (state.phase !== 'finished') return progress;
   const { results, inProgress: current } = progress.rareAnswers;
   const inProgress = current?.day === day ? null : current;
-  if (Object.hasOwn(results, String(day))) {
+  if (hasOwn(results, String(day))) {
     return inProgress === current ? progress : withRareAnswers(progress, { results, inProgress });
   }
   const { total, max, band } = selectResults(state);
@@ -160,7 +163,7 @@ export function recordCompletion(progress: Progress, day: number, state: PlaySta
 /** Her saved Rare Answers score for a day, or null if she has not completed it. */
 export function resultFor(progress: Progress, day: number): DayResult | null {
   const { results } = progress.rareAnswers;
-  return Object.hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
+  return hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
 }
 
 /** Day numbers with a saved Rare Answers result, ascending. */
@@ -184,7 +187,7 @@ export function saveSudokuInProgress(progress: Progress, day: number, state: Sud
 /** The part-solved Sudoku saved for a day, or null. */
 export function sudokuInProgressFor(progress: Progress, day: number): SudokuPlayState | null {
   const { inProgress } = progress.sudoku;
-  return Object.hasOwn(inProgress, String(day)) ? (inProgress[String(day)] ?? null) : null;
+  return hasOwn(inProgress, String(day)) ? (inProgress[String(day)] ?? null) : null;
 }
 
 /**
@@ -196,8 +199,8 @@ export function recordSudokuCompletion(progress: Progress, day: number, state: S
   const key = String(day);
   const { results, inProgress } = progress.sudoku;
   const { [key]: _cleared, ...restInProgress } = inProgress;
-  const hadInProgress = Object.hasOwn(inProgress, key);
-  if (Object.hasOwn(results, key)) {
+  const hadInProgress = hasOwn(inProgress, key);
+  if (hasOwn(results, key)) {
     return hadInProgress ? withSudoku(progress, { results, inProgress: restInProgress }) : progress;
   }
   const result: SudokuResult = { elapsedMs: state.elapsedMs, difficulty: state.difficulty, completedAt: completedAt.toISOString() };
@@ -207,18 +210,18 @@ export function recordSudokuCompletion(progress: Progress, day: number, state: S
 /** Her saved Sudoku result for a day, or null if she has not solved it. */
 export function sudokuResultFor(progress: Progress, day: number): SudokuResult | null {
   const { results } = progress.sudoku;
-  return Object.hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
+  return hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
 }
 
 // --- Blueberry's Word and Where's Blueberry? ---
 
 /** The results with `entry` for the day, or null if the day already has one (the first completion wins). */
 function withFirst<R>(results: Record<string, R>, day: number, entry: R): Record<string, R> | null {
-  return Object.hasOwn(results, String(day)) ? null : { ...results, [String(day)]: entry };
+  return hasOwn(results, String(day)) ? null : { ...results, [String(day)]: entry };
 }
 
 function entryFor<R>(results: Record<string, R>, day: number): R | null {
-  return Object.hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
+  return hasOwn(results, String(day)) ? (results[String(day)] ?? null) : null;
 }
 
 /** Records a finished Blueberry's Word. The first finish of a day is her result; a replay never changes it. */

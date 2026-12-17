@@ -89,9 +89,16 @@
   pointer-events: none;
 }
 
+.cat-tower__mark--quiet {
+  display: none;
+}
+
 .cat-tower__sling {
   position: absolute;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
 }
 
 .cat-tower__rip {
@@ -116,6 +123,19 @@
   opacity: 0;
   z-index: 4;
   pointer-events: none;
+}
+
+/* Reduce Motion: nothing hops or swings, but a tap still gets a heart, which only fades. */
+@media (prefers-reduced-motion: reduce) {
+  .cat-tower__mark--quiet {
+    display: block;
+  }
+
+  .cat-tower__heart {
+    animation: cat-tower-heart-fade 1200ms linear;
+    /* The kit cuts every animation short under this setting; a fade is fine to keep. */
+    animation-duration: 1200ms !important;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -192,6 +212,17 @@
 
   .cat-tower__pompom--poked {
     animation: cat-tower-bat 1500ms steps(15, end);
+  }
+}
+
+@keyframes cat-tower-heart-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  15%,
+  70% {
+    opacity: 1;
   }
 }
 
