@@ -294,7 +294,7 @@ describe("today's Rare Answers", () => {
     expect(scoreShown()).toBe('7 of 35');
     expect(screen.queryByRole('button', { name: 'Play again' })).toBeNull();
     expect(await shareText()).toBe(
-      ['🫐 Blueberry Daily, Day 1 · Rare Answers', 'Dove 7/35 crackers deep 🧀', '🟦🟦🟦🟦🟦🟦🟦', 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Rare Answers', 'Dove 7/35 crackers deep 🧀', '🟦🟦🟦🟦🟦🟦🟦', 'https://blueberry-daily-production.up.railway.app/'].join('\n'),
     );
   });
 
@@ -607,7 +607,7 @@ describe('earlier days', () => {
     expect(screen.getByText('10:00')).toBeTruthy();
     const difficulty = DIFFICULTY_NAMES[generateLevel(1).difficulty];
     expect(await shareText()).toBe(
-      ['🫐 Blueberry Daily, Day 1 · Sudoku', `🧩 ${difficulty}, solved in 10:00`, 'https://elmind.github.io/blueberry-daily/'].join('\n'),
+      ['🫐 Blueberry Daily, Day 1 · Sudoku', `🧩 ${difficulty}, solved in 10:00`, 'https://blueberry-daily-production.up.railway.app/'].join('\n'),
     );
     click('Play again');
     advance(65_000);

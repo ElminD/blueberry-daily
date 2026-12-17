@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blueberry Daily has moved</title>
+    <meta name="theme-color" content="#cfe8fb" />
+    <link rel="canonical" href="https://blueberry-daily-production.up.railway.app/" />
+    <noscript><meta http-equiv="refresh" content="0; url=https://blueberry-daily-production.up.railway.app/" /></noscript>
+    <style>
+      body {
+        display: grid;
+        min-height: 90vh;
+        margin: 0;
+        place-content: center;
+        background: #cfe8fb;
+        color: #1f2f4f;
+        font: 18px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+      a {
+        color: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Blueberry Daily has moved.<br /><a id="go" href="https://blueberry-daily-production.up.railway.app/">Go to the new address</a></p>
+    <script>
+      // What the old address serves now: it sends people to the new one, with the saves this browser
+      // holds after the #, which never goes to a server. src/app/moveIn.ts takes them in. Nothing is
+      // deleted here, so a move that goes wrong can be done again.
+      // Plain, old JavaScript: this page is not built, and old phones open it.
+      (function () {
+        var target = 'https://blueberry-daily-production.up.railway.app/' + location.search;
+        try {
+          var saves = {};
+          var found = false;
+          var keys = [
+            'blueberry-daily:progress-v2',
+            'blueberry-daily:progress',
+            'blueberry-daily:wardrobe',
+            'blueberry-daily:arcade:lemonade',
+            'blueberry-daily:salon:v1',
+          ];
+          for (var i = 0; i < keys.length; i++) {
+            var value = localStorage.getItem(keys[i]);
+            if (value === null) continue;
+            if (keys[i] === 'blueberry-daily:progress-v2') {
+              // Levels in progress hold a whole Level each. Leave them, to keep the address short.
+              try {
+                var progress = JSON.parse(value);
+                if (progress.rareAnswers) progress.rareAnswers.inProgress = null;
+                if (progress.sudoku) progress.sudoku.inProgress = {};
+                value = JSON.stringify(progress);
+              } catch (error) {
+                continue;
+              }
+            }
+            saves[keys[i]] = value;
+            found = true;
+          }
+          if (found) {
+            var utf8 = unescape(encodeURIComponent(JSON.stringify(saves)));
+            target += '#moved=' + btoa(utf8).replace(/\+/g, '-').replace(/\//g, '_');
+          }
+        } catch (error) {
+          // No saves to bring: just go.
+        }
+        location.replace(target);
+      })();
+    </script>
+  </body>
+</html>

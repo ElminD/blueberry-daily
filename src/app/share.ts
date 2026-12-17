@@ -8,7 +8,7 @@ import { formatDuration } from '../sudoku/play';
 import { MAX_GUESSES, scoreGuess, type Mark } from '../word/rules';
 import { WORDS } from './labels';
 
-export const SHARE_LINK = 'https://elmind.github.io/blueberry-daily/';
+export const SHARE_LINK = 'https://blueberry-daily-production.up.railway.app/';
 
 function shareText(game: string, day: number, lines: readonly string[]): string {
   return [`🫐 ${WORDS.appName}, Day ${day} · ${game}`, ...lines, SHARE_LINK].join('\n');

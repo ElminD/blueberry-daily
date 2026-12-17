@@ -11,7 +11,7 @@ The app is one Node service that serves both the built site and the API. `railwa
 3. Optional: add `SIGNUP_CODE`. Only people who type that code can sign up.
 4. Deploy. The log should say `Blueberry Daily on port ..., with accounts`.
 
-The tables are created on start. Without `DATABASE_URL` the app still runs, and shows no sign of accounts. The GitHub Pages copy has no server, so it always behaves that way.
+The tables are created on start. Without `DATABASE_URL` the app still runs, and shows no sign of accounts.
 
 ## Forgotten passwords
 
