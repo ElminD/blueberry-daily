@@ -1,0 +1,319 @@
+/*
+ * Word Lattice. Marks use the same colors as Blueberry's Word, and never color alone:
+ *   right spot      = green tile with a white square in the corner (and it is locked)
+ *   wrong spot      = yellow tile with a dark round dot in the corner: its word (or, at a
+ *                     crossing, either of its words) wants that letter somewhere else
+ *   not in word     = gray tile with a short white bar in the corner
+ */
+:root {
+  --g-swap-right: #5a9a54;
+  --g-swap-elsewhere: #b89b2e;
+  --g-swap-absent: #6b6f73;
+}
+
+.g-swap-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-3));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-3));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-2));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-3));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.g-swap-column {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-swap-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-swap-header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+@media (max-width: 340px) {
+  .g-swap-header .bb-badge {
+    display: none;
+  }
+}
+
+.g-swap-back.bb-button {
+  padding-inline: var(--space-3);
+}
+
+.g-swap-header__end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-swap-intro {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--bb-navy);
+}
+
+.g-swap-board-area {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  padding-block: var(--space-1);
+}
+
+/* As big as the width and the height left over allow, between 40px and 64px. */
+.g-swap-board {
+  --tile: clamp(40px, min(calc((100vw - 56px) / 5), calc((100vh - 330px) / 5)), 64px);
+  --tile: clamp(40px, min(calc((100vw - 56px) / 5), calc((100dvh - 330px) / 5)), 64px);
+  display: grid;
+  grid-template-columns: repeat(5, var(--tile));
+  grid-template-rows: repeat(5, var(--tile));
+  gap: 4px;
+  touch-action: none;
+}
+
+.g-swap-hole {
+  display: block;
+}
+
+.g-swap-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--tile);
+  height: var(--tile);
+  margin: 0;
+  padding: 0;
+  border: 3px solid var(--bb-navy);
+  background: var(--bb-cream);
+  color: #ffffff;
+  font-family: var(--bb-font);
+  font-size: calc(var(--tile) * 0.58);
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.g-swap-tile--right {
+  background: var(--g-swap-right);
+  cursor: default;
+}
+
+.g-swap-tile--elsewhere {
+  background: var(--g-swap-elsewhere);
+}
+
+.g-swap-tile--absent {
+  background: var(--g-swap-absent);
+}
+
+/* The corner symbols. */
+.g-swap-tile::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  pointer-events: none;
+}
+
+.g-swap-tile--right::after {
+  width: 7px;
+  height: 7px;
+  background: #ffffff;
+}
+
+.g-swap-tile--elsewhere::after {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bb-navy);
+}
+
+.g-swap-tile--absent::after {
+  top: 6px;
+  width: 8px;
+  height: 3px;
+  background: #ffffff;
+}
+
+.g-swap-tile--selected {
+  outline: 4px solid var(--bb-rose);
+  outline-offset: 1px;
+  transform: translateY(-3px);
+  z-index: 1;
+}
+
+.g-swap-tile--target {
+  outline: 4px dashed var(--bb-rose);
+  outline-offset: 1px;
+}
+
+.g-swap-tile--dragging {
+  z-index: 2;
+  box-shadow: 0 4px 0 rgba(31, 47, 79, 0.35);
+}
+
+.g-swap-tile:focus-visible {
+  outline: 4px solid var(--bb-focus);
+  outline-offset: 2px;
+}
+
+.g-swap-status {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-inline: var(--space-1);
+}
+
+
+.g-swap-left {
+  white-space: nowrap;
+  font-size: var(--text-lg);
+  line-height: 1;
+  color: var(--bb-navy);
+}
+
+.g-swap-left[data-low='true'] {
+  color: var(--bb-miss-strong);
+}
+
+.g-swap-words {
+  white-space: nowrap;
+  font-size: var(--text-sm);
+  color: var(--bb-slate);
+}
+
+.g-swap-message {
+  min-height: 2.4em;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--bb-navy);
+}
+
+.g-swap-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+  color: var(--bb-navy);
+}
+
+@media (max-width: 340px) {
+  .g-swap-legend {
+    column-gap: var(--space-3);
+  }
+}
+
+.g-swap-legend li {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.g-swap-key {
+  position: relative;
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--bb-navy);
+}
+
+.g-swap-key::after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  right: 1px;
+}
+
+.g-swap-key--right {
+  background: var(--g-swap-right);
+}
+
+.g-swap-key--right::after {
+  width: 5px;
+  height: 5px;
+  background: #ffffff;
+}
+
+.g-swap-key--elsewhere {
+  background: var(--g-swap-elsewhere);
+}
+
+.g-swap-key--elsewhere::after {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--bb-navy);
+}
+
+.g-swap-key--absent {
+  background: var(--g-swap-absent);
+}
+
+.g-swap-key--absent::after {
+  top: 3px;
+  width: 6px;
+  height: 2px;
+  background: #ffffff;
+}
+
+/* Results. */
+.g-swap-results .g-swap-board {
+  --tile: 40px;
+  touch-action: auto;
+  justify-content: center;
+  margin-inline: auto;
+}
+
+.g-swap-results .g-swap-tile {
+  cursor: default;
+  touch-action: auto;
+  font-size: 24px;
+}
+
+.g-swap-wordlist {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+  letter-spacing: 0.08em;
+}
+
+.g-swap-results__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .g-swap-tile--selected {
+    transform: none;
+  }
+}

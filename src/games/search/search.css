@@ -1,0 +1,295 @@
+/*
+ * Treat Trail. Found words are told apart by a line through them as well as by color; a Sniff by a
+ * dashed edge; the Big Treat by gold and a star in the tray.
+ */
+.g-search {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-2));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-1));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.g-search__column {
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-search__header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-search__header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.g-search__back.bb-button {
+  padding-inline: var(--space-3);
+}
+
+.g-search__header-end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-search__hint {
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: 1.15;
+  text-align: center;
+  color: var(--bb-navy);
+}
+
+.g-search__hint-tag {
+  display: inline-block;
+  padding: 0 var(--space-2);
+  margin-right: var(--space-1);
+  font-size: var(--text-sm);
+  background: var(--bb-pink-light);
+  border: 2px solid var(--bb-navy);
+  color: var(--bb-rose);
+}
+
+/* One pill per word: its length until it is found, then the word itself. */
+.g-search__tray {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  gap: var(--space-1);
+  /* Room for two rows, so the board does not move when found words fill the tray. */
+  min-height: 58px;
+}
+
+.g-search__pill {
+  min-width: 28px;
+  padding: 0 var(--space-1);
+  font-size: 1.05rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--bb-slate);
+  background: var(--bb-cream);
+  border: 2px dashed var(--bb-blue-light);
+}
+
+.g-search__pill--found {
+  color: var(--bb-navy);
+  background: var(--bb-blue-soft);
+  border: 2px solid var(--bb-navy);
+}
+
+.g-search__pill--big {
+  border-color: var(--bb-rare-strong);
+}
+
+.g-search__pill--big.g-search__pill--found {
+  background: var(--bb-rare);
+  border-color: var(--bb-navy);
+}
+
+.g-search__tray--results {
+  min-height: 0;
+  margin-block: var(--space-2);
+}
+
+/* The board: 6 by 8 squares, as big as the screen allows. */
+.g-search__board-area {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.g-search__board {
+  --cell: clamp(36px, min(calc((100vw - 28px) / 6), calc((100vh - 330px) / 8)), 60px);
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, var(--cell));
+  grid-template-rows: repeat(8, var(--cell));
+  touch-action: none;
+}
+
+@supports (height: 100dvh) {
+  .g-search__board {
+    --cell: clamp(36px, min(calc((100vw - 28px) / 6), calc((100dvh - 330px) / 8)), 60px);
+  }
+}
+
+.g-search__cell {
+  margin: 1px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  font: inherit;
+  font-size: calc(var(--cell) * 0.55);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--bb-navy);
+  background: var(--bb-cream);
+  border: 2px solid var(--bb-blue-light);
+  cursor: pointer;
+  touch-action: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.g-search__cell:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.g-search__cell:focus-visible {
+  outline: 3px solid var(--bb-focus);
+  outline-offset: 1px;
+}
+
+.g-search__cell--found {
+  background: var(--bb-blue-soft);
+  border-color: var(--bb-blue);
+}
+
+.g-search__cell--big {
+  background: var(--bb-rare);
+  border-color: var(--bb-rare-strong);
+}
+
+/* A Sniff: the word's squares wait, dashed and rosy. */
+.g-search__cell--sniffed {
+  background: var(--bb-pink-light);
+  border: 3px dashed var(--bb-rose);
+  color: var(--bb-rose);
+}
+
+.g-search__cell--picked {
+  background: var(--bb-blue);
+  border-color: var(--bb-navy);
+  color: #ffffff;
+}
+
+.g-search__lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.g-search__line {
+  fill: none;
+  stroke-width: 26;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  stroke-opacity: 0.55;
+}
+
+.g-search__line--0 { stroke: #3a6fbe; }
+.g-search__line--1 { stroke: #c2476b; }
+.g-search__line--2 { stroke: #2f6e3c; }
+.g-search__line--3 { stroke: #d9822b; }
+.g-search__line--4 { stroke: #7a55c2; }
+.g-search__line--5 { stroke: #1f8f8a; }
+.g-search__line--big { stroke: #c98a1a; stroke-width: 34; stroke-opacity: 0.65; }
+.g-search__line--pick { stroke: #1f2f4f; stroke-width: 16; stroke-opacity: 0.45; }
+
+/* What she has spelled so far, or the last thing Blueberry said. They share one line. */
+.g-search__status {
+  position: relative;
+  min-height: 2.6rem;
+  display: grid;
+  place-items: center;
+}
+
+.g-search__spell {
+  grid-area: 1 / 1;
+  margin: 0;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--bb-navy);
+}
+
+.g-search__message {
+  grid-area: 1 / 1;
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--bb-navy);
+}
+
+.g-search__message--quiet {
+  opacity: 0;
+}
+
+.g-search__controls {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: var(--space-2);
+}
+
+.g-search__controls .bb-button {
+  padding-inline: var(--space-2);
+}
+
+.g-search__cost {
+  font-size: var(--text-sm);
+  color: var(--bb-rose);
+}
+
+.g-search-results .bb-panel > * + * {
+  margin-top: var(--space-2);
+}
+
+/* Short phones (320x568): tighter spacing and a smaller hint, so the board and buttons fit
+ * without scrolling. Squares stay at least 32px. */
+@media (max-height: 600px) {
+  .g-search__column {
+    gap: var(--space-1);
+  }
+  .g-search__hint {
+    font-size: var(--text-sm);
+  }
+  .g-search__status {
+    min-height: 2.2rem;
+  }
+  .g-search__cell {
+    margin: 0;
+  }
+  .g-search__board {
+    --cell: clamp(32px, min(calc((100vw - 28px) / 6), calc((100vh - 316px) / 8)), 60px);
+  }
+  @supports (height: 100dvh) {
+    .g-search__board {
+      --cell: clamp(32px, min(calc((100vw - 28px) / 6), calc((100dvh - 316px) / 8)), 60px);
+    }
+  }
+}
+
+/* On the narrowest phones the day gives way, so the name and Blueberry both fit. */
+@media (max-width: 349px) {
+  .g-search__header .bb-badge {
+    display: none;
+  }
+}

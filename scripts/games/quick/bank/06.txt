@@ -1,0 +1,56 @@
+# Days 26 to 30
+# Day 26
+food:2 | Kimchi, a spicy fermented cabbage dish, is a staple of which country's cooking? | South Korea | Japan ; China ; Thailand | It can also be made with radish and other vegetables. | https://en.wikipedia.org/wiki/Kimchi
+geography:2 | Old Faithful, a famous geyser, is in which US national park? | Yellowstone | Yosemite ; Grand Teton ; Zion | Yellowstone was the first national park in the world. | https://en.wikipedia.org/wiki/Yellowstone_National_Park
+sports:3 | Players earn a green jacket for winning which golf tournament? | The Masters | The US Open ; The Open Championship ; The PGA Championship | It is played at Augusta National in Georgia. | https://en.wikipedia.org/wiki/Masters_Tournament
+language:3 | Which of these languages grew out of Latin? | Italian | German ; Russian ; Polish | French, Spanish and Romanian did too. | https://en.wikipedia.org/wiki/Romance_languages
+film:3 | Who directed the Lord of the Rings movies? | Peter Jackson | Tim Burton ; Christopher Nolan ; James Cameron | The movies were filmed in New Zealand. | https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)
+music:3 | Which composer wrote the Brandenburg Concertos? | Bach | Handel ; Telemann ; Corelli | He sent them to a German nobleman in 1721. | https://en.wikipedia.org/wiki/Brandenburg_Concertos
+history:3 | Who was the first US president to live in the White House? | John Adams | George Washington ; Thomas Jefferson ; James Madison | Adams moved there in 1800, when the capital left Philadelphia. | https://en.wikipedia.org/wiki/White_House
+science:3 | Which blood type can be given to almost anyone in an emergency? | O negative | AB positive ; A positive ; B negative | Its red cells have none of the common surface markers. | https://en.wikipedia.org/wiki/Blood_type
+animals:4 | Which bird flies from the Arctic to the Antarctic and back each year? | Arctic tern | Snow goose ; Puffin ; Albatross | Its yearly round trip averages about 44,000 miles. | https://en.wikipedia.org/wiki/Arctic_tern
+iowa:3 | The dome of the Iowa State Capitol is covered in what? | Gold leaf | Copper ; Glass ; Brick | The thin sheets of gold are 23 karat. | https://en.wikipedia.org/wiki/Iowa_State_Capitol
+# Day 27
+sports:2 | Matches in which sport are split into periods called chukkers? | Polo | Croquet ; Lacrosse ; Rodeo | Riders on horseback hit a ball with a mallet. | https://en.wikipedia.org/wiki/Polo
+food:3 | A classic Reuben sandwich has rye bread, Swiss cheese, sauerkraut and which meat? | Corned beef | Roast beef ; Ham ; Turkey | Russian or Thousand Island dressing goes on too. | https://en.wikipedia.org/wiki/Reuben_sandwich
+animals:3 | Which animal is a mammal that lays eggs? | Platypus | Kangaroo ; Koala ; Armadillo | Echidnas lay eggs too. | https://en.wikipedia.org/wiki/Monotreme
+film:3 | Which was Disney's first full-length animated movie, released in 1937? | Snow White | Pinocchio ; Bambi ; Cinderella | It was a huge hit and paid for a new studio. | https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)
+iowa:3 | Pella, Iowa, holds a spring festival called Tulip Time to honor which heritage? | Dutch | German ; Swedish ; Czech | Dutch settlers founded the town in 1847. | https://en.wikipedia.org/wiki/Pella,_Iowa
+books:3 | Who wrote the 1960 novel To Kill a Mockingbird? | Harper Lee | Truman Capote ; Toni Morrison ; Maya Angelou | It is set in a small town in Alabama. | https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird
+fashion:3 | Which long draped garment is traditionally worn by many women in India? | Sari | Kimono ; Hanbok ; Dirndl | It can be from 4.5 to 9 yards long. | https://en.wikipedia.org/wiki/Sari
+geography:4 | Which is the longest river in Asia? | Yangtze | Yellow River ; Mekong ; Ganges | It flows across China to the East China Sea. | https://en.wikipedia.org/wiki/Yangtze
+science:4 | Cells release energy from food in a process called what? | Cellular respiration | Photosynthesis ; Digestion ; Fermentation | Much of it happens in the cell's mitochondria. | https://en.wikipedia.org/wiki/Cellular_respiration
+history:4 | Which country was the first to let all women vote in national elections, in 1893? | New Zealand | Australia ; The US ; Britain | Women there first voted in November 1893. | https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand
+# Day 28
+tv:2 | Which cartoon family lives at 742 Evergreen Terrace in Springfield? | The Simpsons | The Griffins ; The Flintstones ; The Jetsons | The show began as shorts in 1987. | https://en.wikipedia.org/wiki/The_Simpsons
+sports:2 | The Iditarod is a long race across Alaska run by which animals? | Sled dogs | Horses ; Reindeer ; Camels | It covers close to 1,000 miles. | https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race
+animals:3 | Which is the biggest of all the big cats? | Tiger | Lion ; Jaguar ; Leopard | A big male can weigh more than 500 pounds. | https://en.wikipedia.org/wiki/Tiger
+geography:3 | Nairobi is the capital of which East African country? | Kenya | Tanzania ; Uganda ; Ethiopia | Wild animals live in a national park right next to the city. | https://en.wikipedia.org/wiki/Nairobi
+film:3 | Which 2008 Pixar movie follows a small robot cleaning up a deserted Earth? | WALL-E | Cars ; Ratatouille ; Monsters, Inc. | Its hero speaks very few words. | https://en.wikipedia.org/wiki/WALL-E
+language:3 | In Hawaiian, aloha means hello, goodbye and what else? | Love | Thanks ; Welcome ; Friend | Mahalo is the word for thank you. | https://en.wikipedia.org/wiki/Aloha
+science:3 | Which element has the chemical symbol Na? | Sodium | Nitrogen ; Nickel ; Neon | The symbol comes from the Latin word natrium. | https://en.wikipedia.org/wiki/Sodium
+history:3 | The 1969 Woodstock music festival was held in which state? | New York | Vermont ; Pennsylvania ; California | It took place on a farm in the town of Bethel. | https://en.wikipedia.org/wiki/Woodstock
+food:4 | Which rich Mexican sauce is made with chilies and often a little chocolate? | Mole | Salsa ; Pico de gallo ; Guacamole | Mole poblano comes from the city of Puebla. | https://en.wikipedia.org/wiki/Mole_(sauce)
+iowa:3 | The University of Northern Iowa is in which Iowa city on the Cedar River? | Cedar Falls | Waterloo ; Ames ; Iowa City | Its teams are called the Panthers. | https://en.wikipedia.org/wiki/Cedar_Falls,_Iowa ; https://en.wikipedia.org/wiki/University_of_Northern_Iowa
+# Day 29
+animals:2 | Which sense do dogs rely on most? | Smell | Sight ; Taste ; Touch | A dog's nose has up to 300 million scent receptors. | https://en.wikipedia.org/wiki/Dog_anatomy
+fashion:2 | What is the traditional Japanese robe tied with a wide sash called? | Kimono | Cheongsam ; Hanbok ; Poncho | The sash is called an obi. | https://en.wikipedia.org/wiki/Kimono
+books:3 | Who wrote the 1951 novel The Catcher in the Rye? | J. D. Salinger | Jack Kerouac ; Kurt Vonnegut ; Ray Bradbury | The narrator is a teenager named Holden. | https://en.wikipedia.org/wiki/The_Catcher_in_the_Rye
+music:3 | On which instrument was Louis Armstrong most famous? | Trumpet | Saxophone ; Trombone ; Clarinet | He was born in New Orleans. | https://en.wikipedia.org/wiki/Louis_Armstrong
+food:3 | Which spice gives most yellow curry its color? | Turmeric | Cumin ; Paprika ; Cinnamon | It is also a relative of ginger. | https://en.wikipedia.org/wiki/Turmeric
+science:3 | Which green pigment in leaves absorbs sunlight for the plant? | Chlorophyll | Melanin ; Keratin ; Insulin | It soaks up mostly blue and red light. | https://en.wikipedia.org/wiki/Chlorophyll
+sports:4 | At most how many clubs may a golfer carry in a round? | 14 | 12 ; 16 ; 18 | Players may not share clubs with each other. | https://en.wikipedia.org/wiki/Golf_club
+history:4 | Which Chinese dynasty built most of the Great Wall that tourists visit today? | Ming | Han ; Tang ; Qing | Most of that wall was built in the 1300s to 1600s. | https://en.wikipedia.org/wiki/Great_Wall_of_China
+geography:4 | Which sea in the Atlantic has no coast and is named for floating seaweed? | Sargasso Sea | Coral Sea ; Arabian Sea ; Bering Sea | Currents, not land, mark its edges. | https://en.wikipedia.org/wiki/Sargasso_Sea
+iowa:4 | Which Iowa-born scientist won the 1970 Nobel Peace Prize for helping grow more food? | Norman Borlaug | Henry Wallace ; George Washington Carver ; Luther Burbank | He grew up on a farm near Cresco, Iowa. | https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/
+# Day 30
+food:3 | Which cold tomato soup comes from Spain? | Gazpacho | Minestrone ; Borscht ; Bisque | It began in the region of Andalusia. | https://en.wikipedia.org/wiki/Gazpacho
+books:2 | Who created the bear Winnie-the-Pooh? | A. A. Milne | Beatrix Potter ; Lewis Carroll ; Kenneth Grahame | Pooh was named for a real bear called Winnipeg. | https://en.wikipedia.org/wiki/Winnie-the-Pooh
+language:3 | The word alphabet comes from the first two letters of which alphabet? | Greek | Latin ; Hebrew ; Arabic | Those letters are alpha and beta. | https://en.wikipedia.org/wiki/Alphabet
+science:3 | About how fast does light travel in empty space? | 186,000 miles a second | 18,600 miles a second ; 93,000 miles a second ; 1,860,000 miles a second | Sunlight takes about eight minutes to reach Earth. | https://en.wikipedia.org/wiki/Speed_of_light
+history:3 | Which was the first lasting English settlement in America, founded in 1607? | Jamestown | Plymouth ; Roanoke ; Salem | It was in what is now Virginia. | https://en.wikipedia.org/wiki/Jamestown,_Virginia
+music:4 | Which American composer wrote Rhapsody in Blue? | George Gershwin | Aaron Copland ; Leonard Bernstein ; Duke Ellington | It premiered in New York in 1924. | https://en.wikipedia.org/wiki/Rhapsody_in_Blue
+animals:4 | What is a baby bat called? | A pup | A kit ; A cub ; A chick | Most bats give birth to a single pup at a time. | https://en.wikipedia.org/wiki/Bat
+geography:4 | Which is the longest mountain range on land? | The Andes | The Himalayas ; The Rockies ; The Alps | It runs along the west side of South America. | https://en.wikipedia.org/wiki/Andes
+sports:4 | Which figure skating jump, first landed in 1882, is named for a Norwegian skater? | The Axel | The Lutz ; The Salchow ; The toe loop | It is the only jump that begins skating forward. | https://en.wikipedia.org/wiki/Axel_jump
+iowa:4 | The University of Iowa's football stadium is named for which Heisman Trophy winner? | Nile Kinnick | Hayden Fry ; Kirk Ferentz ; Forest Evashevski | He won the award in 1939. | https://en.wikipedia.org/wiki/Nile_Kinnick

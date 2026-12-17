@@ -1,0 +1,56 @@
+# Days 1 to 5. subject:level | question | right | wrong ; wrong ; wrong | extra fact | sources
+# Day 1
+animals:1 | What is a baby cat called? | Kitten | Cub ; Joey ; Calf | Kittens open their eyes at about one to two weeks old. | https://en.wikipedia.org/wiki/Kitten
+food:1 | Which grain is popcorn made from? | Corn | Wheat ; Rice ; Barley | Heat turns the water inside the kernel to steam, and the hard shell bursts. | https://en.wikipedia.org/wiki/Popcorn
+geography:1 | In which US state is the city of Las Vegas? | Nevada | Arizona ; Utah ; Nebraska | Las Vegas means the meadows in Spanish. | https://en.wikipedia.org/wiki/Las_Vegas
+film:2 | What color are Dorothy's magic slippers in the 1939 movie of Oz? | Ruby red | Silver ; Gold ; Emerald green | In the original book by L. Frank Baum, the slippers were silver. | https://en.wikipedia.org/wiki/Ruby_slippers
+music:2 | The trumpet belongs to which family of instruments? | Brass | Woodwind ; Strings ; Percussion | Players make the sound by buzzing their lips into a mouthpiece. | https://en.wikipedia.org/wiki/Trumpet
+history:2 | Which queen ruled Britain for 63 years, from 1837 to 1901? | Victoria | Elizabeth I ; Anne ; Mary | A whole age, the Victorian era, is named for her. | https://en.wikipedia.org/wiki/Queen_Victoria
+language:2 | Words like "there" and "their" sound alike. What are they called? | Homophones | Synonyms ; Antonyms ; Acronyms | Rain, reign and rein are homophones too. | https://en.wikipedia.org/wiki/Homophone
+iowa:2 | The University of Iowa has its main campus in which city? | Iowa City | Ames ; Cedar Falls ; Dubuque | Iowa City was the state capital until 1857. | https://en.wikipedia.org/wiki/Iowa_City,_Iowa
+science:3 | What is the center of an atom called? | Nucleus | Electron ; Molecule ; Shell | It holds the protons and neutrons. | https://en.wikipedia.org/wiki/Atomic_nucleus
+nature:3 | Which tree species grows tallest? | Coast redwood | Giant sequoia ; Douglas fir ; Sugar maple | The tallest known one is about 380 feet high. | https://en.wikipedia.org/wiki/Hyperion_(tree)
+# Day 2
+food:1 | Which fruit wears its seeds on the outside? | Strawberry | Blueberry ; Cherry ; Grape | Each speck on the skin is really a tiny fruit with a seed inside. | https://en.wikipedia.org/wiki/Strawberry
+animals:1 | Which animal is the tallest on land? | Giraffe | Elephant ; Moose ; Ostrich | A baby giraffe is already about six feet tall at birth. | https://en.wikipedia.org/wiki/Giraffe
+sports:1 | How many players from one team are on the court in basketball? | Five | Four ; Six ; Seven | The game was invented in 1891 by James Naismith. | https://en.wikipedia.org/wiki/Basketball
+geography:2 | Lima is the capital of which South American country? | Peru | Chile ; Bolivia ; Ecuador | The city sits on the Pacific coast. | https://en.wikipedia.org/wiki/Lima
+music:2 | Which of these instruments is a woodwind? | Clarinet | Trumpet ; Trombone ; Tuba | It makes sound with a single thin reed. | https://en.wikipedia.org/wiki/Clarinet
+nature:2 | What do honeybees collect from flowers to make honey? | Nectar | Sap ; Dew ; Resin | In the hive, water dries out of the nectar until it is thick honey. | https://en.wikipedia.org/wiki/Honey
+language:3 | What does the P in 4 PM stand for? | Post | Past ; Peak ; Prime | PM is short for post meridiem, Latin for after midday. | https://en.wikipedia.org/wiki/12-hour_clock
+history:3 | Which ancient people built the mountain city of Machu Picchu? | Inca | Aztec ; Maya ; Olmec | It sits high in the Andes mountains of Peru. | https://en.wikipedia.org/wiki/Machu_Picchu
+iowa:3 | What is the official state bird of Iowa? | Eastern goldfinch | Northern cardinal ; Robin ; Pheasant | Iowa made it the state bird in 1933. | https://en.wikipedia.org/wiki/List_of_U.S._state_birds
+geography:3 | Which is the largest lake in Africa by area? | Lake Victoria | Lake Chad ; Lake Malawi ; Lake Tanganyika | Uganda, Kenya and Tanzania share its shores. | https://en.wikipedia.org/wiki/Lake_Victoria
+# Day 3
+food:1 | Which bean is the main ingredient in hummus? | Chickpea | Lentil ; Black bean ; Kidney bean | Chickpeas are also called garbanzo beans. | https://en.wikipedia.org/wiki/Hummus
+animals:1 | Which animal is famous for building dams? | Beaver | Otter ; Badger ; Muskrat | Its front teeth never stop growing. | https://en.wikipedia.org/wiki/Beaver
+sports:2 | In which sport do players hit a shuttlecock over a net? | Badminton | Squash ; Curling ; Lacrosse | The sport is named after Badminton House in England. | https://en.wikipedia.org/wiki/Badminton
+nature:2 | Which kind of tree grows acorns? | Oak | Maple ; Elm ; Birch | Jays and squirrels bury acorns, which helps new oaks grow. | https://en.wikipedia.org/wiki/Acorn
+geography:2 | On which continent is most of Egypt? | Africa | Asia ; Europe ; Australia | Only the Sinai Peninsula is in Asia. | https://en.wikipedia.org/wiki/Egypt
+history:2 | Which US president appears on the penny? | Lincoln | Washington ; Jefferson ; Roosevelt | He first appeared on the cent in 1909, a hundred years after his birth. | https://en.wikipedia.org/wiki/Lincoln_cent
+film:2 | In the first Toy Story movie, what kind of toy is Woody? | A cowboy | A soldier ; An astronaut ; A pirate | It was the first full-length film made entirely with computer animation. | https://en.wikipedia.org/wiki/Toy_Story
+language:2 | A word spelled the same backward and forward, like level, is called what? | Palindrome | Anagram ; Acronym ; Homonym | Racecar and kayak are palindromes too. | https://en.wikipedia.org/wiki/Palindrome
+iowa:2 | Which river forms most of Iowa's eastern border? | Mississippi | Missouri ; Des Moines ; Platte | It separates Iowa from Wisconsin and Illinois. | https://en.wikipedia.org/wiki/Iowa
+music:3 | Which composer wrote The Four Seasons? | Vivaldi | Mozart ; Handel ; Haydn | It is a set of four violin concertos, published in 1725. | https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)
+# Day 4
+life:1 | Which US coin is worth ten cents? | Dime | Nickel ; Quarter ; Penny | The dime is the smallest US coin by size. | https://en.wikipedia.org/wiki/Dime_(United_States_coin)
+animals:1 | Koalas feed almost only on the leaves of which tree? | Eucalyptus | Maple ; Willow ; Bamboo | The leaves give little energy, so koalas sleep most of the day. | https://en.wikipedia.org/wiki/Koala
+food:2 | Which cheese is traditionally crumbled on a Greek salad? | Feta | Cheddar ; Brie ; Swiss | It is traditionally made from sheep's milk. | https://en.wikipedia.org/wiki/Feta
+books:2 | Who wrote the children's book Charlotte's Web? | E. B. White | Roald Dahl ; Dr. Seuss ; Beverly Cleary | It was published in 1952 and stars a pig named Wilbur. | https://en.wikipedia.org/wiki/Charlotte%27s_Web
+tv:2 | Which game show has a big spinning wheel and a puzzle board of letters? | Wheel of Fortune | The Price Is Right ; Family Feud ; Jeopardy! | It first aired on NBC in 1975. | https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)
+history:2 | Which ancient people built the Colosseum in Rome? | Romans | Greeks ; Persians ; Egyptians | It opened around the year 80. | https://en.wikipedia.org/wiki/Colosseum
+sports:3 | How many holes are played in a full round of golf? | 18 | 9 ; 12 ; 24 | St Andrews in Scotland settled on 18 holes in 1764. | https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews
+science:2 | The Moon's pull on the oceans causes which daily rise and fall? | Tides | Waves ; Currents ; Storms | Many coasts get two high tides a day. | https://en.wikipedia.org/wiki/Tide
+nature:3 | What is the only mammal that can truly fly? | Bat | Flying squirrel ; Sugar glider ; Colugo | Squirrels and gliders only glide. | https://en.wikipedia.org/wiki/Bat
+iowa:3 | Which small Iowa town is home to the Field of Dreams movie site? | Dyersville | Waterloo ; Newton ; Ottumwa | The 1989 film was shot on a working farm there. | https://en.wikipedia.org/wiki/Field_of_Dreams
+# Day 5
+animals:1 | Which breed of cat is the state cat of Maine? | Maine Coon | Siamese ; Persian ; Sphynx | Maine named it the official state cat in 1985. | https://en.wikipedia.org/wiki/Maine_Coon
+food:1 | Which nut is ground up to make marzipan? | Almond | Cashew ; Walnut ; Peanut | Marzipan is a sweet paste of ground almonds and sugar. | https://en.wikipedia.org/wiki/Marzipan
+sports:2 | In which sport would you use a pommel horse? | Gymnastics | Rodeo ; Polo ; Fencing | It is a men's event with two handles on top. | https://en.wikipedia.org/wiki/Pommel_horse
+science:2 | Which gas do plants take in from the air to make food? | Carbon dioxide | Oxygen ; Nitrogen ; Helium | Plants use sunlight to turn it and water into sugar. | https://en.wikipedia.org/wiki/Photosynthesis
+language:3 | Which language does the word kindergarten come from? | German | Dutch ; Swedish ; Latin | It means children's garden. | https://en.wikipedia.org/wiki/Kindergarten
+fashion:3 | Blue jeans are traditionally made from which sturdy cotton cloth? | Denim | Linen ; Velvet ; Satin | The name comes from serge de Nimes, a French fabric. | https://en.wikipedia.org/wiki/Denim
+film:3 | Who directed the 1975 shark movie Jaws? | Steven Spielberg | George Lucas ; Ridley Scott ; Rob Reiner | Many people call it the first summer blockbuster. | https://en.wikipedia.org/wiki/Jaws_(film)
+history:3 | Who was the first woman to fly solo across the Atlantic Ocean? | Amelia Earhart | Bessie Coleman ; Harriet Quimby ; Jacqueline Cochran | She did it in May 1932. | https://en.wikipedia.org/wiki/Amelia_Earhart
+iowa:3 | Which Iowa city sits across the Missouri River from Omaha? | Council Bluffs | Sioux City ; Davenport ; Bettendorf | It is the largest city in southwest Iowa. | https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa
+geography:4 | Which river is the longest in Europe? | Volga | Danube ; Rhine ; Seine | It is about 2,200 miles long and ends in the Caspian Sea. | https://en.wikipedia.org/wiki/Volga

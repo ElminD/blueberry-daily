@@ -1,0 +1,252 @@
+/* Quick Ten. Right, wrong and missed are told apart by a tag or a shape as well as by color. */
+.g-quick {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(env(safe-area-inset-top) + var(--space-2));
+  padding-right: calc(env(safe-area-inset-right) + var(--space-2));
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--space-1));
+  padding-left: calc(env(safe-area-inset-left) + var(--space-2));
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.g-quick__column {
+  width: 100%;
+  max-width: var(--bb-column);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.g-quick__header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.g-quick__header .bb-heading {
+  font-size: var(--text-md);
+  line-height: 1.1;
+  text-align: center;
+}
+
+.g-quick__back.bb-button {
+  padding-inline: var(--space-4);
+  min-height: 40px;
+}
+
+.g-quick__end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.g-quick__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.g-quick__progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.g-quick__count {
+  font-size: var(--text-sm);
+  color: var(--bb-navy);
+  white-space: nowrap;
+}
+
+.g-quick__dots {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-quick__dot,
+.g-quick__square {
+  position: relative;
+  box-sizing: border-box;
+  border: 2px solid var(--bb-navy);
+  background: var(--bb-cream);
+}
+
+.g-quick__dot {
+  width: 14px;
+  height: 14px;
+}
+
+.g-quick__dot.is-now {
+  background: var(--bb-blue-soft);
+}
+
+.is-right.g-quick__dot,
+.is-right.g-quick__square {
+  background: var(--bb-success);
+}
+
+/* A cross for wrong, a dashed empty box for missed. */
+.is-wrong.g-quick__dot,
+.is-wrong.g-quick__square {
+  background:
+    linear-gradient(45deg, transparent 42%, var(--bb-miss-strong) 42%, var(--bb-miss-strong) 58%, transparent 58%),
+    linear-gradient(-45deg, transparent 42%, var(--bb-miss-strong) 42%, var(--bb-miss-strong) 58%, transparent 58%),
+    var(--bb-miss);
+}
+
+.is-miss.g-quick__dot,
+.is-miss.g-quick__square {
+  border-style: dashed;
+  background: var(--bb-sky);
+}
+
+.g-quick__question {
+  padding: var(--space-3) var(--space-4);
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+}
+
+.g-quick__q {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  width: 100%;
+}
+
+.g-quick__choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.g-quick__choices .bb-button {
+  justify-content: flex-start;
+  text-align: left;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--px);
+  gap: var(--space-3);
+  font-size: var(--text-md);
+  line-height: 1.1;
+  width: 100%;
+}
+
+.g-quick__key {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  background: var(--bb-blue);
+  color: #ffffff;
+  font-size: var(--text-sm);
+}
+
+.g-quick__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.g-quick__tag {
+  flex: 0 0 auto;
+  font-size: 1rem;
+  padding: 0 var(--space-1);
+  border: 2px solid var(--bb-navy);
+  background: var(--bb-cream);
+  text-transform: uppercase;
+}
+
+.g-quick__choices .bb-button.is-right {
+  --frame-fill: var(--bb-success);
+  --frame-hi: #d4f2cf;
+  --frame-lo: var(--bb-success-strong);
+  opacity: 1;
+}
+
+.g-quick__choices .bb-button.is-wrong {
+  --frame-fill: var(--bb-miss);
+  --frame-hi: #ffd3d8;
+  --frame-lo: var(--bb-miss-strong);
+  opacity: 1;
+}
+
+.g-quick__choices .bb-button:disabled {
+  color: var(--bb-navy);
+}
+
+.g-quick__feedback {
+  min-height: 74px;
+}
+
+.g-quick__verdict {
+  font-size: var(--text-md);
+  line-height: 1.15;
+  color: var(--bb-navy);
+}
+
+.g-quick__answer {
+  color: var(--bb-slate);
+}
+
+.g-quick__fact {
+  font-size: var(--text-sm);
+  line-height: 1.15;
+  color: var(--bb-slate);
+}
+
+.g-quick__squares {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1);
+  margin: var(--space-3) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-quick__square {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-size: var(--text-sm);
+  color: var(--bb-navy);
+}
+
+@media (max-height: 620px) {
+  .g-quick__column {
+    gap: var(--space-1);
+  }
+  .g-quick__question {
+    min-height: 64px;
+    padding-block: var(--space-2);
+  }
+  .g-quick__q {
+    font-size: 1.3rem;
+  }
+  .g-quick__choices .bb-button {
+    min-height: 38px;
+    padding-block: var(--space-1);
+  }
+  .g-quick__feedback {
+    min-height: 56px;
+  }
+  .g-quick__verdict,
+  .g-quick__fact {
+    font-size: var(--text-sm);
+  }
+  .g-quick__next.bb-button {
+    min-height: 40px;
+    padding-block: var(--space-2);
+  }
+}

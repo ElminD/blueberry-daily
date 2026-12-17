@@ -1,0 +1,56 @@
+# Days 16 to 20
+# Day 16
+film:2 | Which 1994 Disney movie follows a lion cub named Simba? | The Lion King | Aladdin ; Mulan ; Hercules | Elton John and Tim Rice wrote its songs. | https://en.wikipedia.org/wiki/The_Lion_King
+sports:2 | In which sport do the US and Europe compete for the Ryder Cup? | Golf | Tennis ; Rugby ; Cricket | The teams meet every two years. | https://en.wikipedia.org/wiki/Ryder_Cup
+food:2 | Which pricey spice comes from the threads of crocus flowers? | Saffron | Turmeric ; Paprika ; Cardamom | Each flower gives only three tiny threads. | https://en.wikipedia.org/wiki/Saffron
+animals:2 | Which bird can turn its head about three quarters of the way around? | Owl | Hawk ; Parrot ; Heron | An owl has 14 neck bones, twice as many as a human. | https://en.wikipedia.org/wiki/Owl
+geography:3 | The lowest dry land on Earth is on the shore of which salty lake? | Dead Sea | Red Sea ; Caspian Sea ; Sea of Galilee | Its water is so salty that people float easily. | https://en.wikipedia.org/wiki/Dead_Sea
+music:3 | Which Austrian composer wrote the opera The Magic Flute? | Mozart | Haydn ; Schubert ; Strauss | It first played in 1791, the year he died. | https://en.wikipedia.org/wiki/The_Magic_Flute
+science:3 | Which unit measures the flow of electric current? | Ampere | Volt ; Ohm ; Watt | It is often shortened to amp. | https://en.wikipedia.org/wiki/Ampere
+language:3 | What is the study of where words come from called? | Etymology | Entomology ; Ecology ; Anatomy | Entomology is the study of insects. | https://en.wikipedia.org/wiki/Etymology
+history:3 | Who led Britain as prime minister for most of World War II? | Winston Churchill | Neville Chamberlain ; Clement Attlee ; Anthony Eden | He took over in May 1940. | https://en.wikipedia.org/wiki/Winston_Churchill
+iowa:3 | In which corner of Iowa are the Iowa Great Lakes, like Okoboji? | Northwest | Northeast ; Southeast ; Southwest | They lie in Dickinson County, on the Minnesota line. | https://en.wikipedia.org/wiki/Iowa_Great_Lakes
+# Day 17
+sports:1 | In basketball, how many points is one free throw worth? | One | Two ; Three ; Four | A shot from behind the arc is worth three. | https://en.wikipedia.org/wiki/Free_throw
+music:2 | In folk music, what is another name for the violin? | Fiddle | Banjo ; Mandolin ; Dulcimer | Some fiddlers use a flatter bridge to make fast bowing easier. | https://en.wikipedia.org/wiki/Fiddle
+food:2 | What is melted on top of a creme brulee to make its crunchy crust? | Sugar | Salt ; Honey ; Chocolate | Its name is French for burnt cream. | https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e
+animals:2 | What do we call a scientist who studies animals? | Zoologist | Botanist ; Geologist ; Chemist | Zoo comes from the Greek word for animal. | https://en.wikipedia.org/wiki/Zoology
+iowa:2 | What huge life-size sculpture is made each year at the Iowa State Fair? | A butter cow | A cheese horse ; A corn pig ; A honey bear | It has been a fair tradition since 1911. | https://en.wikipedia.org/wiki/Iowa_State_Fair
+books:2 | Who wrote the fantasy novel The Hobbit? | J. R. R. Tolkien | C. S. Lewis ; Roald Dahl ; Philip Pullman | It was published in 1937. | https://en.wikipedia.org/wiki/The_Hobbit
+history:3 | The Industrial Revolution began in which country in the late 1700s? | Great Britain | Germany ; France ; The US | Textile mills were among the first factories. | https://en.wikipedia.org/wiki/Industrial_Revolution
+nature:3 | Groundhogs spend winter in a deep sleep called what? | Hibernation | Migration ; Camouflage ; Molting | Their heartbeat slows way down while they sleep. | https://en.wikipedia.org/wiki/Groundhog
+geography:3 | Which country in Africa is the largest by area? | Algeria | Nigeria ; Egypt ; Sudan | Most of it is covered by the Sahara. | https://en.wikipedia.org/wiki/Algeria
+science:4 | Which star is the closest to the Sun? | Proxima Centauri | Sirius ; Vega ; Betelgeuse | It is about 4.2 light-years away. | https://en.wikipedia.org/wiki/Proxima_Centauri
+# Day 18
+music:1 | Which band sang the 1968 hit Hey Jude? | The Beatles | The Rolling Stones ; Queen ; The Who | The song runs more than seven minutes. | https://en.wikipedia.org/wiki/Hey_Jude
+food:2 | Which vegetable is fermented to make sauerkraut? | Cabbage | Cucumber ; Beet ; Turnip | The word means sour cabbage in German. | https://en.wikipedia.org/wiki/Sauerkraut
+sports:3 | In which track and field event did the Fosbury Flop change the sport? | High jump | Pole vault ; Long jump ; Hurdles | Dick Fosbury won Olympic gold with it in 1968. | https://en.wikipedia.org/wiki/Fosbury_Flop
+language:3 | Which of these languages is written in the Cyrillic alphabet? | Russian | Greek ; Hindi ; Hebrew | The alphabet is named for Saint Cyril. | https://en.wikipedia.org/wiki/Cyrillic_script
+film:3 | Who directed the 1997 movie Titanic? | James Cameron | Ridley Scott ; Peter Jackson ; Robert Zemeckis | It won 11 Academy Awards. | https://en.wikipedia.org/wiki/Titanic_(1997_film)
+science:3 | What kind of rock forms when lava or magma cools and hardens? | Igneous | Sedimentary ; Metamorphic ; Fossil | Granite and basalt are igneous rocks. | https://en.wikipedia.org/wiki/Igneous_rock
+animals:3 | Which sea creature has no brain, only a net of nerves? | Jellyfish | Octopus ; Crab ; Shark | Jellyfish are older than the dinosaurs. | https://en.wikipedia.org/wiki/Jellyfish
+history:3 | Which machine did Johannes Gutenberg develop in Europe in the 1400s? | Printing press | Steam engine ; Telescope ; Compass | It helped books spread far faster than copying by hand. | https://en.wikipedia.org/wiki/Johannes_Gutenberg
+iowa:3 | Which big-band leader known for In the Mood was born in Clarinda, Iowa? | Glenn Miller | Benny Goodman ; Duke Ellington ; Tommy Dorsey | He was born there in 1904. | https://en.wikipedia.org/wiki/Glenn_Miller
+geography:4 | Which US state borders just one other state? | Maine | Vermont ; Delaware ; Rhode Island | It touches only New Hampshire. | https://en.wikipedia.org/wiki/Maine
+# Day 19
+film:2 | Which actor voices Woody in the Toy Story movies? | Tom Hanks | Tim Allen ; Billy Crystal ; John Goodman | Tim Allen voices Buzz Lightyear. | https://en.wikipedia.org/wiki/Toy_Story_(franchise)
+food:2 | Which green herb is the main ingredient in pesto? | Basil | Parsley ; Mint ; Cilantro | Pesto comes from Genoa, in Italy. | https://en.wikipedia.org/wiki/Pesto
+animals:2 | What kind of animal is a Komodo dragon? | A lizard | A snake ; A crocodile ; A salamander | It is the biggest living lizard. | https://en.wikipedia.org/wiki/Komodo_dragon
+sports:3 | Which winter sport mixes cross-country skiing with rifle shooting? | Biathlon | Triathlon ; Pentathlon ; Decathlon | It became an official Olympic sport in 1960. | https://en.wikipedia.org/wiki/Biathlon
+geography:3 | Lake Titicaca lies high in the Andes between Peru and which other country? | Bolivia | Chile ; Ecuador ; Argentina | Its surface is over 12,000 feet above sea level. | https://en.wikipedia.org/wiki/Lake_Titicaca
+science:3 | On the pH scale, what number is pure water? | 7 | 0 ; 5 ; 14 | Lower numbers are acids and higher ones are bases. | https://en.wikipedia.org/wiki/PH
+history:3 | Which treaty formally ended World War I with Germany in 1919? | Treaty of Versailles | Treaty of Paris ; Treaty of Ghent ; Treaty of Tordesillas | It was signed in the Hall of Mirrors. | https://en.wikipedia.org/wiki/Treaty_of_Versailles
+books:3 | Which novel opens with the line Call me Ishmael? | Moby-Dick | Treasure Island ; Robinson Crusoe ; Kidnapped | Herman Melville published it in 1851. | https://en.wikipedia.org/wiki/Moby-Dick
+fashion:3 | Which soft, flat, round hat is linked with France and the Basque region? | Beret | Fedora ; Bowler ; Beanie | Many armies and artists have worn it too. | https://en.wikipedia.org/wiki/Beret
+iowa:3 | The Amana Colonies in Iowa were founded by settlers from which country? | Germany | Sweden ; The Netherlands ; Norway | They shared their work, meals and property until 1932. | https://en.wikipedia.org/wiki/Amana_Colonies
+# Day 20
+language:1 | Big and large are examples of what kind of word pair? | Synonyms | Antonyms ; Homophones ; Idioms | Synonyms mean nearly the same thing. | https://en.wikipedia.org/wiki/Synonym
+sports:2 | Which major tennis tournament is played on grass in London? | Wimbledon | US Open ; French Open ; Australian Open | It has been played since 1877. | https://en.wikipedia.org/wiki/The_Championships,_Wimbledon
+film:2 | In what year did the first Harry Potter movie come out? | 2001 | 1999 ; 2003 ; 2005 | It was based on the first book in the series. | https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)
+history:2 | Which Egyptian queen allied with both Julius Caesar and Mark Antony? | Cleopatra | Nefertiti ; Hatshepsut ; Isis | She ruled Egypt until 30 BC. | https://en.wikipedia.org/wiki/Cleopatra
+food:2 | Which cheese is traditionally paired with tomato and basil in a Caprese salad? | Mozzarella | Parmesan ; Gorgonzola ; Ricotta | The red, white and green match the Italian flag. | https://en.wikipedia.org/wiki/Caprese_salad
+geography:3 | Which cold desert covers much of Mongolia and northern China? | Gobi | Sahara ; Mojave ; Kalahari | Its winters can be very harsh. | https://en.wikipedia.org/wiki/Gobi_Desert
+music:3 | Which is the largest and lowest-pitched string instrument in a modern orchestra? | Double bass | Cello ; Viola ; Violin | It is also called the contrabass. | https://en.wikipedia.org/wiki/Double_bass
+animals:3 | What is a female swan called? | A pen | A cob ; A hen ; A cygnet | A male is a cob and a baby is a cygnet. | https://en.wikipedia.org/wiki/Swan
+science:4 | What is the SI unit of energy? | Joule | Newton ; Pascal ; Watt | It is named for the physicist James Prescott Joule. | https://en.wikipedia.org/wiki/Joule
+iowa:4 | Which is the biggest natural lake in Iowa? | Spirit Lake | West Okoboji ; Clear Lake ; Storm Lake | It covers more than 5,000 acres. | https://en.wikipedia.org/wiki/Spirit_Lake_(Iowa)
