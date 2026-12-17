@@ -1,20 +1,20 @@
 // The Games that load only when played and keep their own part-played saves:
-// Blueberry's Word, Where's Blueberry? and The Blueberry Show. Everything the
+// Blueberry's Word, Where's Blueberry?, The Blueberry Show and every game in src/games/. Everything the
 // daily flow needs to know about one of them is in its entry below; DailyApp
 // treats them all alike (card, earlier days, play, results, replays).
 //
-// Adding another such Game: a progress section with record/resultFor
-// (src/daily/progress.ts), a DaySource field in src/daily/today.ts, a key and
-// day range in gameSaves.ts, a lazily loaded screens file like WordGameScreens.tsx,
-// and an entry here.
+// A new game goes in src/games/ (see types.ts there) and needs nothing here.
 import { lazy, type ReactNode } from 'react';
 import {
+  gameResultFor,
   mapResultFor,
+  recordGameCompletion,
   recordMapCompletion,
   recordShowCompletion,
   recordWordCompletion,
   showResultFor,
   wordResultFor,
+  type GameDayResult,
   type MapDayResult,
   type Progress,
   type ShowDayResult,
@@ -22,11 +22,15 @@ import {
   type WordDayResult,
 } from '../daily/progress';
 import type { HomeToday, ReplayableSavedDay, SavedGameToday } from '../daily/today';
+import { GAMES } from '../games';
+import type { MiniGame } from '../games/types';
 import type { MapLevelResult } from '../map/types';
 import type { ShowResult } from '../show/play';
 import type { WordResult } from '../word/rules';
 import { WORDS, mapScoreLabel, showScoreLabel, wordResultLabel } from './labels';
-import { mapShare, showShare, wordShare } from './share';
+import { miniGameSaveKey } from './gameSaves';
+import { MiniGamePlay, MiniGameResult } from './MiniGameScreens';
+import { gameShare, mapShare, showShare, wordShare } from './share';
 
 const WordPlayScreen = lazy(() => import('./WordGameScreens').then((m) => ({ default: m.WordPlayScreen })));
 const WordResultScreen = lazy(() => import('./WordGameScreens').then((m) => ({ default: m.WordResultScreen })));
@@ -35,10 +39,11 @@ const MapResultScreen = lazy(() => import('./MapGameScreens').then((m) => ({ def
 const ShowPlayScreen = lazy(() => import('./ShowGameScreens').then((m) => ({ default: m.ShowPlayScreen })));
 const ShowResultScreen = lazy(() => import('./ShowGameScreens').then((m) => ({ default: m.ShowResultScreen })));
 
-export type SavedGameId = 'word' | 'map' | 'show';
+/** 'word', 'map', 'show', or the id of a game in src/games/. */
+export type SavedGameId = string;
 
 /** A saved result of any of these Games. */
-export type SavedResult = WordDayResult | MapDayResult | ShowDayResult;
+export type SavedResult = WordDayResult | MapDayResult | ShowDayResult | GameDayResult;
 
 export interface SavedPlayProps {
   day: number;
@@ -56,12 +61,15 @@ export interface SavedGame {
   /** The line on its home card. */
   detail: string;
   replayNote: string;
+  /** Shows as a small tile under the main cards. */
+  small?: boolean;
   /** What her saved outcome is called: "Saved as your score for Day 5." */
   resultWord: 'score' | 'result';
   /** The badge text for a saved result, e.g. "Solved in 4" or "372 of 500". */
   label(result: SavedResult): string;
   resultFor(progress: Progress, day: number): SavedResult | null;
-  today(home: HomeToday): SavedGameToday<SavedResult>;
+  /** Null before the game's first day. */
+  today(home: HomeToday): SavedGameToday<SavedResult> | null;
   earlier(home: HomeToday): ReplayableSavedDay<SavedResult>[];
   renderPlay(props: SavedPlayProps): ReactNode;
   renderResult(day: number, result: SavedResult, footer: ReactNode): ReactNode;
@@ -69,7 +77,38 @@ export interface SavedGame {
   share(day: number, result: SavedResult): string;
 }
 
-export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
+/** A game in src/games/ as the daily flow sees it. */
+function fromMiniGame(game: MiniGame): SavedGame {
+  const detailOf = (result: SavedResult) => game.read((result as GameDayResult).detail);
+  const puzzle = (day: number) => day - game.firstDay + 1;
+  return {
+    id: game.id,
+    name: game.name,
+    detail: game.line,
+    replayNote: WORDS.wordReplayNote,
+    resultWord: 'result',
+    small: true,
+    label: (result) => game.label(detailOf(result)),
+    resultFor: (progress, day) => gameResultFor(progress, game.id, day),
+    today: (home) => home.games[game.id]?.today ?? null,
+    earlier: (home) => home.games[game.id]?.earlier ?? [],
+    renderPlay: ({ day, storage, onFinished, onBack }) => (
+      <MiniGamePlay
+        game={game}
+        day={day}
+        puzzle={puzzle(day)}
+        storage={storage}
+        saveKey={miniGameSaveKey(game.id, day)}
+        onBack={onBack}
+        onFinished={(detail) => onFinished((progress, at) => recordGameCompletion(progress, game.id, day, detail, at))}
+      />
+    ),
+    renderResult: (day, result, footer) => <MiniGameResult game={game} day={day} puzzle={puzzle(day)} detail={detailOf(result)} footer={footer} />,
+    share: (day, result) => gameShare(game.name, day, game.share(detailOf(result))),
+  };
+}
+
+const FIRST_GAMES: Readonly<Record<string, SavedGame>> = {
   word: {
     id: 'word',
     name: WORDS.word,
@@ -138,3 +177,11 @@ export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
     share: (day, result) => showShare(day, result as ShowDayResult),
   },
 };
+
+export const SAVED_GAMES: Readonly<Record<SavedGameId, SavedGame>> = {
+  ...FIRST_GAMES,
+  ...Object.fromEntries(GAMES.map((game) => [game.id, fromMiniGame(game)])),
+};
+
+/** Home screen order. */
+export const SAVED_GAME_ORDER: readonly SavedGameId[] = Object.keys(SAVED_GAMES);

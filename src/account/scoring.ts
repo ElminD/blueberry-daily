@@ -1,15 +1,17 @@
 // How a finished Level turns into leaderboard points, and how a streak is counted. Shared by the
 // server (which is the only one that decides points) and the tests. Every Game is worth up to 100
-// points a day, so no Game outweighs another and a perfect day is 500.
+// points a day, so no Game outweighs another.
 import type { Progress } from '../daily/progress';
+import { GAME_SCORES } from '../games/scores';
 
-export type ScoredGame = 'rare' | 'sudoku' | 'word' | 'map' | 'show';
+/** The first five Games. The ones in src/games/ go by their own ids. */
+export type CoreGame = 'rare' | 'sudoku' | 'word' | 'map' | 'show';
 
 export const MAX_GAME_POINTS = 100;
 
 /** One finished Level, ready to store: the Game's own result plus its points. */
 export interface ScoredResult {
-  game: ScoredGame;
+  game: string;
   day: number;
   points: number;
   completedAt: string;
@@ -41,7 +43,7 @@ export function wordPoints(solved: boolean, guessesUsed: number, hintUsed: boole
 /** Every finished Level in a record, with its points. */
 export function scoredResults(progress: Progress): ScoredResult[] {
   const out: ScoredResult[] = [];
-  const add = <R extends { completedAt: string }>(game: ScoredGame, results: Record<string, R>, points: (result: R) => number) => {
+  const add = <R extends { completedAt: string }>(game: string, results: Record<string, R>, points: (result: R) => number) => {
     for (const [day, result] of Object.entries(results)) {
       out.push({ game, day: Number(day), points: points(result), completedAt: result.completedAt, result });
     }
@@ -51,6 +53,12 @@ export function scoredResults(progress: Progress): ScoredResult[] {
   add('word', progress.word.results, (r) => wordPoints(r.solved, r.guessesUsed, r.hintUsed));
   add('map', progress.map.results, (r) => share(r.total, r.max));
   add('show', progress.show.results, (r) => share(r.score, r.maxPossible));
+  for (const { id, read, points } of GAME_SCORES) {
+    add(id, progress.games[id]?.results ?? {}, (r) => {
+      const detail = read(r.detail);
+      return detail === null ? 0 : clamp(points(detail));
+    });
+  }
   return out;
 }
 

@@ -13,6 +13,7 @@
 // completions live here.
 import { selectResults, type PlayState, type PromptOutcome } from '../game/play';
 import type { ScoreBand } from '../game/score';
+import { GAME_SCORES } from '../games/scores';
 import type { MapPlaceResult } from '../map/types';
 import type { ShowResult } from '../show/play';
 import type { Difficulty } from '../sudoku/difficulty';
@@ -100,6 +101,13 @@ export interface MapDayResult {
 /** Her Blueberry Show result for one day: the first finished play, as the Game reports it, plus when. */
 export type ShowDayResult = ShowResult & { completedAt: string };
 
+/** The result of one of the games in src/games/ for one day: the first finished play. `detail` is the game's own. */
+export interface GameDayResult {
+  detail: unknown;
+  /** When it was finished, as an ISO 8601 string. */
+  completedAt: string;
+}
+
 /** A Game whose part-played Levels are saved elsewhere: only its first completions, by day. */
 export interface ResultsOnly<R> {
   results: Record<string, R>;
@@ -113,6 +121,8 @@ export interface Progress {
   word: ResultsOnly<WordDayResult>;
   map: ResultsOnly<MapDayResult>;
   show: ResultsOnly<ShowDayResult>;
+  /** The games in src/games/, by id. A game she has never finished has no entry. */
+  games: Record<string, ResultsOnly<GameDayResult>>;
 }
 
 export function emptyProgress(): Progress {
@@ -124,6 +134,7 @@ export function emptyProgress(): Progress {
     word: { results: {} },
     map: { results: {} },
     show: { results: {} },
+    games: {},
   };
 }
 
@@ -284,6 +295,19 @@ export function showResultFor(progress: Progress, day: number): ShowDayResult | 
   return entryFor(progress.show.results, day);
 }
 
+// --- The games in src/games/ ---
+
+/** Records a finished play. The first finish of a day is her result; a replay never changes it. */
+export function recordGameCompletion(progress: Progress, id: string, day: number, detail: unknown, completedAt: Date): Progress {
+  const results = withFirst(progress.games[id]?.results ?? {}, day, { detail, completedAt: completedAt.toISOString() });
+  return results ? { ...progress, games: { ...progress.games, [id]: { results } } } : progress;
+}
+
+/** Her saved result for a day, or null if she has not finished it. */
+export function gameResultFor(progress: Progress, id: string, day: number): GameDayResult | null {
+  return entryFor(progress.games[id]?.results ?? {}, day);
+}
+
 // --- All Games ---
 
 function sortedDays(record: Record<string, unknown>): number[] {
@@ -300,6 +324,7 @@ export function daysWithACompletion(progress: Progress): number[] {
     ...sortedDays(progress.word.results),
     ...sortedDays(progress.map.results),
     ...sortedDays(progress.show.results),
+    ...Object.values(progress.games).flatMap((game) => sortedDays(game.results)),
   ]);
   return [...days].sort((a, b) => a - b);
 }
@@ -411,6 +436,20 @@ function readResultsOnly<R>(value: unknown, check: (entry: unknown) => entry is 
   return { results: byDay(isRecord(value) ? value.results : undefined, check) };
 }
 
+/** The games this build knows, each result checked by its own game. */
+function readGames(value: unknown): Progress['games'] {
+  const games: Progress['games'] = {};
+  if (!isRecord(value)) return games;
+  for (const { id, read } of GAME_SCORES) {
+    const { results } = readResultsOnly(
+      hasOwn(value, id) ? value[id] : undefined,
+      (entry): entry is GameDayResult => isRecord(entry) && typeof entry.completedAt === 'string' && read(entry.detail) !== null,
+    );
+    if (Object.keys(results).length > 0) games[id] = { results };
+  }
+  return games;
+}
+
 /** Keeps only entries keyed by a day number whose value passes the check. */
 function byDay<T>(value: unknown, check: (entry: unknown) => entry is T): Record<string, T> {
   const out: Record<string, T> = {};
@@ -459,6 +498,7 @@ export function loadProgress(storage: StorageLike | null | undefined): Progress 
         word: readResultsOnly(current.word, isWordDayResult),
         map: readResultsOnly(current.map, isMapDayResult),
         show: readResultsOnly(current.show, isShowDayResult),
+        games: readGames(current.games),
       };
     }
     const legacy = readJson(storage, LEGACY_PROGRESS_STORAGE_KEY);

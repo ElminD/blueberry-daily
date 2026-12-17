@@ -216,6 +216,63 @@
   gap: var(--space-3);
 }
 
+/* The smaller games, two to a row. */
+.daily-more {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.daily-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.daily-tiles > li {
+  display: flex;
+}
+
+.daily-tile {
+  --frame-fill: var(--bb-surface);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+  min-height: 76px;
+  padding: var(--space-3);
+  border: 0;
+  color: var(--bb-surface-text);
+  font: inherit;
+  text-align: left;
+}
+
+button.daily-tile {
+  cursor: pointer;
+}
+
+.daily-tile--done {
+  --frame-fill: #a6dba0;
+}
+
+.daily-tile--in-progress {
+  --frame-fill: var(--bb-pink-light);
+}
+
+.daily-tile__name {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.daily-tile__line {
+  font-size: var(--text-sm);
+  line-height: 1.2;
+}
+
 /* Earlier days: which Game's list shows. */
 .daily-tabs {
   display: grid;

@@ -91,6 +91,7 @@ function DailyRoute({ options }: { options: DebugOptions }) {
       wordDays={setup.wordDays}
       mapDays={setup.mapDays}
       showDays={setup.showDays}
+      miniGames={options.sampleDays === null}
       accountApi={setup.accountApi}
     />
   );

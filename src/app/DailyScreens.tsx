@@ -74,6 +74,8 @@ export interface GameEntry {
   status: 'napping' | 'new' | 'in-progress' | 'done';
   /** Shown as the badge when done, e.g. "14 of 35" or "Solved in 12:34". */
   doneLabel?: string;
+  /** A small tile under the main cards, two to a row. */
+  small?: boolean;
   onOpen?: () => void;
 }
 
@@ -96,8 +98,10 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  * starts until she taps, so no clock runs the moment the app opens.
  */
 export function HomeScreen({ day, streak, games, onEarlierDays, onArcade, account }: HomeScreenProps) {
-  const open = games.filter((game) => game.status !== 'napping').length;
-  const done = games.filter((game) => game.status === 'done').length;
+  // Blueberry's mood follows the main Games; the small ones are extra.
+  const main = games.filter((game) => !game.small);
+  const open = main.filter((game) => game.status !== 'napping').length;
+  const done = main.filter((game) => game.status === 'done').length;
   return (
     <>
       <FallingFruit />
@@ -125,12 +129,30 @@ export function HomeScreen({ day, streak, games, onEarlierDays, onArcade, accoun
         {/* Lemon's side of the app: games that are not daily. */}
         {onArcade && <ArcadeDoor onOpen={onArcade} />}
         <ul className="daily-games" aria-label="Today's Games">
-          {games.map((game) => (
-            <li key={game.name}>
-              <GameCard game={game} />
-            </li>
-          ))}
+          {games
+            .filter((game) => !game.small)
+            .map((game) => (
+              <li key={game.name}>
+                <GameCard game={game} />
+              </li>
+            ))}
         </ul>
+        {games.some((game) => game.small) && (
+          <section className="daily-more">
+            <Heading level={2} size="md">
+              {WORDS.moreGames}
+            </Heading>
+            <ul className="daily-tiles" aria-label={WORDS.moreGames}>
+              {games
+                .filter((game) => game.small)
+                .map((game) => (
+                  <li key={game.name}>
+                    <GameTile game={game} />
+                  </li>
+                ))}
+            </ul>
+          </section>
+        )}
         {onEarlierDays && (
           <Button block variant="secondary" onClick={onEarlierDays}>
             {WORDS.earlierDays}
@@ -140,6 +162,24 @@ export function HomeScreen({ day, streak, games, onEarlierDays, onArcade, accoun
         <CatTower day={day} />
       </Screen>
     </>
+  );
+}
+
+/** One small tile: the whole of it opens the game. */
+function GameTile({ game: { name, detail, status, doneLabel, onOpen } }: { game: GameEntry }) {
+  if (status === 'napping') {
+    return (
+      <div className="bb-frame daily-tile daily-tile--napping">
+        <span className="daily-tile__name">{name}</span>
+        <span className="daily-tile__line">Napping</span>
+      </div>
+    );
+  }
+  return (
+    <button type="button" className={`bb-frame daily-tile daily-tile--${status}`} aria-label={`${ACTION_WORDS[status]}: ${name}`} onClick={onOpen}>
+      <span className="daily-tile__name">{name}</span>
+      <span className="daily-tile__line">{status === 'done' ? doneLabel : status === 'in-progress' ? WORDS.inProgress : detail}</span>
+    </button>
   );
 }
 
@@ -209,7 +249,8 @@ export interface EarlierDayRow {
 }
 
 /** Every Game, in home screen order. */
-export type GameId = 'rare-answers' | 'sudoku' | 'word' | 'map' | 'show';
+/** 'rare-answers', 'sudoku', or a SavedGameId. */
+export type GameId = string;
 
 /** A Game the earlier days list can switch to. */
 export interface GameTab {

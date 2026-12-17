@@ -59,6 +59,7 @@ export const WORDS = {
   inProgress: 'In progress',
   notPlayed: 'Not played',
   earlierDays: 'Earlier days',
+  moreGames: 'More games',
   back: 'Back',
   playAgain: 'Play again',
   nextUnlock: 'The next Daily Level unlocks tomorrow.',

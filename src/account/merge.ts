@@ -6,7 +6,8 @@ const SECTIONS = ['rareAnswers', 'sudoku', 'word', 'map', 'show'] as const;
 
 /** How many Levels are finished: grows with every new result, so it says when there is news to send. */
 export function finishedCount(progress: Progress): number {
-  return SECTIONS.reduce((count, section) => count + Object.keys(progress[section].results).length, 0);
+  const sections = [...SECTIONS.map((section) => progress[section]), ...Object.values(progress.games)];
+  return sections.reduce((count, { results }) => count + Object.keys(results).length, 0);
 }
 
 /** The part of a record that goes to the server. */
@@ -20,6 +21,8 @@ export function finishedOnly(progress: Progress): Progress {
 
 /** The phone's record with the account's results added. Where both have a Level, the account's stands. */
 export function withAccountResults(local: Progress, account: Progress): Progress {
+  const games = { ...local.games };
+  for (const [id, { results }] of Object.entries(account.games)) games[id] = { results: { ...games[id]?.results, ...results } };
   return {
     ...local,
     rareAnswers: { ...local.rareAnswers, results: { ...local.rareAnswers.results, ...account.rareAnswers.results } },
@@ -27,6 +30,7 @@ export function withAccountResults(local: Progress, account: Progress): Progress
     word: { results: { ...local.word.results, ...account.word.results } },
     map: { results: { ...local.map.results, ...account.map.results } },
     show: { results: { ...local.show.results, ...account.show.results } },
+    games,
   };
 }
 
