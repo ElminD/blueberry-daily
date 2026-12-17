@@ -177,3 +177,14 @@ _Avoid_: Lemon mode, second player
 **Lemon Sprite**:
 The pixel-art Lemon drawn from real photos of her, in the same style as the Blueberry Sprite: sitting, loaf and curled asleep. Drawn for cameos beside Blueberry.
 _Avoid_: second sprite, Lemon avatar
+
+## Accounts
+
+**Account**:
+A name and password that keeps finished Levels across devices. Optional: every Game can be played without one. Sharing a score and seeing the Leaderboard need one.
+
+**Leaderboard**:
+Everyone with an Account, ranked by points today, this week or for all time, or by streak. Only Levels finished on their own day count.
+
+**Points**:
+What a finished Level is worth on the Leaderboard: up to 100 for each Game each day, whatever scale the Game itself scores on.

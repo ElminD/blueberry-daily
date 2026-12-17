@@ -45,6 +45,8 @@ function serviceWorkerPlugin() {
 export default defineConfig({
   // GitHub Pages serves the app from /blueberry-daily/; everywhere else it sits at the root.
   base: process.env.BASE_PATH ?? '/',
+  // `npm run dev:server` runs the account API next to the dev server. Without it the app plays on without accounts.
+  server: { proxy: { '/api': 'http://localhost:8787' } },
   // vitest 2 bundles vite 5 types while the app uses vite 6, so the plugin type needs a cast.
   plugins: [react() as never, serviceWorkerPlugin() as never],
   test: {

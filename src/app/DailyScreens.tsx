@@ -85,6 +85,8 @@ interface HomeScreenProps {
   onEarlierDays?: () => void;
   /** Opens Lemon's Arcade. Omitted where there is no arcade to go to. */
   onArcade?: () => void;
+  /** Omitted on a site without accounts. */
+  account?: { username: string | null; onAccount: () => void; onLeaderboard: () => void };
 }
 
 const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WORDS.seeResults } as const;
@@ -93,7 +95,7 @@ const ACTION_WORDS = { new: WORDS.play, 'in-progress': WORDS.continue, done: WOR
  * Today: the day, the streak, and one card per Game with where it stands. Nothing
  * starts until she taps, so no clock runs the moment the app opens.
  */
-export function HomeScreen({ day, streak, games, onEarlierDays, onArcade }: HomeScreenProps) {
+export function HomeScreen({ day, streak, games, onEarlierDays, onArcade, account }: HomeScreenProps) {
   const open = games.filter((game) => game.status !== 'napping').length;
   const done = games.filter((game) => game.status === 'done').length;
   return (
@@ -110,6 +112,16 @@ export function HomeScreen({ day, streak, games, onEarlierDays, onArcade }: Home
             {streak >= 2 && <Badge tone="success">{streakLabel(streak)}</Badge>}
           </div>
         </Panel>
+        {account && (
+          <div className="account-bar">
+            <Button variant="secondary" onClick={account.onLeaderboard}>
+              Leaderboard
+            </Button>
+            <Button variant="secondary" onClick={account.onAccount} aria-label={account.username ? `Your account: ${account.username}` : undefined}>
+              <span className="account-bar__name">{account.username ?? 'Sign in'}</span>
+            </Button>
+          </div>
+        )}
         {/* Lemon's side of the app: games that are not daily. */}
         {onArcade && <ArcadeDoor onOpen={onArcade} />}
         <ul className="daily-games" aria-label="Today's Games">

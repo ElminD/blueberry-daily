@@ -1,0 +1,86 @@
+/* Account and leaderboard screens. Colors come from the kit tokens. */
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.account-title {
+  text-align: center;
+}
+
+.account-error {
+  margin: 0;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* The leaderboard and account buttons on the home screen. */
+.account-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.account-bar .bb-button {
+  padding-inline: var(--space-2);
+}
+
+/* The longest name is wider than half a small phone. */
+.account-bar__name {
+  display: block;
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-modes.daily-tabs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.leaderboard {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leaderboard__row {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2);
+}
+
+.leaderboard__row + .leaderboard__row,
+.leaderboard--you {
+  border-top: 2px solid var(--bb-navy);
+}
+
+.leaderboard__row--you {
+  background: var(--bb-sky);
+}
+
+.leaderboard__rank,
+.leaderboard__score {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.leaderboard__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.leaderboard__name {
+  overflow-wrap: anywhere;
+}
+
+.leaderboard__detail {
+  color: var(--bb-surface-text-muted);
+  font-size: var(--text-sm);
+}
