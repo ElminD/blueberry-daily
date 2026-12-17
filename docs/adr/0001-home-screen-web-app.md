@@ -18,3 +18,5 @@ Because the site lives under `/blueberry-daily/`, the build reads its base path 
 - If she clears Safari website data, her progress is gone. That's acceptable for a gift.
 - Future Levels ship inside the app and the repo is public, so anyone could read upcoming answers. That's acceptable.
 - Pull requests get no preview link. Use `npm run dev` locally instead.
+
+Update, December 2026: the app moved to Railway at https://blueberry-daily-production.up.railway.app/, because accounts need a server. The old address serves `pages/`, which sends people on with the saves their browser kept there (`src/app/moveIn.ts`).

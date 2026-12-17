@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { mapShare, placeEmoji, rareAnswersShare, shareResult, showShare, sudokuShare, wordShare } from './share';
 
-const LINK = 'https://elmind.github.io/blueberry-daily/';
+const LINK = 'https://blueberry-daily-production.up.railway.app/';
 
 describe('rareAnswersShare', () => {
   it('shows the total and one square per Prompt by Rarity, with a dark square for a timeout', () => {

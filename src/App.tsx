@@ -3,6 +3,7 @@ import { httpAccountApi } from './account/client';
 import { clockStartingAt, systemClock } from './app/clock';
 import { DailyApp } from './app/DailyApp';
 import { isRehearsal, parseDebug, withoutParam, type DebugOptions } from './app/debug';
+import { moveIn } from './app/moveIn';
 import { gameSaveKeysToReset, hasMapLevel, hasShowLevel, hasWordLevel } from './app/gameSaves';
 import { browserStorage, rehearsalStorage } from './app/storage';
 import { loadLevels } from './daily/levels';
@@ -46,6 +47,10 @@ export const RESET_REHEARSAL_CONFIRM = 'Clear the rehearsal progress? The real p
 /** The daily app, set up for a rehearsal when ?date or ?sample is in the address. */
 function DailyRoute({ options }: { options: DebugOptions }) {
   const [setup] = useState(() => {
+    // Saves sent along by the old address, before anything reads what is stored here.
+    if (moveIn(window.location.hash, browserStorage())) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
     const rehearsal = isRehearsal(options);
     return {
       rehearsal,
